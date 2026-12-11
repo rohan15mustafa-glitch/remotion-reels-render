@@ -1,0 +1,470 @@
+{
+ "durationMs": 24128,
+ "width": 1280,
+ "height": 720,
+ "fps": 24,
+ "captions": [
+  {
+   "text": "दूपहर",
+   "startMs": 130,
+   "endMs": 549,
+   "timestampMs": 339,
+   "confidence": null
+  },
+  {
+   "text": " के",
+   "startMs": 549,
+   "endMs": 758,
+   "timestampMs": 653,
+   "confidence": null
+  },
+  {
+   "text": " 12",
+   "startMs": 758,
+   "endMs": 967,
+   "timestampMs": 863,
+   "confidence": null
+  },
+  {
+   "text": " बचकर",
+   "startMs": 967,
+   "endMs": 1316,
+   "timestampMs": 1142,
+   "confidence": null
+  },
+  {
+   "text": " चार",
+   "startMs": 1316,
+   "endMs": 1595,
+   "timestampMs": 1456,
+   "confidence": null
+  },
+  {
+   "text": " मिनेट",
+   "startMs": 1595,
+   "endMs": 2014,
+   "timestampMs": 1805,
+   "confidence": null
+  },
+  {
+   "text": " कराची",
+   "startMs": 2306,
+   "endMs": 2652,
+   "timestampMs": 2479,
+   "confidence": null
+  },
+  {
+   "text": " की",
+   "startMs": 2652,
+   "endMs": 2825,
+   "timestampMs": 2739,
+   "confidence": null
+  },
+  {
+   "text": " सब्जी",
+   "startMs": 2825,
+   "endMs": 3172,
+   "timestampMs": 2999,
+   "confidence": null
+  },
+  {
+   "text": " मन्दी",
+   "startMs": 3172,
+   "endMs": 3518,
+   "timestampMs": 3345,
+   "confidence": null
+  },
+  {
+   "text": " गर्मी",
+   "startMs": 3714,
+   "endMs": 4192,
+   "timestampMs": 3953,
+   "confidence": null
+  },
+  {
+   "text": " इतनी",
+   "startMs": 4192,
+   "endMs": 4591,
+   "timestampMs": 4392,
+   "confidence": null
+  },
+  {
+   "text": " है",
+   "startMs": 4591,
+   "endMs": 4830,
+   "timestampMs": 4710,
+   "confidence": null
+  },
+  {
+   "text": " के",
+   "startMs": 4962,
+   "endMs": 5162,
+   "timestampMs": 5062,
+   "confidence": null
+  },
+  {
+   "text": " پسीना",
+   "startMs": 5162,
+   "endMs": 5563,
+   "timestampMs": 5363,
+   "confidence": null
+  },
+  {
+   "text": " کान",
+   "startMs": 5563,
+   "endMs": 5830,
+   "timestampMs": 5696,
+   "confidence": null
+  },
+  {
+   "text": " کے",
+   "startMs": 5830,
+   "endMs": 6030,
+   "timestampMs": 5930,
+   "confidence": null
+  },
+  {
+   "text": " پीچھے",
+   "startMs": 6030,
+   "endMs": 6431,
+   "timestampMs": 6230,
+   "confidence": null
+  },
+  {
+   "text": " سے",
+   "startMs": 6431,
+   "endMs": 6631,
+   "timestampMs": 6531,
+   "confidence": null
+  },
+  {
+   "text": " बहकर",
+   "startMs": 6631,
+   "endMs": 6965,
+   "timestampMs": 6798,
+   "confidence": null
+  },
+  {
+   "text": " कमीस",
+   "startMs": 6965,
+   "endMs": 7298,
+   "timestampMs": 7132,
+   "confidence": null
+  },
+  {
+   "text": " तक",
+   "startMs": 7298,
+   "endMs": 7499,
+   "timestampMs": 7399,
+   "confidence": null
+  },
+  {
+   "text": " आरा",
+   "startMs": 7499,
+   "endMs": 7766,
+   "timestampMs": 7632,
+   "confidence": null
+  },
+  {
+   "text": " है",
+   "startMs": 7766,
+   "endMs": 7966,
+   "timestampMs": 7866,
+   "confidence": null
+  },
+  {
+   "text": " अक्रम",
+   "startMs": 8514,
+   "endMs": 8862,
+   "timestampMs": 8688,
+   "confidence": null
+  },
+  {
+   "text": " भाई",
+   "startMs": 8862,
+   "endMs": 9094,
+   "timestampMs": 8978,
+   "confidence": null
+  },
+  {
+   "text": " रेहेडी",
+   "startMs": 9094,
+   "endMs": 9500,
+   "timestampMs": 9297,
+   "confidence": null
+  },
+  {
+   "text": " पर",
+   "startMs": 9500,
+   "endMs": 9674,
+   "timestampMs": 9587,
+   "confidence": null
+  },
+  {
+   "text": " तमाटर",
+   "startMs": 9674,
+   "endMs": 10022,
+   "timestampMs": 9848,
+   "confidence": null
+  },
+  {
+   "text": " तोल",
+   "startMs": 10022,
+   "endMs": 10254,
+   "timestampMs": 10138,
+   "confidence": null
+  },
+  {
+   "text": " रहे",
+   "startMs": 10254,
+   "endMs": 10486,
+   "timestampMs": 10370,
+   "confidence": null
+  },
+  {
+   "text": " हैं",
+   "startMs": 10486,
+   "endMs": 10718,
+   "timestampMs": 10602,
+   "confidence": null
+  },
+  {
+   "text": " उनका",
+   "startMs": 11074,
+   "endMs": 11433,
+   "timestampMs": 11254,
+   "confidence": null
+  },
+  {
+   "text": " आट्साल",
+   "startMs": 11433,
+   "endMs": 11936,
+   "timestampMs": 11684,
+   "confidence": null
+  },
+  {
+   "text": " का",
+   "startMs": 11936,
+   "endMs": 12151,
+   "timestampMs": 12044,
+   "confidence": null
+  },
+  {
+   "text": " बेटा",
+   "startMs": 12151,
+   "endMs": 12510,
+   "timestampMs": 12331,
+   "confidence": null
+  },
+  {
+   "text": " भिलाल",
+   "startMs": 12510,
+   "endMs": 12941,
+   "timestampMs": 12726,
+   "confidence": null
+  },
+  {
+   "text": " बार-बार",
+   "startMs": 12941,
+   "endMs": 13516,
+   "timestampMs": 13228,
+   "confidence": null
+  },
+  {
+   "text": " खामोशी",
+   "startMs": 13516,
+   "endMs": 14018,
+   "timestampMs": 13767,
+   "confidence": null
+  },
+  {
+   "text": " से",
+   "startMs": 14018,
+   "endMs": 14234,
+   "timestampMs": 14126,
+   "confidence": null
+  },
+  {
+   "text": " सूरच",
+   "startMs": 14234,
+   "endMs": 14593,
+   "timestampMs": 14413,
+   "confidence": null
+  },
+  {
+   "text": " की",
+   "startMs": 14593,
+   "endMs": 14808,
+   "timestampMs": 14701,
+   "confidence": null
+  },
+  {
+   "text": " तरव",
+   "startMs": 14808,
+   "endMs": 15096,
+   "timestampMs": 14952,
+   "confidence": null
+  },
+  {
+   "text": " देकता",
+   "startMs": 15096,
+   "endMs": 15527,
+   "timestampMs": 15311,
+   "confidence": null
+  },
+  {
+   "text": " है",
+   "startMs": 15527,
+   "endMs": 15742,
+   "timestampMs": 15634,
+   "confidence": null
+  },
+  {
+   "text": " और",
+   "startMs": 16738,
+   "endMs": 16919,
+   "timestampMs": 16828,
+   "confidence": null
+  },
+  {
+   "text": " अक्रम",
+   "startMs": 16919,
+   "endMs": 17281,
+   "timestampMs": 17100,
+   "confidence": null
+  },
+  {
+   "text": " भाई",
+   "startMs": 17281,
+   "endMs": 17522,
+   "timestampMs": 17402,
+   "confidence": null
+  },
+  {
+   "text": " हर",
+   "startMs": 17522,
+   "endMs": 17703,
+   "timestampMs": 17613,
+   "confidence": null
+  },
+  {
+   "text": " बार",
+   "startMs": 17703,
+   "endMs": 17944,
+   "timestampMs": 17824,
+   "confidence": null
+  },
+  {
+   "text": " उसका",
+   "startMs": 17944,
+   "endMs": 18246,
+   "timestampMs": 18095,
+   "confidence": null
+  },
+  {
+   "text": " सर",
+   "startMs": 18246,
+   "endMs": 18427,
+   "timestampMs": 18337,
+   "confidence": null
+  },
+  {
+   "text": " नीचे",
+   "startMs": 18427,
+   "endMs": 18729,
+   "timestampMs": 18578,
+   "confidence": null
+  },
+  {
+   "text": " कर",
+   "startMs": 18729,
+   "endMs": 18910,
+   "timestampMs": 18819,
+   "confidence": null
+  },
+  {
+   "text": " देतें",
+   "startMs": 18910,
+   "endMs": 19272,
+   "timestampMs": 19091,
+   "confidence": null
+  },
+  {
+   "text": " हलकी",
+   "startMs": 19272,
+   "endMs": 19573,
+   "timestampMs": 19422,
+   "confidence": null
+  },
+  {
+   "text": " आवाज",
+   "startMs": 19573,
+   "endMs": 19875,
+   "timestampMs": 19724,
+   "confidence": null
+  },
+  {
+   "text": " में",
+   "startMs": 19875,
+   "endMs": 20116,
+   "timestampMs": 19995,
+   "confidence": null
+  },
+  {
+   "text": " कहतें",
+   "startMs": 20116,
+   "endMs": 20478,
+   "timestampMs": 20297,
+   "confidence": null
+  },
+  {
+   "text": " सूरज",
+   "startMs": 20770,
+   "endMs": 21195,
+   "timestampMs": 20983,
+   "confidence": null
+  },
+  {
+   "text": " को",
+   "startMs": 21195,
+   "endMs": 21451,
+   "timestampMs": 21323,
+   "confidence": null
+  },
+  {
+   "text": " मद",
+   "startMs": 21451,
+   "endMs": 21706,
+   "timestampMs": 21578,
+   "confidence": null
+  },
+  {
+   "text": " देक",
+   "startMs": 21706,
+   "endMs": 22046,
+   "timestampMs": 21876,
+   "confidence": null
+  },
+  {
+   "text": " आखें",
+   "startMs": 22274,
+   "endMs": 22577,
+   "timestampMs": 22426,
+   "confidence": null
+  },
+  {
+   "text": " कहराब",
+   "startMs": 22577,
+   "endMs": 22941,
+   "timestampMs": 22759,
+   "confidence": null
+  },
+  {
+   "text": " होजाएंगी",
+   "startMs": 22941,
+   "endMs": 23486,
+   "timestampMs": 23213,
+   "confidence": null
+  }
+ ]
+}
