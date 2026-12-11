@@ -1,0 +1,1728 @@
+{
+ "cuts": [
+  {
+   "atSec": 0.709,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "roof",
+    "actors": [
+     {
+      "x0": 200,
+      "x1": 520,
+      "to": 0.45,
+      "action": "walk",
+      "after": "lookup",
+      "expr": "curious",
+      "s": 0.75
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 900,
+      "y": 190,
+      "s": 0.9
+     }
+    ],
+    "label": "RAAT 9:12",
+    "labelColor": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 6.938,
+   "durSec": 2.438,
+   "type": "astro",
+   "spec": {
+    "kind": "moonstop",
+    "label": "CHAAND RUK GAYA!",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 13.464,
+   "durSec": 2.575,
+   "type": "doc",
+   "kind": "versus",
+   "props": {
+    "left": {
+     "title": "MINUTE ✗",
+     "sub": "foran nahi",
+     "color": "#C0392B"
+    },
+    "right": {
+     "title": "DIN ✓",
+     "sub": "kai din lagenge",
+     "color": "#1E8A3C"
+    }
+   }
+  },
+  {
+   "atSec": 16.112,
+   "durSec": 3.315,
+   "type": "astro",
+   "spec": {
+    "kind": "seasky",
+    "text": "FILMON MEIN…",
+    "label": "FILMON JAISA? NAHI",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 19.479,
+   "durSec": 3.109,
+   "type": "astro",
+   "spec": {
+    "kind": "moonbreak",
+    "label": "AAKHRI 20 MINUTE",
+    "labelColor": "#7A2632"
+   }
+  },
+  {
+   "atSec": 26.121,
+   "durSec": 2.121,
+   "type": "story",
+   "spec": {
+    "set": "lab",
+    "actors": [
+     {
+      "x0": 360,
+      "action": "talk",
+      "outfit": "labcoat",
+      "glasses": true,
+      "beard": true,
+      "s": 0.8
+     }
+    ],
+    "props": [
+     {
+      "kind": "board",
+      "x": 780,
+      "y": 300,
+      "text": "Chaand gir sakta hai?"
+     }
+    ],
+    "bubble": {
+     "text": "Gir sakta hai!",
+     "delay": 8
+    },
+    "label": "SCIENTISTS KEHTE HAIN",
+    "labelColor": "#14532D"
+   }
+  },
+  {
+   "atSec": 29.787,
+   "durSec": 2.278,
+   "type": "story",
+   "spec": {
+    "set": "sea",
+    "actors": [],
+    "props": [],
+    "label": "AAP KA SHEHER · AAP KA GHAR",
+    "labelColor": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 32.125,
+   "durSec": 2.776,
+   "type": "story",
+   "spec": {
+    "set": "night",
+    "actors": [
+     {
+      "x0": 520,
+      "action": "lookup",
+      "s": 0.5,
+      "expr": "happy",
+      "shirt": "#3B7FC4"
+     },
+     {
+      "x0": 650,
+      "action": "lookup",
+      "s": 0.45,
+      "female": true,
+      "expr": "happy",
+      "shirt": "#E3A72F"
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 960,
+      "y": 160,
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "atSec": 34.979,
+   "durSec": 3.175,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": -100,
+      "x1": 1400,
+      "action": "run",
+      "expr": "shock",
+      "s": 0.7
+     },
+     {
+      "x0": -300,
+      "x1": 1250,
+      "action": "run",
+      "expr": "shock",
+      "s": 0.62,
+      "female": true,
+      "delay": 9,
+      "shirt": "#5FA64A"
+     },
+     {
+      "x0": -500,
+      "x1": 1100,
+      "action": "run",
+      "expr": "shock",
+      "s": 0.66,
+      "outfit": "kurta",
+      "beard": true,
+      "delay": 17
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 640,
+      "y": 120,
+      "s": 1.6
+     }
+    ],
+    "shake": true,
+    "label": "BHAAGNE KI JAGAH?",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 41.32,
+   "durSec": 3.712,
+   "type": "astro",
+   "spec": {
+    "kind": "approach",
+    "label": "TAKKAR?",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 48.174,
+   "durSec": 2.14,
+   "type": "astro",
+   "spec": {
+    "kind": "orbit",
+    "label": "CHAAND HAR WAQT GIR RAHA HAI",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 50.419,
+   "durSec": 3.974,
+   "type": "astro",
+   "spec": {
+    "kind": "throw",
+    "label": "GEND SEEDHI PHENKO",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 55.535,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "newton",
+    "phase": 0,
+    "label": "ITNE ZOR SE PHENKO…",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 60.517,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "newton",
+    "phase": 1,
+    "label": "CHAKKAR KAATNE LAGEGI",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 66.634,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "orbit",
+    "phase": 0.4,
+    "label": "ZAMEEN KHEENCHTI · CHAAND BHAAGTA",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 74.856,
+   "durSec": 4.066,
+   "type": "astro",
+   "spec": {
+    "kind": "bary",
+    "label": "ZAMEEN BHI HILTI HAI",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 79.012,
+   "durSec": 5.2,
+   "type": "story",
+   "spec": {
+    "set": "classroom",
+    "actors": [
+     {
+      "x0": 330,
+      "action": "talk",
+      "outfit": "labcoat",
+      "glasses": true,
+      "s": 0.85
+     }
+    ],
+    "props": [
+     {
+      "kind": "board",
+      "x": 760,
+      "y": 300,
+      "text": "Zameen + Chaand"
+     }
+    ]
+   },
+   "lower": {
+    "name": "Dr. Tony Cook",
+    "role": "Physicist · Aberystwyth University",
+    "year": "BBC Science Focus"
+   }
+  },
+  {
+   "atSec": 87.948,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "seesaw",
+    "label": "JHOOLE KI MISAAL",
+    "labelColor": "#C46A2B"
+   }
+  },
+  {
+   "atSec": 95.64,
+   "durSec": 3.419,
+   "type": "doc",
+   "kind": "bigstat",
+   "props": {
+    "value": 81,
+    "suffix": "x",
+    "label": "Zameen chaand se bhaari"
+   }
+  },
+  {
+   "atSec": 99.128,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "bary",
+    "label": "BALANCE POINT ZAMEEN KE ANDAR",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 109.287,
+   "durSec": 3.129,
+   "type": "astro",
+   "spec": {
+    "kind": "away",
+    "label": "DOOR JA RAHA HAI!",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 112.478,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "timeline",
+   "props": {
+    "title": "APOLLO MISSIONS",
+    "items": [
+     {
+      "year": "1969",
+      "label": "Apollo 11"
+     },
+     {
+      "year": "1971",
+      "label": "Apollo 14"
+     },
+     {
+      "year": "1971",
+      "label": "Apollo 15"
+     }
+    ],
+    "active": 0
+   }
+  },
+  {
+   "atSec": 117.04,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "moon",
+    "actors": [
+     {
+      "x0": 150,
+      "x1": 760,
+      "action": "walk",
+      "outfit": "astronaut",
+      "s": 0.7,
+      "speed": 0.7,
+      "hold": {
+       "box": true
+      }
+     }
+    ],
+    "props": [],
+    "label": "100 CHHOTE SHEESHE",
+    "labelColor": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 128.328,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "laser",
+    "label": "LASER SE FAASLA NAAPNA",
+    "labelColor": "#14532D"
+   }
+  },
+  {
+   "atSec": 134.578,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "bigstat",
+   "props": {
+    "value": 4,
+    "suffix": " cm / saal",
+    "label": "Chaand door khisakta hai (NASA)",
+    "color": "#7A2632"
+   }
+  },
+  {
+   "atSec": 140.202,
+   "durSec": 2.619,
+   "type": "doc",
+   "kind": "versus",
+   "props": {
+    "left": {
+     "title": "CHAAND",
+     "sub": "~4 cm / saal",
+     "color": "#2F5D8C"
+    },
+    "right": {
+     "title": "NAKHUN",
+     "sub": "~4 cm / saal",
+     "color": "#C46A2B"
+    }
+   }
+  },
+  {
+   "atSec": 143.629,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "tide",
+    "label": "TIDES · DIN MEIN 2 BAAR",
+    "labelColor": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 150.705,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "bulge",
+    "label": "PAANI CHAAND KO AAGE DHAKELTA HAI",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 158.552,
+   "durSec": 3.27,
+   "type": "story",
+   "spec": {
+    "set": "room",
+    "actors": [
+     {
+      "x0": 420,
+      "action": "think",
+      "s": 0.8,
+      "expr": "curious"
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 860,
+      "y": 240,
+      "s": 0.8
+     }
+    ],
+    "bubble": {
+     "text": "Bas dhakka de do!",
+     "delay": 10
+    }
+   }
+  },
+  {
+   "atSec": 161.88,
+   "durSec": 5.2,
+   "type": "story",
+   "spec": {
+    "set": "office",
+    "actors": [
+     {
+      "x0": 520,
+      "action": "type",
+      "s": 0.8,
+      "glasses": true,
+      "beard": true,
+      "outfit": "casual",
+      "shirt": "#2F5D8C",
+      "y": 560
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 700,
+      "y": 470,
+      "s": 1.2
+     }
+    ],
+    "label": "COMPUTER SIMULATION",
+    "labelColor": "#2B2F3A"
+   },
+   "lower": {
+    "name": "Rhett Allain",
+    "role": "Physicist · WIRED",
+    "year": ""
+   }
+  },
+  {
+   "atSec": 169.09,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "ellipse",
+    "label": "NATEEJA: CHAAND GIRA NAHI",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 175.04,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "ellipse",
+    "label": "QAREEB AATE HI TEZ",
+    "labelColor": "#C46A2B"
+   }
+  },
+  {
+   "atSec": 187.511,
+   "durSec": 3.24,
+   "type": "doc",
+   "kind": "bigstat",
+   "props": {
+    "value": 0,
+    "suffix": " km/sec",
+    "label": "Aage bhaagne wali raftaar = khatam",
+    "color": "#C0392B"
+   }
+  },
+  {
+   "atSec": 190.827,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "moonstop",
+    "label": "MAAN LO… CHAAND RUK JAYE",
+    "labelColor": "#7A2632"
+   }
+  },
+  {
+   "atSec": 197.363,
+   "durSec": 3.346,
+   "type": "doc",
+   "kind": "bigstat",
+   "props": {
+    "value": 5,
+    "suffix": " DIN",
+    "label": "Chaand ko girne mein",
+    "color": "#7A2632"
+   }
+  },
+  {
+   "atSec": 200.79,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "bigstat",
+   "props": {
+    "value": 384000,
+    "suffix": " km",
+    "label": "Chaand ka faasla",
+    "color": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 208.101,
+   "durSec": 2.46,
+   "type": "astro",
+   "spec": {
+    "kind": "ant",
+    "label": "CHYUNTI KI CHAAL",
+    "labelColor": "#C46A2B"
+   }
+  },
+  {
+   "atSec": 210.751,
+   "durSec": 2.11,
+   "type": "story",
+   "spec": {
+    "set": "night",
+    "actors": [],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 640,
+      "y": 380,
+      "s": 2
+     }
+    ],
+    "label": "5 DIN KA COUNTDOWN",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 215.122,
+   "durSec": 3.987,
+   "type": "astro",
+   "spec": {
+    "kind": "tide",
+    "label": "TIDES TEZI SE BADHTE HAIN",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 219.191,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "bar",
+   "props": {
+    "title": "Tides ki taaqat (Dr. Tony Cook)",
+    "bars": [
+     {
+      "label": "Aaj",
+      "value": 1,
+      "color": "#2F5D8C"
+     },
+     {
+      "label": "Aadha faasla",
+      "value": 8,
+      "color": "#C0392B"
+     }
+    ],
+    "unit": "x"
+   }
+  },
+  {
+   "atSec": 226.032,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "timeline",
+   "props": {
+    "title": "CHAAND KA SAFAR",
+    "items": [
+     {
+      "year": "Din 1",
+      "label": "Ruka"
+     },
+     {
+      "year": "Din 4",
+      "label": "Aadha raasta"
+     },
+     {
+      "year": "Din 5",
+      "label": "Zameen"
+     }
+    ],
+    "active": 1
+   }
+  },
+  {
+   "atSec": 230.567,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": 1300,
+      "x1": -150,
+      "action": "run",
+      "facing": -1,
+      "expr": "shock",
+      "s": 0.7
+     },
+     {
+      "x0": 1500,
+      "x1": -50,
+      "action": "run",
+      "facing": -1,
+      "expr": "shock",
+      "s": 0.6,
+      "female": true,
+      "delay": 7,
+      "shirt": "#5FA64A"
+     }
+    ],
+    "props": [],
+    "water": [
+     760,
+     600
+    ],
+    "label": "SAILAAB · TSUNAMI",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 237.657,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": 640,
+      "action": "stand",
+      "s": 0.8,
+      "expr": "curious"
+     }
+    ],
+    "props": [],
+    "shake": true,
+    "label": "ZAMEEN BHI UPAR NEECHE HOTI HAI",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 244.722,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "volcano",
+    "label": "ZALZALE · JWALAMUKHI",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 253.793,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "seasky",
+    "text": "PAANI AASMAAN KI TARAF?",
+    "label": "FILM: MOONFALL (2022)",
+    "labelColor": "#2B2F3A"
+   }
+  },
+  {
+   "atSec": 261.402,
+   "durSec": 3.24,
+   "type": "astro",
+   "spec": {
+    "kind": "tide",
+    "label": "TSUNAMI HAAN · UDNA NAHI",
+    "labelColor": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 267.07,
+   "durSec": 5.2,
+   "type": "astro",
+   "spec": {
+    "kind": "tug",
+    "label": "RASSA-KASHI",
+    "labelColor": "#C46A2B"
+   },
+   "lower": {
+    "name": "Rhett Allain",
+    "role": "Physicist · WIRED",
+    "year": ""
+   }
+  },
+  {
+   "atSec": 281.364,
+   "durSec": 3.96,
+   "type": "doc",
+   "kind": "quote",
+   "props": {
+    "text": "NASA: chaand ke orbit ki qudrati jhool 2030s mein tides badhayegi",
+    "highlight": [
+     "jhool",
+     "2030s",
+     "tides"
+    ],
+    "source": "BBC Science Focus"
+   }
+  },
+  {
+   "atSec": 285.424,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "wobble",
+    "label": "18.6 SAAL KI JHOOL",
+    "labelColor": "#C46A2B"
+   }
+  },
+  {
+   "atSec": 293.874,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "sea",
+    "actors": [
+     {
+      "x0": 1300,
+      "x1": -100,
+      "action": "run",
+      "facing": -1,
+      "s": 0.55,
+      "expr": "shock",
+      "y": 520
+     },
+     {
+      "x0": 1500,
+      "x1": 50,
+      "action": "run",
+      "facing": -1,
+      "s": 0.5,
+      "female": true,
+      "delay": 8,
+      "expr": "shock",
+      "y": 520,
+      "shirt": "#5FA64A"
+     }
+    ],
+    "props": [],
+    "water": [
+     700,
+     470
+    ],
+    "label": "SAAHILI ILAQON MEIN SAILAAB",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 299.331,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "office",
+    "actors": [
+     {
+      "x0": 380,
+      "action": "type",
+      "s": 0.75,
+      "outfit": "labcoat",
+      "y": 560
+     },
+     {
+      "x0": 820,
+      "action": "point",
+      "s": 0.75,
+      "outfit": "labcoat",
+      "female": true,
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 560,
+      "y": 470,
+      "s": 1.1
+     }
+    ],
+    "label": "NASA SEA LEVEL CHANGE TEAM",
+    "labelColor": "#14532D"
+   }
+  },
+  {
+   "atSec": 307.991,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "sea",
+    "actors": [],
+    "props": [],
+    "water": [
+     640,
+     440
+    ],
+    "label": "FLOODS AAM HO JAYENGE",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 312.374,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "room",
+    "actors": [
+     {
+      "x0": 380,
+      "action": "sad",
+      "s": 0.8,
+      "expr": "sad"
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 820,
+      "y": 300,
+      "s": 1.3
+     }
+    ],
+    "water": [
+     700,
+     610
+    ],
+    "label": "KAI DIN YA HAFTE",
+    "labelColor": "#7A2632"
+   }
+  },
+  {
+   "atSec": 319.686,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": 200,
+      "x1": 900,
+      "action": "walk",
+      "s": 0.75,
+      "expr": "sad",
+      "speed": 0.6
+     }
+    ],
+    "props": [],
+    "water": [
+     640,
+     600
+    ],
+    "follow": false,
+    "label": "SADKEIN · GHAR · KAROBAR",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 326.89,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": 640,
+      "action": "sad",
+      "outfit": "kurta",
+      "beard": true,
+      "s": 0.8,
+      "expr": "sad"
+     }
+    ],
+    "props": [],
+    "water": [
+     640,
+     610
+    ],
+    "label": "CHHOTE KAROBAR SAB SE ZYADA",
+    "labelColor": "#7A2632"
+   }
+  },
+  {
+   "atSec": 341.307,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "sea",
+    "actors": [],
+    "props": [],
+    "water": [
+     600,
+     430
+    ],
+    "label": "KAMZOR NIKASI · DHANSTI ZAMEEN",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 350.704,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "wobble",
+    "label": "QUDRATI CYCLE · HAR 18.6 SAAL",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 356.068,
+   "durSec": 3.542,
+   "type": "astro",
+   "spec": {
+    "kind": "tide",
+    "label": "TIDES PAR ASAR",
+    "labelColor": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 359.683,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "versus",
+   "props": {
+    "left": {
+     "title": "JHOOL",
+     "sub": "chaand ki · purani, qudrati",
+     "color": "#2F5D8C"
+    },
+    "right": {
+     "title": "SEA LEVEL",
+     "sub": "badhta samandar · asal khatra",
+     "color": "#C0392B"
+    }
+   }
+  },
+  {
+   "atSec": 366.597,
+   "durSec": 2.102,
+   "type": "doc",
+   "kind": "chapter",
+   "props": {
+    "num": "",
+    "title": "2030 KA DAUR AHEM HAI"
+   }
+  },
+  {
+   "atSec": 373.131,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "sea",
+    "actors": [
+     {
+      "x0": 200,
+      "x1": 900,
+      "action": "walk",
+      "s": 0.55,
+      "expr": "sad",
+      "speed": 0.6,
+      "y": 520
+     }
+    ],
+    "props": [],
+    "water": [
+     620,
+     440
+    ],
+    "label": "HIGH TIDE FLOODS ↑ (2030s)",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 386.24,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "orbit",
+    "label": "NA RUKTA HAI · NA GIRTA HAI",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 395.185,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": 500,
+      "action": "shock",
+      "s": 0.75,
+      "expr": "shock"
+     },
+     {
+      "x0": 780,
+      "action": "sad",
+      "s": 0.65,
+      "female": true,
+      "expr": "sad",
+      "shirt": "#5FA64A",
+      "facing": -1
+     }
+    ],
+    "props": [],
+    "water": [
+     700,
+     590
+    ],
+    "label": "INSANI ABADI KE LIYE MASLA",
+    "labelColor": "#C0392B"
+   }
+  },
+  {
+   "atSec": 403.513,
+   "durSec": 3.2,
+   "type": "story",
+   "spec": {
+    "set": "sea",
+    "actors": [
+     {
+      "x0": 640,
+      "action": "think",
+      "s": 0.7,
+      "expr": "curious",
+      "y": 480
+     }
+    ],
+    "props": [
+     {
+      "kind": "question",
+      "x": 820,
+      "y": 260,
+      "s": 1
+     }
+    ],
+    "label": "KYA HUM TAYYAR HAIN?",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 406.779,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "lab",
+    "actors": [
+     {
+      "x0": 380,
+      "action": "talk",
+      "outfit": "labcoat",
+      "glasses": true,
+      "s": 0.8
+     }
+    ],
+    "props": [
+     {
+      "kind": "board",
+      "x": 760,
+      "y": 300,
+      "text": "TAYYARI ABHI SE"
+     }
+    ],
+    "label": "NASA SCIENTISTS",
+    "labelColor": "#14532D"
+   }
+  },
+  {
+   "atSec": 416.301,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "sea",
+    "actors": [
+     {
+      "x0": 300,
+      "action": "point",
+      "outfit": "uniform",
+      "s": 0.7,
+      "y": 500
+     },
+     {
+      "x0": 900,
+      "action": "cheer",
+      "outfit": "casual",
+      "s": 0.65,
+      "y": 500,
+      "facing": -1,
+      "expr": "happy"
+     }
+    ],
+    "props": [
+     {
+      "kind": "warning",
+      "x": 640,
+      "y": 250,
+      "s": 0.9
+     }
+    ],
+    "label": "HIFAZATI QADAM ABHI SE",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 424.092,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "office",
+    "actors": [
+     {
+      "x0": 520,
+      "action": "type",
+      "s": 0.8,
+      "outfit": "labcoat",
+      "y": 560
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 700,
+      "y": 470,
+      "s": 1.2
+     }
+    ],
+    "label": "KYA SCIENCE MADAD KAR SAKTI HAI?",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 436.76,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": 500,
+      "action": "point",
+      "outfit": "uniform",
+      "s": 0.75
+     }
+    ],
+    "props": [],
+    "water": [
+     600,
+     760
+    ],
+    "label": "BEHTAR DRAINAGE",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 447.474,
+   "durSec": 3.538,
+   "type": "story",
+   "spec": {
+    "set": "stage",
+    "actors": [
+     {
+      "x0": 440,
+      "action": "talk",
+      "outfit": "suit",
+      "s": 0.75
+     },
+     {
+      "x0": 860,
+      "action": "talk",
+      "outfit": "labcoat",
+      "s": 0.75,
+      "facing": -1,
+      "glasses": true
+     }
+    ],
+    "props": [
+     {
+      "kind": "mic",
+      "x": 640,
+      "y": 470,
+      "s": 0.8
+     }
+    ],
+    "label": "SCIENTISTS + HUKOOMATEIN",
+    "labelColor": "#2B2F3A"
+   }
+  },
+  {
+   "atSec": 451.071,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "room",
+    "actors": [
+     {
+      "x0": 380,
+      "action": "read",
+      "s": 0.8,
+      "female": true,
+      "shirt": "#7A2632"
+     },
+     {
+      "x0": 760,
+      "action": "write",
+      "s": 0.7,
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "paper",
+      "x": 1040,
+      "y": 300,
+      "s": 0.8,
+      "text": "EMERGENCY PLAN"
+     }
+    ],
+    "label": "DOCUMENTS · EMERGENCY PLAN",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 459.656,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "orbit",
+    "label": "CHAAND NAHI GIR RAHA ✓",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 468.066,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "versus",
+   "props": {
+    "left": {
+     "title": "CHAAND",
+     "sub": "na naya · na khatarnak",
+     "color": "#2F5D8C"
+    },
+    "right": {
+     "title": "SAMANDAR",
+     "sub": "climate change · asal masla",
+     "color": "#C0392B"
+    }
+   }
+  },
+  {
+   "atSec": 480.362,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "office",
+    "actors": [
+     {
+      "x0": 380,
+      "action": "type",
+      "s": 0.75,
+      "outfit": "labcoat",
+      "y": 560
+     },
+     {
+      "x0": 840,
+      "action": "point",
+      "s": 0.75,
+      "facing": -1,
+      "outfit": "suit"
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 560,
+      "y": 470,
+      "s": 1.1
+     }
+    ],
+    "label": "DATA + MODELS = BEHTAR FAISLE",
+    "labelColor": "#14532D"
+   }
+  },
+  {
+   "atSec": 500.483,
+   "durSec": 4.2,
+   "type": "doc",
+   "kind": "chapter",
+   "props": {
+    "num": "",
+    "title": "2030 DOOR NAHI HAI"
+   }
+  },
+  {
+   "atSec": 507.425,
+   "durSec": 4.2,
+   "type": "astro",
+   "spec": {
+    "kind": "orbit",
+    "label": "CHAAND NAHI · SAMANDAR BADAL RAHE HAIN",
+    "labelColor": "#2F5D8C"
+   }
+  },
+  {
+   "atSec": 517.896,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "room",
+    "actors": [
+     {
+      "x0": 560,
+      "action": "think",
+      "s": 0.8,
+      "expr": "curious"
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 820,
+      "y": 220,
+      "s": 0.9
+     }
+    ],
+    "label": "AB FAISLA HAMARA HAI",
+    "labelColor": "#1D4ED8"
+   }
+  },
+  {
+   "atSec": 525.421,
+   "durSec": 2.35,
+   "type": "story",
+   "spec": {
+    "set": "room",
+    "actors": [
+     {
+      "x0": 420,
+      "action": "write",
+      "s": 0.8
+     },
+     {
+      "x0": 800,
+      "action": "read",
+      "s": 0.7,
+      "female": true,
+      "facing": -1,
+      "shirt": "#7A2632"
+     }
+    ],
+    "props": [
+     {
+      "kind": "paper",
+      "x": 1080,
+      "y": 300,
+      "s": 0.7,
+      "text": "SAFETY PLAN"
+     }
+    ],
+    "label": "SAFETY PLAN",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 535.523,
+   "durSec": 4.2,
+   "type": "story",
+   "spec": {
+    "set": "street",
+    "actors": [
+     {
+      "x0": 560,
+      "x1": 1500,
+      "action": "walk",
+      "s": 0.8,
+      "expr": "happy"
+     }
+    ],
+    "props": [],
+    "follow": true,
+    "label": "ABHI QADAM UTHAYEIN",
+    "labelColor": "#1E8A3C"
+   }
+  },
+  {
+   "atSec": 543.002,
+   "durSec": 3.61,
+   "type": "astro",
+   "spec": {
+    "kind": "orbit",
+    "label": "CHAAND EARTH PAR NAHI GIR RAHA ✓",
+    "labelColor": "#1E8A3C"
+   }
+  }
+ ],
+ "pops": [
+  {
+   "atSec": 12.104,
+   "durSec": 1.21,
+   "text": "BOHAT AJEEB"
+  },
+  {
+   "atSec": 39.746,
+   "durSec": 1.42,
+   "text": "ASAL SAWAL"
+  },
+  {
+   "atSec": 72.145,
+   "durSec": 1.8,
+   "text": "ORBIT"
+  },
+  {
+   "atSec": 107.048,
+   "durSec": 2.09,
+   "text": "ASAL KAHANI"
+  },
+  {
+   "atSec": 156.97,
+   "durSec": 1.43,
+   "text": "GIRAYEIN KAISE?"
+  },
+  {
+   "atSec": 258.298,
+   "durSec": 2.95,
+   "text": "KYA AISA HOGA? NAHI ✗"
+  },
+  {
+   "atSec": 278.398,
+   "durSec": 2.82,
+   "text": "ASLI KHATRA"
+  },
+  {
+   "atSec": 334.647,
+   "durSec": 2.6,
+   "text": "NAYA NORMAL"
+  },
+  {
+   "atSec": 348.706,
+   "durSec": 1.85,
+   "text": "CHAAND RUK RAHA HAI? NAHI"
+  },
+  {
+   "atSec": 381.85,
+   "durSec": 4.2,
+   "text": "LUNAR WOBBLE = GRAVITY"
+  },
+  {
+   "atSec": 430.386,
+   "durSec": 3.2,
+   "text": "JAANNA KAAFI NAHI · AMAL ZAROORI"
+  },
+  {
+   "atSec": 478.44,
+   "durSec": 1.77,
+   "text": "ABHI SE TAYYARI"
+  }
+ ],
+ "punchIns": [
+  0.709,
+  5.939,
+  10.954,
+  16.112,
+  22.537,
+  28.311,
+  34.979,
+  41.32,
+  48.174,
+  54.705,
+  60.517,
+  66.634,
+  72.145,
+  77.392,
+  83.402,
+  90.598,
+  95.64,
+  102.171,
+  109.287,
+  114.8,
+  120.274,
+  128.328,
+  134.578,
+  140.202,
+  146.565,
+  153.825,
+  159.752,
+  165.29,
+  171.599,
+  179.097,
+  187.511,
+  193.647,
+  200.79,
+  208.101,
+  213.703,
+  219.191,
+  226.032,
+  232.298,
+  237.657,
+  243.589,
+  248.622,
+  253.793,
+  259.247,
+  264.692,
+  270.611,
+  276.43,
+  285.424,
+  293.874,
+  299.331,
+  304.841,
+  312.374,
+  319.686,
+  325.295,
+  330.65,
+  338.972,
+  345.107,
+  350.202,
+  356.068,
+  362.68,
+  368.786,
+  378.37,
+  385.67,
+  390.748,
+  402.217,
+  409.559,
+  416.301,
+  424.092,
+  430.386,
+  436.76,
+  443.877,
+  451.071,
+  458.188,
+  465.351,
+  471.781,
+  478.44,
+  484.213,
+  489.547,
+  494.987,
+  500.483,
+  506.603,
+  512.255,
+  517.896,
+  523.331,
+  530.613,
+  536.402,
+  543.002,
+  549.842
+ ],
+ "sfx": [
+  {
+   "atSec": 8.087,
+   "file": "impact/deep-heartbeat-impact",
+   "vol": 0.55
+  },
+  {
+   "atSec": 11.714,
+   "file": "riser/mysterious-riser-brass",
+   "vol": 0.35
+  },
+  {
+   "atSec": 19.479,
+   "file": "impact/big-cinematic-impact",
+   "vol": 0.45
+  },
+  {
+   "atSec": 41.32,
+   "file": "suspense/suspense-swell",
+   "vol": 0.35
+  },
+  {
+   "atSec": 163.64,
+   "file": "typing/laptop-typing",
+   "vol": 0.35
+  },
+  {
+   "atSec": 190.827,
+   "file": "impact/deep-heartbeat-impact",
+   "vol": 0.5
+  },
+  {
+   "atSec": 259.247,
+   "file": "wrong/wrong-bass-buzzer",
+   "vol": 0.35
+  },
+  {
+   "atSec": 275.15,
+   "file": "correct/correct-answer-tone",
+   "vol": 0.35
+  },
+  {
+   "atSec": 278.398,
+   "file": "impact/short-bass-hit",
+   "vol": 0.45
+  },
+  {
+   "atSec": 350.202,
+   "file": "wrong/wrong-bass-buzzer",
+   "vol": 0.3
+  },
+  {
+   "atSec": 385.67,
+   "file": "wrong/wrong-bass-buzzer",
+   "vol": 0.3
+  },
+  {
+   "atSec": 447.684,
+   "file": "camera/reporters-camera-flashes",
+   "vol": 0.25
+  },
+  {
+   "atSec": 459.656,
+   "file": "correct/correct-answer-tone",
+   "vol": 0.35
+  },
+  {
+   "atSec": 544.922,
+   "file": "correct/confirmation-tone",
+   "vol": 0.3
+  }
+ ],
+ "music": [
+  {
+   "atSec": 0.0,
+   "file": "music/mixkit/dark-vampires-in-the-city.mp3"
+  },
+  {
+   "atSec": 45.1,
+   "file": "music/mixkit/documentary-discover.mp3"
+  },
+  {
+   "atSec": 190.827,
+   "file": "music/mixkit/dark-unforgiven.mp3"
+  },
+  {
+   "atSec": 278.398,
+   "file": "music/mixkit/mystery-echoes.mp3"
+  },
+  {
+   "atSec": 424.092,
+   "file": "music/mixkit/dreamy-feedback-dreams.mp3"
+  }
+ ]
+}

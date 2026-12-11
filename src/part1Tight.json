@@ -1,0 +1,438 @@
+{
+ "broll": [
+  {
+   "atSec": 13.27,
+   "durSec": 5.65,
+   "kind": "grid",
+   "title": "SIMULATION?",
+   "sub": "Advanced computer ke andar duniya"
+  },
+  {
+   "atSec": 20.97,
+   "durSec": 5.88,
+   "kind": "planet",
+   "title": "SAB KUCH EK SYSTEM?",
+   "sub": "Sitare · Zameen · Waqt"
+  },
+  {
+   "atSec": 48.21,
+   "durSec": 6.9,
+   "kind": "game",
+   "title": "DIGITAL DUNIYA",
+   "sub": "Video game ke characters"
+  },
+  {
+   "atSec": 73.69,
+   "durSec": 6.39,
+   "kind": "grid",
+   "title": "ADVANCED CIVILIZATION",
+   "sub": "Poori duniya ka detailed model"
+  },
+  {
+   "atSec": 92.87,
+   "durSec": 8.0,
+   "kind": "paper",
+   "title": "Are You Living in a Computer Simulation?",
+   "sub": "Nick Bostrom",
+   "year": "2003"
+  },
+  {
+   "atSec": 101.0,
+   "durSec": 7.7,
+   "kind": "three",
+   "active": 0,
+   "sub": "3 POSSIBILITIES"
+  },
+  {
+   "atSec": 108.77,
+   "durSec": 7.5,
+   "kind": "three",
+   "active": 1,
+   "sub": "Nuclear war · Catastrophe · AI"
+  },
+  {
+   "atSec": 124.96,
+   "durSec": 7.81,
+   "kind": "three",
+   "active": 2,
+   "sub": "Simulation chalane mein dilchaspi nahi"
+  },
+  {
+   "atSec": 137.44,
+   "durSec": 6.9,
+   "kind": "three",
+   "active": 3,
+   "sub": "Realistic simulations + conscious observers"
+  },
+  {
+   "atSec": 144.44,
+   "durSec": 7.9,
+   "kind": "counter",
+   "value": 1000000000,
+   "title": "Simulated observers",
+   "sub": "Lakhon ya arabon simulations"
+  },
+  {
+   "atSec": 173.3,
+   "durSec": 5.0,
+   "kind": "bits",
+   "title": "INFORMATION",
+   "sub": "Matter · Energy · Information"
+  },
+  {
+   "atSec": 184.4,
+   "durSec": 6.45,
+   "kind": "bits",
+   "title": "\"IT FROM BIT\"",
+   "sub": "John Archibald Wheeler"
+  },
+  {
+   "atSec": 214.18,
+   "durSec": 7.46,
+   "kind": "blackhole",
+   "title": "BLACK HOLES",
+   "sub": "Information hamesha ke liye kho jati hai?"
+  },
+  {
+   "atSec": 230.71,
+   "durSec": 7.1,
+   "kind": "blackhole",
+   "title": "INFORMATION PARADOX",
+   "sub": "Stephen Hawking"
+  },
+  {
+   "atSec": 242.31,
+   "durSec": 7.89,
+   "kind": "pixels",
+   "title": "HOLOGRAPHIC PRINCIPLE",
+   "sub": "3D duniya, 2D boundary par encoded?"
+  },
+  {
+   "atSec": 270.11,
+   "durSec": 11.0,
+   "kind": "doubleslit",
+   "title": "DOUBLE SLIT EXPERIMENT",
+   "sub": "Wave jaisa interference pattern"
+  },
+  {
+   "atSec": 286.51,
+   "durSec": 7.42,
+   "kind": "game",
+   "title": "SIRF WAHI RENDER JO PLAYER DEKHE?",
+   "sub": ""
+  },
+  {
+   "atSec": 327.86,
+   "durSec": 7.5,
+   "kind": "pixels",
+   "title": "PLANCK LENGTH",
+   "sub": "Universe ka sab se chhota scale"
+  },
+  {
+   "atSec": 361.64,
+   "durSec": 8.89,
+   "kind": "paper",
+   "title": "Constraints on the Universe as a Numerical Simulation",
+   "sub": "Beane · Davoudi · Savage",
+   "year": "2012"
+  },
+  {
+   "atSec": 380.4,
+   "durSec": 7.48,
+   "kind": "pixels",
+   "title": "LATTICE / GRID",
+   "sub": "High energy cosmic rays"
+  },
+  {
+   "atSec": 432.27,
+   "durSec": 7.8,
+   "kind": "counter",
+   "value": 100000000000,
+   "title": "Galaxies · particles · brains",
+   "sub": "Computing power kitni chahiye?"
+  },
+  {
+   "atSec": 464.71,
+   "durSec": 8.5,
+   "kind": "brain",
+   "title": "CONSCIOUSNESS",
+   "sub": "Kya simulation ko kuch mehsoos hoga?"
+  },
+  {
+   "atSec": 485.56,
+   "durSec": 8.0,
+   "kind": "brain",
+   "title": "KHUSHI · DAR · MOHABBAT",
+   "sub": "Feelings ya sirf behaviour?"
+  },
+  {
+   "atSec": 517.72,
+   "durSec": 6.99,
+   "kind": "quote",
+   "title": "FALSIFIABILITY",
+   "sub": "Kya is hypothesis ko ghalat sabit kiya ja sakta hai?"
+  },
+  {
+   "atSec": 544.45,
+   "durSec": 3.74,
+   "kind": "quote",
+   "title": "REALITY KYA HAI?",
+   "sub": ""
+  },
+  {
+   "atSec": 560.65,
+   "durSec": 3.58,
+   "kind": "quote",
+   "title": "HAMEIN NAHI PATA",
+   "sub": "Imandar jawab"
+  },
+  {
+   "atSec": 603.59,
+   "durSec": 6.0,
+   "kind": "planet",
+   "title": "WO ASAL MEIN HAI KYA?",
+   "sub": ""
+  }
+ ],
+ "pops": [
+  {
+   "atSec": 10.23,
+   "durSec": 1.6,
+   "text": "HAQEEQAT?"
+  },
+  {
+   "atSec": 31.17,
+   "durSec": 2.2,
+   "text": "SCIENCE FICTION?"
+  },
+  {
+   "atSec": 39.25,
+   "durSec": 2.4,
+   "text": "SCIENTIFIC WAJAH?"
+  },
+  {
+   "atSec": 60.72,
+   "durSec": 2.2,
+   "text": "CONSCIOUS CHARACTER"
+  },
+  {
+   "atSec": 85.79,
+   "durSec": 2.6,
+   "text": "ANDAR SE BILKUL REAL?"
+  },
+  {
+   "atSec": 155.44,
+   "durSec": 2.6,
+   "text": "AJEEB SAWAL"
+  },
+  {
+   "atSec": 168.84,
+   "durSec": 2.2,
+   "text": "\"INFORMATION\""
+  },
+  {
+   "atSec": 211.08,
+   "durSec": 2.6,
+   "text": "BLACK HOLES"
+  },
+  {
+   "atSec": 295.91,
+   "durSec": 2.4,
+   "text": "OBSERVATION ≠ DEKHNA"
+  },
+  {
+   "atSec": 309.78,
+   "durSec": 2.6,
+   "text": "DECOHERENCE"
+  },
+  {
+   "atSec": 339.16,
+   "durSec": 2.6,
+   "text": "UNIVERSE KA PIXEL?"
+  },
+  {
+   "atSec": 353.38,
+   "durSec": 2.6,
+   "text": "TEST KAISE KAREIN?"
+  },
+  {
+   "atSec": 408.73,
+   "durSec": 1.8,
+   "text": "ZAROORI NAHI"
+  },
+  {
+   "atSec": 426.73,
+   "durSec": 3.0,
+   "text": "COMPUTING POWER"
+  },
+  {
+   "atSec": 457.11,
+   "durSec": 2.6,
+   "text": "SPECULATION"
+  },
+  {
+   "atSec": 479.56,
+   "durSec": 2.0,
+   "text": "KYA USE DARD HOGA?"
+  },
+  {
+   "atSec": 497.76,
+   "durSec": 2.6,
+   "text": "SIMULATED CONSCIOUSNESS"
+  },
+  {
+   "atSec": 527.11,
+   "durSec": 2.6,
+   "text": "CREATORS CONTROL KAREIN?"
+  },
+  {
+   "atSec": 569.13,
+   "durSec": 2.6,
+   "text": "QUANTUM · INFORMATION"
+  },
+  {
+   "atSec": 588.7,
+   "durSec": 2.4,
+   "text": "EK BAAT YAQEENI HAI"
+  },
+  {
+   "atSec": 598.2,
+   "durSec": 3.0,
+   "text": "SAB SE BARA RAAZ"
+  }
+ ],
+ "starts": [
+  0.08,
+  0.71,
+  3.13,
+  7.09,
+  8.59,
+  10.19,
+  11.79,
+  13.26,
+  18.98,
+  20.94,
+  26.97,
+  29.29,
+  30.22,
+  33.49,
+  35.73,
+  38.0,
+  39.25,
+  42.08,
+  45.16,
+  48.2,
+  59.04,
+  60.76,
+  64.06,
+  66.23,
+  67.78,
+  69.63,
+  71.3,
+  72.92,
+  73.75,
+  76.04,
+  80.16,
+  82.03,
+  85.78,
+  90.24,
+  100.97,
+  108.81,
+  112.49,
+  116.35,
+  118.05,
+  119.34,
+  122.49,
+  123.6,
+  125.01,
+  126.38,
+  127.08,
+  128.48,
+  130.95,
+  131.62,
+  132.86,
+  137.4,
+  155.48,
+  158.81,
+  168.79,
+  170.64,
+  173.32,
+  178.37,
+  184.36,
+  185.34,
+  194.95,
+  204.69,
+  211.09,
+  214.23,
+  217.91,
+  220.33,
+  230.72,
+  250.26,
+  268.89,
+  281.17,
+  286.47,
+  294.0,
+  295.86,
+  301.14,
+  316.63,
+  321.32,
+  325.97,
+  327.92,
+  331.82,
+  339.11,
+  341.96,
+  342.51,
+  346.06,
+  348.33,
+  350.11,
+  353.37,
+  356.92,
+  361.55,
+  378.26,
+  380.43,
+  384.07,
+  391.48,
+  396.85,
+  404.28,
+  408.71,
+  409.58,
+  415.38,
+  426.77,
+  432.31,
+  445.74,
+  452.43,
+  457.11,
+  464.76,
+  468.98,
+  471.51,
+  479.55,
+  480.77,
+  497.73,
+  502.41,
+  508.04,
+  514.6,
+  517.76,
+  522.12,
+  527.17,
+  537.76,
+  542.4,
+  546.6,
+  547.74,
+  553.15,
+  558.9,
+  560.65,
+  562.03,
+  562.93,
+  569.1,
+  579.82,
+  583.66,
+  584.81,
+  588.71,
+  590.44,
+  598.25,
+  602.12,
+  603.61,
+  605.79,
+  607.96
+ ]
+}

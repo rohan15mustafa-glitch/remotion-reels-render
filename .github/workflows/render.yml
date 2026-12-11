@@ -1,0 +1,64 @@
+# Cloud render (free GitHub Actions): video ko N hisson mein parallel render, phir jod kar
+# asli aawaz (a-roll, untouched) + music/sfx mix -> release asset FINAL.mp4
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      comp: { description: "Composition id (e.g. V1212)", required: true }
+      tag: { description: "Release tag jahan a-roll mp4 upload hai", required: true }
+      aroll: { description: "a-roll file name (public/a-roll/...)", required: true }
+      frames: { description: "Total frames", required: true }
+      out: { description: "Final file name", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]   # 0-9 video hisse, 10 = music/sfx audio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - name: System libs + font
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2 fontconfig >/dev/null
+          mkdir -p ~/.local/share/fonts && cp fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f >/dev/null
+      - run: npm ci --no-audit --no-fund
+      - name: a-roll download
+        run: mkdir -p public/a-roll && gh release download "${{ inputs.tag }}" -p "${{ inputs.aroll }}" -D public/a-roll --clobber
+      - name: Render hissa
+        run: |
+          N=10; T=${{ inputs.frames }}; I=${{ matrix.idx }}
+          mkdir -p parts
+          if [ "$I" = "10" ]; then
+            npx remotion render src/index.ts ${{ inputs.comp }} parts/musicsfx.wav --codec=wav --props='{"noVoice":true}' --log=error
+          else
+            A=$(( T * I / N )); B=$(( T * (I + 1) / N - 1 ))
+            npx remotion render src/index.ts ${{ inputs.comp }} parts/p$I.mp4 --frames=$A-$B --codec=h264 --crf=18 --muted --concurrency=100% --log=error
+          fi
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.idx }}", path: parts/, retention-days: 1 }
+  join:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github }
+      - uses: actions/download-artifact@v4
+        with: { path: parts, merge-multiple: true }
+      - name: a-roll download
+        run: gh release download "${{ inputs.tag }}" -p "${{ inputs.aroll }}" -D . --clobber -R ${{ github.repository }}
+      - name: Jodo + asli aawaz mix
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          for i in 0 1 2 3 4 5 6 7 8 9; do echo "file 'parts/p$i.mp4'" >> list.txt; done
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy video.mp4
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video.mp4)
+          ffmpeg -v error -y -i video.mp4 -i "${{ inputs.aroll }}" -i parts/musicsfx.wav -filter_complex "[1:a]aresample=48000,atrim=0:$D[v];[2:a]aresample=48000,atrim=0:$D[m];[v][m]amix=inputs=2:normalize=0:duration=first[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "${{ inputs.out }}"
+          gh release upload "${{ inputs.tag }}" "${{ inputs.out }}" --clobber -R ${{ github.repository }}

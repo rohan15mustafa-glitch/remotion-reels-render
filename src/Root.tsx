@@ -1,9 +1,61 @@
+import { Composition } from "remotion";
 import { MyComposition } from "./Composition";
+import { Reel, calculateReelMetadata, reelDefaults } from "./Reel";
+import { Part1, calculatePart1Metadata, part1Defaults } from "./Part1";
+import { part1FullDefaults } from "./part1Full";
+import { LottieTest } from "./LottieTest";
+import { DocKitDemo } from "./DocKitDemo";
+import { ActorTest } from "./ActorTest";
+import { V1208, V1208Sheet, calculateV1208Metadata } from "./V1208";
+import { Test3, calculateTest3Metadata } from "./Test3";
+import { V1210, V1210_DUR, V1210_FPS } from "./V1210";
+import v1210Caps from "../public/a-roll/v1210/combined.captions.json";
+import { V1211, V1211_DUR, V1211_FPS } from "./V1211";
+import { V1212, V1212_DUR, V1212_FPS } from "./V1212";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <MyComposition />
+      <Composition id="V1211" component={V1211} width={1280} height={720} fps={V1211_FPS} durationInFrames={V1211_DUR} />
+      <Composition id="V1212" component={V1212} width={1280} height={720} fps={V1212_FPS} durationInFrames={V1212_DUR} />
+      <Composition id="V1210" component={V1210} width={1280} height={720} fps={V1210_FPS} durationInFrames={V1210_DUR} defaultProps={{ captions: v1210Caps.captions }} />
+      <Composition id="V1208Sheet" component={V1208Sheet} width={1280} height={720} fps={30} durationInFrames={79} />
+      <Composition id="V1208" component={V1208} width={1280} height={720} fps={30} durationInFrames={16590} defaultProps={{}} calculateMetadata={calculateV1208Metadata} />
+      <Composition id="ActorTest" component={ActorTest} width={1280} height={720} fps={30} durationInFrames={1080} />
+      <Composition id="DocKitDemo" component={DocKitDemo} width={1280} height={720} fps={30} durationInFrames={595} />
+      <Composition id="Test3" component={Test3} width={1280} height={720} fps={24} durationInFrames={452} defaultProps={{}} calculateMetadata={calculateTest3Metadata} />
+      <Composition id="LottieTest" component={LottieTest} width={1280} height={720} fps={30} durationInFrames={60} />
+      <Composition
+        id="Part1"
+        component={Part1}
+        width={1280}
+        height={720}
+        fps={30}
+        durationInFrames={900}
+        defaultProps={part1Defaults}
+        calculateMetadata={calculatePart1Metadata}
+      />
+      <Composition
+        id="Part1Full"
+        component={Part1}
+        width={1280}
+        height={720}
+        fps={30}
+        durationInFrames={900}
+        defaultProps={part1FullDefaults}
+        calculateMetadata={calculatePart1Metadata}
+      />
+      <Composition
+        id="Reel"
+        component={Reel}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={300}
+        defaultProps={reelDefaults}
+        calculateMetadata={calculateReelMetadata}
+      />
     </>
   );
 };

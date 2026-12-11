@@ -1,0 +1,2975 @@
+{
+ "dur": 634.738,
+ "endAt": 622.578,
+ "chapters": [
+  {
+   "at": 0.0,
+   "name": "01 · MANDI"
+  },
+  {
+   "at": 70.527,
+   "name": "02 · 8 MINUTE"
+  },
+  {
+   "at": 130.596,
+   "name": "03 · ANDHERA"
+  },
+  {
+   "at": 188.136,
+   "name": "04 · PEHLI RAAT"
+  },
+  {
+   "at": 230.21,
+   "name": "05 · TOOFAN"
+  },
+  {
+   "at": 315.257,
+   "name": "06 · BHOOK"
+  },
+  {
+   "at": 358.711,
+   "name": "07 · DOOSRA HAFTA"
+  },
+  {
+   "at": 395.69,
+   "name": "08 · EK MAHINA"
+  },
+  {
+   "at": 501.246,
+   "name": "09 · EK SAAL"
+  },
+  {
+   "at": 527.928,
+   "name": "10 · ZINDAGI"
+  }
+ ],
+ "keys": [
+  {
+   "at": 0,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 2.31,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 3.66,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 8.467,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 10.567,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 16.655,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 20.355,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 23.868,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 24.118,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 31.467999999999996,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 32.655,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 32.905,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 36.585,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 41.105000000000004,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 43.475,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 47.402,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 48.802,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 48.842,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 56.0,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 60.657,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 65.25699999999999,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 67.507,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 69.947,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 70.127,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 71.58399999999999,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 74.224,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 78.524,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 84.672,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 84.922,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 88.529,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 90.739,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 96.597,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 102.994,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 103.244,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 109.894,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 128.316,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 128.566,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 130.266,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 133.086,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 134.643,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 153.218,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 158.975,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 174.549,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 174.799,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 182.106,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 182.726,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 187.226,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 187.756,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 189.256,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 196.313,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 201.47099999999998,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 225.713,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 229.51299999999998,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 231.17,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 231.42,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 235.97,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 236.04,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 243.99699999999999,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 244.827,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 251.827,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 264.902,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 272.459,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 273.439,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 273.689,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 276.096,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 276.526,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 283.052,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 291.852,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 299.252,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 314.987,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 316.34400000000005,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 316.654,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 320.854,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 321.134,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 328.09200000000004,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 331.959,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 339.379,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 342.41900000000004,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 350.606,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 350.856,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 353.464,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 358.464,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 359.721,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 359.861,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 369.01800000000003,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 375.166,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 375.416,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 382.666,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 395.5,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 396.8,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 398.948,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 402.848,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 406.338,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 410.01800000000003,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 410.455,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 420.812,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 424.912,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 425.162,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 426.378,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 429.03,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 429.28,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 434.387,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 450.402,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 450.652,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 460.959,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 469.296,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 480.05400000000003,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 491.118,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 496.718,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 500.976,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 502.276,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 508.833,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 514.1400000000001,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 514.54,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 517.8199999999999,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 531.638,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 531.888,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 536.295,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 541.375,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 547.282,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 554.44,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 554.99,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 562.447,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 578.892,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 579.142,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 586.692,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 593.119,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 594.519,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 595.346,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 599.346,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 622.578,
+   "box": "LEFT",
+   "morph": 0.5
+  }
+ ],
+ "events": [
+  {
+   "at": 0.1,
+   "dur": 2.2,
+   "kind": "date",
+   "text": "DOPAHAR · 12:04 PM"
+  },
+  {
+   "at": 2.31,
+   "dur": 1.35,
+   "kind": "freeze",
+   "title": "KARACHI"
+  },
+  {
+   "at": 2.5,
+   "dur": 1.2,
+   "kind": "location",
+   "text": "KARACHI, PAKISTAN"
+  },
+  {
+   "at": 3.7,
+   "dur": 4.557,
+   "kind": "minimap",
+   "place": "KARACHI"
+  },
+  {
+   "at": 8.467,
+   "dur": 2.5,
+   "img": "mandi",
+   "kind": "side",
+   "side": "R",
+   "title": "Akram bhai ki rehri",
+   "sub": "SABZI MANDI · KARACHI",
+   "lines": [
+    "Tamatar tol rahe hain",
+    "Garmi, paseena, shor"
+   ],
+   "icon": "thermo",
+   "tone": "amber"
+  },
+  {
+   "at": 11.157,
+   "dur": 4.4,
+   "kind": "counter",
+   "value": 8,
+   "label": "SAAL",
+   "sub": "Bilal ki umar",
+   "side": "L",
+   "tone": "amber"
+  },
+  {
+   "at": 11.357,
+   "dur": 4.3,
+   "kind": "float",
+   "title": "Bilal",
+   "sub": "Akram bhai ka beta",
+   "icon": "eye",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 16.655,
+   "dur": 3.7,
+   "kind": "stageC",
+   "icon": "sun",
+   "side": "L",
+   "title": "Baar baar sooraj ki taraf"
+  },
+  {
+   "at": 20.685,
+   "dur": 2.954,
+   "kind": "quote",
+   "by": "AKRAM BHAI"
+  },
+  {
+   "at": 23.868,
+   "dur": 7.6,
+   "kind": "full",
+   "title": "1 hafta baad",
+   "sub": "Sooraj se nahi, insaanon se chhupana",
+   "icon": "clock",
+   "tone": "amber"
+  },
+  {
+   "at": 32.655,
+   "dur": 10.82,
+   "kind": "full",
+   "title": "1 mahina baad",
+   "sub": "Darwaze par lohe ki rod",
+   "icon": "warn",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 36.585,
+   "dur": 4.52,
+   "kind": "full",
+   "img": "shop",
+   "title": "Bhook",
+   "tone": "red",
+   "nobub": true
+  },
+  {
+   "at": 43.895,
+   "dur": 2.357,
+   "kind": "fact",
+   "label": "SHURU",
+   "text": "Sab kuch sirf",
+   "hi": "1 SECOND MEIN"
+  },
+  {
+   "at": 47.402,
+   "dur": 1.4,
+   "kind": "freeze",
+   "title": "GHAYAB"
+  },
+  {
+   "at": 48.842,
+   "dur": 7.558,
+   "img": "karachi",
+   "kind": "side",
+   "side": "R",
+   "title": "Kisi ko pata nahi",
+   "sub": "12:04 PM · MANDI",
+   "lines": [
+    "Koi dhamaka nahi",
+    "Zameen nahi hilti",
+    "Dhoop waise hi par rahi hai"
+   ],
+   "icon": "question",
+   "tone": "teal"
+  },
+  {
+   "at": 60.657,
+   "dur": 5.0,
+   "kind": "side",
+   "side": "L",
+   "title": "Ek ek qadam",
+   "sub": "TIMELINE",
+   "lines": [
+    "Pehle 8 minute",
+    "Pehli raat",
+    "Pehla hafta",
+    "Pehla mahina"
+   ],
+   "icon": "clock",
+   "tone": "amber"
+  },
+  {
+   "at": 67.507,
+   "dur": 2.44,
+   "kind": "full",
+   "img": "karachi",
+   "title": "Aapka ghar",
+   "tone": "amber",
+   "nobub": true
+  },
+  {
+   "at": 70.127,
+   "dur": 1.457,
+   "kind": "chapter",
+   "num": "02",
+   "title": "8 minute"
+  },
+  {
+   "at": 74.224,
+   "dur": 4.3,
+   "img": "light",
+   "kind": "stageC",
+   "icon": "sun",
+   "side": "R",
+   "title": "8 min 20 sec",
+   "sub": "Sooraj se zameen tak roshni ka safar"
+  },
+  {
+   "at": 79.142,
+   "dur": 5.0,
+   "kind": "fact",
+   "text": "Abhi wali dhoop =",
+   "hi": "8 MINUTE PURANI"
+  },
+  {
+   "at": 84.672,
+   "dur": 3.857,
+   "img": "sun",
+   "kind": "full",
+   "title": "Aakhri dhoop",
+   "sub": "abhi raste mein hai",
+   "icon": "light",
+   "tone": "amber"
+  },
+  {
+   "at": 90.739,
+   "dur": 6.258,
+   "img": "orbit",
+   "kind": "side",
+   "side": "R",
+   "title": "Orbit",
+   "sub": "ZAMEEN KI RASSI",
+   "lines": [
+    "Sooraj ki gravity zameen ko baandhe rakhti hai",
+    "Kya yeh rassi foran toot jayegi?"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 97.097,
+   "dur": 5.757,
+   "kind": "float",
+   "img": "einstein",
+   "title": "Einstein",
+   "sub": "gravity ki khabar roshni se tez nahi",
+   "icon": "brain",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 102.994,
+   "dur": 6.9,
+   "img": "gravwave",
+   "kind": "full",
+   "title": "2017",
+   "sub": "Do mare hue sitare takraye",
+   "icon": "globe",
+   "tone": "amber"
+  },
+  {
+   "at": 103.994,
+   "dur": 4.5,
+   "kind": "source",
+   "text": "GW170817 · LIGO / Virgo, 2017"
+  },
+  {
+   "at": 110.291,
+   "dur": 5.0,
+   "kind": "counter",
+   "value": 2,
+   "label": "SECOND SE KAM",
+   "sub": "roshni aur gravity lehar ka farq",
+   "side": "L",
+   "tone": "teal"
+  },
+  {
+   "at": 115.481,
+   "dur": 4.558,
+   "kind": "fact",
+   "text": "Gravity ki speed =",
+   "hi": "Roshni ki speed"
+  },
+  {
+   "at": 124.009,
+   "dur": 4.157,
+   "kind": "glossary",
+   "title": "Timothy Cronin",
+   "sub": "Scientist, MIT",
+   "side": "R"
+  },
+  {
+   "at": 128.316,
+   "dur": 1.95,
+   "kind": "full",
+   "title": "8 minute ki mohlat",
+   "icon": "clock",
+   "tone": "amber"
+  },
+  {
+   "at": 130.596,
+   "dur": 1.5,
+   "kind": "date",
+   "text": "12:12 PM"
+  },
+  {
+   "at": 133.086,
+   "dur": 1.557,
+   "kind": "chapter",
+   "num": "03",
+   "title": "Andhera"
+  },
+  {
+   "at": 139.033,
+   "dur": 3.0,
+   "kind": "float",
+   "title": "Bilal",
+   "sub": "abbu ki taang se chipak gaya",
+   "icon": "eye",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 146.471,
+   "dur": 3.7,
+   "kind": "quote",
+   "by": "AKRAM BHAI KI ZINDAGI KA PEHLA LAMHA"
+  },
+  {
+   "at": 153.218,
+   "dur": 6.157,
+   "img": "earth",
+   "kind": "side",
+   "side": "R",
+   "title": "Patthar aur rassi",
+   "sub": "ORBIT TOOTA",
+   "lines": [
+    "Rassi chhodo to patthar seedha nikal jata hai",
+    "Zameen bhi yahi karti hai"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 159.865,
+   "dur": 3.8,
+   "kind": "counter",
+   "value": 30,
+   "label": "KM / SECOND",
+   "sub": "zameen ki raftar",
+   "side": "R",
+   "tone": "amber"
+  },
+  {
+   "at": 166.383,
+   "dur": 4.388,
+   "kind": "fact",
+   "text": "Jhatka nahi lagta:",
+   "hi": "speed pehle se wahi"
+  },
+  {
+   "at": 174.549,
+   "dur": 7.557,
+   "img": "starsky",
+   "kind": "full",
+   "title": "Jupiter",
+   "sub": "Aasmaan ka aakhri chamakta nukta",
+   "icon": "globe",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 178.099,
+   "dur": 3.996,
+   "kind": "float",
+   "img": "jupiter",
+   "title": "Jupiter",
+   "sub": "aakhri dhoop ko 1 ghante se zyada",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 182.726,
+   "dur": 4.9,
+   "img": "stars",
+   "kind": "side",
+   "side": "L",
+   "title": "Dopahar mein sitare",
+   "sub": "KARACHI KA AASMAAN",
+   "lines": [
+    "Itne sitare Bilal ne kabhi nahi dekhe"
+   ],
+   "icon": "light",
+   "tone": "teal"
+  },
+  {
+   "at": 187.756,
+   "dur": 1.5,
+   "kind": "chapter",
+   "num": "04",
+   "title": "Pehli raat"
+  },
+  {
+   "at": 192.063,
+   "dur": 2.6,
+   "img": "solar",
+   "kind": "float",
+   "title": "Solar panel",
+   "sub": "ab sirf lohe ka tukda",
+   "icon": "warn",
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 196.313,
+   "dur": 5.558,
+   "img": "lightpol",
+   "kind": "side",
+   "side": "R",
+   "title": "Aadhi duniya",
+   "sub": "JAHAN RAAT THI",
+   "lines": [
+    "Log so rahe the",
+    "Subah kabhi nahi aayegi"
+   ],
+   "icon": "globe",
+   "tone": "red"
+  },
+  {
+   "at": 204.531,
+   "dur": 3.357,
+   "kind": "counter",
+   "value": 10,
+   "label": "KILO AATA",
+   "sub": "teen log",
+   "side": "R",
+   "tone": "amber"
+  },
+  {
+   "at": 211.588,
+   "dur": 4.957,
+   "kind": "float",
+   "title": "Garam chai ka cup",
+   "sub": "dheere dheere thandi, magar zaroor",
+   "icon": "thermo",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 219.775,
+   "dur": 2.658,
+   "kind": "glossary",
+   "title": "Michael Summers",
+   "sub": "Professor, America",
+   "side": "R"
+  },
+  {
+   "at": 222.453,
+   "dur": 3.2,
+   "kind": "counter",
+   "value": 20,
+   "label": "DEGREE / DIN",
+   "sub": "garmi kam hogi",
+   "side": "L",
+   "tone": "red"
+  },
+  {
+   "at": 225.713,
+   "dur": 4.2,
+   "img": "frost",
+   "kind": "side",
+   "side": "R",
+   "title": "Karachi jamne lagega",
+   "sub": "2-3 DIN MEIN",
+   "lines": [
+    "Jahan log garmi se tang aate the"
+   ],
+   "icon": "thermo",
+   "tone": "red"
+  },
+  {
+   "at": 230.21,
+   "dur": 1.6,
+   "kind": "date",
+   "text": "TEESRA DIN"
+  },
+  {
+   "at": 231.17,
+   "dur": 4.8,
+   "img": "blizzard",
+   "kind": "full",
+   "title": "Toofan",
+   "sub": "Garmi ka farq = tez hawa",
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 236.04,
+   "dur": 8.357,
+   "kind": "side",
+   "side": "L",
+   "title": "Hawa kyun chalti hai",
+   "sub": "TOOFAN KA ENGINE",
+   "lines": [
+    "Kahin zyada garmi, kahin kam",
+    "Hawa farq barabar karne daudti hai",
+    "Zameen tezi se thandi hogi"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 244.827,
+   "dur": 7.0,
+   "img": "seaice",
+   "kind": "stageC",
+   "side": "L",
+   "title": "Saahil",
+   "sub": "Ek taraf barf, doosri taraf garam samandar",
+   "tone": "teal"
+  },
+  {
+   "at": 254.604,
+   "dur": 3.2,
+   "kind": "fact",
+   "text": "Hawa ki nami =",
+   "hi": "BARF"
+  },
+  {
+   "at": 258.354,
+   "dur": 1.5,
+   "kind": "location",
+   "text": "CLIFTON, KARACHI"
+  },
+  {
+   "at": 259.854,
+   "dur": 4.658,
+   "img": "icicle",
+   "kind": "float",
+   "title": "Pipe phat rahe hain",
+   "sub": "paani barf ban kar phailta hai",
+   "icon": "warn",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 264.902,
+   "dur": 7.957,
+   "kind": "side",
+   "side": "R",
+   "title": "Bijli ka bojh",
+   "sub": "HAR GHAR, HAR HOSPITAL",
+   "lines": [
+    "Har ghar heater chala raha hai",
+    "Bijli baar baar ja rahi hai",
+    "Hospital generator par",
+    "Diesel kitne din chalega?"
+   ],
+   "icon": "warn",
+   "tone": "amber"
+  },
+  {
+   "at": 273.439,
+   "dur": 2.657,
+   "kind": "full",
+   "title": "Nazar na aane wali maut",
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 276.526,
+   "dur": 6.926,
+   "kind": "side",
+   "side": "L",
+   "title": "Band kamra + gas heater",
+   "sub": "CARBON MONOXIDE",
+   "lines": [
+    "Har sardi ki khabar",
+    "Ab har ghar ka khatra"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 287.635,
+   "dur": 2.2,
+   "kind": "float",
+   "title": "Bilal",
+   "sub": "Abbu, zalzala bhi aayega?",
+   "icon": "question",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 291.852,
+   "dur": 7.8,
+   "kind": "side",
+   "side": "R",
+   "title": "Tides",
+   "sub": "SOORAJ + CHAAND KA KHINCHAAV",
+   "lines": [
+    "Samandar aur zameen upar neeche hote hain",
+    "Sooraj ka khinchaav ab nahi raha"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 300.16,
+   "dur": 4.0,
+   "kind": "counter",
+   "value": 1,
+   "label": "PERCENT",
+   "sub": "zalzalon par itna sa asar",
+   "side": "L",
+   "tone": "teal"
+  },
+  {
+   "at": 311.477,
+   "dur": 3.4,
+   "kind": "fact",
+   "text": "Zalzala:",
+   "hi": "SIRF DARR"
+  },
+  {
+   "at": 314.987,
+   "dur": 1.357,
+   "kind": "chapter",
+   "num": "06",
+   "title": "Bhook"
+  },
+  {
+   "at": 316.654,
+   "dur": 4.2,
+   "img": "wheat",
+   "kind": "stageC",
+   "icon": "sun",
+   "side": "R",
+   "title": "Photosynthesis band",
+   "sub": "Paudhe dhoop se khana banate hain"
+  },
+  {
+   "at": 321.134,
+   "dur": 7.358,
+   "img": "shop",
+   "kind": "side",
+   "side": "L",
+   "title": "Khana khatam",
+   "sub": "PEHLA HAFTA",
+   "lines": [
+    "Gandum, chawal, sabzi, ghaas",
+    "Dukaanein khaali",
+    "Aate ki bori ke liye line"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 331.959,
+   "dur": 10.64,
+   "img": "icicle",
+   "kind": "side",
+   "side": "R",
+   "title": "Paani",
+   "sub": "SAB JAM GAYA",
+   "lines": [
+    "Nalke jam chuke",
+    "Nehrein upar se jam rahi",
+    "Paani = barf pighla kar"
+   ],
+   "icon": "thermo",
+   "tone": "teal"
+  },
+  {
+   "at": 339.379,
+   "dur": 3.04,
+   "kind": "full",
+   "img": "icicle",
+   "title": "Aag chahiye",
+   "tone": "teal",
+   "nobub": true
+  },
+  {
+   "at": 342.986,
+   "dur": 3.8,
+   "kind": "fact",
+   "text": "Gas khatam, lakdi khatam:",
+   "hi": "FURNITURE JAL RAHA"
+  },
+  {
+   "at": 350.606,
+   "dur": 2.858,
+   "kind": "full",
+   "title": "Aate ke liye chaaku",
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 353.734,
+   "dur": 4.7,
+   "kind": "quote",
+   "by": "EK HAFTE MEIN"
+  },
+  {
+   "at": 358.464,
+   "dur": 1.257,
+   "kind": "chapter",
+   "num": "07",
+   "title": "Doosra hafta"
+  },
+  {
+   "at": 359.861,
+   "dur": 9.557,
+   "kind": "side",
+   "side": "R",
+   "title": "Jaanwar",
+   "sub": "INSAAN KA AGLA RUKH",
+   "lines": [
+    "Murghiyan, bakriyan",
+    "Gaayein, bhainsein",
+    "Kutte, billiyan, kabootar, choohe"
+   ],
+   "icon": "warn",
+   "tone": "amber"
+  },
+  {
+   "at": 375.166,
+   "dur": 7.5,
+   "img": "leningrad",
+   "kind": "full",
+   "title": "Leningrad · 1941",
+   "sub": "German fauj ka gheraav",
+   "icon": "globe",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 375.536,
+   "dur": 6.8,
+   "kind": "minimap",
+   "place": "LENINGRAD",
+   "lon": 30.3,
+   "lat": 59.94
+  },
+  {
+   "at": 376.236,
+   "dur": 4.0,
+   "kind": "source",
+   "text": "Siege of Leningrad, 1941-1944"
+  },
+  {
+   "at": 386.423,
+   "dur": 3.0,
+   "kind": "fact",
+   "text": "Wallpaper ki goond",
+   "hi": "UBAAL KAR PI"
+  },
+  {
+   "at": 390.99,
+   "dur": 4.5,
+   "kind": "counter",
+   "value": 800000,
+   "label": "SHEHRI MARE",
+   "sub": "zyada-tar bhook aur thand se",
+   "side": "R",
+   "tone": "red"
+  },
+  {
+   "at": 395.5,
+   "dur": 1.3,
+   "kind": "chapter",
+   "num": "08",
+   "title": "Ek mahina"
+  },
+  {
+   "at": 398.948,
+   "dur": 4.3,
+   "kind": "side",
+   "side": "R",
+   "title": "Nizaam khatam",
+   "sub": "KOI QANOON NAHI",
+   "lines": [
+    "Police khud bhooki",
+    "Hukm gali tak nahi pohanchta"
+   ],
+   "icon": "shield",
+   "tone": "red"
+  },
+  {
+   "at": 406.338,
+   "dur": 3.68,
+   "kind": "full",
+   "img": "leningrad",
+   "title": "Khamosh sach",
+   "tone": "red",
+   "nobub": true
+  },
+  {
+   "at": 410.455,
+   "dur": 10.757,
+   "kind": "side",
+   "side": "L",
+   "title": "Pehle kamzor",
+   "sub": "BHOOK KA ASOOL",
+   "lines": [
+    "Buzurg, beemar, chhote bachche",
+    "Jism apni charbi jalata hai",
+    "Charbi kam = pehle haar"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 424.912,
+   "dur": 1.466,
+   "kind": "full",
+   "title": "Sheher = freezer",
+   "icon": "thermo",
+   "tone": "teal"
+  },
+  {
+   "at": 429.03,
+   "dur": 5.357,
+   "img": "leningrad",
+   "kind": "full",
+   "title": "Khufiya police reports",
+   "sub": "Leningrad, 1941-44",
+   "icon": "shield",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 434.457,
+   "dur": 4.7,
+   "kind": "counter",
+   "value": 2000,
+   "label": "LOG PAKDE GAYE",
+   "sub": "taqreeban",
+   "side": "R",
+   "tone": "red"
+  },
+  {
+   "at": 444.104,
+   "dur": 3.1,
+   "kind": "counter",
+   "value": 18,
+   "label": "PEHLE MUJRIM",
+   "sub": "baaqi sab aam log",
+   "side": "L",
+   "tone": "amber"
+  },
+  {
+   "at": 450.402,
+   "dur": 10.557,
+   "img": "andes",
+   "kind": "full",
+   "title": "Andes · 1972",
+   "sub": "72 din baad: 45 mein se 16 zinda",
+   "icon": "warn",
+   "tone": "teal"
+  },
+  {
+   "at": 451.032,
+   "dur": 4.0,
+   "kind": "source",
+   "text": "Uruguayan Air Force Flight 571, 1972"
+  },
+  {
+   "at": 469.296,
+   "dur": 11.158,
+   "kind": "side",
+   "side": "R",
+   "title": "Gangs",
+   "sub": "MOHALLON KA QANOON",
+   "lines": [
+    "Pehle mare hu-on ki taraf",
+    "Phir taqatwar vs kamzor",
+    "Jo zinda hai, woh khana hai"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 487.641,
+   "dur": 2.957,
+   "kind": "fact",
+   "label": "KHATRA",
+   "text": "Sardi nahi,",
+   "hi": "PADOSI"
+  },
+  {
+   "at": 491.118,
+   "dur": 6.0,
+   "img": "starsky",
+   "kind": "side",
+   "side": "L",
+   "title": "Khamosh aasmaan",
+   "sub": "HAWA KA ENGINE BAND",
+   "lines": [
+    "Na baadal",
+    "Na baarish",
+    "Na hawa"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 500.976,
+   "dur": 1.3,
+   "kind": "chapter",
+   "num": "09",
+   "title": "Ek saal"
+  },
+  {
+   "at": 502.376,
+   "dur": 2.6,
+   "kind": "counter",
+   "value": -73,
+   "label": "DEGREE C",
+   "sub": "zameen ka temperature",
+   "side": "R",
+   "tone": "teal"
+  },
+  {
+   "at": 504.876,
+   "dur": 3.857,
+   "img": "stevenson",
+   "kind": "glossary",
+   "title": "David Stevenson",
+   "sub": "Scientist, Caltech",
+   "side": "R"
+  },
+  {
+   "at": 508.833,
+   "dur": 5.707,
+   "img": "bunker",
+   "kind": "side",
+   "side": "R",
+   "title": "Zameen ke neeche",
+   "sub": "AAKHRI PANAAH",
+   "lines": [
+    "Upar koi insaan zinda nahi",
+    "Gufaon mein nuclear bijli"
+   ],
+   "icon": "shield",
+   "tone": "amber"
+  },
+  {
+   "at": 514.54,
+   "dur": 3.28,
+   "kind": "full",
+   "img": "bunker",
+   "title": "Nakli roshni",
+   "tone": "amber",
+   "nobub": true
+  },
+  {
+   "at": 518.08,
+   "dur": 2.3,
+   "kind": "fact",
+   "label": "CRONIN",
+   "text": "Phir bhi:",
+   "hi": "EXTINCTION EVENT"
+  },
+  {
+   "at": 529.968,
+   "dur": 1.5,
+   "kind": "date",
+   "text": "FEBRUARY 1977"
+  },
+  {
+   "at": 531.638,
+   "dur": 4.657,
+   "img": "alvin",
+   "kind": "full",
+   "title": "Galapagos",
+   "sub": "Pandubbi Alvin, samandar ke kilometeron neeche",
+   "icon": "globe",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 531.828,
+   "dur": 4.357,
+   "kind": "minimap",
+   "place": "GALAPAGOS",
+   "lon": -90.5,
+   "lat": -0.6
+  },
+  {
+   "at": 532.428,
+   "dur": 3.557,
+   "kind": "source",
+   "text": "Alvin dive, Galapagos Rift, 1977"
+  },
+  {
+   "at": 536.295,
+   "dur": 5.08,
+   "kind": "full",
+   "img": "alvin",
+   "title": "Alvin",
+   "tone": "teal",
+   "nobub": true
+  },
+  {
+   "at": 547.282,
+   "dur": 7.558,
+   "img": "tubeworms",
+   "kind": "side",
+   "side": "R",
+   "title": "Poori basti",
+   "sub": "JAHAN SOORAJ KABHI NAHI PAHUNCHA",
+   "lines": [
+    "Bade bade seep",
+    "Lambe keede",
+    "Safaid kekde"
+   ],
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 554.99,
+   "dur": 7.857,
+   "img": "vent",
+   "kind": "side",
+   "side": "L",
+   "title": "Chemosynthesis",
+   "sub": "DHOOP KE BAGHAIR KHANA",
+   "lines": [
+    "Zameen se garam paani + minerals",
+    "Bacteria unhi se khana banate hain"
+   ],
+   "icon": "brain",
+   "tone": "amber"
+  },
+  {
+   "at": 563.137,
+   "dur": 5.1,
+   "kind": "fact",
+   "text": "Zameen ka chulha",
+   "hi": "SOORAJ KE BAGHAIR BHI JALTA HAI"
+  },
+  {
+   "at": 571.294,
+   "dur": 3.7,
+   "kind": "counter",
+   "value": 1000,
+   "label": "SAAL",
+   "sub": "gehra samandar jamne mein",
+   "side": "R",
+   "tone": "teal"
+  },
+  {
+   "at": 578.892,
+   "dur": 7.8,
+   "img": "rogue",
+   "kind": "full",
+   "title": "Rogue planet",
+   "sub": "Awara grah",
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 587.099,
+   "dur": 4.0,
+   "kind": "fact",
+   "label": "NASA",
+   "text": "Galaxy ke zyada-tar grah",
+   "hi": "AWARA HAIN"
+  },
+  {
+   "at": 593.119,
+   "dur": 1.4,
+   "kind": "freeze",
+   "title": "12:04 PM"
+  },
+  {
+   "at": 595.346,
+   "dur": 4.0,
+   "kind": "stageC",
+   "icon": "sun",
+   "side": "L",
+   "title": "Wahi mandi, wahi dhoop"
+  },
+  {
+   "at": 599.696,
+   "dur": 3.0,
+   "kind": "quote",
+   "by": ""
+  },
+  {
+   "at": 607.754,
+   "dur": 7.657,
+   "kind": "quote",
+   "by": "SOORAJ"
+  },
+  {
+   "at": 615.741,
+   "dur": 4.857,
+   "kind": "float",
+   "title": "Sirf 8 minute?",
+   "sub": "Comment mein likho, kya karoge",
+   "icon": "clock",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 620.758,
+   "dur": 1.7,
+   "kind": "source",
+   "text": "Saare sources description mein"
+  },
+  {
+   "at": 622.578,
+   "dur": 12.16,
+   "kind": "end",
+   "lines": [
+    "MANDI",
+    "ANDHERA",
+    "SOORAJ"
+   ],
+   "title": "Agar chaand",
+   "sub": "chala jaye?"
+  }
+ ],
+ "punch": [
+  0.13,
+  4.96,
+  22.185,
+  46.282,
+  58.37,
+  79.142,
+  99.337,
+  115.481,
+  120.939,
+  126.526,
+  132.126,
+  139.033,
+  144.911,
+  150.428,
+  163.505,
+  169.881,
+  190.423,
+  204.531,
+  209.958,
+  216.695,
+  222.453,
+  254.604,
+  259.854,
+  286.075,
+  300.16,
+  307.867,
+  313.427,
+  330.142,
+  345.006,
+  356.414,
+  372.618,
+  386.423,
+  390.99,
+  404.578,
+  437.017,
+  442.824,
+  449.034,
+  462.709,
+  485.301,
+  498.476,
+  504.876,
+  520.64,
+  526.098,
+  543.775,
+  566.017,
+  571.294,
+  576.824,
+  591.489,
+  602.984,
+  607.754,
+  615.741,
+  620.758
+ ],
+ "leaks": [
+  20.355,
+  23.868,
+  32.655,
+  36.585,
+  67.507,
+  78.524,
+  84.672,
+  102.994,
+  128.316,
+  174.549,
+  231.17,
+  251.827,
+  273.439,
+  320.854,
+  339.379,
+  350.606,
+  375.166,
+  406.338,
+  424.912,
+  429.03,
+  450.402,
+  514.54,
+  531.638,
+  536.295,
+  578.892,
+  599.346,
+  622.578
+ ],
+ "flashes": [
+  2.31,
+  47.402,
+  47.402,
+  328.702,
+  591.489,
+  593.119
+ ],
+ "dips": [
+  [
+   20.365,
+   20.764999999999997
+  ],
+  [
+   132.466,
+   133.066
+  ],
+  [
+   403.808,
+   404.508
+  ],
+  [
+   498.218,
+   498.618
+  ],
+  [
+   527.888,
+   528.288
+  ],
+  [
+   607.324,
+   607.7239999999999
+  ]
+ ],
+ "sfx": [
+  [
+   0.22,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   2.2800000000000002,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   2.31,
+   "camera/camera-shutter.mp3",
+   0.3
+  ],
+  [
+   8.467,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   9.067,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   11.257,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   11.456999999999999,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   16.455000000000002,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   20.685,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   22.185,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   23.618,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   32.405,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   36.335,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   43.895,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   43.975,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   47.372,
+   "impact/short-bass-hit.mp3",
+   0.4
+  ],
+  [
+   47.372,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   47.402,
+   "camera/camera-shutter.mp3",
+   0.3
+  ],
+  [
+   49.442,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   60.657,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   61.257,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   67.257,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   70.127,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   74.024,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   79.142,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   79.142,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   79.222,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   84.422,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   91.339,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   97.19699999999999,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   102.744,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   110.39099999999999,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   115.481,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   115.56099999999999,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   120.939,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   124.109,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   128.066,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   130.716,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   133.086,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   139.033,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   139.13299999999998,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   146.471,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   153.218,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   153.81799999999998,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   159.965,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   163.505,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   166.383,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   166.46300000000002,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   174.299,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   178.19899999999998,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   183.326,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   187.756,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   192.16299999999998,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   196.313,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   196.91299999999998,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   204.531,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   204.631,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   211.688,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   219.875,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   222.453,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   222.553,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   226.313,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   230.33,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   230.92,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   236.04,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   236.64,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   244.627,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   254.604,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   254.68400000000003,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   259.954,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   265.502,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   273.189,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   276.526,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   277.12600000000003,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   286.075,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   287.735,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   292.452,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   300.26000000000005,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   311.477,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   311.55699999999996,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   313.427,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   314.987,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   316.454,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   321.134,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   321.73400000000004,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   328.672,
+   "impact/short-bass-hit.mp3",
+   0.4
+  ],
+  [
+   332.559,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   339.129,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   342.986,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   343.066,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   350.356,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   353.734,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   356.414,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   358.464,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   359.861,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   360.461,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   374.916,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   386.423,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   386.503,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   390.99,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   391.09000000000003,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   395.5,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   399.548,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   406.088,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   410.455,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   411.055,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   424.662,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   428.78,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   434.557,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   442.824,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   444.204,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   450.152,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   469.896,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   485.301,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   487.641,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   487.721,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   491.118,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   491.718,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   500.976,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   502.476,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   504.976,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   509.43300000000005,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   514.29,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   518.08,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   518.1600000000001,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   520.64,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   530.088,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   531.388,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   536.045,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   547.282,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   547.8820000000001,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   555.59,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   563.137,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   563.217,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   566.017,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   571.394,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   578.642,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   587.099,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   587.1790000000001,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   591.4590000000001,
+   "impact/short-bass-hit.mp3",
+   0.4
+  ],
+  [
+   591.489,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   593.089,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   593.119,
+   "camera/camera-shutter.mp3",
+   0.3
+  ],
+  [
+   595.146,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   599.696,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   607.754,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   615.741,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   615.841,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   622.3779999999999,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   622.6279999999999,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   622.858,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   623.098,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   623.978,
+   "pop/hard-pop-click.mp3",
+   0.3
+  ],
+  [
+   625.028,
+   "click/classic-click.mp3",
+   0.4
+  ]
+ ],
+ "amber": [
+  "karachi",
+  "akram",
+  "bilal",
+  "sooraj",
+  "rehri",
+  "mandi",
+  "orbit",
+  "gravity",
+  "roshni",
+  "jupiter",
+  "minute",
+  "second",
+  "mohlat",
+  "2017",
+  "mit",
+  "cronin",
+  "hafte",
+  "mahine",
+  "sitare",
+  "earth",
+  "zameen",
+  "chaand",
+  "samandar",
+  "barf",
+  "oxygen",
+  "plants",
+  "volcano",
+  "geothermal",
+  "kilometer",
+  "degree",
+  "minus",
+  "celsius",
+  "solar",
+  "aata",
+  "nasa"
+ ],
+ "red": [
+  "kharab",
+  "aankhein",
+  "garmi",
+  "ghayab",
+  "andhera",
+  "darawni",
+  "bhooke",
+  "toofan",
+  "jamne",
+  "maut",
+  "khatam",
+  "thand",
+  "khatra",
+  "lohe"
+ ],
+ "music": [
+  {
+   "at": 0.0,
+   "dur": 70.427,
+   "file": "curiosity-staring-at-night-sky.mp3",
+   "vol": 0.09
+  },
+  {
+   "at": 66.987,
+   "dur": 65.079,
+   "file": "documentary-discover.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 131.066,
+   "dur": 99.334,
+   "file": "mystery-echoes.mp3",
+   "vol": 0.09
+  },
+  {
+   "at": 229.743,
+   "dur": 85.694,
+   "file": "dark-unforgiven.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 314.637,
+   "dur": 81.413,
+   "file": "sad-fallen.mp3",
+   "vol": 0.09
+  },
+  {
+   "at": 395.25,
+   "dur": 95.668,
+   "file": "horror-piano.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 490.261,
+   "dur": 144.477,
+   "file": "dreamy-feedback-dreams.mp3",
+   "vol": 0.09
+  }
+ ],
+ "silenceHits": [
+  58.37,
+  149.101,
+  273.439,
+  404.578,
+  529.078,
+  607.754
+ ],
+ "joins": [
+  [
+   8.0,
+   "whip"
+  ],
+  [
+   16.0,
+   "zoom"
+  ],
+  [
+   44.286,
+   "iris"
+  ],
+  [
+   52.286,
+   "defocus"
+  ],
+  [
+   70.726,
+   "fade"
+  ],
+  [
+   86.206,
+   "flash"
+  ],
+  [
+   94.206,
+   "leak"
+  ],
+  [
+   102.206,
+   "spin"
+  ],
+  [
+   118.206,
+   "push"
+  ],
+  [
+   126.206,
+   "leak"
+  ],
+  [
+   142.206,
+   "spin"
+  ],
+  [
+   150.206,
+   "flash"
+  ],
+  [
+   158.206,
+   "push"
+  ],
+  [
+   166.206,
+   "fade"
+  ],
+  [
+   174.095,
+   "iris"
+  ],
+  [
+   190.095,
+   "zoom"
+  ],
+  [
+   198.095,
+   "defocus"
+  ],
+  [
+   206.095,
+   "whip"
+  ],
+  [
+   214.095,
+   "iris"
+  ],
+  [
+   222.095,
+   "zoom"
+  ],
+  [
+   238.095,
+   "flash"
+  ],
+  [
+   260.057,
+   "spin"
+  ],
+  [
+   268.057,
+   "leak"
+  ],
+  [
+   307.658,
+   "whip"
+  ],
+  [
+   315.658,
+   "fade"
+  ],
+  [
+   323.658,
+   "defocus"
+  ],
+  [
+   366.698,
+   "push"
+  ],
+  [
+   374.698,
+   "defocus"
+  ],
+  [
+   390.698,
+   "leak"
+  ],
+  [
+   418.378,
+   "zoom"
+  ],
+  [
+   442.378,
+   "spin"
+  ],
+  [
+   458.378,
+   "iris"
+  ],
+  [
+   466.378,
+   "flash"
+  ],
+  [
+   474.378,
+   "push"
+  ],
+  [
+   482.378,
+   "fade"
+  ],
+  [
+   490.378,
+   "whip"
+  ],
+  [
+   498.378,
+   "push"
+  ],
+  [
+   506.378,
+   "defocus"
+  ],
+  [
+   525.658,
+   "iris"
+  ],
+  [
+   533.658,
+   "leak"
+  ],
+  [
+   546.738,
+   "whip"
+  ],
+  [
+   570.738,
+   "spin"
+  ],
+  [
+   602.738,
+   "fade"
+  ],
+  [
+   610.738,
+   "zoom"
+  ],
+  [
+   618.738,
+   "flash"
+  ],
+  [
+   626.738,
+   "whip"
+  ]
+ ]
+}
