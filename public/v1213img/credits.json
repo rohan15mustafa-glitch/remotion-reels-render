@@ -1,0 +1,327 @@
+{
+ "karachi": {
+  "file": "Clifton_Karachi_View.jpg",
+  "license": "CC0",
+  "artist": "Ktownboy103"
+ },
+ "earth": {
+  "file": "Meteosat-12-fci-march-equinox-2025-noon.jpg",
+  "license": "Attribution",
+  "artist": "EUMETSAT"
+ },
+ "darkcity": {
+  "file": "Calle_Larga_at_night_during_power_cut.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Jen"
+ },
+ "nuclear": {
+  "file": "Centrale-nucléaire-de-saint-alban-1.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Pilat.Oueb"
+ },
+ "starsky": {
+  "file": "Свет_от_деревни_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Alexey Elfimov"
+ },
+ "pripyat": {
+  "file": "Pripyat_montage.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Wikiwind (montage); (WT-en) RealLeo at English Wik"
+ },
+ "london": {
+  "file": "London_Skyline_(125508655).jpeg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ilya Grigorik"
+ },
+ "newyork": {
+  "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dllu"
+ },
+ "tokyo": {
+  "file": "Skyscrapers_of_Shinjuku_2009_January.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Morio"
+ },
+ "traffic": {
+  "file": "World_Class_Traffic_Jam_2_(7454479488).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "joiseyshowaa from Freehold, NJ, USA"
+ },
+ "plane": {
+  "file": "United_A320_N405UA_at_BOS_(33787222465).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "G B_NZ"
+ },
+ "cockpit": {
+  "file": "Baïonnette_CDG.ogv",
+  "license": "CC BY-SA 3.0",
+  "artist": "Sygoletto"
+ },
+ "factory": {
+  "file": "Wolfsburg_VW-Werk.jpg",
+  "license": "CC BY 3.0",
+  "artist": "AndreasPraefcke"
+ },
+ "powerst": {
+  "file": "Kraftwerk_Niederaußem_2006.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Dirk Jansen"
+ },
+ "supermarket": {
+  "file": "Stop&Shop.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "NYC Guru"
+ },
+ "dog": {
+  "file": "1saved_by_Ravi_Gill.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Savrose"
+ },
+ "cat": {
+  "file": "Siam_lilacpoint.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Karin Langner-Bahmann, upload von Martin Bahmann"
+ },
+ "zoo": {
+  "file": "Columbus_Zoo_-_51284624854.jpg",
+  "license": "CC BY 2.0",
+  "artist": "loganrickert"
+ },
+ "lion": {
+  "file": "020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Giles Laurent"
+ },
+ "elephant": {
+  "file": "African_Bush_Elephant.jpg",
+  "license": "GFDL 1.2",
+  "artist": "Muhammad Mahdi Karim Facebook\n\n\n\n\n\nThe making of t"
+ },
+ "deer": {
+  "file": "White-tailed_deer.jpg",
+  "license": "Public domain",
+  "artist": "USDA photo by Scott Bauer"
+ },
+ "fox": {
+  "file": "Portrait_of_a_red_fox_in_Rautas_fjällurskog_(4×3).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "ClaudiaTen"
+ },
+ "pollution": {
+  "file": "Power_plant_Burshtyn_TES,_Ukraine-6057a.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Raimond Spekking"
+ },
+ "weed": {
+  "file": "Stairs_with_weed.jpg",
+  "license": "CC0",
+  "artist": "Naberacka"
+ },
+ "vine": {
+  "file": "\"A_Momordica_charantia-_bitter_guard_plant\".jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Thamizhpparithi Maari"
+ },
+ "nest": {
+  "file": "Acrocephalus_arundinaceus_nest_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": ""
+ },
+ "flood": {
+  "file": "Katrina_2005-08-28_1700Z.jpg",
+  "license": "Public domain",
+  "artist": "NASA"
+ },
+ "overgrown": {
+  "file": "Battle-Ship_Island_Nagasaki_Japan.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Flickr user: kntrty https://www.flickr.com/photos/"
+ },
+ "ocean": {
+  "file": "Pacific_Ocean_as_viewed_from_GOES-18_on_September_23,_2023.jpg",
+  "license": "Public domain",
+  "artist": "ABI imagery from NOAA's GOES-18 satellite"
+ },
+ "whale": {
+  "file": "Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Juan Cruzado Cortés"
+ },
+ "fishing": {
+  "file": "Elbe_in_Cuxhaven_-_GRE-33_Poseidon_(ship,_1971)_-_by-RaBoe_001.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Ra Boe"
+ },
+ "subway": {
+  "file": "Seoul-metro-2009-20180916-103548.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "LERK"
+ },
+ "chernobyl": {
+  "file": "Checkpoint_ditkatky_chernobyl_zone.JPG",
+  "license": "CC BY 4.0",
+  "artist": "Nick Rush-Cooper (Cooper42)"
+ },
+ "wolf": {
+  "file": "Eurasian_wolf_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "User:Mas3cf"
+ },
+ "rust": {
+  "file": "Rust_on_iron.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Laitr Keiows"
+ },
+ "bridge": {
+  "file": "Bridge_Alcantara.JPG",
+  "license": "GFDL",
+  "artist": "Dantla from de.wikipedia"
+ },
+ "tree_temple": {
+  "file": "Ta_Prohm_(III).jpg",
+  "license": "CC BY 4.0",
+  "artist": "This Photo was taken by Supanut Arunoprayote.\n\nFee"
+ },
+ "concrete": {
+  "file": "Qew_bruecke_nf_beton_kaputt_34_von_46.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Achim Hering"
+ },
+ "eiffel": {
+  "file": "Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Benh LIEU SONG"
+ },
+ "burj": {
+  "file": "Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+  "license": "CC BY 2.0",
+  "artist": "imran shahabuddin"
+ },
+ "liberty": {
+  "file": "Front_view_of_Statue_of_Liberty_(cropped).jpg",
+  "license": "CC0",
+  "artist": "AskALotl"
+ },
+ "airport": {
+  "file": "Hellinikon_Airport_aerial_view_1998-3-9.png",
+  "license": "GFDL 1.2",
+  "artist": "Konstantin von Wedelstaedt"
+ },
+ "station": {
+  "file": "Canfranc_new_and_old_station_April_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Antonio Orga"
+ },
+ "tacoma": {
+  "file": "Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg",
+  "license": "Public domain",
+  "artist": "University of Washington Libraries Digital Collect"
+ },
+ "storm": {
+  "file": "Storm_surge_Wilhelmshaven.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Jacek Rużyczka"
+ },
+ "plastic": {
+  "file": "Microplastics_in_sediments.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Martin Wagner et al."
+ },
+ "ruins": {
+  "file": "Gymnasion_und_Therme_aus_Südwest.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Gerhard Haubold"
+ },
+ "stonehenge": {
+  "file": "Stonehenge2007_07_30.jpg",
+  "license": "CC BY 2.0",
+  "artist": "garethwiscombe"
+ },
+ "pyramids": {
+  "file": "Pyramids_of_the_Giza_Necropolis.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "KennyOMG"
+ },
+ "wetland": {
+  "file": "Everglades_Pa-Hay-Oke_Swamp.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Daniel Kraft"
+ },
+ "sunken": {
+  "file": "Settore_di_Sosandra_20.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Mentnafunangann"
+ },
+ "river": {
+  "file": "Amazon_River_ESA387332.jpg",
+  "license": "CC BY-SA 3.0 igo",
+  "artist": "European Space Agency"
+ },
+ "angkor": {
+  "file": "Angkor_Wat.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Bjørn Christian Tørrissen"
+ },
+ "strata": {
+  "file": "SEUtahStrat.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Matt Affolter (QFL247) (talk) (Transferred by City"
+ },
+ "apollo": {
+  "file": "A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Neil A. Armstrong"
+ },
+ "moon": {
+  "file": "FullMoon2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Gregory H. Revera"
+ },
+ "earthrise": {
+  "file": "NASA-Apollo8-Dec24-Earthrise.jpg",
+  "license": "Public domain",
+  "artist": "NASA/Bill Anders"
+ },
+ "bluemarble": {
+  "file": "The_Blue_Marble,_AS17-148-22727.jpg",
+  "license": "Public domain",
+  "artist": "Harrison Schmitt / Apollo 17"
+ },
+ "rainforest": {
+  "file": "Amazon17_(5641020319).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "CIAT"
+ },
+ "tv": {
+  "file": "Museum_für_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Klaus Nahr from Germany"
+ },
+ "phone": {
+  "file": "Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sage Ross"
+ },
+ "highway": {
+  "file": "Street,_Oguz_(P1090484).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Matti Blume"
+ },
+ "glacier": {
+  "file": "Change_in_Average_Temperature_With_Fahrenheit.svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "NASA’s Scientific Visualization Studio, Key and Ti"
+ },
+ "kolman": {
+  "file": "Kolmanskop_Ghost_Town.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "SkyPixels"
+ },
+ "nightcity": {
+  "file": "Melbourne_(AU),_Melbourne_City_Centre_--_2019_--_1530-4.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dietmar Rabich"
+ }
+}

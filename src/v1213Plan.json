@@ -1,0 +1,3329 @@
+{
+ "dur": 560.336,
+ "endAt": 560.336,
+ "chapters": [
+  {
+   "at": 0.0,
+   "name": "00 · KHAALI DUNIYA"
+  },
+  {
+   "at": 57.033,
+   "name": "01 · PEHLE 24 GHANTE"
+  },
+  {
+   "at": 101.873,
+   "name": "02 · EK HAFTA"
+  },
+  {
+   "at": 145.427,
+   "name": "03 · EK MAHINA"
+  },
+  {
+   "at": 186.405,
+   "name": "04 · CHHE MAHINE"
+  },
+  {
+   "at": 230.5,
+   "name": "05 · EK SAAL"
+  },
+  {
+   "at": 273.223,
+   "name": "06 · 5 SAAL"
+  },
+  {
+   "at": 312.598,
+   "name": "07 · 10 SAAL"
+  },
+  {
+   "at": 351.179,
+   "name": "08 · 50 SAAL"
+  },
+  {
+   "at": 387.377,
+   "name": "09 · 100 SAAL"
+  },
+  {
+   "at": 425.067,
+   "name": "10 · 500 SAAL"
+  },
+  {
+   "at": 459.787,
+   "name": "11 · 1000 SAAL"
+  },
+  {
+   "at": 488.147,
+   "name": "12 · 10,000 SAAL"
+  },
+  {
+   "at": 525.366,
+   "name": "13 · AAKHRI SAWAL"
+  }
+ ],
+ "keys": [
+  {
+   "at": 0,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 4.77,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 6.069999999999999,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 6.34,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 6.59,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 12.54,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 13.25,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 18.450000000000003,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 19.3,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 19.55,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 23.6,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 24.13,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 24.38,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 25.04,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 25.04,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 25.29,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 25.668,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 25.668,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 25.918,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 26.468,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 26.468,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 26.718,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 27.223,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 29.133,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 30.852999999999998,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 34.353,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 35.853,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 36.463,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 46.563,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 49.453,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 55.853,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 56.953,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 58.253,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 58.303,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 64.303,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 69.033,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 69.283,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 74.033,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 81.203,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 88.503,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 89.483,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 89.733,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 96.88300000000001,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 101.753,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 103.103,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 103.543,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 110.643,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 116.113,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 121.89,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 121.997,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 122.247,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 124.897,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 130.097,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 134.497,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 135.087,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 135.337,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 139.987,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 145.307,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 146.65699999999998,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 148.675,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 153.675,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 166.525,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 166.775,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 171.425,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 175.095,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 181.995,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 186.295,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 187.64499999999998,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 187.875,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 188.125,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 190.575,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 190.655,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 197.98,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 201.62,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 201.87,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 205.92000000000002,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 206.21,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 213.41,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 214.02,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 221.32,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 230.37,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 231.72,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 232.07,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 232.32,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 237.67,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 238.05,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 245.45000000000002,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 246.141,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 256.25,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 256.813,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 261.113,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 273.073,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 274.423,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 274.733,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 281.733,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 282.413,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 282.663,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 290.313,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 293.173,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 300.253,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 300.533,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 300.783,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 305.18100000000004,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 312.488,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 313.838,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 314.038,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 314.288,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 321.438,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 321.688,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 326.988,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 327.478,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 327.728,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 329.07800000000003,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 329.088,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 329.338,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 330.688,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 330.68800000000005,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 330.938,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 332.159,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 340.148,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 344.72,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 351.069,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 352.41900000000004,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 355.439,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 355.689,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 358.939,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 363.789,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 364.039,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 367.289,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 367.499,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 371.09900000000005,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 371.61,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 376.54400000000004,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 377.037,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 377.287,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 381.73699999999997,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 387.277,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 388.627,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 392.017,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 396.736,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 397.221,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 397.471,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 403.821,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 404.021,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 409.821,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 410.951,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 411.201,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 418.75100000000003,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 425.097,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 426.447,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 426.597,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 432.497,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 437.317,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 437.567,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 442.317,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 447.497,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 453.797,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 457.047,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 459.447,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 459.797,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 461.39700000000005,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 461.667,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 467.067,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 471.697,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 471.947,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 475.397,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 475.447,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 477.247,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 488.197,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 489.897,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 490.737,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 497.22600000000006,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 497.726,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 497.976,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 503.126,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 507.586,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 507.836,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 516.886,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 517.216,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 524.316,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 526.392,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 530.792,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 530.827,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 535.027,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 537.072,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 537.322,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 544.372,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 544.882,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 548.7819999999999,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 553.042,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 553.292,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 558.456,
+   "box": "FULL",
+   "morph": 0
+  }
+ ],
+ "events": [
+  {
+   "at": 0.4,
+   "dur": 3.4,
+   "kind": "date",
+   "text": "EK AAM SUBAH"
+  },
+  {
+   "at": 4.77,
+   "dur": 1.3,
+   "kind": "freeze",
+   "title": "AJEEB"
+  },
+  {
+   "at": 6.34,
+   "dur": 6.2,
+   "img": "highway",
+   "kind": "full",
+   "title": "Khaali sadkein",
+   "sub": "Na gaari, na jahaz, na awaaz",
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 13.25,
+   "dur": 5.6,
+   "img": "tv",
+   "kind": "side",
+   "side": "R",
+   "title": "Koi signal nahi",
+   "sub": "TV · MOBILE",
+   "lines": [
+    "TV on — koi news nahi",
+    "Mobile — koi phone nahi"
+   ],
+   "icon": "question",
+   "tone": "amber"
+  },
+  {
+   "at": 19.3,
+   "dur": 4.3,
+   "img": "pripyat",
+   "kind": "full",
+   "title": "Poora shehar khaali",
+   "icon": "warn",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 24.13,
+   "dur": 0.91,
+   "img": "karachi",
+   "kind": "full",
+   "title": "Karachi",
+   "tone": "amber"
+  },
+  {
+   "at": 25.04,
+   "dur": 0.628,
+   "img": "london",
+   "kind": "full",
+   "title": "London",
+   "tone": "amber"
+  },
+  {
+   "at": 25.668,
+   "dur": 0.8,
+   "img": "newyork",
+   "kind": "full",
+   "title": "New York",
+   "tone": "amber"
+  },
+  {
+   "at": 26.468,
+   "dur": 0.755,
+   "img": "tokyo",
+   "kind": "full",
+   "title": "Tokyo",
+   "tone": "amber"
+  },
+  {
+   "at": 29.133,
+   "dur": 1.72,
+   "kind": "full",
+   "img": "pripyat",
+   "title": "Har shehar khaali",
+   "tone": "amber",
+   "nobub": true
+  },
+  {
+   "at": 31.003,
+   "dur": 1.9,
+   "kind": "fact",
+   "text": "Na jang, na tabahi:",
+   "hi": "BAS EK PAL"
+  },
+  {
+   "at": 34.353,
+   "dur": 1.5,
+   "kind": "freeze",
+   "title": "GHAIB"
+  },
+  {
+   "at": 36.463,
+   "dur": 10.5,
+   "img": "ruins",
+   "kind": "side",
+   "side": "L",
+   "title": "Hamare baghair?",
+   "sub": "SAWAL",
+   "lines": [
+    "Buildings gir jayengi?",
+    "Jaanwar shehron par qabza?",
+    "Nature Earth wapas le legi?"
+   ],
+   "icon": "question",
+   "tone": "teal"
+  },
+  {
+   "at": 47.113,
+   "dur": 2.0,
+   "kind": "fact",
+   "label": "WAQT KA SAFAR",
+   "text": "24 ghante se",
+   "hi": "10,000 SAAL"
+  },
+  {
+   "at": 49.453,
+   "dur": 6.4,
+   "img": "earth",
+   "kind": "stageC",
+   "side": "R",
+   "title": "10,000 saal",
+   "sub": "Hamare baghair Earth"
+  },
+  {
+   "at": 56.953,
+   "dur": 1.3,
+   "kind": "chapter",
+   "num": "01",
+   "title": "Pehle 24 ghante"
+  },
+  {
+   "at": 58.303,
+   "dur": 6.4,
+   "img": "traffic",
+   "kind": "side",
+   "side": "R",
+   "title": "Transportation",
+   "sub": "DRIVERS KE BAGHAIR",
+   "lines": [
+    "Gaariyan control kho dengi",
+    "Kuch takra jayengi"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 69.033,
+   "dur": 5.0,
+   "img": "plane",
+   "kind": "full",
+   "title": "Bina pilot",
+   "sub": "Commercial jahaz mushkil mein",
+   "icon": "warn",
+   "tone": "amber"
+  },
+  {
+   "at": 74.303,
+   "dur": 6.5,
+   "img": "cockpit",
+   "kind": "float",
+   "title": "Autopilot",
+   "sub": "kuch der... phir insaan chahiye",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 81.203,
+   "dur": 7.7,
+   "img": "factory",
+   "kind": "side",
+   "side": "L",
+   "title": "Factories · Power",
+   "sub": "AUTOMATIC — KUCH WAQT",
+   "lines": [
+    "Maintenance wala koi nahi",
+    "Problems shuru"
+   ],
+   "icon": "warn",
+   "tone": "amber"
+  },
+  {
+   "at": 89.483,
+   "dur": 7.4,
+   "img": "darkcity",
+   "kind": "full",
+   "title": "Andhere shehar",
+   "sub": "Roshni se khamosh dhaanchon tak",
+   "icon": "light",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 97.453,
+   "dur": 4.2,
+   "kind": "fact",
+   "label": "AGLAY DIN",
+   "text": "Ek masla jo",
+   "hi": "HAR GHAR TAK"
+  },
+  {
+   "at": 101.753,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "02",
+   "title": "Ek hafta"
+  },
+  {
+   "at": 103.543,
+   "dur": 7.5,
+   "img": "supermarket",
+   "kind": "side",
+   "side": "R",
+   "title": "Bijli band",
+   "sub": "EK HAFTA BAAD",
+   "lines": [
+    "Fridge band",
+    "Supermarket ka khana kharab"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 111.703,
+   "dur": 3.7,
+   "img": "dog",
+   "kind": "float",
+   "title": "Ghar ke pets",
+   "sub": "khana dene wala koi nahi",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 116.113,
+   "dur": 5.777,
+   "img": "cat",
+   "kind": "stageC",
+   "side": "L",
+   "title": "Survival",
+   "sub": "Kuch rasta dhoond lenge"
+  },
+  {
+   "at": 121.997,
+   "dur": 2.9,
+   "img": "lion",
+   "kind": "full",
+   "title": "Zoo",
+   "sub": "Dekh bhaal karne wala koi nahi",
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 125.057,
+   "dur": 3.0,
+   "img": "elephant",
+   "kind": "float",
+   "title": "Haathi",
+   "sub": "zoo mein band",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 130.097,
+   "dur": 4.8,
+   "img": "deer",
+   "kind": "side",
+   "side": "R",
+   "title": "Jungle → shehar",
+   "sub": "KHAALI SADKEIN",
+   "lines": [
+    "Deer",
+    "Foxes",
+    "Parinday"
+   ],
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 135.087,
+   "dur": 4.9,
+   "img": "fox",
+   "kind": "full",
+   "title": "Azaadi",
+   "sub": "Jahan gaariyon ka shor tha",
+   "icon": "eye",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 140.207,
+   "dur": 5.0,
+   "kind": "quote",
+   "by": "NATURE KA PEHLA ASAR"
+  },
+  {
+   "at": 145.307,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "03",
+   "title": "Ek mahina"
+  },
+  {
+   "at": 148.675,
+   "dur": 5.4,
+   "img": "pollution",
+   "kind": "side",
+   "side": "L",
+   "title": "Shor khatam",
+   "sub": "FACTORIES · TRAFFIC · FLIGHTS",
+   "lines": [
+    "Factories band",
+    "Traffic khatam",
+    "Aasman khamosh"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 154.305,
+   "dur": 4.4,
+   "kind": "fact",
+   "text": "Pollution ke naye sources:",
+   "hi": "BOHAT KAM"
+  },
+  {
+   "at": 159.135,
+   "dur": 3.8,
+   "kind": "float",
+   "title": "Purana pollution",
+   "sub": "foran khatam nahi hoga",
+   "icon": "warn",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 163.045,
+   "dur": 3.3,
+   "kind": "fact",
+   "label": "NATURE",
+   "text": "Shehron mein",
+   "hi": "APNI JAGAH"
+  },
+  {
+   "at": 166.525,
+   "dur": 4.9,
+   "img": "weed",
+   "kind": "full",
+   "title": "Dararon se ghaas",
+   "sub": "Deewaron par belain",
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 171.585,
+   "dur": 3.2,
+   "img": "nest",
+   "kind": "float",
+   "title": "Ghoslay",
+   "sub": "khaali balconies par",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 175.095,
+   "dur": 7.3,
+   "kind": "side",
+   "side": "R",
+   "title": "Paani jama",
+   "sub": "DRAINAGE BAND",
+   "lines": [
+    "Baarish ka paani ruk gaya",
+    "Underground parking bhar rahi"
+   ],
+   "icon": "thermo",
+   "tone": "teal"
+  },
+  {
+   "at": 182.655,
+   "dur": 3.5,
+   "kind": "quote",
+   "by": "BUNYAAD"
+  },
+  {
+   "at": 186.295,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "04",
+   "title": "Chhe mahine"
+  },
+  {
+   "at": 187.875,
+   "dur": 2.7,
+   "img": "vine",
+   "kind": "full",
+   "title": "Jangli parks",
+   "sub": "Ghani ghaas, jangli paude",
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 190.655,
+   "dur": 7.725,
+   "img": "overgrown",
+   "kind": "side",
+   "side": "L",
+   "title": "Ghar toot rahe",
+   "sub": "DEKH BHAAL KHATAM",
+   "lines": [
+    "Khirkiyan toot rahi",
+    "Lakri ke darwaze kharab"
+   ],
+   "icon": "warn",
+   "tone": "amber"
+  },
+  {
+   "at": 198.52,
+   "dur": 3.0,
+   "img": "fishing",
+   "kind": "float",
+   "title": "Fishing ruk gayi",
+   "sub": "samundar khamosh",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 201.62,
+   "dur": 4.3,
+   "img": "whale",
+   "kind": "full",
+   "title": "Samundar ko sukoon",
+   "sub": "Insani shor se nijaat",
+   "icon": "globe",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 206.21,
+   "dur": 7.6,
+   "img": "zoo",
+   "kind": "side",
+   "side": "R",
+   "title": "Har jaanwar ke liye nahi",
+   "sub": "SURVIVAL",
+   "lines": [
+    "Pets: struggle",
+    "Zoo ke jaanwar: khatra"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 214.02,
+   "dur": 7.7,
+   "img": "wolf",
+   "kind": "side",
+   "side": "L",
+   "title": "Jangli jaanwar phail rahe",
+   "sub": "NAYE ILAAQE",
+   "lines": [
+    "Na traffic",
+    "Na insaan"
+   ],
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 222.34,
+   "dur": 3.4,
+   "kind": "fact",
+   "label": "ABHI",
+   "text": "Buildings par",
+   "hi": "MAUSAM KA ASAR"
+  },
+  {
+   "at": 225.95,
+   "dur": 3.8,
+   "kind": "float",
+   "title": "1 saal baad?",
+   "sub": "halat aur kharab",
+   "icon": "clock",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 230.37,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "05",
+   "title": "Ek saal"
+  },
+  {
+   "at": 232.07,
+   "dur": 5.6,
+   "img": "chernobyl",
+   "kind": "full",
+   "title": "Paude → darakht",
+   "sub": "Sadkon ke darmiyan",
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 238.05,
+   "dur": 7.8,
+   "img": "subway",
+   "kind": "side",
+   "side": "R",
+   "title": "Underground mein paani",
+   "sub": "DRAINAGE FAIL",
+   "lines": [
+    "Buildings ke andar baarish",
+    "Stations mein paani jama"
+   ],
+   "icon": "thermo",
+   "tone": "teal"
+  },
+  {
+   "at": 246.141,
+   "dur": 10.509,
+   "img": "nuclear",
+   "kind": "side",
+   "side": "L",
+   "title": "Nuclear plants",
+   "sub": "ENVIRONMENTAL RISK",
+   "lines": [
+    "Maintenance nahi",
+    "Automatic safety: kuch reactors band",
+    "Har plant ka anjaam alag"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 256.813,
+   "dur": 4.3,
+   "img": "dog",
+   "kind": "stageC",
+   "side": "R",
+   "title": "Khaali shehar",
+   "sub": "Azaad jaanwar"
+  },
+  {
+   "at": 266.023,
+   "dur": 3.1,
+   "img": "burj",
+   "kind": "float",
+   "title": "Badi buildings",
+   "sub": "ab bhi khari",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 269.253,
+   "dur": 3.6,
+   "kind": "quote",
+   "by": "AGLAY 10 SAAL"
+  },
+  {
+   "at": 273.073,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "06",
+   "title": "Paanch saal"
+  },
+  {
+   "at": 274.733,
+   "dur": 7.4,
+   "img": "rust",
+   "kind": "side",
+   "side": "R",
+   "title": "Zang aur gal",
+   "sub": "5 SAAL",
+   "lines": [
+    "Chhatain kamzor",
+    "Lakri gal gayi",
+    "Metal par zang"
+   ],
+   "icon": "warn",
+   "tone": "amber"
+  },
+  {
+   "at": 282.413,
+   "dur": 7.9,
+   "img": "bridge",
+   "kind": "full",
+   "title": "Bridges · roads",
+   "sub": "Mazbooti khatam, gehri dararein",
+   "icon": "warn",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 290.693,
+   "dur": 2.3,
+   "img": "rainforest",
+   "kind": "float",
+   "title": "Park → jungle",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 293.173,
+   "dur": 7.08,
+   "kind": "full",
+   "img": "fox",
+   "title": "Naye raste",
+   "tone": "teal",
+   "nobub": true
+  },
+  {
+   "at": 300.533,
+   "dur": 4.648,
+   "img": "tree_temple",
+   "kind": "full",
+   "title": "Jarain vs concrete",
+   "sub": "Darakht deewarein tod rahe",
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 305.278,
+   "dur": 3.0,
+   "kind": "fact",
+   "label": "NATURE",
+   "text": "Ab",
+   "hi": "SHEHAR KE ANDAR"
+  },
+  {
+   "at": 308.488,
+   "dur": 3.9,
+   "kind": "float",
+   "title": "Monuments",
+   "sub": "abhi bhi kharay",
+   "icon": "shield",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 312.488,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "07",
+   "title": "Das saal"
+  },
+  {
+   "at": 314.038,
+   "dur": 7.4,
+   "img": "angkor",
+   "kind": "full",
+   "title": "Shehar = jungle",
+   "sub": "Highways ghaas ke neeche",
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 321.688,
+   "dur": 5.7,
+   "img": "overgrown",
+   "kind": "side",
+   "side": "R",
+   "title": "Andar tak darakht",
+   "sub": "TOOTI KHIRKIYAN",
+   "lines": [
+    "Baarish andar",
+    "Dhoop andar"
+   ],
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 327.478,
+   "dur": 1.6,
+   "img": "eiffel",
+   "kind": "full",
+   "title": "Eiffel Tower",
+   "tone": "amber"
+  },
+  {
+   "at": 329.088,
+   "dur": 1.6,
+   "img": "burj",
+   "kind": "full",
+   "title": "Burj Khalifa",
+   "tone": "amber"
+  },
+  {
+   "at": 330.688,
+   "dur": 1.471,
+   "img": "liberty",
+   "kind": "full",
+   "title": "Statue of Liberty",
+   "tone": "amber"
+  },
+  {
+   "at": 332.23,
+   "dur": 3.59,
+   "kind": "fact",
+   "text": "Maintenance nahi:",
+   "hi": "HALAT KHARAB"
+  },
+  {
+   "at": 335.928,
+   "dur": 3.6,
+   "img": "concrete",
+   "kind": "float",
+   "title": "Hisse gir rahe",
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 340.148,
+   "dur": 4.972,
+   "img": "station",
+   "kind": "side",
+   "side": "L",
+   "title": "Airports · stations",
+   "sub": "PURANE DHAANCHE",
+   "lines": [
+    "Khaali runways",
+    "Khamosh platforms"
+   ],
+   "icon": "globe",
+   "tone": "amber"
+  },
+  {
+   "at": 345.216,
+   "dur": 5.853,
+   "kind": "quote",
+   "by": "ASAL TABDEELI"
+  },
+  {
+   "at": 351.069,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "08",
+   "title": "Aadhi sadi"
+  },
+  {
+   "at": 352.809,
+   "dur": 2.5,
+   "kind": "counter",
+   "value": 50,
+   "label": "SAAL",
+   "sub": "shehar pehchane nahi jaate",
+   "side": "R",
+   "tone": "amber"
+  },
+  {
+   "at": 355.439,
+   "dur": 3.5,
+   "img": "tacoma",
+   "kind": "full",
+   "title": "Steel bridges gir rahe",
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 359.209,
+   "dur": 4.3,
+   "img": "ruins",
+   "kind": "float",
+   "title": "Dararein",
+   "sub": "structures toot gaye",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 363.789,
+   "dur": 3.5,
+   "img": "flood",
+   "kind": "full",
+   "title": "Coastal cities",
+   "sub": "Lehrein aur toofan",
+   "icon": "globe",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 367.499,
+   "dur": 3.6,
+   "img": "storm",
+   "kind": "stageC",
+   "side": "R",
+   "title": "Paani + jungle ka qabza"
+  },
+  {
+   "at": 371.61,
+   "dur": 5.334,
+   "img": "plastic",
+   "kind": "side",
+   "side": "R",
+   "title": "Plastic",
+   "sub": "MICROPLASTIC",
+   "lines": [
+    "Ab bhi environment mein",
+    "Chhote particles"
+   ],
+   "icon": "warn",
+   "tone": "amber"
+  },
+  {
+   "at": 377.037,
+   "dur": 4.7,
+   "img": "rainforest",
+   "kind": "full",
+   "title": "Malls ki jagah jungle",
+   "icon": "eye",
+   "tone": "teal"
+  },
+  {
+   "at": 381.837,
+   "dur": 4.9,
+   "kind": "quote",
+   "by": "50 SAAL BAAD"
+  },
+  {
+   "at": 387.277,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "09",
+   "title": "Ek sadi"
+  },
+  {
+   "at": 388.927,
+   "dur": 2.7,
+   "kind": "counter",
+   "value": 100,
+   "label": "SAAL",
+   "sub": "modern buildings khatam",
+   "side": "R",
+   "tone": "red"
+  },
+  {
+   "at": 392.017,
+   "dur": 5.119,
+   "img": "kolman",
+   "kind": "side",
+   "side": "L",
+   "title": "Naam-o-nishan",
+   "sub": "100 SAAL",
+   "lines": [
+    "Lakri ke ghar: mit gaye",
+    "Metal: zang"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 397.221,
+   "dur": 6.6,
+   "img": "pripyat",
+   "kind": "full",
+   "title": "Jungle ke neeche",
+   "sub": "Highways, airports, stations",
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 404.021,
+   "dur": 6.2,
+   "img": "stonehenge",
+   "kind": "side",
+   "side": "R",
+   "title": "Jo bachega",
+   "sub": "STONE · GLASS · UNDERGROUND",
+   "lines": [
+    "Stone monuments",
+    "Glass",
+    "Underground structures"
+   ],
+   "icon": "shield",
+   "tone": "amber"
+  },
+  {
+   "at": 410.951,
+   "dur": 7.8,
+   "img": "elephant",
+   "kind": "full",
+   "title": "Naya balance",
+   "sub": "Jaanwar wahan jahan insaan the",
+   "icon": "globe",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 419.141,
+   "dur": 5.726,
+   "kind": "quote",
+   "by": "HAZAAR SAAL"
+  },
+  {
+   "at": 425.097,
+   "dur": 1.35,
+   "kind": "chapter",
+   "num": "10",
+   "title": "500 saal"
+  },
+  {
+   "at": 426.597,
+   "dur": 6.3,
+   "img": "angkor",
+   "kind": "side",
+   "side": "L",
+   "title": "Civilization ke nishan",
+   "sub": "500 SAAL",
+   "lines": [
+    "Zyada tar khatam",
+    "Shehar → ghane jungle"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 433.097,
+   "dur": 3.8,
+   "kind": "float",
+   "title": "Toot kar zameen mein",
+   "icon": "warn",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 437.317,
+   "dur": 5.0,
+   "img": "sunken",
+   "kind": "full",
+   "title": "Paani ke neeche",
+   "sub": "Samundar ke qareeb ke shehar",
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 442.497,
+   "dur": 4.5,
+   "kind": "fact",
+   "label": "SABOOT",
+   "text": "Sirf",
+   "hi": "CONCRETE + STONE"
+  },
+  {
+   "at": 447.497,
+   "dur": 6.7,
+   "img": "deer",
+   "kind": "side",
+   "side": "R",
+   "title": "Jaanwar badal gaye",
+   "sub": "NAYA ENVIRONMENT",
+   "lines": [
+    "Kuch species khatam",
+    "Kuch naye ilaqon mein"
+   ],
+   "icon": "eye",
+   "tone": "amber"
+  },
+  {
+   "at": 457.047,
+   "dur": 2.4,
+   "kind": "full",
+   "img": "ruins",
+   "title": "Purani nishaniyan",
+   "tone": "amber",
+   "nobub": true
+  },
+  {
+   "at": 459.797,
+   "dur": 1.6,
+   "kind": "chapter",
+   "num": "11",
+   "title": "Hazaar saal"
+  },
+  {
+   "at": 461.667,
+   "dur": 5.8,
+   "img": "strata",
+   "kind": "side",
+   "side": "L",
+   "title": "Agar koi dhoonde",
+   "sub": "1000 SAAL BAAD",
+   "lines": [
+    "Dafan roads",
+    "Concrete",
+    "Metal · plastic"
+   ],
+   "icon": "brain",
+   "tone": "amber"
+  },
+  {
+   "at": 467.587,
+   "dur": 4.0,
+   "kind": "fact",
+   "text": "Modern shehar:",
+   "hi": "PEHCHAN MUSHKIL"
+  },
+  {
+   "at": 471.697,
+   "dur": 3.7,
+   "img": "river",
+   "kind": "full",
+   "title": "Nadiyon ke raste badle",
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 475.447,
+   "dur": 1.8,
+   "kind": "full",
+   "img": "wetland",
+   "title": "Wetlands",
+   "tone": "teal",
+   "nobub": true
+  },
+  {
+   "at": 477.357,
+   "dur": 2.8,
+   "img": "stonehenge",
+   "kind": "float",
+   "title": "Stone structures",
+   "sub": "ab bhi kahani suna rahe",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 480.687,
+   "dur": 4.5,
+   "kind": "fact",
+   "text": "Aam ilaqon mein:",
+   "hi": "KOI NISHAN NAHI"
+  },
+  {
+   "at": 485.327,
+   "dur": 2.7,
+   "kind": "quote",
+   "by": "AAKHRI MARHALA"
+  },
+  {
+   "at": 488.197,
+   "dur": 1.7,
+   "kind": "chapter",
+   "num": "12",
+   "title": "10,000 saal"
+  },
+  {
+   "at": 490.737,
+   "dur": 6.889,
+   "img": "earth",
+   "kind": "side",
+   "side": "R",
+   "title": "Nayi Earth",
+   "sub": "10,000 SAAL",
+   "lines": [
+    "Climate badla",
+    "Nadiyon ke raste badle",
+    "Shehar = nature"
+   ],
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 497.726,
+   "dur": 5.4,
+   "img": "pyramids",
+   "kind": "full",
+   "title": "Buildings khatam",
+   "sub": "Sirf chand nishaniyan",
+   "icon": "globe",
+   "tone": "amber"
+  },
+  {
+   "at": 503.386,
+   "dur": 4.0,
+   "kind": "fact",
+   "label": "SABOOT",
+   "text": "Zameen mein:",
+   "hi": "CHEMICAL TRACES"
+  },
+  {
+   "at": 507.586,
+   "dur": 9.3,
+   "img": "apollo",
+   "kind": "full",
+   "title": "Chaand par nishan",
+   "sub": "Koi baarish, koi erosion nahi",
+   "icon": "globe",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 508.586,
+   "dur": 4.0,
+   "kind": "source",
+   "text": "Apollo 11, 1969 · NASA"
+  },
+  {
+   "at": 517.216,
+   "dur": 7.5,
+   "img": "moon",
+   "kind": "side",
+   "side": "R",
+   "title": "Space mein saboot",
+   "sub": "HAMARI KAHANI",
+   "lines": [
+    "Earth par: bohat kam nishan",
+    "Space mein: ab bhi baqi"
+   ],
+   "icon": "light",
+   "tone": "teal"
+  },
+  {
+   "at": 526.392,
+   "dur": 4.4,
+   "img": "bluemarble",
+   "kind": "stageC",
+   "side": "L",
+   "title": "Hamara ghar",
+   "sub": "Hamare baghair bhi safar jari"
+  },
+  {
+   "at": 530.827,
+   "dur": 4.2,
+   "kind": "full",
+   "img": "nightcity",
+   "title": "Control?",
+   "tone": "amber",
+   "nobub": true
+  },
+  {
+   "at": 535.222,
+   "dur": 1.3,
+   "kind": "fact",
+   "text": "Hum sirf",
+   "hi": "EK CHHOTA HISSA"
+  },
+  {
+   "at": 537.072,
+   "dur": 7.3,
+   "img": "earthrise",
+   "kind": "full",
+   "title": "Karoron saal ka safar",
+   "sub": "Hum se pehle, humare baad",
+   "icon": "globe",
+   "tone": "teal"
+  },
+  {
+   "at": 544.882,
+   "dur": 4.3,
+   "img": "tokyo",
+   "kind": "side",
+   "side": "R",
+   "title": "Mit jayega?",
+   "sub": "NAAM-O-NISHAN",
+   "lines": [
+    "Buildings",
+    "Technology",
+    "Shehar"
+   ],
+   "icon": "warn",
+   "tone": "red"
+  },
+  {
+   "at": 549.552,
+   "dur": 3.1,
+   "kind": "quote",
+   "by": "NATURE"
+  },
+  {
+   "at": 553.042,
+   "dur": 5.414,
+   "img": "bluemarble",
+   "kind": "full",
+   "title": "Zyada khoobsurat?",
+   "sub": "Agar kal subah tamam insaan ghaib ho jayein",
+   "icon": "question",
+   "tone": "amber"
+  },
+  {
+   "at": 558.736,
+   "dur": 1.6,
+   "kind": "float",
+   "title": "Aapki rai?",
+   "sub": "Comments mein zaroor batayein",
+   "icon": "question",
+   "tone": "amber",
+   "side": "R"
+  }
+ ],
+ "punch": [
+  0.48,
+  33.103,
+  66.563,
+  76.283,
+  97.453,
+  111.703,
+  126.997,
+  143.147,
+  159.135,
+  174.515,
+  200.24,
+  222.34,
+  263.653,
+  269.253,
+  308.028,
+  335.928,
+  347.399,
+  421.077,
+  445.877,
+  470.457,
+  480.687,
+  485.327,
+  504.666,
+  525.366,
+  551.642
+ ],
+ "leaks": [
+  6.34,
+  19.3,
+  24.13,
+  25.04,
+  25.668,
+  26.468,
+  29.133,
+  55.853,
+  69.033,
+  89.483,
+  121.89,
+  121.997,
+  135.087,
+  166.525,
+  187.875,
+  201.62,
+  232.07,
+  261.113,
+  282.413,
+  293.173,
+  300.533,
+  314.038,
+  327.478,
+  329.088,
+  330.688,
+  355.439,
+  363.789,
+  371.09900000000005,
+  377.037,
+  397.221,
+  410.951,
+  437.317,
+  457.047,
+  471.697,
+  475.447,
+  497.726,
+  507.586,
+  530.792,
+  530.827,
+  537.072,
+  553.042
+ ],
+ "flashes": [
+  4.77,
+  33.103,
+  34.353,
+  553.042
+ ],
+ "dips": [
+  [
+   525.036,
+   525.4359999999999
+  ]
+ ],
+ "sfx": [
+  [
+   0.52,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   4.739999999999999,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   4.77,
+   "camera/camera-shutter.mp3",
+   0.3
+  ],
+  [
+   6.09,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   13.25,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   13.85,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   19.05,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   23.88,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   24.79,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   25.418,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   26.218,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   28.883,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   31.003,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   31.083,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   33.073,
+   "impact/short-bass-hit.mp3",
+   0.4
+  ],
+  [
+   34.323,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   34.353,
+   "camera/camera-shutter.mp3",
+   0.3
+  ],
+  [
+   37.063,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   47.113,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   47.193,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   49.253,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   56.953,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   58.303,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   58.903,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   66.563,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   68.783,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   74.40299999999999,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   81.803,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   89.233,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   97.453,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   97.533,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   101.753,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   103.543,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   104.143,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   111.703,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   111.803,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   115.913,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   121.747,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   125.157,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   130.697,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   134.837,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   140.207,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   145.307,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   148.675,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   149.275,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   154.305,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   154.38500000000002,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   159.135,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   159.23499999999999,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   163.045,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   163.125,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   166.275,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   171.685,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   175.695,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   182.655,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   186.295,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   187.625,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   190.655,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   191.255,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   198.62,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   201.37,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   206.81,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   214.02,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   214.62,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   222.34,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   222.34,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   222.42000000000002,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   226.04999999999998,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   230.37,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   231.82,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   238.65,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   246.141,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   246.74099999999999,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   256.613,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   266.12300000000005,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   269.253,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   273.073,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   275.333,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   282.163,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   290.793,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   292.923,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   300.283,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   305.278,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   305.358,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   308.028,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   308.588,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   312.488,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   313.788,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   321.688,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   322.288,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   327.228,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   328.838,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   330.438,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   332.23,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   332.31,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   336.028,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   340.74800000000005,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   345.216,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   351.069,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   352.90900000000005,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   355.189,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   359.309,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   363.539,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   367.29900000000004,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   371.61,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   372.21000000000004,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   376.787,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   381.837,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   387.277,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   389.02700000000004,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   392.617,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   396.971,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   404.021,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   404.62100000000004,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   410.701,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   419.141,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   421.077,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   425.097,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   427.197,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   433.197,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   437.067,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   442.497,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   442.577,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   447.497,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   448.09700000000004,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   456.797,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   459.797,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   462.267,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   467.587,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   467.667,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   471.447,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   475.197,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   477.45700000000005,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   480.687,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   480.687,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   480.767,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   485.327,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   488.197,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   490.737,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   491.33700000000005,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   497.476,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   503.386,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   503.466,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   507.336,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   517.816,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   525.366,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   526.192,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   530.577,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   535.222,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   535.302,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   536.822,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   544.882,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   545.482,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   549.552,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   552.792,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   553.0120000000001,
+   "impact/short-bass-hit.mp3",
+   0.4
+  ],
+  [
+   558.836,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ]
+ ],
+ "amber": [
+  "karachi",
+  "london",
+  "tokyo",
+  "york",
+  "earth",
+  "nature",
+  "24",
+  "10,000",
+  "saal",
+  "hafta",
+  "mahina",
+  "mahine",
+  "sadi",
+  "hazaar",
+  "jungle",
+  "darakht",
+  "ghaas",
+  "jaanwar",
+  "parinday",
+  "deer",
+  "eiffel",
+  "burj",
+  "statue",
+  "moon",
+  "space",
+  "plastic",
+  "concrete",
+  "steel",
+  "zang",
+  "monuments",
+  "civilization",
+  "samundar",
+  "samundaron",
+  "paani",
+  "baarish",
+  "khoobsurat"
+ ],
+ "red": [
+  "ghaib",
+  "khaali",
+  "andhere",
+  "khatre",
+  "khatam",
+  "girne",
+  "gir",
+  "toot",
+  "kamzor",
+  "kharab",
+  "mushkil",
+  "takra",
+  "mit",
+  "dararein",
+  "toofanon",
+  "pollution",
+  "risks",
+  "reactors"
+ ],
+ "music": [
+  {
+   "at": 0.0,
+   "dur": 57.003,
+   "file": "mystery-echoes.mp3",
+   "vol": 0.09
+  },
+  {
+   "at": 56.503,
+   "dur": 45.5,
+   "file": "dark-vampires-in-the-city.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 101.503,
+   "dur": 84.992,
+   "file": "sad-fallen.mp3",
+   "vol": 0.09
+  },
+  {
+   "at": 185.995,
+   "dur": 87.728,
+   "file": "curiosity-staring-at-night-sky.mp3",
+   "vol": 0.09
+  },
+  {
+   "at": 272.723,
+   "dur": 114.704,
+   "file": "documentary-discover.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 386.927,
+   "dur": 101.27,
+   "file": "mystery-fragments-of-bangkok.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 487.697,
+   "dur": 72.639,
+   "file": "dreamy-feedback-dreams.mp3",
+   "vol": 0.09
+  }
+ ],
+ "silenceHits": [
+  35.853,
+  101.673,
+  229.73,
+  351.049,
+  424.917,
+  488.007,
+  524.756
+ ],
+ "joins": [
+  [
+   8.0,
+   "whip"
+  ],
+  [
+   16.0,
+   "zoom"
+  ],
+  [
+   41.003,
+   "iris"
+  ],
+  [
+   49.003,
+   "defocus"
+  ],
+  [
+   73.003,
+   "fade"
+  ],
+  [
+   119.153,
+   "flash"
+  ],
+  [
+   126.957,
+   "leak"
+  ],
+  [
+   142.957,
+   "spin"
+  ],
+  [
+   150.845,
+   "push"
+  ],
+  [
+   158.845,
+   "leak"
+  ],
+  [
+   174.495,
+   "spin"
+  ],
+  [
+   197.92,
+   "flash"
+  ],
+  [
+   229.92,
+   "push"
+  ],
+  [
+   253.721,
+   "fade"
+  ],
+  [
+   269.223,
+   "iris"
+  ],
+  [
+   277.223,
+   "zoom"
+  ],
+  [
+   285.223,
+   "defocus"
+  ],
+  [
+   308.088,
+   "whip"
+  ],
+  [
+   316.088,
+   "iris"
+  ],
+  [
+   324.088,
+   "zoom"
+  ],
+  [
+   339.698,
+   "flash"
+  ],
+  [
+   347.369,
+   "spin"
+  ],
+  [
+   378.927,
+   "leak"
+  ],
+  [
+   394.927,
+   "whip"
+  ],
+  [
+   402.821,
+   "fade"
+  ],
+  [
+   440.997,
+   "defocus"
+  ],
+  [
+   448.997,
+   "push"
+  ],
+  [
+   485.197,
+   "defocus"
+  ],
+  [
+   493.197,
+   "leak"
+  ],
+  [
+   500.986,
+   "zoom"
+  ],
+  [
+   508.986,
+   "spin"
+  ],
+  [
+   536.622,
+   "iris"
+  ]
+ ]
+}
