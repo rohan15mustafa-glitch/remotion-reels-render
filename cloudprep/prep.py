@@ -11,8 +11,15 @@ def yavg(p):
     v = [float(x) for x in re.findall(r"YAVG=([\d.]+)", r.stdout + r.stderr)]
     return statistics.mean(v) if v else 0
 def vdur(p):
-    o = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=duration,nb_read_packets,r_frame_rate", "-of", "json", str(p)], capture_output=True, text=True).stdout
-    st = json.loads(o)["streams"][0]
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=duration,nb_read_packets,r_frame_rate", "-of", "json", str(p)], capture_output=True, text=True)
+    js = json.loads(r.stdout or "{}")
+    if not js.get("streams"):
+        r2 = subprocess.run(["ffmpeg", "-v", "info", "-i", str(p), "-map", "0:v:0", "-c", "copy", "-f", "null", "-"], capture_output=True, text=True)
+        tt = re.findall(r"time=(\d+):(\d+):([\d.]+)", r2.stderr)
+        if tt:
+            h, m, s_ = tt[-1]; print("ffprobe fail, ffmpeg dur", p.name, r.stderr[:200], flush=True); return int(h) * 3600 + int(m) * 60 + float(s_)
+        raise SystemExit("DUR FAIL " + p.name + " | " + r.stderr[:300] + " | " + r2.stderr[-300:])
+    st = js["streams"][0]
     try: return float(st["duration"])
     except Exception:
         n, d = st["r_frame_rate"].split("/"); return int(st["nb_read_packets"]) / (float(n) / float(d))
