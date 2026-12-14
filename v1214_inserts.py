@@ -5,7 +5,7 @@ INSERTS = [
   "hi": "दिमाग़ के अलग अलग हिस्से एक साथ, एक ताल पर चलने लगे। जैसे कोई ऑर्केस्ट्रा अचानक पूरे ज़ोर से बज उठा हो। और सब से हैरानी की बात?", "img": "orchestra", "title": "Ek saath, ek taal", "tone": "teal"},
  {"at": 276.0, "key": "vo2", "text": "jinke bachne ki koi umeed nahi thi, aur jinke ghar walon ne ilaaj band karne ka faisla kar liya tha.",
   "hi": "जिनके बचने की कोई उम्मीद नहीं थी, और जिनके घर वालों ने इलाज बंद करने का फ़ैसला कर लिया था।", "img": "icu", "title": "Koi umeed nahi", "tone": "red"},
- {"at": 504.0, "key": "vo3", "text": "Unhone qasai ki dukaan se suaron ke kate hue sar liye, maut ke chaar ghante baad. Phir un dimaghon mein ek khaas mehlool chalaya gaya,",
+ {"at": 500.0, "key": "vo3", "text": "Unhone qasai ki dukaan se suaron ke kate hue sar liye, maut ke chaar ghante baad. Phir un dimaghon mein ek khaas mehlool chalaya gaya,",
   "hi": "उन्होंने क़साई की दुकान से सुअरों के कटे हुए सर लिए, मौत के चार घंटे बाद। फिर उन दिमाग़ों में एक ख़ास महलूल चलाया गया,", "img": "pig", "title": "Maut ke 4 ghante baad", "tone": "red"},
  {"at": 580.0, "vs": 560.0, "key": "vo4", "text": "Phir bhi, socho. Shayad wahi poori zindagi aankhon ke saamne wali baat, sirf kahani nahi.",
   "hi": "फिर भी, सोचो। शायद वही पूरी ज़िंदगी आँखों के सामने वाली बात, सिर्फ़ कहानी नहीं।", "img": "ch_memories", "title": "Sirf kahani nahi?", "tone": "amber"},

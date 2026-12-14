@@ -1,0 +1,312 @@
+{
+ "eeg": {
+  "file": "Spike-waves.png",
+  "license": "CC BY-SA 2.0",
+  "artist": ""
+ },
+ "eegwave": {
+  "file": "SimulationNeuralOscillations.png",
+  "license": "Public domain",
+  "artist": "TjeerdB"
+ },
+ "hospital": {
+  "file": "Hospital-de-Bellvitge.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "H501zalc"
+ },
+ "icu": {
+  "file": "US_Navy_090814-N-6326B-001_A_mock_set-up_of_the_new_pod_design_in_the_Neonatal_Intensive_Care_Unit_(NICU)_at_Naval_Medical_Center_San_Diego_(NMCSD)_is_on_display_during_an_open_house.jpg",
+  "license": "Public domain",
+  "artist": "U.S. Navy photo by Mass Communication Specialist 3"
+ },
+ "monitor": {
+  "file": "Holter_monitor.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Original uploader was Jason7825 at en.wikipedia"
+ },
+ "heartattack": {
+  "file": "US_Navy_040421-N-8090G-001_Hospital_Corpsman_3rd_Class_Flowers_administers_chest_compressions_to_a_simulated_cardiac_arrest_victim.jpg",
+  "license": "Public domain",
+  "artist": "U.S. Navy photo by Photographer's Mate Airman Appr"
+ },
+ "brain": {
+  "file": "Brain_autopsy_lateral_view.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Jensflorian"
+ },
+ "neuron": {
+  "file": "Blausen_0657_MultipolarNeuron.png",
+  "license": "CC BY 3.0",
+  "artist": "BruceBlaus"
+ },
+ "flatline": {
+  "file": "Asystole11.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "James Heilman, MD"
+ },
+ "switch": {
+  "file": "Jtecul.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "own"
+ },
+ "michigan": {
+  "file": "Seal_of_the_University_of_Michigan.svg",
+  "license": "Public domain",
+  "artist": "University of Michigan"
+ },
+ "rat": {
+  "file": "Sister_ratties_2.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Sarah Fleming (SMercury98 on Flickr)"
+ },
+ "orchestra": {
+  "file": "National_Chamber_Orchestra_of_Armenia.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Սէրուժ Ուրիշեան (Serouj Ourishian)"
+ },
+ "ventilator": {
+  "file": "Hamilton_C6.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "BreathDriver"
+ },
+ "parietal": {
+  "file": "Lobes_of_the_brain_NL.svg",
+  "license": "Public domain",
+  "artist": "Henry Vandyke Carter"
+ },
+ "berlin": {
+  "file": "Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg"
+ },
+ "charite": {
+  "file": "Logo_Charite.svg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "depol": {
+  "file": "Cortical_spreading_depression.gif",
+  "license": "CC BY 2.5",
+  "artist": "User:S. Jähnichen\nBrain_bulbar_region.svg: Image:B"
+ },
+ "blackout": {
+  "file": "Map_of_North_America,_blackout_2003.svg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Lokal_Profil"
+ },
+ "cpr": {
+  "file": "CPR_training-04.jpg",
+  "license": "CC BY-SA 2.0 fr",
+  "artist": "Rama"
+ },
+ "dimmer": {
+  "file": "Colortran_dimmer.jpg",
+  "license": "CC BY 2.5",
+  "artist": "No machine-readable author provided. KeepOnTruckin"
+ },
+ "ubc": {
+  "file": "British_columbia_univ_coat_arms.svg",
+  "license": "Public domain",
+  "artist": "Unknown (from an idea of UBC’s first president Fra"
+ },
+ "hearing": {
+  "file": "Journey_of_Sound_to_the_Brain.ogv",
+  "license": "Public domain",
+  "artist": "National Institute on Deafness and Other Communica"
+ },
+ "hospice": {
+  "file": "De_Greeff_Hospice_House.jpg",
+  "license": "CC BY 3.0",
+  "artist": "SAMCSTL"
+ },
+ "yale": {
+  "file": "Yale_University_Shield_1.svg",
+  "license": "Public domain",
+  "artist": "Yale University"
+ },
+ "pig": {
+  "file": "Pig_farm_Vampula_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "kallerna"
+ },
+ "dmt": {
+  "file": "DMT.svg",
+  "license": "Public domain",
+  "artist": "Harbin"
+ },
+ "tunnel": {
+  "file": "Signalisation_routière_entrée_sud_tunnel_du_Galibier.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Marc Mongenet"
+ },
+ "memory": {
+  "file": "Memory.gif",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bernhard Wenzl"
+ },
+ "dream": {
+  "file": "A_dream_(BM_1868,0808.9057).jpg",
+  "license": "Public domain",
+  "artist": "Print made by: Robert Seymour (?)\n\nPublished by: T"
+ },
+ "hair": {
+  "file": "Gray945.png",
+  "license": "Public domain",
+  "artist": "Henry Vandyke Carter"
+ },
+ "nail": {
+  "file": "Nail_svg_hariadhi.svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Hariadhi"
+ },
+ "skull": {
+  "file": "VolRenderShearWarp.gif",
+  "license": "CC BY-SA 3.0",
+  "artist": "Lackas at English Wikipedia"
+ },
+ "worldpop": {
+  "file": "World_Population_Prospects.svg",
+  "license": "CC BY 3.0 igo",
+  "artist": "United Nations, DESA, Population Division"
+ },
+ "rumor": {
+  "file": "WPA-Rumor-Poster.jpg",
+  "license": "Public domain",
+  "artist": "Works Progress Administration, Federal Art Project"
+ },
+ "oxygen": {
+  "file": "Liquid_oxygen_in_a_beaker_(cropped_and_retouched).jpg",
+  "license": "Public domain",
+  "artist": "Staff Sgt. Nika Glover, U.S. Air Force"
+ },
+ "blood": {
+  "file": "Venous_and_arterial_blood.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Wesalius"
+ },
+ "candle": {
+  "file": "LA2_Skultuna_kontorsljusstake.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "LA2"
+ },
+ "ecg": {
+  "file": "SinusRhythmLabels.svg",
+  "license": "Public domain",
+  "artist": "Created by Agateller (Anthony Atkielski), converte"
+ },
+ "defib": {
+  "file": "Defibrillation_Electrode_Position.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "PhilippN"
+ },
+ "bed": {
+  "file": "Hospital-beds-per-1000-people.svg",
+  "license": "CC BY 4.0",
+  "artist": "Infographic: Our World in DataData: World Health O"
+ },
+ "oldage": {
+  "file": "My_Grandfather_Photo_from_January_17.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Diego Grez"
+ },
+ "conscious": {
+  "file": "RobertFuddBewusstsein17Jh.png",
+  "license": "Public domain",
+  "artist": "Robert Fludd"
+ },
+ "ncc": {
+  "file": "Neural_Correlates_Of_Consciousness.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Christof Koch"
+ },
+ "braindeath": {
+  "file": "Brain_Death_-_Lazarus_sign_-_Rare_exuberant_spinal_reflex_exclusively_elicited_per_head_flexion_(TubeRipper.com).webm",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dr Eric Grossi MD Neurosurgiao BH"
+ },
+ "mouse": {
+  "file": "Mouse_white_background.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author (original) / Ilmari K"
+ },
+ "epilepsy": {
+  "file": "Spike-waves.png",
+  "license": "CC BY-SA 2.0",
+  "artist": ""
+ },
+ "hypoxia": {
+  "file": "Arteries_beneath_brain_Gray_closer.jpg",
+  "license": "Public domain",
+  "artist": "Wikid77"
+ },
+ "hippo": {
+  "file": "Gray739-emphasizing-hippocampus.png",
+  "license": "Public domain",
+  "artist": "Henry Vandyke Carter"
+ },
+ "visual": {
+  "file": "Brodmann_areas_17_18_19.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "The original uploader was Washington irving at Eng"
+ },
+ "ambulance": {
+  "file": "Stockholm,_ambulans,_2014,_21.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "AleWi"
+ },
+ "mri": {
+  "file": "Structural_MRI_animation.ogv",
+  "license": "CC BY-SA 3.0",
+  "artist": "Structural.gif: Dwayne Reed (talk)\nThe original up"
+ },
+ "stethoscope": {
+  "file": "Stethoscope-2.png",
+  "license": "Public domain",
+  "artist": "this version: Sonarpulse. origenal:Huji"
+ },
+ "clock": {
+  "file": "Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
+  "license": "CC0",
+  "artist": "Christoph Braun"
+ },
+ "socialmedia": {
+  "file": "Social_media_platter.svg",
+  "license": "CC0",
+  "artist": "Gemdation"
+ },
+ "bz_face": {
+  "file": "pollinations",
+  "license": "AI generated",
+  "artist": ""
+ },
+ "ch_room": {
+  "file": "pollinations",
+  "license": "AI generated",
+  "artist": ""
+ },
+ "ch_beep": {
+  "file": "pollinations",
+  "license": "AI generated",
+  "artist": ""
+ },
+ "ch_flat": {
+  "file": "pollinations",
+  "license": "AI generated",
+  "artist": ""
+ },
+ "ch_doctors": {
+  "file": "pollinations",
+  "license": "AI generated",
+  "artist": ""
+ },
+ "ch_hand": {
+  "file": "pollinations",
+  "license": "AI generated",
+  "artist": ""
+ },
+ "ch_memories": {
+  "file": "pollinations",
+  "license": "AI generated",
+  "artist": ""
+ }
+}

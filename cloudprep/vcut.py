@@ -1,0 +1,38 @@
+"""Cloud vcut: raw.mkv + keep list + clone wavs -> a-roll mp4 (trim/atrim + concat, 30fps). Asal aawaz untouched (sirf cut).
+Use: python3 cloudprep/vcut.py <raw.mkv> <keep.json> <inserts.json> <vodir> <out.mp4>"""
+import json, subprocess, sys
+from pathlib import Path
+raw, keepf, insf, vodir, outp = sys.argv[1:6]
+k = json.loads(Path(keepf).read_text())
+ins = sorted(json.loads(Path(insf).read_text()), key=lambda i: i["pn"])
+inputs = ["-i", raw]
+for i in ins:
+    inputs += ["-i", str(Path(vodir) / Path(i["wav"]).name)]
+segs, placed = [], set()
+for a, b in k:
+    for j, i in enumerate(ins):
+        if j not in placed and i["pn"] <= a:
+            segs.append(("ins", j)); placed.add(j)
+    cur = a
+    for j, i in enumerate(ins):
+        if j not in placed and a < i["pn"] <= b:
+            segs.append(("raw", cur, i["pn"])); segs.append(("ins", j)); placed.add(j); cur = i["pn"]
+    if b - cur > 0.01:
+        segs.append(("raw", cur, b))
+for j in range(len(ins)):
+    if j not in placed:
+        segs.append(("ins", j))
+parts, labels = [], ""
+for n, s in enumerate(segs):
+    if s[0] == "raw":
+        _, a, b = s
+        parts.append(f"[0:v]trim=start={a:.4f}:end={b:.4f},setpts=PTS-STARTPTS[v{n}];[0:a]atrim=start={a:.4f}:end={b:.4f},asetpts=PTS-STARTPTS[a{n}]")
+    else:
+        i = ins[s[1]]; vs, D = i.get("vs", i["pn"]), i["D"]
+        parts.append(f"[0:v]trim=start={vs:.4f}:end={vs + D:.4f},setpts=PTS-STARTPTS[v{n}];[{s[1] + 1}:a]loudnorm=I=-18.3:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay=200|200,apad,atrim=0:{D:.4f},asetpts=PTS-STARTPTS[a{n}]")
+    labels += f"[v{n}][a{n}]"
+fc = ";".join(parts) + f";{labels}concat=n={len(segs)}:v=1:a=1[v][a];[v]fps=30[vo]"
+Path("vcut_fc.txt").write_text(fc)
+subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex_script", "vcut_fc.txt", "-map", "[vo]", "-map", "[a]",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", outp], check=True)
+print("VCUTDONE", round(sum(b - a for a, b in k) + sum(i["D"] for i in ins), 3), "inserts", len(ins))

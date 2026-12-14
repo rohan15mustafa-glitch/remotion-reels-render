@@ -1,0 +1,28 @@
+# Cloud vcut: release "render-<vid>" se raw.mkv + <vid>vo.zip, repo se cloudprep/<vid>.keep.json + inserts.json -> <vid>.mp4 release par
+name: vcut
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "v1214", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  vcut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: cloudprep }
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Download
+        run: |
+          gh release download "render-${{ inputs.vid }}" -p "${{ inputs.vid }}-raw.mkv" -D . --clobber
+          gh release download "render-${{ inputs.vid }}" -p "${{ inputs.vid }}vo.zip" -D . --clobber
+          mkdir -p vo && unzip -q -o ${{ inputs.vid }}vo.zip -d vo
+      - name: Cut
+        run: python3 cloudprep/vcut.py ${{ inputs.vid }}-raw.mkv cloudprep/${{ inputs.vid }}.keep.json cloudprep/${{ inputs.vid }}.inserts.json vo ${{ inputs.vid }}.mp4
+      - name: Upload
+        run: for t in 1 2 3 4 5; do gh release upload "render-${{ inputs.vid }}" ${{ inputs.vid }}.mp4 --clobber && break; sleep 15; done
