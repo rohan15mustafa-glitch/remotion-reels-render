@@ -1,0 +1,31 @@
+# Cloud TTS: cloudprep/<vid>_tts.json -> clone wavs (voice_ref release "render-<vid>" se) -> release par <vid>vo.zip
+name: tts
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "v1214", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: cloudprep }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.7
+      - name: Voice ref
+        run: gh release download "render-${{ inputs.vid }}" -p voice_ref.wav -D . --clobber
+      - name: TTS
+        run: python cloudprep/tts.py cloudprep/${{ inputs.vid }}_tts.json voice_ref.wav vo
+      - name: Upload
+        run: |
+          cd vo && zip -q ../${{ inputs.vid }}vo.zip *.wav && cd ..
+          for t in 1 2 3 4 5; do gh release upload "render-${{ inputs.vid }}" ${{ inputs.vid }}vo.zip --clobber && break; sleep 15; done
