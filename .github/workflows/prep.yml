@@ -1,0 +1,30 @@
+# Cloud prep: release "render-<vid>" par clips.zip -> raw.mkv + joins + silences + ASR segs (wapas release par)
+name: prep
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "v1214", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: cloudprep }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q onnx-asr onnxruntime huggingface_hub numpy
+      - name: Clips
+        run: |
+          gh release download "render-${{ inputs.vid }}" -p clips.zip -D . --clobber
+          mkdir -p clipsin && unzip -q clips.zip -d clipsin
+      - name: Prep
+        run: python3 cloudprep/prep.py ${{ inputs.vid }} clipsin out
+      - name: Upload
+        run: |
+          for f in out/*; do for t in 1 2 3 4 5; do gh release upload "render-${{ inputs.vid }}" "$f" --clobber && break; sleep 15; done; done
