@@ -1,0 +1,369 @@
+{
+ "mode": "final",
+ "src": "FINAL_EDIT_v1212.mp4",
+ "tag": "render-v1212",
+ "vid": "v1212",
+ "clips": [
+  {
+   "n": 1,
+   "slug": "intro_baap_beta",
+   "hook": [
+    "EK BAAP APNE BETE KO",
+    "SOORAJ SE BACHA RAHA HAI"
+   ],
+   "segs": [
+    [
+     0.07,
+     44.885
+    ]
+   ],
+   "dur": 44.8,
+   "text": [
+    "Dopahar ke 12 baj-kar 4 minute Karachi ki sabzi mandi garmi itni hai ke paseena kaan ke peeche se beh-kar qameez tak aa-raha hai Akram bhai rehri par tamatar tol rahe hain unka 8-saal ka beta Bilal baar-baar khamoshi se sooraj ki taraf dekhta hai aur Akram bhai har baar uska sar neeche kar dete-hain, halki awaaz mein kehte-hain sooraj ko mat dekh aankhein kharab ho-jayengi Ek baap apne bete ko sooraj se bacha raha hai. Sirf ek hafte baad yahi baap apne bete ko sooraj se nahi insaanon se chhupa raha hoga Aur ek mahine baad woh raat bhar darwaze par lohe ki rod le-kar baithega aur woh sirf roti nahi dhoond rahe honge kyunke bahar log bhooke honge Aur yeh sab ek second se shuru hoga isi second se sooraj ghayab ho-jata hai"
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "8_minute_kisi_ko_pata_nahi",
+   "hook": [
+    "SOORAJ GHAYAB HUA",
+    "AUR KISI KO PATA NAHI CHALA"
+   ],
+   "segs": [
+    [
+     39.897,
+     52.532
+    ],
+    [
+     66.229,
+     83.033
+    ],
+    [
+     122.614,
+     131.838
+    ]
+   ],
+   "dur": 38.7,
+   "text": [
+    "Aur yeh sab ek second se shuru hoga isi second se sooraj ghayab ho-jata hai Koi dhamaka nahi zameen nahi hilti dhoop waise hi par rahi hai ek customer bhao par behas kar raha hai kisi ko kuch pata nahi chalta",
+    "Aap pehle yeh samjho ke mandi mein kisi ko pata kyun nahi chala? Sooraj se roshni ko yahan tak aane mein 8 minute aur 20 second lagte hain Jo dhoop Akram bhai ki rehri par par rahi hai woh 8 minute pehle sooraj se nikli thi Sooraj to ja chuka hai lekin uski aakhri dhoop abhi raste mein hai",
+    "Main isko 8 minute ki mohlat kehta hoon 12 baj-kar 12 minute mohlat khatam Mandi mein achanak andhera jaise kisi ne sheher ka main switch gira diya ho."
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "einstein_gravity",
+   "hook": [
+    "EINSTEIN NE YE SAWAL",
+    "PEHLE HI SOCH LIYA THA"
+   ],
+   "segs": [
+    [
+     82.993,
+     122.474
+    ]
+   ],
+   "dur": 39.5,
+   "text": [
+    "Ab kahoge roshni late aati hai lekin sooraj ki pakad? Zameen to usi ki rassi se bandhi hai jise hum orbit kehte hain, woh foran chhootni chahiye Yahi sawal Einstein ne socha tha Unka kehna tha ke gravity ki khabar roshni se tez nahi hoti Phir 2017 mein bohat door do mare hue sitare aapas mein takraye Wahan se roshni bhi nikli aur gravity ki ek lehar bhi Croron saal safar kar-ke dono yahan pohanche, aur dono mein farq 2 second se bhi kam ka tha Gravity aur roshni ek speed se chalte hain Zameen ko bhi 8 minute tak kuch pata nahi chalega woh waise hi sooraj ke gird ghoomti rahegi MIT scientist Timothy Cronin ne bhi yahi kaha ke humein koi andaza nahi hoga"
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "zameen_ki_rassi_toot_gayi",
+   "hook": [
+    "ZAMEEN KI RASSI",
+    "TOOT JAYEGI"
+   ],
+   "segs": [
+    [
+     144.399,
+     180.72
+    ]
+   ],
+   "dur": 36.3,
+   "text": [
+    "Isi lamhe zameen ki rassi bhi toot jati hai Bachpan mein patthar rassi se baandh kar ghumaya hai? Rassi chhodo to patthar seedha nikal jata hai Zameen yahi karti hai 30 kilometer har second ki speed se aage bhaagne lagti hai Lekin mandi mein kisi ko jhatka nahi lagta kyunke Earth ab usi speed se aage bhaagne lagegi Aur chaand bhi zameen se bandha hua woh bhi Earth ke saath bhaagne lagega Aur aasmaan mein bas ek nukta abhi chamak raha hai Jupiter Woh itna door hai ke aakhri dhoop ko wahan ja kar wapas aane mein ghante se zyada lagta hai Aur dopahar ke waqt Karachi ke upar itne sitare nikal aate hain jitne Bilal ne zindagi mein nahi dekhe"
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "subah_kabhi_nahi_aayegi",
+   "hook": [
+    "WOH UTHENGE AUR",
+    "SUBAH KABHI NAHI AAYEGI"
+   ],
+   "segs": [
+    [
+     186.828,
+     221.382
+    ]
+   ],
+   "dur": 34.6,
+   "text": [
+    "Phone par ek hi khabar hai Duniya ke jis hisse mein raat thi wahan log so rahe the. Woh uthenge aur subah kabhi nahi aayegi Akram bhai rasoi mein ja-kar aata dekhte hain 10 kilo teen log pehli baar woh hisaab lagate hain ke yeh kitne din chalega Sardi abhi zyada nahi hai zameen garam chai ke cup jaisi hai Fridge mein rakho to chai ekdam thandi nahi hoti dheere-dheere thandi hoti hai, lekin thandi zaroor hoti hai American professor Michael Summers ke hisaab se shuru mein har din lag-bhag 20 degree garmi kam hogi Woh Karachi jahan log garmi se tang aate hain, do teen din mein jamne lagega"
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "clifton_par_barf",
+   "hook": [
+    "KARACHI KE CLIFTON",
+    "PAR BARF GIREGI"
+   ],
+   "segs": [
+    [
+     248.66,
+     250.18
+    ],
+    [
+     221.342,
+     248.22
+    ],
+    [
+     250.16,
+     261.812
+    ]
+   ],
+   "dur": 40.1,
+   "text": [
+    "Clifton ke saahil par barf",
+    "Teesra din toofan aata hai Hawa chalti hi isliye hai ke sooraj zameen ko ek jaisa garam nahi karta Kahin zyada garmi, kahin kam garmi aur hawa is farq ko barabar karne daudti hai Ab jab sooraj hi nahi hoga to zameen tezi se thandi hogi Lekin samandar ka paani apni garmi der tak pakad kar rakhta hai Saahil par ek taraf barf jaisi zameen, doosri taraf garam samandar hoga Is beech tez hawayein chalti hain Hawa ki nami baarish nahi barf ban kar girti hai",
+    "Ghar ke paani ke pipe phat rahe hain kyunke paani jab barf banta hai to phailta hai Har ghar heater chala raha hai bijli baar-baar ja rahi hai hospital generator par hain aur diesel kitne din chalega?"
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "nazar_na_aane_wali_maut",
+   "hook": [
+    "EK MAUT AISI HAI",
+    "JO NAZAR NAHI AATI"
+   ],
+   "segs": [
+    [
+     263.432,
+     305.792
+    ]
+   ],
+   "dur": 42.4,
+   "text": [
+    "Aur ek maut aisi hai jo nazar nahi aati Hamare yahan har sardi mein khabar aati hai ke koi family band kamre mein gas heater jala kar soyi aur subah nahi uthi Ab yeh har ghar ka khatra hai Raat ko Bilal poochhta hai Abbu zalzala bhi aayega? Nahi zalzala nahi aayega Sooraj aur chaand roz zameen ko halka sa kheenchte hain is se samandar aur zameen upar neeche hote hain Sooraj ka khinchaav ab nahi raha lekin researchers ne naapa hai ke yeh khinchaav sirf taqreeban 1 percent zalzalon ko halka sa dhakka deta hai. To zalzalon ki koi baarish nahi hogi Zameen ke andar ki aag waisi ki waisi hai Toofan sach hai lekin zalzala sirf darr hai Asal masla kahin aur se aayega Bhook."
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "bhook_pehla_hafta",
+   "hook": [
+    "ASAL MASLA",
+    "BHOOK HOGA"
+   ],
+   "segs": [
+    [
+     303.487,
+     347.87
+    ]
+   ],
+   "dur": 44.4,
+   "text": [
+    "Asal masla kahin aur se aayega Bhook. Pehla hafta Paudha apna khana dhoop se banata hai Sooraj gaya to yeh kaam isi second band Gandum, chawal, sabzi, ghaas, sab marne lage Dukaanein khaali ho gayin Aate ki ek bori ke liye subah se raat tak line Phir ek din line toot gayi aur godaam ka darwaza bhi Paani ka haal aur bura Nalke jam chuke hain, nehrein upar se jam rahi hain Peene ka paani ab sirf barf pighla kar milta hai aur barf pighlane ko aag chahiye Gas khatam, lakdi khatam log ghar ka furniture tak jala rahe hain Hafte ke aakhri din Akram bhai pehli baar Bilal ko ghar mein band kar ke bahar nikalte hain Bahar log aate ki bori ke liye chaaku nikal rahe hain Jo baap ek hafte pehle bete ko sooraj se bacha raha tha woh aaj use insaanon se chhupa raha hai"
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "jaanwar_leningrad",
+   "hook": [
+    "INSAAN JAANWARON KI",
+    "TARAF MUDEGA"
+   ],
+   "segs": [
+    [
+     348.038,
+     384.967
+    ]
+   ],
+   "dur": 36.9,
+   "text": [
+    "Doosra hafta Insaan ab jaanwaron ki taraf mudta hai Pehle murghiyan aur bakriyan, jo waise bhi thand se mar rahi thin phir gaayein, bhainsein phir woh jaanwar jinhein koi khane ka sochta bhi nahi Gali ke kutte, billiyan, kabootar, choohe Yeh tareekh mein pehle bhi ek baar ho chuka hai 1941 mein German fauj ne Russia ke sheher Leningrad ko chaaron taraf se gher liya Sheher mein khana aana band, upar se zabardast sardi Wahan logon ne kutte, billiyan aur choohe tak kha liye Deewaron se wallpaper utaar kar uski goond ubaal kar pee gaye kyunke zinda rehna tha Is gheraav mein lag-bhag 8 lakh aam shehri mare, zyada-tar bhook aur thand se"
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "woh_hissa_jis_par_baat_nahi",
+   "hook": [
+    "WOH SACH JIS PAR",
+    "KOI BAAT NAHI KARTA"
+   ],
+   "segs": [
+    [
+     393.904,
+     439.14
+    ]
+   ],
+   "dur": 45.2,
+   "text": [
+    "Aur yahan se woh hissa shuru hota hai jis par koi baat nahi karna chahta Bhook mein sab se pehle kamzor marte hain buzurg, beemar chhote bachche Kyunke jism bhook mein apni charbi jala kar zinda rehta hai aur jis ke paas charbi kam hai woh pehle haarta hai Galiyon mein laashein padi hain, aur is thand mein woh sadti bhi nahi Sheher freezer ban chuka hai Leningrad mein bhi bilkul yahi hua tha Stalin ki khufiya police ki reports gawah hain ke log majboori mein insaanon ka gosht khane lage the Taqreeban 2 hazaar log is jurm mein pakde gaye Zyada-tar ne mare hue logon ka gosht khaya lekin records mein woh log bhi hain jinhon ne zinda insaan maare Aur jo saza paayein un mein se sirf 18 log pehle kabhi mujrim the Baaqi sab aam log the aap aur mere jaise"
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "andes_plane_crash",
+   "hook": [
+    "72 DIN BARF MEIN",
+    "16 LOG KAISE BACHE?"
+   ],
+   "segs": [
+    [
+     439.177,
+     478.683
+    ]
+   ],
+   "dur": 39.5,
+   "text": [
+    "1972 mein Andes ke pahaadon par ek jahaz gira Chaaron taraf barf thi, khana ek hafte mein khatam ho gaya 72 din baad bachane wale wahan pohanche to 45 mein se 16 zinda the Woh is liye zinda the kyunke unhon ne apne mare hue saathiyon ka gosht khaya Duniya ki galiyon mein bhi bilkul yahi hoga Pehle log mare hu-on ki taraf jayenge jab woh kam padenge, taqatwar kamzoron ko dekhne lagenge Mohallon mein gangs banenge aur har gang ka ek hi qanoon hoga jo zinda hai, woh khana hai Akram bhai ab raat ko sote nahi, darwaze ke saath lohe ki rod le kar baithe hain aur Bilal kambal ke andar chhupa hai Ab sab se bada khatra sardi nahi padosi hai"
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "minus_73_degree",
+   "hook": [
+    "EK SAAL BAAD",
+    "MINUS 73 DEGREE"
+   ],
+   "segs": [
+    [
+     479.183,
+     515.712
+    ]
+   ],
+   "dur": 36.5,
+   "text": [
+    "Aasmaan bhi khamosh ho chuka hai Hawa ka engine sooraj tha to toofan bhi ruk gaye Na baadal, na baarish, aur na hi hawa Itni khamoshi zameen ne arbon saal mein nahi suni Ek saal baad zameen ka temperature minus 73 degree hoga Caltech ke scientist David Stevenson ka hisaab hai, zameen ke upar insaan zinda nahi hoga Jo bache hain woh zameen ke neeche honge Cronin ke mutabiq kuch gufaon mein nuclear bijli ke sahaare jee lenge aur nakli roshni ke sahare Lekin woh khud ise extinction event kehte hain Saari bijli mila lo tab bhi woh us dhoop ke saamne kuch nahi jo har second girti thi Arbon log nahi bachenge To sab khatam?"
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "samandar_ke_neeche_basti",
+   "hook": [
+    "JAHAN SOORAJ KABHI",
+    "NAHI PAHUNCHA"
+   ],
+   "segs": [
+    [
+     514.732,
+     554.507
+    ]
+   ],
+   "dur": 39.8,
+   "text": [
+    "To sab khatam? Nahi February 1977 Pacific Ocean, Galapagos ke jazeeron ke paas, teen log samandar ke kayi kilometer neeche utre Ek chhoti si gol pandubbi Alvin mein Is safar par koi biologist nahi tha kyunke kisi ko umeed nahi thi ke wahan koi zinda cheez milegi Lekin khidki ke bahar poori basti thi Bade-bade seep, lambe keede, safaid kekde Aur sooraj ki ek kiran bhi wahan kabhi nahi pohanchi Wahan zameen ke andar se garam paani nikalta hai is mein minerals ghule hote hain. Chhote bacteria unhi se khana banate hain Scientist ise chemosynthesis kehte hain Wahan dhoop ka kaam zameen ke andar ka chulha karta hai Yeh chulha sooraj ke jaane se nahi bujhta"
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "awara_grah",
+   "hook": [
+    "ZAMEEN AWARA GRAH",
+    "BAN JAYEGI"
+   ],
+   "segs": [
+    [
+     489.31,
+     496.938
+    ],
+    [
+     554.467,
+     577.478
+    ]
+   ],
+   "dur": 30.6,
+   "text": [
+    "Ek saal baad zameen ka temperature minus 73 degree hoga Caltech ke scientist David Stevenson ka hisaab hai, zameen ke upar insaan zinda nahi hoga",
+    "Samandar ke upar barf kambal ban jayegi Stevenson ke hisaab se sab se gehra paani jamne mein lag-bhag hazaar saal lagenge Upar insaan khatam aur neeche yeh basti chalti rahegi Laakhon saal baad zameen itni thandi hogi ke hawa jam kar barf ki tarah giregi Zameen ek awara grah ban jayegi. Scientist ise rogue planet kehte hain Aur NASA ke mutabiq hamari galaxy ke zyada-tar grah aise hi awara hain"
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "8_minute_hon_to_kya_karoge",
+   "hook": [
+    "AGAR SIRF 8 MINUTE HON",
+    "TO KYA KAROGE?"
+   ],
+   "segs": [
+    [
+     601.286,
+     604.436
+    ],
+    [
+     69.927,
+     83.033
+    ],
+    [
+     112.613,
+     122.474
+    ],
+    [
+     122.614,
+     131.838
+    ]
+   ],
+   "dur": 35.3,
+   "text": [
+    "Batao, agar aap ke paas sirf 8 minute hon to kya karoge?",
+    "Sooraj se roshni ko yahan tak aane mein 8 minute aur 20 second lagte hain Jo dhoop Akram bhai ki rehri par par rahi hai woh 8 minute pehle sooraj se nikli thi Sooraj to ja chuka hai lekin uski aakhri dhoop abhi raste mein hai",
+    "Zameen ko bhi 8 minute tak kuch pata nahi chalega woh waise hi sooraj ke gird ghoomti rahegi MIT scientist Timothy Cronin ne bhi yahi kaha ke humein koi andaza nahi hoga",
+    "Main isko 8 minute ki mohlat kehta hoon 12 baj-kar 12 minute mohlat khatam Mandi mein achanak andhera jaise kisi ne sheher ka main switch gira diya ho."
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "andhera_insaan_ke_andar",
+   "hook": [
+    "SOORAJ GAYA TO",
+    "INSAAN BHI BADAL GAYA"
+   ],
+   "segs": [
+    [
+     131.878,
+     144.172
+    ],
+    [
+     581.025,
+     604.436
+    ]
+   ],
+   "dur": 35.7,
+   "text": [
+    "Log ek doosre ko awaazein dete hain Bilal daud kar abbu ki taang se chipak jata hai Aur Akram bhai zindagi mein pehli baar khud seedha upar dekhte hain Jis sooraj se woh bete ki aankhein bacha rahe the woh ab hai hi nahi",
+    "Akram bhai Bilal ka sar neeche kar rahe the, taake sooraj uski aankhein na jalaye Unhein kya pata tha ke ek hafte baad woh use insaanon se chhupayenge? aur ek mahine baad uske liye raat bhar jaagenge Hamein lagta hai sooraj sirf din deta hai Asal mein woh hamari roti aur insaaniyat dono chalata hai Sooraj bujhta hai to andhera sirf aasmaan par nahi utarta, insaan ke andar bhi utarta hai Batao, agar aap ke paas sirf 8 minute hon to kya karoge?"
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "sooraj_roti_chalata_hai",
+   "hook": [
+    "SOORAJ SIRF DIN",
+    "NAHI DETA"
+   ],
+   "segs": [
+    [
+     591.132,
+     596.566
+    ],
+    [
+     305.832,
+     331.756
+    ],
+    [
+     596.526,
+     601.146
+    ]
+   ],
+   "dur": 36.0,
+   "text": [
+    "Hamein lagta hai sooraj sirf din deta hai Asal mein woh hamari roti aur insaaniyat dono chalata hai",
+    "Pehla hafta Paudha apna khana dhoop se banata hai Sooraj gaya to yeh kaam isi second band Gandum, chawal, sabzi, ghaas, sab marne lage Dukaanein khaali ho gayin Aate ki ek bori ke liye subah se raat tak line Phir ek din line toot gayi aur godaam ka darwaza bhi Paani ka haal aur bura Nalke jam chuke hain, nehrein upar se jam rahi hain Peene ka paani ab sirf barf pighla kar milta hai aur barf pighlane ko aag chahiye",
+    "Sooraj bujhta hai to andhera sirf aasmaan par nahi utarta, insaan ke andar bhi utarta hai"
+   ]
+  }
+ ]
+}

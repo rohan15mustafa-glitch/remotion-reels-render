@@ -1,0 +1,102 @@
+"""Clip plan -> clips/<vid>.json (har tukre ka start/end word boundary par snap).
+Use: python clips/build_spec.py   (remotion-reels folder se)"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+# (slug, hook line 1, hook line 2, [(a, b), ...])  a/b = transcript times, snap neeche hota hai
+PLANS = {
+    "v1212": {
+        "mode": "final", "src": "FINAL_EDIT_v1212.mp4", "tag": "render-v1212",
+        "clips": [
+            ("intro_baap_beta", "EK BAAP APNE BETE KO", "SOORAJ SE BACHA RAHA HAI", [("Dopahar ke", "ghayab ho-jata hai", 0)]),
+            ("8_minute_kisi_ko_pata_nahi", "SOORAJ GHAYAB HUA", "AUR KISI KO PATA NAHI CHALA", [("Aur yeh sab ek second", "kuch pata nahi chalta", 40), ("Aap pehle yeh samjho", "abhi raste mein hai", 63), ("Main isko 8 minute", "switch gira diya ho.", 122)]),
+            ("einstein_gravity", "EINSTEIN NE YE SAWAL", "PEHLE HI SOCH LIYA THA", [("Ab kahoge roshni", "koi andaza nahi hoga", 82)]),
+            ("zameen_ki_rassi_toot_gayi", "ZAMEEN KI RASSI", "TOOT JAYEGI", [("Isi lamhe zameen", "zindagi mein nahi dekhe", 144)]),
+            ("subah_kabhi_nahi_aayegi", "WOH UTHENGE AUR", "SUBAH KABHI NAHI AAYEGI", [("Phone par ek", "jamne lagega", 186)]),
+            ("clifton_par_barf", "KARACHI KE CLIFTON", "PAR BARF GIREGI", [("Clifton ke saahil", "par barf", 247), ("Teesra din toofan", "ban kar girti hai", 222), ("Ghar ke paani", "kitne din chalega?", 249)]),
+            ("nazar_na_aane_wali_maut", "EK MAUT AISI HAI", "JO NAZAR NAHI AATI", [("Aur ek maut aisi", "aur se aayega Bhook.", 262)]),
+            ("bhook_pehla_hafta", "ASAL MASLA", "BHOOK HOGA", [("Asal masla kahin", "insaanon se chhupa raha hai", 303)]),
+            ("jaanwar_leningrad", "INSAAN JAANWARON KI", "TARAF MUDEGA", [("Doosra hafta Insaan", "bhook aur thand se", 347)]),
+            ("woh_hissa_jis_par_baat_nahi", "WOH SACH JIS PAR", "KOI BAAT NAHI KARTA", [("Aur yahan se woh hissa", "aap aur mere jaise", 395)]),
+            ("andes_plane_crash", "72 DIN BARF MEIN", "16 LOG KAISE BACHE?", [("1972 mein Andes", "nahi padosi hai", 437)]),
+            ("minus_73_degree", "EK SAAL BAAD", "MINUS 73 DEGREE", [("Aasmaan bhi khamosh", "To sab khatam?", 479)]),
+            ("samandar_ke_neeche_basti", "JAHAN SOORAJ KABHI", "NAHI PAHUNCHA", [("To sab khatam?", "jaane se nahi bujhta", 514)]),
+            ("awara_grah", "ZAMEEN AWARA GRAH", "BAN JAYEGI", [("Ek saal baad zameen", "insaan zinda nahi hoga", 489), ("Samandar ke upar barf", "aise hi awara hain", 553)]),
+            ("8_minute_hon_to_kya_karoge", "AGAR SIRF 8 MINUTE HON", "TO KYA KAROGE?", [("Batao, agar aap", "kya karoge?", 601), ("Sooraj se roshni", "abhi raste mein hai", 70), ("Zameen ko bhi", "koi andaza nahi hoga", 112), ("Main isko 8 minute", "switch gira diya ho.", 122)]),
+            ("andhera_insaan_ke_andar", "SOORAJ GAYA TO", "INSAAN BHI BADAL GAYA", [("Log ek doosre", "ab hai hi nahi", 131), ("Akram bhai Bilal ka sar", "kya karoge?", 581)]),
+            ("sooraj_roti_chalata_hai", "SOORAJ SIRF DIN", "NAHI DETA", [("Hamein lagta hai", "insaaniyat dono chalata hai", 590), ("Pehla hafta Paudha", "aag chahiye", 305), ("Sooraj bujhta hai", "andar bhi utarta hai", 596)]),
+        ],
+    },
+    "v1213": {
+        "mode": "aroll", "src": "FINAL_EDIT_v1213.mp4", "aroll": "v1213.mp4", "tag": "render-v1213",
+        "clips": [
+            ("duniya_khaali", "AGAR SAB INSAAN", "GHAIB HO JAYEIN?", [("Sochiye, aap subah", "duniya ka kya hoga?", 0)]),
+            ("burj_khalifa_10_saal", "BURJ KHALIFA", "10 SAAL BAAD?", [("Lekin ek saal ke baad bhi", "khari reh sakengi?", 266), ("Das saal guzar", "apni jagah kharay honge.", 312)]),
+            ("pehle_24_ghante", "PEHLE 24 GHANTE", "KYA HOGA?", [("Insaanon ke ghaib hote hi", "ghar ko mutasir karega.", 57)]),
+            ("ek_hafta_jaanwar", "1 HAFTE BAAD", "JAANWARON KA KYA HOGA?", [("Ek hafta guzar", "bara asar dikhayegi.", 101)]),
+            ("ek_mahina_nature", "1 MAHINE MEIN", "NATURE WAPAS AAYEGI", [("Ek mahina guzar", "bunyaad banengi.", 145)]),
+            ("chhe_mahine", "6 MAHINE BAAD", "SHEHAR KAISE HONGE?", [("Chhe mahine guzar", "kharab ho chuki hogi.", 186)]),
+            ("ek_saal_nuclear", "1 SAAL BAAD", "NUCLEAR PLANTS KA KYA?", [("Ek saal guzar chuka", "khari reh sakengi?", 230)]),
+            ("paanch_saal", "5 SAAL BAAD", "GHAR GIRNE LAGENGE", [("Paanch saal guzar", "abhi bhi kharay honge.", 273)]),
+            ("das_saal_jungle", "10 SAAL MEIN", "SHEHAR JUNGLE BAN JAYENGE", [("Das saal guzar", "sadi guzar jayegi.", 312)]),
+            ("50_saal_pehchan_nahi", "50 SAAL BAAD", "APNA SHEHAR PEHCHAN NAHI PAOGE", [("Aadhi sadi", "pehchan na sake.", 351)]),
+            ("100_saal", "100 SAAL BAAD", "KYA BACHEGA?", [("Ek sadi guzar chuki", "bohat lamba hota hai.", 387)]),
+            ("500_saal", "500 SAAL BAAD", "SHEHAR PAANI MEIN", [("Paanch sau saal", "baqi reh gayi hogi", 425)]),
+            ("1000_saal_koi_dhoonde", "1000 SAAL BAAD", "KOI HUMEIN DHOONDE TO?", [("Ek hazaar saal", "nature ka hissa ban chuke honge.", 459)]),
+            ("10000_saal_chaand", "10,000 SAAL BAAD", "SIRF CHAAND PAR NISHAN", [("Das hazaar saal", "abhi mojood hon.", 488)]),
+            ("earth_behtar", "KYA EARTH HAMARE BAGHAIR", "BEHTAR HAI?", [("Ab zara sochiye", "comments mein zaroor batayein.", 525)]),
+            ("jaanwar_shehar_par_qabza", "KYA JAANWAR SHEHRON", "PAR QABZA KAR LENGE?", [("Kya jangli jaanwar", "qabza kar lenge?", 41), ("Lekin jungle ke jaanwaron", "azaadi se ghoom rahe honge.", 127), ("Doosri taraf jangli jaanwar ab", "azaadi se ghoom rahe hain.", 256), ("Parks ab ghane", "kamzor kar rahi hongi.", 290)]),
+            ("nature_qabza", "KYA NATURE EARTH", "WAPAS LE LEGI?", [("Aur kya nature", "qabze mein le legi?", 43), ("Ab nature shehron", "bharna shuru ho gaya.", 163), ("Ab shehar jungle", "se dhak gayi hain.", 314), ("Jahan kabhi factories", "pehchan na sake.", 377)]),
+        ],
+    },
+}
+
+
+def norm(t):
+    return re.sub(r"[^a-z0-9-]", "", t.lower())
+
+
+def find(words, phrase, near, after=None, window=12):
+    ph = [norm(x) for x in phrase.split()]
+    best = None
+    for k in range(len(words) - len(ph) + 1):
+        if after is not None and k < after:
+            continue
+        if [norm(w["text"]) for w in words[k:k + len(ph)]] == ph:
+            d = abs(words[k]["s"] - near)
+            if after is not None:
+                return k
+            if d <= window and (best is None or d < best[0]):
+                best = (d, k)
+    if best is None:
+        raise SystemExit(f"phrase nahi mila: {phrase!r} @ {near}")
+    return best[1]
+
+
+def snap(words, sp, ep, near):
+    i = find(words, sp, near)
+    j = find(words, ep, near, after=i) + len(ep.split()) - 1
+    s = words[i]["s"] - 0.06
+    if i > 0:
+        s = max(s, words[i - 1]["e"] + 0.02)
+    e = words[j]["e"] + 0.15
+    if j + 1 < len(words):
+        e = min(e, words[j + 1]["s"] - 0.02)
+    return round(max(0.0, s), 3), round(e, 3), " ".join(w["text"] for w in words[i:j + 1])
+
+
+for vid, p in PLANS.items():
+    words = json.loads((ROOT / f"src/{vid}Caps.json").read_text(encoding="utf-8"))
+    clips = []
+    for n, (slug, l1, l2, segs) in enumerate(p["clips"], 1):
+        rs = [snap(words, sp, ep, near) for sp, ep, near in segs]
+        dur = sum(e - s for s, e, _ in rs)
+        clips.append({"n": n, "slug": slug, "hook": [l1, l2], "segs": [[s, e] for s, e, _ in rs],
+                      "dur": round(dur, 1), "text": [t for _, _, t in rs]})
+        print(f"{vid} #{n:02d} {dur:5.1f}s {slug}")
+    out = {k: v for k, v in p.items() if k != "clips"}
+    out.update(vid=vid, clips=clips)
+    (ROOT / f"clips/{vid}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
