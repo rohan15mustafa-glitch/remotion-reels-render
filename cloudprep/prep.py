@@ -4,7 +4,8 @@ import re, subprocess, statistics, json, sys, wave
 from pathlib import Path
 vid, D, O = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]); O.mkdir(parents=True, exist_ok=True)
 W = Path("work"); W.mkdir(exist_ok=True)
-clips = sorted(D.glob("*.mp4"), key=lambda p: int(re.match(r"\d+", p.name).group()))
+clips = sorted([p for p in D.glob("*.mp4") if p.stat().st_size > 10000], key=lambda p: int(re.match(r"\d+", p.name).group()))
+print("SKIPPED (khaali):", [p.name for p in D.glob("*.mp4") if p.stat().st_size <= 10000], flush=True)
 print(len(clips), "clips", flush=True)
 def yavg(p):
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", "fps=1,scale=160:-1,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"], capture_output=True, text=True)
