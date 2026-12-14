@@ -11,7 +11,11 @@ def yavg(p):
     v = [float(x) for x in re.findall(r"YAVG=([\d.]+)", r.stdout + r.stderr)]
     return statistics.mean(v) if v else 0
 def vdur(p):
-    return float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout)
+    o = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=duration,nb_read_packets,r_frame_rate", "-of", "json", str(p)], capture_output=True, text=True).stdout
+    st = json.loads(o)["streams"][0]
+    try: return float(st["duration"])
+    except Exception:
+        n, d = st["r_frame_rate"].split("/"); return int(st["nb_read_packets"]) / (float(n) / float(d))
 ys = [yavg(c) for c in clips]; target = statistics.median(ys)
 lst, t, joins, names = [], 0.0, [], []
 for i, (c, y) in enumerate(zip(clips, ys)):
