@@ -52,6 +52,28 @@ PLANS = {
             ("nature_qabza", "KYA NATURE EARTH", "WAPAS LE LEGI?", [("Aur kya nature", "qabze mein le legi?", 43), ("Ab nature shehron", "bharna shuru ho gaya.", 163), ("Ab shehar jungle", "se dhak gayi hain.", 314), ("Jahan kabhi factories", "pehchan na sake.", 377)]),
         ],
     },
+    "v1214": {
+        "mode": "aroll", "src": "FINAL_EDIT_v1214.mp4", "aroll": "v1214.mp4", "tag": "render-v1214",
+        "clips": [
+            ("marte_dimagh_ki_recording", "PEHLI BAAR MARTE HUE", "DIMAGH KI RECORDING", [("Ek hospital ka", "recording ho gayi.", 0)]),
+            ("7_minute_sach_ya_afwah", "MARNE KE BAAD DIMAGH", "7 MINUTE ZINDA?", [("Marne ke baad insaan", "dobara dekhta hai.", 71), ("To kya dimagh exactly", "shuru ho jata hai.", 346), ("Isi liye doctors", "bana diya.", 361)]),
+            ("dil_ruka_20_second", "DIL RUKNE KE", "SIRF 20 SECOND BAAD", [("Ab ek ajeeb", "bujh gayi.", 130)]),
+            ("marte_dimagh_mein_toofan", "MARTE DIMAGH MEIN", "ACHANAK TOOFAN", [("Saal 2013.", "bhi zyada thi.", 181)]),
+            ("coma_ke_4_mareez", "COMA KE 4 MAREEZ", "2 MEIN YE HUA", [("Isliye 2023 mein", "film hai?", 229)]),
+            ("wave_of_death", "MAUT KI LEHER", "WAVE OF DEATH", [("Phir kuch minute baad", "ja raha ho.", 295)]),
+            ("neurons_foran_nahi_marte", "OXYGEN BAND HUI", "NEURONS PHIR BHI ZINDA", [("Saal 2018.", "leher uthti hai.", 268)]),
+            ("cpr_ke_ek_ghante_baad", "DIL RUKA THA", "1 GHANTE BAAD BHI...", [("Saal 2023 mein", "ek ehsaas.", 377)]),
+            ("maut_switch_nahi", "MAUT EK SWITCH NAHI", "DIMMER HAI", [("Iska matlab ye", "jalti rehti hai.", 416), ("Yani jab aankhein", "sun rahe hon.", 457)]),
+            ("behosh_insaan_sunta_hai", "KYA BEHOSH INSAAN", "SUN SAKTA HAI?", [("Saal 2020.", "reh sakta hai.", 430)]),
+            ("aakhri_awaaz", "AAKHRI WAQT MEIN", "WOH SUN RAHE HOTE HAIN?", [("Yani jab aankhein", "awaaz ho sakti hai.", 457), ("To aaj apne", "ke qabil hon.", 604)]),
+            ("yale_brainex", "MAUT KE 4 GHANTE BAAD", "DIMAGH KE CELLS CHAL PADE", [("Saal 2019.", "kaam kar rahe the.", 486)]),
+            ("dmt_theory", "MARTE WAQT ROSHNI", "KYUN DIKHTI HAI?", [("To sawal ye hai:", "sirf afwah?", 46), ("Ek aur theory", "Ya kahin aur?", 516)]),
+            ("87_saal_ke_buzurg", "MAUT SE 30 SECOND PEHLE", "AUR 30 SECOND BAAD", [("Woh 87 saal", "research chahiye.", 544)]),
+            ("science_ka_andhera_kamra", "MAUT KA RAAZ SCIENCE", "KYUN NAHI JAANTI?", [("Duniya mein har", "chal rahi thi.", 85)]),
+            ("zindagi_ki_film", "ZINDAGI KI FILM", "AANKHON KE SAAMNE?", [("Dil ka daura.", "recording ho gayi.", 29), ("Aur unhe wahi", "baar chalata ho.", 556)]),
+            ("flat_line_ke_peeche", "FLAT LINE KE BAAD BHI", "KUCH CHAL RAHA THA", [("Bahut arse tak", "paa rahi thin.", 168), ("Jo hua, usne", "bhi zyada thi.", 193)]),
+        ],
+    },
 }
 
 
@@ -88,7 +110,10 @@ def snap(words, sp, ep, near):
     return round(max(0.0, s), 3), round(e, 3), " ".join(w["text"] for w in words[i:j + 1])
 
 
+import sys
 for vid, p in PLANS.items():
+    if sys.argv[1:] and vid not in sys.argv[1:]:
+        continue
     words = json.loads((ROOT / f"src/{vid}Caps.json").read_text(encoding="utf-8"))
     clips = []
     for n, (slug, l1, l2, segs) in enumerate(p["clips"], 1):
