@@ -177,22 +177,22 @@
    "morph": 0
   },
   {
-   "at": 68.187,
+   "at": 69.207,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 68.437,
-   "box": "BUBBLE",
-   "morph": 0
-  },
-  {
-   "at": 68.49900000000001,
+   "at": 69.20700000000001,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 70.78699999999999,
+   "at": 69.457,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 70.949,
    "box": "FULL",
    "morph": 0
   },
@@ -797,47 +797,62 @@
    "morph": 0
   },
   {
-   "at": 578.772,
+   "at": 584.212,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 578.772,
+   "at": 590.492,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 590.492,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 578.772,
+   "at": 597.092,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 597.092,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 578.772,
+   "at": 604.292,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 604.292,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 578.772,
+   "at": 609.572,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 609.572,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 578.772,
+   "at": 616.212,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 616.212,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 582.2520000000001,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 585.412,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 585.9720000000001,
+   "at": 619.692,
    "box": "FULL",
    "morph": 0
   }
@@ -989,14 +1004,14 @@
   },
   {
    "at": 68.099,
-   "dur": 0.4,
+   "dur": 1.108,
    "kind": "chapter",
    "num": "01",
    "title": "7 minute ki afwah"
   },
   {
-   "at": 68.187,
-   "dur": 2.6,
+   "at": 69.207,
+   "dur": 1.742,
    "img": "socialmedia",
    "kind": "full",
    "title": "Viral post",
@@ -1232,20 +1247,20 @@
   },
   {
    "at": 203.909,
-   "dur": 12.42,
-   "kind": "fact",
-   "label": "HAIRAT",
-   "text": "Zinda chooh se bhi",
-   "hi": "ZYADA ACTIVITY"
-  },
-  {
-   "at": 203.909,
    "dur": 8.72,
    "kind": "full",
    "img": "orchestra",
    "title": "Ek saath, ek taal",
    "tone": "teal",
    "nobub": true
+  },
+  {
+   "at": 212.629,
+   "dur": 3.7,
+   "kind": "fact",
+   "label": "HAIRAT",
+   "text": "Zinda chooh se bhi",
+   "hi": "ZYADA ACTIVITY"
   },
   {
    "at": 216.729,
@@ -1480,6 +1495,7 @@
    "kind": "cnsplit",
    "from": 7,
    "value": 4,
+   "hi": "4-6",
    "imgs": [
     "socialmedia",
     "hypoxia"
@@ -1487,7 +1503,7 @@
    "label": "7 MINUTE",
    "lines": [
     "minute zinda — afwah",
-    "4-6 minute: pakka nuqsaan"
+    "minute mein pakka nuqsaan shuru"
    ]
   },
   {
@@ -1558,7 +1574,7 @@
    "kind": "counter",
    "value": 1,
    "label": "GHANTA",
-   "sub": "CPR ke baad bhi activity",
+   "sub": "CPR shuru hone ke baad bhi activity",
    "side": "R",
    "tone": "teal"
   },
@@ -1868,7 +1884,7 @@
    "nobub": true
   },
   {
-   "at": 578.772,
+   "at": 584.212,
    "dur": 6.28,
    "kind": "full",
    "img": "clock",
@@ -1877,7 +1893,7 @@
    "nobub": true
   },
   {
-   "at": 578.772,
+   "at": 590.492,
    "dur": 6.6,
    "kind": "full",
    "img": "eegwave",
@@ -1886,7 +1902,7 @@
    "nobub": true
   },
   {
-   "at": 578.772,
+   "at": 597.092,
    "dur": 7.2,
    "kind": "full",
    "img": "dream",
@@ -1895,7 +1911,7 @@
    "nobub": true
   },
   {
-   "at": 578.772,
+   "at": 604.292,
    "dur": 5.28,
    "kind": "full",
    "img": "ch_hand",
@@ -1904,7 +1920,7 @@
    "nobub": true
   },
   {
-   "at": 578.772,
+   "at": 609.572,
    "dur": 6.64,
    "kind": "full",
    "img": "hair",
@@ -1913,7 +1929,7 @@
    "nobub": true
   },
   {
-   "at": 578.772,
+   "at": 616.212,
    "dur": 3.48,
    "kind": "full",
    "img": "ch_memories",
@@ -1922,7 +1938,7 @@
    "nobub": true
   },
   {
-   "at": 578.9720000000001,
+   "at": 616.412,
    "dur": 3.28,
    "kind": "float",
    "title": "Subscribe",
@@ -1977,7 +1993,7 @@
   26.699,
   43.899,
   53.609,
-  68.187,
+  69.207,
   91.726,
   122.92500000000001,
   155.779,
@@ -1997,12 +2013,12 @@
   505.916,
   560.066,
   578.772,
-  578.772,
-  578.772,
-  578.772,
-  578.772,
-  578.772,
-  578.772
+  584.212,
+  590.492,
+  597.092,
+  604.292,
+  609.572,
+  616.212
  ],
  "flashes": [
   29.389,
@@ -2115,14 +2131,14 @@
    0.3
   ],
   [
-   67.937,
-   "whoosh/air-woosh.mp3",
-   0.3
-  ],
-  [
    68.099,
    "impact/whoosh-deep-impact.mp3",
    0.32
+  ],
+  [
+   68.957,
+   "whoosh/air-woosh.mp3",
+   0.3
   ],
   [
    70.969,
@@ -2300,12 +2316,12 @@
    0.3
   ],
   [
-   203.909,
+   212.629,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   203.989,
+   212.709,
    "click/select-click.mp3",
    0.4
   ],
@@ -2735,37 +2751,37 @@
    0.3
   ],
   [
-   578.522,
+   583.962,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   578.522,
+   590.242,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   578.522,
+   596.842,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   578.522,
+   604.042,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   578.522,
+   609.322,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   578.522,
+   615.962,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   579.0720000000001,
+   616.5120000000001,
    "pop/dry-pop-up.mp3",
    0.25
   ]

@@ -42,8 +42,8 @@ EVENTS = [
     {"at": 68.77, "dur": 1.1, "kind": "freeze", "title": "GHADI"},
 
     # ---------- 01 7 MINUTE KI AFWAH ----------
-    {"at": 71.6, "dur": 1.0, "kind": "chapter", "num": "01", "title": "7 minute ki afwah"},
-    {"at": 72.58, "dur": 2.6, "img": "socialmedia", "kind": "full", "title": "Viral post", "icon": "eye", "tone": "teal"},
+    {"at": 72.4, "dur": 1.2, "kind": "chapter", "num": "01", "title": "7 minute ki afwah"},
+    {"at": 73.6, "dur": 1.8, "img": "socialmedia", "kind": "full", "title": "Viral post", "icon": "eye", "tone": "teal"},
     {"at": 75.5, "dur": 8.7, "img": "rumor", "kind": "side", "side": "L", "title": "Internet ka daawa", "sub": "VIRAL POST",
      "lines": ["Dimagh 7 minute zinda", "Poori zindagi ki yaadein"], "icon": "warn", "tone": "amber"},
     {"at": 84.71, "dur": 3.0, "img": "ch_memories", "kind": "float", "title": "Khoobsurat bhi", "sub": "aur darawna bhi", "tone": "amber", "side": "R"},
@@ -109,8 +109,8 @@ EVENTS = [
     # ---------- 06 7 MINUTE — SACH? ----------
     {"at": 340.15, "dur": 1.2, "kind": "chapter", "num": "06", "title": "7 minute — sach?"},
     {"at": 343.9, "dur": 0.9, "kind": "freeze", "title": "NAHI"},
-    {"at": 348.5, "dur": 6.9, "kind": "cnsplit", "from": 7, "value": 4, "imgs": ["socialmedia", "hypoxia"], "label": "7 MINUTE",
-     "lines": ["minute zinda — afwah", "4-6 minute: pakka nuqsaan"]},
+    {"at": 348.5, "dur": 6.9, "kind": "cnsplit", "from": 7, "value": 4, "hi": "4-6", "imgs": ["socialmedia", "hypoxia"], "label": "7 MINUTE",
+     "lines": ["minute zinda — afwah", "minute mein pakka nuqsaan shuru"]},
     {"at": 356.26, "dur": 7.5, "img": "cpr", "kind": "side", "side": "R", "title": "CPR", "sub": "JITNI JALDI, UTNA BEHTAR",
      "lines": ["Har minute = neurons kam"], "icon": "warn", "tone": "red"},
     {"at": 365.28, "dur": 2.1, "img": "socialmedia", "kind": "float", "title": "Gol kar ke: 7", "tone": "amber", "side": "L"},
@@ -121,7 +121,7 @@ EVENTS = [
     {"at": 374.15, "dur": 9.8, "img": "defib", "kind": "side", "side": "L", "title": "AWARE II · 2023", "sub": "DR. SAM PARNIA",
      "lines": ["Maut ke kinare ke tajurbe", "US + UK hospitals"], "icon": "brain", "tone": "teal"},
     {"at": 384.58, "dur": 8.4, "img": "heartattack", "kind": "full", "title": "Dil ruka · CPR jaari", "icon": "warn", "tone": "red", "side": "L"},
-    {"at": 397.15, "dur": 6.5, "kind": "counter", "value": 1, "label": "GHANTA", "sub": "CPR ke baad bhi activity", "side": "R", "tone": "teal"},
+    {"at": 397.15, "dur": 6.5, "kind": "counter", "value": 1, "label": "GHANTA", "sub": "CPR shuru hone ke baad bhi activity", "side": "R", "tone": "teal"},
     {"at": 405.35, "dur": 10.7, "img": "dream", "kind": "side", "side": "R", "title": "Jo bach gaye", "sub": "YAADEIN",
      "lines": ["Kuch cheezein yaad", "Pura safar", "Bas ek ehsaas"], "icon": "eye", "tone": "amber"},
     {"at": 416.58, "dur": 6.3, "img": "switch", "kind": "full", "title": "Switch nahi...", "icon": "light", "tone": "red"},

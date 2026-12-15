@@ -1011,7 +1011,7 @@ const CNSplit: React.FC<{ ev: Ev }> = ({ ev }) => {
   return (
     <AbsoluteFill style={{ background: "#0b0b0a", opacity: out }}>
       {half(0, "AFWAH", `${a}`, true)}
-      {half(1, "SACH", `${Math.round(n)}`, false)}
+      {half(1, "SACH", f >= 34 && ev.hi ? ev.hi : `${Math.round(n)}`, false)}
       <div style={{ position: "absolute", left: W / 2 - 2, top: 0, width: 4, height: H * drop, background: P.amber, boxShadow: `0 0 18px ${P.amber}` }} />
       <CNBug topic={ev.label ?? "7 MINUTE"} />
     </AbsoluteFill>

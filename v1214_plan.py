@@ -38,11 +38,11 @@ for it in INSERTS:
     with wave.open(str(w)) as f:
         vd = f.getnframes() / f.getframerate()
     INS.append({**it, "pn": it["at"], "vd": round(vd, 3), "D": round(vd + 2 * PAD, 3)})
-def shift_new(tn):
-    return sum(i["D"] for i in INS if i["pn"] < tn - 1e-6)
-def remap(t):
+def shift_new(tn, start=False):  # start=True: jo cheez theek insert ki jagah SHURU ho woh insert ke BAAD aati hai
+    return sum(i["D"] for i in INS if i["pn"] < tn + (1e-6 if start else -1e-6))
+def remap(t, start=False):
     tn = old2new(t)
-    return round(remap_new(tn) + shift_new(tn), 3)
+    return round(remap_new(tn) + shift_new(tn, start), 3)
 def remapj(tn):
     return round(remap_new(tn) + shift_new(tn), 3)
 def remap_new(t):
@@ -59,7 +59,7 @@ def remap_new(t):
 # ---- captions: har line ke words, lambai ke hisaab se time ----
 caps = []
 for a, b, text in LINES:
-    s, e = remap(a), remap(b)
+    s, e = remap(a, True), remap(b)
     if e - s < 0.15:
         continue
     words = text.split()
@@ -69,13 +69,14 @@ for a, b, text in LINES:
         d = (e - s) * (len(w) + 2) / tot
         caps.append({"text": w, "s": round(t, 3), "e": round(t + d, 3)})
         t += d
-for i in INS:
-    s0 = remapj(i["pn"]) + PAD
+for n, i in enumerate(INS):
+    # ek hi jagah par kai inserts -> ek ke baad ek (vcut jaisi tarteeb)
+    i["cut"] = round(remapj(i["pn"]) + sum(x["D"] for x in INS[:n] if x["pn"] == i["pn"]), 3)
+    s0 = i["cut"] + PAD
     words = i["text"].split(); tot = sum(len(w) + 2 for w in words); t = s0
     for w in words:
         d = i["vd"] * (len(w) + 2) / tot
         caps.append({"text": w, "s": round(t, 3), "e": round(t + d, 3)}); t += d
-    i["cut"] = remapj(i["pn"])
 caps.sort(key=lambda c: c["s"])
 DUR = round(DUR + sum(i["D"] for i in INS), 3)
 Path("analysis/v1214.inserts.json").write_text(json.dumps([{"pn": i["pn"], "vs": i.get("vs", i["pn"]), "D": i["D"], "wav": f"public/v1214vo/{i['key']}.wav"} for i in INS]))
@@ -86,7 +87,7 @@ evs = []
 for ev in EVENTS:
     ev = dict(ev)
     raw = ev["at"]
-    a = remap(raw)
+    a = remap(raw, True)
     b = remap(raw + ev["dur"])
     ev["at"], ev["dur"] = a, round(max(0.4, b - a), 3)
     if "cellsAt" in ev:
