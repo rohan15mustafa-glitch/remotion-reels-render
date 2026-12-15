@@ -9,8 +9,10 @@ on:
       aroll: { description: "a-roll file name (public/a-roll/...)", required: true }
       frames: { description: "Total frames", required: true }
       out: { description: "Final file name", required: true }
+      clips_vid: { description: "Render ke baad clips.yml chalao (v1214), khali = nahi", required: false, default: "" }
 permissions:
   contents: write
+  actions: write
 env:
   GH_TOKEN: ${{ github.token }}
 jobs:
@@ -63,3 +65,6 @@ jobs:
           ffmpeg -v error -y -i video.mp4 -i "${{ inputs.aroll }}" -i parts/musicsfx.wav -filter_complex "[1:a]aresample=48000,atrim=0:$D[v];[2:a]aresample=48000,atrim=0:$D[m];[v][m]amix=inputs=2:normalize=0:duration=first[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "${{ inputs.out }}"
           for t in 1 2 3 4 5; do gh release upload "${{ inputs.tag }}" "${{ inputs.out }}" --clobber -R ${{ github.repository }} && break; echo "upload retry $t"; sleep 20; done
           gh release view "${{ inputs.tag }}" -R ${{ github.repository }} --json assets -q ".assets[].name" | grep -qx "${{ inputs.out }}"
+      - name: Clips shuru
+        if: ${{ inputs.clips_vid != '' }}
+        run: gh workflow run clips.yml -R ${{ github.repository }} -f vid=${{ inputs.clips_vid }}

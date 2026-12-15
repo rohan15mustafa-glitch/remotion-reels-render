@@ -920,7 +920,7 @@
   {
    "at": 26.699,
    "dur": 2.6,
-   "img": "ch_beep",
+   "img": "ch_flat",
    "kind": "full",
    "title": "Beep!",
    "sub": "Monitor par alarm",
@@ -942,7 +942,7 @@
   {
    "at": 32.939,
    "dur": 3.8,
-   "img": "ch_flat",
+   "img": "eeg",
    "kind": "side",
    "side": "L",
    "title": "Machine chalti rahi",
@@ -1066,7 +1066,7 @@
   {
    "at": 99.576,
    "dur": 7.4,
-   "img": "icu",
+   "img": "ventilator",
    "kind": "side",
    "side": "R",
    "title": "Tajurba mumkin nahi",
@@ -1387,7 +1387,7 @@
    "at": 275.883,
    "dur": 6.56,
    "kind": "full",
-   "img": "icu",
+   "img": "ch_room",
    "title": "Koi umeed nahi",
    "tone": "red",
    "nobub": true
@@ -1936,16 +1936,6 @@
    "title": "Subscribe",
    "tone": "red",
    "nobub": true
-  },
-  {
-   "at": 616.412,
-   "dur": 3.28,
-   "kind": "float",
-   "title": "Subscribe",
-   "sub": "Agli video: baal aur nakhun ka sach",
-   "icon": "light",
-   "tone": "red",
-   "side": "R"
   }
  ],
  "punch": [
@@ -2779,11 +2769,6 @@
    615.962,
    "whoosh/air-woosh.mp3",
    0.3
-  ],
-  [
-   616.5120000000001,
-   "pop/dry-pop-up.mp3",
-   0.25
   ]
  ],
  "amber": [

@@ -932,7 +932,7 @@ const musicVolAt = (tAbs: number, m: { at: number; dur: number; vol: number }) =
 // V1 Caption News: slam captions + freeze + bug + brackets + timecode
 const CNBug: React.FC<{ topic: string }> = ({ topic }) => (
   <div style={{ position: "absolute", left: 34, top: 30, display: "flex", alignItems: "stretch", boxShadow: "0 8px 24px rgba(0,0,0,0.5)" }}>
-    <div style={{ background: P.amber, color: "#000", fontFamily: "'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>SACH YA AFWAH</div>
+    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>SACH YA AFWAH</div>
     <div style={{ background: "#0b0b0a", color: P.white, ...cond, fontSize: 20, padding: "6px 14px", textTransform: "uppercase" }}>{topic}</div>
   </div>
 );
@@ -974,7 +974,7 @@ const CNSlam: React.FC<{ ev: Ev }> = ({ ev }) => {
           {words.map((w, i) => {
             const isHi = hi && hi.split(" ").includes(w.toLowerCase().replace(/[.,?!:]/g, ""));
             return (
-              <span key={i} style={{ position: "relative", display: "inline-block", margin: "0 12px", fontFamily: "'Arial Black', Arial", fontSize: 104, color: isHi ? "#0b0b0a" : P.white, textShadow: isHi ? undefined : "0 6px 20px rgba(0,0,0,0.7)", textTransform: "uppercase" }}>
+              <span key={i} style={{ position: "relative", display: "inline-block", margin: "0 12px", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 104, color: isHi ? "#0b0b0a" : P.white, textShadow: isHi ? undefined : "0 6px 20px rgba(0,0,0,0.7)", textTransform: "uppercase" }}>
                 {isHi ? <span style={{ position: "absolute", left: -10, right: -10, top: 8, bottom: 4, background: P.amber, clipPath: `inset(0 ${(1 - wipe) * 100}% 0 0)`, zIndex: -1 }} /> : null}
                 <span style={{ position: "relative", color: isHi ? (wipe > 0.5 ? "#0b0b0a" : P.white) : undefined }}>{w}</span>
               </span>
@@ -1003,8 +1003,8 @@ const CNSplit: React.FC<{ ev: Ev }> = ({ ev }) => {
         {imgs[i] ? <Img src={staticFile(`v1214img/${imgs[i]}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : null}
       </div>
       <div style={{ position: "absolute", inset: 0, background: tint ? "rgba(140,10,10,0.35)" : "rgba(0,0,0,0.25)" }} />
-      <div style={{ position: "absolute", left: 40, top: 110, background: tint ? P.red : P.amber, color: tint ? "#fff" : "#000", fontFamily: "'Arial Black', Arial", fontSize: 30, padding: "4px 16px" }}>{lbl}</div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 230, textAlign: "center", fontFamily: "'Arial Black', Arial", fontSize: 150, color: P.white, textShadow: "0 8px 30px #000" }}>{val}</div>
+      <div style={{ position: "absolute", left: 40, top: 110, background: tint ? P.red : P.amber, color: tint ? "#fff" : "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 30, padding: "4px 16px" }}>{lbl}</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 230, textAlign: "center", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 150, color: P.white, textShadow: "0 8px 30px #000" }}>{val}</div>
       <div style={{ position: "absolute", left: 30, right: 30, top: 430, textAlign: "center", ...cond, fontSize: 40, color: P.white, textTransform: "uppercase", textShadow: "0 4px 14px #000" }}>{(ev.lines ?? [])[i]}</div>
     </div>
   );
@@ -1028,15 +1028,15 @@ const CNLedger: React.FC<{ ev: Ev }> = ({ ev }) => {
   const dash = interpolate(f, [12, 34], [0, 1], clamp);
   const cross = interpolate(f, [32, 40], [0, 1], clamp);
   return (
-    <div style={{ position: "absolute", left: 600 + x, top: 110, width: 600, opacity: out }}>
+    <div style={{ position: "absolute", left: 800 + x, top: 110, width: 440, opacity: out }}>
       {[0, 1, 2, 3].map((i) => <div key={i} style={{ position: "absolute", left: -120 - i * 40, top: 60 + i * 50, width: 100 + i * 30, height: 3, background: "rgba(255,176,32,0.5)", opacity: interpolate(f, [0, 10, 14], [1, 1, 0], clamp) }} />)}
-      <div style={{ background: "#151512", border: "1px solid rgba(255,255,255,0.12)", boxShadow: "0 24px 60px rgba(0,0,0,0.6)", padding: "22px 30px 26px 70px", position: "relative", backgroundImage: "repeating-linear-gradient(180deg, transparent 0 39px, rgba(255,255,255,0.07) 39px 40px)" }}>
+      <div style={{ background: "#151512", border: "1px solid rgba(255,255,255,0.12)", boxShadow: "0 24px 60px rgba(0,0,0,0.6)", padding: "20px 20px 22px 70px", position: "relative", backgroundImage: "repeating-linear-gradient(180deg, transparent 0 39px, rgba(255,255,255,0.07) 39px 40px)" }}>
         <div style={{ position: "absolute", left: 46, top: 0, bottom: 0, width: 2, background: P.red }} />
         <div style={{ position: "absolute", left: 52, top: 0, bottom: 0, width: 2, background: P.red }} />
         <div style={{ ...cond, fontSize: 24, color: P.amber, letterSpacing: 3, textTransform: "uppercase" }}>{ev.label}</div>
-        <div style={{ fontFamily: "'Arial Black', Arial", fontSize: 130, color: P.white, lineHeight: 1.05 }}>{Number.isInteger(v) ? Math.round(n).toLocaleString("en-US") : n.toFixed(1)}<span style={{ fontSize: 44, color: P.amber, marginLeft: 12 }}>{ev.hi}</span></div>
+        <div style={{ fontFamily: "Impact, 'Arial Black', Arial", fontSize: 130, color: P.white, lineHeight: 1.05 }}>{Number.isInteger(v) ? Math.round(n).toLocaleString("en-US") : n.toFixed(1)}<span style={{ fontSize: 44, color: P.amber, marginLeft: 12 }}>{ev.hi}</span></div>
         <div style={{ fontFamily: FONT, fontSize: 24, color: "rgba(255,255,255,0.85)" }}>{ev.sub}</div>
-        <svg width={500} height={60} style={{ marginTop: 10 }}>
+        <svg viewBox="0 0 500 60" width={340} height={42} style={{ marginTop: 10 }}>
           <path d="M5 40 C 120 0, 260 60, 420 20" stroke={P.amber} strokeWidth={3} fill="none" strokeDasharray="10 8" pathLength={1} style={{ strokeDasharray: `${dash} 1` }} />
           <g transform="translate(450 22)" opacity={cross}><line x1={-16} y1={-16} x2={16} y2={16} stroke={P.red} strokeWidth={6} /><line x1={16} y1={-16} x2={-16} y2={16} stroke={P.red} strokeWidth={6} /></g>
         </svg>
@@ -1107,13 +1107,13 @@ const CDGrid: React.FC<{ ev: Ev; words: Word[] }> = ({ ev, words }) => {
       })}
       {nImg === 0 ? cell(rightX, M, rightW, topH, ev.at - 1, <div style={{ width: rightW, height: topH, display: "flex", alignItems: "center", justifyContent: "center", ...cond, fontSize: 60, color: "rgba(255,255,255,0.25)" }}>{ev.title}</div>, "STANDBY", false, "sb") : null}
       {cell(M, M + topH + G, 560, H - topH - G - 2 * M, ev.at - 1, (
-        <div style={{ padding: "18px 24px" }}>
+        <div style={{ padding: "42px 24px 0" }}>
           <div style={{ fontFamily: "Consolas, monospace", fontSize: 14, color: OR, letterSpacing: 2 }}>{ev.label ?? "DIL RUKNE KE BAAD"}</div>
           <CDClock secs={secs} />
         </div>
       ), "T+ LIVE", true, "clk")}
       {cell(rightX, M + topH + G, rightW, H - topH - G - 2 * M, ev.at - 1, (
-        <div style={{ padding: "16px 22px" }}>
+        <div style={{ padding: "42px 22px 0" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 8, fontFamily: "Consolas, monospace", fontSize: 14, color: OR }}>
             <span style={{ width: 10, height: 10, borderRadius: 10, background: P.red, opacity: f % 30 < 18 ? 1 : 0.3 }} />NARRATOR
           </div>
