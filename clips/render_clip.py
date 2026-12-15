@@ -28,7 +28,7 @@ SRC = sys.argv[3]
 AROLL = sys.argv[4] if len(sys.argv) > 4 else None
 VID, MODE = spec["vid"], spec["mode"]
 LIMIT = int(os.environ.get("CLIP_TEST_FRAMES", "0"))  # local test ke liye
-caps = json.loads((ROOT / f"src/{VID}Caps.json").read_text(encoding="utf-8"))
+caps = json.loads((ROOT / "src" / spec.get("caps", f"{VID}Caps.json")).read_text(encoding="utf-8"))
 plan = json.loads((ROOT / f"src/{VID}Plan.json").read_text(encoding="utf-8"))
 EVENTS = plan["events"]
 IMG = ROOT / f"public/{VID}img"
@@ -196,7 +196,7 @@ for k, (a, n) in enumerate(segs):
     cmd += ["-ss", f"{a:.3f}", "-t", f"{d:.4f}", "-vn", "-i", SRC]
     fc.append(f"[{k + 1}:a]aresample=48000,apad,atrim=0:{d:.4f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:d=0.015,afade=t=out:st={max(0, d - 0.015):.4f}:d=0.015[a{k}]")
-fc.append("".join(f"[a{k}]" for k in range(len(segs))) + f"concat=n={len(segs)}:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]")
+fc.append("".join(f"[a{k}]" for k in range(len(segs))) + f"concat=n={len(segs)}:v=0:a=1,aresample=48000[a]")
 cmd += ["-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[a]",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out_file)]
