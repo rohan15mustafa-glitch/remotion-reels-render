@@ -1,5 +1,5 @@
 """v1214: LINES + EVENTS (RAW timeline) -> cut timeline par remap -> src/v1214Caps.json + src/v1214Plan.json"""
-import json
+import json, math
 from pathlib import Path
 from v1214_lines import LINES
 from v1214_events import EVENTS, AMBER, RED, CHAPTERS, MUSIC, SILENCE_HITS, END_AT, DROPS, INSERTS
@@ -23,6 +23,8 @@ for a, b in json.loads(Path("analysis/v1214.silkeep.json").read_text()):
                 nxt.append((db, y))
         segs = nxt
     keep += [s for s in segs if s[1] - s[0] > 0.12]
+# har cut 24fps frame par: video aur aawaz ka tukra bilkul barabar -> concat mein drift 0
+keep = [(round(a * 24) / 24, round(b * 24) / 24) for a, b in keep]
 Path("analysis/v1214.keep.json").write_text(json.dumps(keep))
 DUR = round(sum(b - a for a, b in keep), 3)  # inserts baad mein jode jaate hain
 
@@ -37,7 +39,7 @@ for it in INSERTS:
         continue
     with wave.open(str(w)) as f:
         vd = f.getnframes() / f.getframerate()
-    INS.append({**it, "pn": it["at"], "vd": round(vd, 3), "D": round(vd + 2 * PAD, 3)})
+    INS.append({**it, "pn": it["at"], "vd": round(vd, 3), "D": math.ceil((vd + 2 * PAD) * 24) / 24})
 def shift_new(tn, start=False):  # start=True: jo cheez theek insert ki jagah SHURU ho woh insert ke BAAD aati hai
     return sum(i["D"] for i in INS if i["pn"] < tn + (1e-6 if start else -1e-6))
 def remap(t, start=False):
@@ -49,11 +51,11 @@ def remap_new(t):
     off = 0.0
     for a, b in keep:
         if t < a:
-            return round(off, 3)
+            return round(off, 4)
         if t <= b:
             return round(off + t - a, 3)
         off += b - a
-    return round(off, 3)
+    return round(off, 4)
 
 
 # ---- captions: har line ke words, lambai ke hisaab se time ----

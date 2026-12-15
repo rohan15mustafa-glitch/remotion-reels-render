@@ -8,6 +8,7 @@ ins = sorted(json.loads(Path(insf).read_text()), key=lambda i: i["pn"])
 inputs = ["-i", raw]
 for i in ins:
     inputs += ["-i", str(Path(vodir) / Path(i["wav"]).name)]
+H = 0.5 / 24  # aadha frame: trim hamesha sahi frame uthaye
 segs, placed = [], set()
 for a, b in k:
     for j, i in enumerate(ins):
@@ -26,13 +27,19 @@ parts, labels = [], ""
 for n, s in enumerate(segs):
     if s[0] == "raw":
         _, a, b = s
-        parts.append(f"[0:v]trim=start={a:.4f}:end={b:.4f},setpts=PTS-STARTPTS[v{n}];[0:a]atrim=start={a:.4f}:end={b:.4f},asetpts=PTS-STARTPTS[a{n}]")
+        parts.append(f"[0:v]trim=start={max(0, a - H):.6f}:end={b - H:.6f},setpts=PTS-STARTPTS[v{n}];[0:a]atrim=start={a:.6f}:end={b:.6f},asetpts=PTS-STARTPTS[a{n}]")
     else:
         i = ins[s[1]]; vs, D = i.get("vs", i["pn"]), i["D"]
-        parts.append(f"[0:v]trim=start={vs:.4f}:end={vs + D:.4f},setpts=PTS-STARTPTS[v{n}];[{s[1] + 1}:a]loudnorm=I=-18.3:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay=200|200,apad,atrim=0:{D:.4f},asetpts=PTS-STARTPTS[a{n}]")
+        parts.append(f"[0:v]trim=start={max(0, vs - H):.6f}:end={vs + D - H:.6f},setpts=PTS-STARTPTS[v{n}];[{s[1] + 1}:a]loudnorm=I=-18.3:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay=200|200,apad,atrim=0:{D:.6f},asetpts=PTS-STARTPTS[a{n}]")
     labels += f"[v{n}][a{n}]"
 fc = ";".join(parts) + f";{labels}concat=n={len(segs)}:v=1:a=1[v][a];[v]fps=30[vo]"
 Path("vcut_fc.txt").write_text(fc)
 subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex_script", "vcut_fc.txt", "-map", "[vo]", "-map", "[a]",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", outp], check=True)
+want = sum(b - a for a, b in k) + sum(i["D"] for i in ins)
+for st in ("v:0", "a:0"):
+    got = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", st, "-show_entries", "stream=duration", "-of", "csv=p=0", outp], capture_output=True, text=True).stdout)
+    print(st, "want", round(want, 3), "got", got, flush=True)
+    if abs(got - want) > 0.08:
+        sys.exit("DRIFT! a-roll plan ke barabar nahi")
 print("VCUTDONE", round(sum(b - a for a, b in k) + sum(i["D"] for i in ins), 3), "inserts", len(ins))
