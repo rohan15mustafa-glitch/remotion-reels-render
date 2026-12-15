@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 W, H, FPS = 1080, 1920, 30
@@ -111,16 +111,27 @@ def broll(t):
         if s <= t < e:
             if name not in _img:
                 im = Image.open(IMG / f"{name}.jpg").convert("RGB")
-                sc = max(W * 1.1 / im.width, H * 1.1 / im.height)
-                _img[name] = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
-            src = _img[name]
+                c = max(W / im.width, H / im.height)  # cover (nisbat kabhi na bigre)
+                bg = im.resize((int(im.width * c) + 1, int(im.height * c) + 1), Image.LANCZOS)
+                l, tp = (bg.width - W) // 2, (bg.height - H) // 2
+                bg = bg.crop((l, tp, l + W, tp + H))
+                if im.width / im.height > 0.8:  # chauri tasveer: poori dikhe, peeche dhundla
+                    bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(40))).enhance(0.45)
+                    c = min(W * 1.35 / im.width, 1150 / im.height)
+                    fg = im.resize((int(im.width * c * 1.08), int(im.height * c * 1.08)), Image.LANCZOS)
+                else:
+                    fg = None
+                _img[name] = (bg, fg)
+            bg, fg = _img[name]
             k = (t - s) / max(0.1, e - s)
-            z = 1.0 - 0.08 * k  # slow zoom out
-            cw, ch = int(src.width * z), int(src.height * z)
-            x0, y0 = (src.width - cw) // 2, (src.height - ch) // 2
-            pic = src.crop((x0, y0, x0 + cw, y0 + ch)).resize((int(W * 1.1), int(H * 1.1)), Image.BILINEAR)
-            l, tp = (pic.width - W) // 2, (pic.height - H) // 2
-            pic = pic.crop((l, tp, l + W, tp + H))
+            z = 1.0 - 0.07 * k  # slow zoom out
+            if fg is None:
+                cw, ch = W * z, H * z
+                pic = bg.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+            else:
+                f2 = fg.resize((int(fg.width * z), int(fg.height * z)), Image.BILINEAR)
+                pic = bg.copy()
+                pic.paste(f2, ((W - f2.width) // 2, 720 - f2.height // 2))
             fade = max(0.0, min(1.0, (t - s) / 0.25, (e - t) / 0.25))
             return pic, fade
     return None, 0.0
