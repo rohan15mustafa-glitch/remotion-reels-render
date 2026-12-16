@@ -233,6 +233,8 @@ for rj in raw_joins:
         if seq[0] == last:
             seq.append(seq.pop(0))
     k = seq.pop(0)
+    if k in ("echo", "strips") and any(e["kind"] in BGK and e["at"] - 0.5 <= t <= e["at"] + e["dur"] + 0.5 for e in evs):
+        k = "zoom" if last != "zoom" else "defocus"  # ghost/pattiyan sirf jab speaker poori screen par ho
     joins.append([round(t, 3), k])
     last = k
 music = []

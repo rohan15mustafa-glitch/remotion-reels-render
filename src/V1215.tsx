@@ -445,19 +445,20 @@ const StageC: React.FC<{ ev: Ev }> = ({ ev }) => {
 // Layout D: full graphic cutaway (speaker bubble on top)
 const BigCutaway: React.FC<{ ev: Ev }> = ({ ev }) => {
   const f = useCurrentFrame();
+  const low = /^(en_|gd_|of_|ym_|dz_exam)/.test(ev.img ?? ""); // chehra na chhupe
   const col = toneC(ev.tone);
   const txt = interpolate(f, [3, 16], [0, 1], { ...clamp, easing: easeOut });
   return (
     <AbsoluteFill>
       {ev.img ? <ImgPlate img={ev.img} /> : ev.icon === "sun" ? <SunPlate /> : <GridBg tone={col} seed={ev.title ?? "d"} />}
-      {ev.img ? <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 70%)" }} /> : null}
-      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", textAlign: "center" }}>
+      {ev.img ? <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 70%)", opacity: low ? 0.35 : 1 }} /> : null}
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: low ? "flex-end" : "center", paddingBottom: low ? 178 : 0, textAlign: "center" }}>
         {ev.icon && ev.icon !== "sun" && !ev.img ? (
           <div style={{ marginBottom: 20, transform: `scale(${spring({ frame: f, fps: V1215_FPS, config: { damping: 12 } })})` }}>
             <Icon name={ev.icon} color={col} size={150} />
           </div>
         ) : null}
-        <div style={{ ...cond, fontSize: 120, lineHeight: 0.95, color: ev.icon === "sun" && !ev.img ? "#1b1206" : P.white, textShadow: ev.img ? "0 6px 24px #000" : undefined, letterSpacing: 6 * txt, opacity: txt, textTransform: "uppercase", maxWidth: 1100 }}>{ev.title}</div>
+        <div style={{ ...cond, fontSize: low ? 78 : 120, lineHeight: 0.95, color: ev.icon === "sun" && !ev.img ? "#1b1206" : P.white, textShadow: ev.img ? "0 6px 24px #000" : undefined, letterSpacing: 6 * txt, opacity: txt, textTransform: "uppercase", maxWidth: 1100 }}>{ev.title}</div>
         {ev.sub ? (
           <div style={{ marginTop: 22, background: col, color: "#000", ...cond, fontSize: 32, padding: "6px 20px", clipPath: `inset(0 ${(1 - interpolate(f, [12, 22], [0, 1], clamp)) * 100}% 0 0)` }}>{ev.sub}</div>
         ) : null}
@@ -733,6 +734,7 @@ const Captions: React.FC = () => {
   let left = 0;
   let right = 0;
   if (bg?.kind === "side" || bg?.kind === "end") top = 662;
+  if (EVENTS.some((e) => e.kind === "agecurve" && t >= e.at && t < e.at + e.dur)) top = 632;
   if (bg?.kind === "stageC") {
     if (bg.side === "R") right = 600;
     else left = 600;
@@ -1187,7 +1189,7 @@ const EchoFx: React.FC<{ ev: Ev }> = ({ ev }) => {
         </AbsoluteFill>
       ))}
       <AbsoluteFill style={{ opacity: 0.16 * k, backgroundImage: "repeating-linear-gradient(0deg, rgba(0,0,0,0.9) 0 2px, transparent 2px 5px)" }} />
-      <div style={{ position: "absolute", left: 40, top: 60, display: "flex", alignItems: "center", gap: 12, opacity: k }}>
+      <div style={{ position: "absolute", left: 40, top: 118, display: "flex", alignItems: "center", gap: 12, opacity: k, whiteSpace: "nowrap" }}>
         <svg width={44} height={44} viewBox="0 0 44 44" style={{ transform: `rotate(${-f * 7}deg)` }}>
           <path d="M22 6 A16 16 0 1 1 7 16" fill="none" stroke={P.amber} strokeWidth={5} strokeLinecap="round" />
           <path d="M1 18 L8 8 L15 19 Z" fill={P.amber} />
@@ -1264,7 +1266,7 @@ const Blueprint: React.FC<{ ev: Ev }> = ({ ev }) => {
   const card = (i: number, x: number, o: number, d: number) => (
     <div style={{ position: "absolute", left: x, top: 120, width: cw, opacity: o }}>
       <div style={{ width: cw, height: 380, position: "relative", overflow: "hidden", border: "2px solid rgba(255,255,255,0.25)" }}>
-        <Img src={staticFile(`v1215img/${ev.imgs?.[i]}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: `brightness(${0.75 - 0.4 * m}) saturate(${1 - 0.7 * m})`, transform: `scale(${1.04 + f * 0.0003})` }} />
+        <Img src={staticFile(`v1215img/${ev.imgs?.[i]}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: `brightness(${0.95 - 0.35 * m}) saturate(${1 - 0.5 * m})`, transform: `scale(${1.04 + f * 0.0003})` }} />
         <div style={{ position: "absolute", inset: 0 }}>
           <Plan2D k={Math.max(0, d)} col={m > 0.6 ? P.amber : P.teal} />
         </div>
