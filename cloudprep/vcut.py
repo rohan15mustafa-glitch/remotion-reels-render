@@ -30,7 +30,7 @@ for n, s in enumerate(segs):
         parts.append(f"[0:v]trim=start={max(0, a - H):.6f}:end={b - H:.6f},setpts=PTS-STARTPTS[v{n}];[0:a]atrim=start={a:.6f}:end={b:.6f},asetpts=PTS-STARTPTS[a{n}]")
     else:
         i = ins[s[1]]; vs, D = i.get("vs", i["pn"]), i["D"]
-        parts.append(f"[0:v]trim=start={max(0, vs - H):.6f}:end={vs + D - H:.6f},setpts=PTS-STARTPTS[v{n}];[{s[1] + 1}:a]loudnorm=I=-18.3:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay=200|200,apad,atrim=0:{D:.6f},asetpts=PTS-STARTPTS[a{n}]")
+        parts.append(f"[0:v]trim=start={max(0, vs - H):.6f}:end={vs + D - H:.6f},setpts=PTS-STARTPTS[v{n}];[{s[1] + 1}:a]loudnorm=I={i.get('lufs', -18.3)}:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay={round(i.get('pad', 0.2) * 1000)}|{round(i.get('pad', 0.2) * 1000)},apad,atrim=0:{D:.6f},asetpts=PTS-STARTPTS[a{n}]")
     labels += f"[v{n}][a{n}]"
 fc = ";".join(parts) + f";{labels}concat=n={len(segs)}:v=1:a=1[v][a];[v]fps=30[vo]"
 Path("vcut_fc.txt").write_text(fc)
