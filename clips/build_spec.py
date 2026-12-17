@@ -74,6 +74,28 @@ PLANS = {
             ("flat_line_ke_peeche", "FLAT LINE KE BAAD BHI", "KUCH CHAL RAHA THA", [("Bahut arse tak", "paa rahi thin.", 168), ("Jo hua, usne", "bhi zyada thi.", 193)]),
         ],
     },
+    "v1215": {
+        "mode": "aroll", "src": "FINAL_EDIT_v1215.mp4", "aroll": "v1215.mp4", "tag": "render-v1215",
+        "clips": [
+            ("clinic_kabhi_gaye_hi_nahi", "WOH CLINIC KABHI GAYE HI NAHI", "PHIR BHI SAB YAAD THA", [("Saal 2000.", "Aaj iska jawab milega.", 0)]),
+            ("deja_vu_kya_hai", "YE SAB PEHLE HO CHUKA HAI?", "98% LOGON KE SAATH HUA", [("Nayi jagah, naye", "pehle ho chuka hai.", 25), ("Is ehsaas ka", "saath hua hai.", 38)]),
+            ("doctor_z_apna_mareez", "EK DOCTOR JO", "KHUD APNA MAREEZ THA", [("Pehla suraagh ek", "Diagnosis wohi nikli.", 87)]),
+            ("dimagh_ka_chhota_nishan", "DIMAGH KA EK CHHOTA NISHAN", "AUR ZINDAGI REPEAT", [("Doctor Z ko mirgi", "pakad nahi paata tha.", 100), ("1894 mein Doctor", "paida kiya ja sakta hai?", 129)]),
+            ("bijli_se_deja_vu", "BIJLI KA EK JHATKA", "AUR DEJA VU SHURU", [("Asal sawal yeh tha:", "entorhinal cortex kehte hain.", 146)]),
+            ("dimagh_ka_chowkidar", "DIMAGH KA CHOWKIDAR", "JO GHALTI KARTA HAI", [("Naam mushkil hai,", "video game se mila.", 182)]),
+            ("the_sims_deja_ville", "EK VIDEO GAME NE", "DEJA VU PAKAR LIYA", [("Iska jawab ek video", "sab se zyada hota tha.", 216)]),
+            ("dost_ka_ghar", "PEHLI BAAR AAYE HO", "PHIR BHI SAB YAAD?", [("Nayi jagah, naye", "pehle ho chuka hai.", 25), ("Har cheez pehle is", "yaad ghayab.", 190), ("Ab ise apni zindagi", "dekha kahan tha.", 254)]),
+            ("kya_mustaqbil_dikhta_hai", "KYA DEJA VU", "MUSTAQBIL DIKHATA HAI?", [("Lekin abhi sab se", "tukka laga rahe thay.", 274)]),
+            ("dimagh_ka_dhoka", "DIMAGH AAPKO", "DHOKA DE RAHA HAI", [("Mujhe yeh bhi pata", "kya hone wala hai.", 281), ("Aap soch rahe hoge,", "jhoota ehsaas hai.", 313)]),
+            ("waqt_ke_chakkar_mein", "23 SAAL KA LARKA", "WAQT KE CHAKKAR MEIN PHANSA", [("Agar yeh ehsaas shuru", "chakkar ban gaya.", 346)]),
+            ("jamais_vu_test", "YE TEST ABHI KARO", "LAFZ AJNABI BAN JAYEGA", [("Ab tak humne dekha", "sochne par majboor karta hai.", 407)]),
+            ("jawani_mein_zyada", "DEJA VU JAWANI MEIN", "ZYADA KYUN HOTA HAI?", [("Lekin ab aata hai", "Hum yahan kabhi nahi aaye.", 455)]),
+            ("ghalti_nahi_awaaz", "DEJA VU DIMAGH KI", "GHALTI NAHI HAI", [("Is se ek zabardast", "pakde jaane ki awaaz hai.", 490)]),
+            ("buzurg_ko_yaqeen_kyun", "BUZURG KO SHAK NAHI", "YAQEEN KYUN THA?", [("Saal 2000.", "Aur yeh sab ghalat tha.", 0), ("Yaad hai shuru wale", "Bas yehi farq hai.", 501)]),
+            ("pichle_janam_ki_yaad", "PICHLE JANAM KI YAAD?", "YA MUSTAQBIL KI JHALAK?", [("Ab zara socho.", "soch badal dega.", 22), ("Lekin science ke liye", "pakda kaise jaye?", 75), ("To agli baar jab", "pakde jaane ki awaaz hai.", 519)]),
+        ],
+    },
+
 }
 
 
