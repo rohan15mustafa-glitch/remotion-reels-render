@@ -134,7 +134,7 @@ _e = find("Agar is kahani", cur); END_AT = round(WORDS[_e[0]][1], 2) if _e else 
 X("channel subscribe karo", 5.0, "sub")
 END = {"lines": ["TAALE", "COLLAR", "BHAROSA"], "title": "DUNIYA KA", "sub": "AKHRI DIN?"}
 SILENCE_HITS = []
-DROPS = list(_D)
+DROPS = list(_D) + [(40.94, 41.20), (379.70, 380.10), (569.34, 569.80), (572.53, 572.84)]  # jumle ke beech saans/khamoshi
 _at = {c["name"][:2]: c["at"] for c in CHAPTERS}
 _M = [("00", "mystery-echoes.mp3", .08), ("01", "dark-unforgiven.mp3", .07), ("02", "curiosity-staring-at-night-sky.mp3", .08), ("03", "documentary-discover.mp3", .075), ("04", "dark-vampires-in-the-city.mp3", .07), ("05", "tech-cyberpunk-city-2.mp3", .06), ("06", "mystery-fragments-of-bangkok.mp3", .08), ("07", "horror-piano.mp3", .07), ("08", "sad-fallen.mp3", .07)]
 _M = [(_at[n], f, v) for n, f, v in _M if n in _at]

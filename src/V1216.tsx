@@ -105,7 +105,7 @@ const lerpBox = (a: Box, b: Box, k: number): Box => {
 };
 const boxAt = (t: number): Box => {
   let i = 0;
-  while (i + 1 < KEYS.length && KEYS[i + 1].at <= t) i++;
+  while (i + 1 < KEYS.length && S(KEYS[i + 1].at) <= Math.round(t * V1216_FPS)) i++; // event wali hi frame rounding
   const cur = KEYS[i];
   if (i === 0 || cur.morph === 0) return cur.b;
   return lerpBox(KEYS[i - 1].b, cur.b, ease((t - cur.at) / cur.morph));
@@ -1036,7 +1036,7 @@ const CNSplit: React.FC<{ ev: Ev }> = ({ ev }) => {
   const half = (i: number, lbl: string, val: string, tint: boolean) => (
     <div style={{ position: "absolute", left: i ? W / 2 + 2 : 0, top: 0, width: W / 2 - 2, height: H, overflow: "hidden", clipPath: `inset(${(1 - open) * 50}% 0 ${(1 - open) * 50}% 0)` }}>
       <div style={{ position: "absolute", inset: 0, filter: tint ? "saturate(0.2) sepia(0.5) hue-rotate(-30deg) brightness(0.6)" : "brightness(0.75)" }}>
-        {imgs[i] ? <Img src={staticFile(`v1216img/${imgs[i]}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : null}
+        {imgs[i] ? <Img src={staticFile(`v1216img/${imgs[i]}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.03 + f * 0.0005})` }} /> : null}
       </div>
       <div style={{ position: "absolute", inset: 0, background: tint ? "rgba(140,10,10,0.35)" : "rgba(0,0,0,0.25)" }} />
       <div style={{ position: "absolute", left: 40, top: 110, background: tint ? P.red : P.amber, color: tint ? "#fff" : "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 30, padding: "4px 16px" }}>{lbl}</div>
@@ -1447,8 +1447,7 @@ const DepthFx: React.FC<{ ev: Ev }> = ({ ev }) => {
 const BG_KINDS = new Set(["full", "stageC", "chapter", "freeze", "side", "end", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth"]);
 export const V1216: React.FC = () => {
   const f = useCurrentFrame();
-  const t = f / V1216_FPS;
-  const nowEv = EVENTS.filter((e) => t >= e.at && t < e.at + e.dur);
+  const nowEv = EVENTS.filter((e) => f >= S(e.at) && f < S(e.at + e.dur)); // Sequence wali hi rounding
   const fullBg = nowEv.some((e) => BG_KINDS.has(e.kind));
   const sfx = plan.sfx as [number, string, number][];
   return (
