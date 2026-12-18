@@ -556,7 +556,7 @@ const MiniMap: React.FC<{ ev: Ev }> = ({ ev }) => {
   const inn = spring({ frame: f, fps: V1216_FPS, config: { damping: 14 } });
   const out = interpolate(f, [durationInFrames - 8, durationInFrames], [1, 0], clamp);
   const z = interpolate(f, [0, 40], [1, 2.2], { ...clamp, easing: easeOut });
-  const proj = geoMercator().scale(420 * z).center([lon, lat + 0.6]).translate([sz / 2, sz / 2]);
+  const proj = geoMercator().scale((ev.speed ?? 420) * z).center([lon, lat + 0.6]).translate([sz / 2, sz / 2]);
   const path = geoPath(proj);
   const k = proj([lon, lat]) ?? [sz / 2, sz / 2];
   const pulse = (f % 30) / 30;
@@ -1070,7 +1070,7 @@ const CNLedger: React.FC<{ ev: Ev }> = ({ ev }) => {
         <div style={{ position: "absolute", left: 46, top: 0, bottom: 0, width: 2, background: P.red }} />
         <div style={{ position: "absolute", left: 52, top: 0, bottom: 0, width: 2, background: P.red }} />
         <div style={{ ...cond, fontSize: 24, color: P.amber, letterSpacing: 3, textTransform: "uppercase" }}>{ev.label}</div>
-        <div style={{ fontFamily: "Impact, 'Arial Black', Arial", fontSize: 130, color: P.white, lineHeight: 1.05 }}>{Number.isInteger(v) ? Math.round(n).toLocaleString("en-US") : n.toFixed(1)}<span style={{ fontSize: 44, color: P.amber, marginLeft: 12 }}>{ev.hi}</span></div>
+        <div style={{ fontFamily: "Impact, 'Arial Black', Arial", fontSize: 130, color: P.white, lineHeight: 1.05 }}>{Number.isInteger(v) ? Math.round(n).toLocaleString("en-US") : n.toFixed(1)}{String(v).length + (ev.hi ?? "").length > 8 ? <div style={{ fontSize: 44, color: P.amber }}>{ev.hi}</div> : <span style={{ fontSize: 44, color: P.amber, marginLeft: 12 }}>{ev.hi}</span>}</div>
         <div style={{ fontFamily: FONT, fontSize: 24, color: "rgba(255,255,255,0.85)" }}>{ev.sub}</div>
         <svg viewBox="0 0 500 60" width={340} height={42} style={{ marginTop: 10 }}>
           <path d="M5 40 C 120 0, 260 60, 420 20" stroke={P.amber} strokeWidth={3} fill="none" strokeDasharray="10 8" pathLength={1} style={{ strokeDasharray: `${dash} 1` }} />
@@ -1416,7 +1416,7 @@ const DepthFx: React.FC<{ ev: Ev }> = ({ ev }) => {
   });
   const total = ev.value ?? rows.length;
   const depth = Math.round((pos / Math.max(1, rows.length)) * total);
-  const y = -pos * FH;
+  const y = 150 * Math.min(1, pos) - pos * FH; // chalti manzil screen ke beech
   return (
     <AbsoluteFill style={{ background: "#0b0e13", overflow: "hidden" }}>
       <div style={{ position: "absolute", left: 0, right: 0, top: 0, transform: `translateY(${y}px)` }}>
@@ -1506,7 +1506,7 @@ export const V1216: React.FC = () => {
         else if (ev.kind === "ledger") el = <CNLedger ev={ev} />;
         else if (ev.kind === "face") el = <FaceCard ev={ev} />;
         else if (ev.kind === "sub") el = (
-          <AbsoluteFill style={{ transform: "translate(380px, -340px) scale(2)", transformOrigin: "140px 664px" }}>
+          <AbsoluteFill style={{ transform: "translate(-50px, -170px) scale(2)", transformOrigin: "140px 664px" }}>
             <Subscribe />
           </AbsoluteFill>
         );

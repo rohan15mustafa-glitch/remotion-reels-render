@@ -40,7 +40,8 @@ CHAPTERS = [{"at": 0, "name": "00 · REGISTAN, 2017"}]
 def ch(a, n, t):
     k = len(EVENTS); X(a, 1.15, "chapter", num=n, title=t)
     if len(EVENTS) > k: CHAPTERS.append({"at": EVENTS[-1]["at"], "name": f"{n} · {t.upper()}"})
-def side(a, b, img, s, title, sub, *l, tone="teal", icon="question", **k): X(a, b, "side", img=img, side=s, title=title, sub=sub, lines=list(l), tone=tone, icon=icon, **k)
+PORTRAIT = {"rushkoff", "zuck", "thiel", "hoffman", "trump", "karenhao"}  # chehra upar, naam neeche
+def side(a, b, img, s, title, sub, *l, tone="teal", icon="question", **k): X(a, b, "side", img=img + "_p" if img in PORTRAIT else img, side=s, title=title, sub=sub, lines=list(l), tone=tone, icon=icon, **k)
 def full(a, b, img, title, sub=None, tone="amber", s="R", **k): X(a, b, "full", img=img, title=title, sub=sub, tone=tone, side=s, **k)
 def face(a, b, img, title, sub, s="R"): X(a, b, "face", img=img, title=title, sub=sub, side=s)
 def slam(a, b, lines, hi, sub, label): X(a, b, "cnslam", lines=lines, hi=hi, sub=sub, label=label)
@@ -66,20 +67,20 @@ full("Mausam ki tabahi", 1.2, "storm", "Mausam", tone="red"); full("khaane ki ka
 full("nuclear jung", 1.1, "nuke", "Nuclear jung", tone="red", s="L"); full("koi aisa computer hack", "band kar de", "hacker", "Computer hack", tone="teal")
 fact("Yeh sirf yeh pooch", "khud kaise bachenge", "ASAL BAAT", "Tabahi se nahi,", "BACHNE KA SAWAL")
 # ---------- 02 HAWAII ----------
-ch("Hawaii mein ek", "02", "Hawaii ka raaz"); X("jazeera hai Kauai", 3.2, "minimap", lon=-159.5, lat=22.05, place="KAUAI · HAWAII")
+ch("Hawaii mein ek", "02", "Hawaii ka raaz"); X("jazeera hai Kauai", 3.2, "minimap", lon=-159.5, lat=22.05, speed=45, place="KAUAI · HAWAII")
 full("Hara bhara", "ghira hua", "napali", "Kauai", "Hawaii, America", tone="teal"); date("Yahan 2014", "shuru hua", "2014 · KO'OLAU RANCH")
 side("Maalik the", "tech founder", "zuck", "R", "Mark Zuckerberg", "FACEBOOK KE FOUNDER", "Ko'olau Ranch, Kauai", tone="amber", icon="eye")
 num("Zameen takreeban 1,400", "sama jaayein", 1400, "ACRE", "kai gaon sama jaayein"); full("chhe foot oonchi", "dekh sake", "wall", "6 foot oonchi deewar", s="L")
 date("Phir December 2023", "Wired magazine", "DEC 2023 · WIRED MAGAZINE")
-X("Do bade mansions", "concrete se bhara hua", "depth", cells=["Do bade mansions", "Un se ek tunnel", "zameen ke neeche", "Apni bijli", "Darwaza metal"], title="KO'OLAU RANCH · ANDAZAN NAQSHA", sub="ZAMEEN KE NEECHE", imgs=["napali", "tunnel_ai", "bo_bunker", "pantry", "blastdoor"], lines=["2 MANSION", "TUNNEL", "5,000 SQ FT PANNAH GAAH", "BIJLI + KHAANA", "METAL + CONCRETE DARWAZA"])
+X("Do bade mansions", "concrete se bhara hua", "depth", cells=["Do bade mansions", "Un se ek tunnel", "zameen ke neeche", "Apni bijli", "Darwaza metal"], title="KO'OLAU RANCH · ANDAZAN NAQSHA", sub="ZAMEEN KE NEECHE", imgs=["napali", "tunnel_ai", "bo_bunker", "pantry", "gu_door"], lines=["2 MANSION", "TUNNEL", "5,000 SQ FT PANNAH GAAH", "BIJLI + KHAANA", "METAL + CONCRETE DARWAZA"])
 X("lagat 270 million", "se zyada", "ledger", label="ZAMEEN + TAMEER", value=270, hi="MILLION DOLLAR", sub="Ko'olau Ranch · se zyada", **{"from": 0})
 side("carpenters aur electricians", "NDA sign karwaya gaya", "carpenter", "L", "NDA", "RAAZ RAKHNE KA MUAHIDA", "Andar kya ban raha hai?", "Batana mana hai", tone="red", icon="shield")
-X("khufia bunker hai", "jaisa shelter hai", "stageC", img="zuck", side="L", title="Nahi, chhota sa shelter", sub="Basement jaisa")
+X("khufia bunker hai", "jaisa shelter hai", "stageC", img="zuck_s", side="L", title="Nahi, chhota sa shelter", sub="Basement jaisa")
 slam("Basement ke liye", "karwata hai", ["BASEMENT KE LIYE", "NDA KAUN KARWATA HAI?"], "nda", "AAP KHUD SOCHO", "HAWAII")
 # ---------- 03 THIEL ----------
 ch("Asal kahani to", "03", "12 din ki shehriyat"); side("Ek billionaire", "mein se ek", "thiel", "R", "Peter Thiel", "PAYPAL KE CO-FOUNDER", "Facebook ke shuru ke investor", tone="amber", icon="eye")
 num("1,300 se zyada", "padte hain", 1300, "DIN SE ZYADA", "aam aadmi ke liye, 5 saal mein", "teal"); date("ko 2011 mein", "mil gayi", "2011 · NEW ZEALAND")
-X("Sirf baarah din", 2.6, "cnsplit", imgs=["nz", "thiel"], vals=["1,300+", "12"], tags=["AAM AADMI", "THIEL"], lines=["din lazmi", "din guzaare"], label="SHEHRIYAT")
+X("Sirf baarah din", 2.6, "cnsplit", imgs=["nz", "queenstown"], vals=["1,300+", "12"], tags=["AAM AADMI", "THIEL"], lines=["din lazmi", "din guzaare"], label="SHEHRIYAT")
 X("New Zealand hi kyun", 3.2, "minimap", lon=172.5, lat=-41, place="NEW ZEALAND"); full("Bade mulkon se door", "ugaane wala mulk", "queenstown", "Sab se door", "Apna khaana khud ugata hai", tone="teal")
 side("LinkedIn ke co-founder", "raaz khola", "hoffman", "L", "Reid Hoffman", "LINKEDIN KE CO-FOUNDER", "Raaz khud khola", tone="teal", icon="eye")
 num("takreeban aadhe log", "apocalypse insurance", 50, "FISAD (TAKREEBAN)", "super ameer log"); X("qayamat ka beema", 2.2, "glossary", img="fallout", title="Apocalypse insurance", sub="Qayamat ka beema", side="L")
@@ -108,7 +109,7 @@ X("pandrah manzil gehri", "sab kuch", "depth", cells=["pandrah manzil gehri", "7
 X("Aadhi manzil ki", "3 million dollar", "cnsplit", imgs=["condo", "silo"], vals=["$1.5M", "$3M"], tags=["AADHI MANZIL", "POORI MANZIL"], lines=["15 lakh dollar", "30 lakh dollar"], label="SURVIVAL CONDO")
 side("Vivos naam ki", "rakhe hain", "igloo", "L", "Vivos", "SOUTH DAKOTA", "Takreeban 600 fauji bunker", "Doosri Jung-e-Azeem ke", tone="amber", icon="shield")
 num("99 saal ki", "dollar ki hai", 55, "HAZAAR DOLLAR", "99 saal ki lease"); fact("doctor ya engineer", "mil sakta hai", "MAZEDAAR", "Hunar hai to", "DISCOUNT BHI")
-side("Atlas Survival Shelters", "bunker becha", "blastdoor", "R", "Atlas Survival Shelters", "RON HUBBARD · DEC 2026", "Aaj hi ek bunker becha", "Takreeban 2 million dollar", tone="amber", icon="warn")
+side("Atlas Survival Shelters", "bunker becha", "tunnel_ai", "R", "Atlas Survival Shelters", "RON HUBBARD · DEC 2026", "Aaj hi ek bunker becha", "Takreeban 2 million dollar", tone="amber", icon="warn")
 full("jaise Titanic par", "elaan kar de", "titanic", "Titanic"); full("jahaz doobne wala", "wala hai", "sinking", "Jahaz doobne wala hai", tone="red", s="L"); full("Achanak har kisi", "jacket chahiye", "lifejacket", "Life jacket chahiye", tone="teal")
 full("Khaana jama ho", "ho gaya", "pantry", "Khaana jama", s="L"); q("Lekin ek cheez", "rahi thi", "MASLA")
 # ---------- 07 GUARD ----------

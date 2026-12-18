@@ -1375,7 +1375,7 @@
    "at": 58.695,
    "dur": 4.347,
    "kind": "side",
-   "img": "rushkoff",
+   "img": "rushkoff_p",
    "side": "R",
    "title": "The Event",
    "sub": "EK CODE WORD",
@@ -1457,6 +1457,7 @@
    "kind": "minimap",
    "lon": -159.5,
    "lat": 22.05,
+   "speed": 45,
    "place": "KAUAI · HAWAII"
   },
   {
@@ -1479,7 +1480,7 @@
    "at": 94.08,
    "dur": 2.253,
    "kind": "side",
-   "img": "zuck",
+   "img": "zuck_p",
    "side": "R",
    "title": "Mark Zuckerberg",
    "sub": "FACEBOOK KE FOUNDER",
@@ -1526,7 +1527,7 @@
     "tunnel_ai",
     "bo_bunker",
     "pantry",
-    "blastdoor"
+    "gu_door"
    ],
    "lines": [
     "2 MANSION",
@@ -1572,7 +1573,7 @@
    "at": 137.493,
    "dur": 5.34,
    "kind": "stageC",
-   "img": "zuck",
+   "img": "zuck_s",
    "side": "L",
    "title": "Nahi, chhota sa shelter",
    "sub": "Basement jaisa"
@@ -1600,7 +1601,7 @@
    "at": 149.587,
    "dur": 4.871,
    "kind": "side",
-   "img": "thiel",
+   "img": "thiel_p",
    "side": "R",
    "title": "Peter Thiel",
    "sub": "PAYPAL KE CO-FOUNDER",
@@ -1632,7 +1633,7 @@
    "kind": "cnsplit",
    "imgs": [
     "nz",
-    "thiel"
+    "queenstown"
    ],
    "vals": [
     "1,300+",
@@ -1670,7 +1671,7 @@
    "at": 178.95,
    "dur": 3.508,
    "kind": "side",
-   "img": "hoffman",
+   "img": "hoffman_p",
    "side": "L",
    "title": "Reid Hoffman",
    "sub": "LINKEDIN KE CO-FOUNDER",
@@ -1715,7 +1716,7 @@
    "at": 200.13,
    "dur": 3.787,
    "kind": "side",
-   "img": "trump",
+   "img": "trump_p",
    "side": "R",
    "title": "Donald Trump",
    "sub": "2016 · ELECTION KI JEET",
@@ -1922,7 +1923,7 @@
    "at": 283.615,
    "dur": 6.218,
    "kind": "side",
-   "img": "karenhao",
+   "img": "karenhao_p",
    "side": "L",
    "title": "Karen Hao",
    "sub": "JOURNALIST · KITAAB",
@@ -2127,7 +2128,7 @@
    "at": 382.91,
    "dur": 7.34,
    "kind": "side",
-   "img": "blastdoor",
+   "img": "tunnel_ai",
    "side": "R",
    "title": "Atlas Survival Shelters",
    "sub": "RON HUBBARD · DEC 2026",
@@ -2351,7 +2352,7 @@
    "at": 469.11,
    "dur": 8.39,
    "kind": "side",
-   "img": "rushkoff",
+   "img": "rushkoff_p",
    "side": "R",
    "title": "Rushkoff ka jawab",
    "sub": "ABHI SE",

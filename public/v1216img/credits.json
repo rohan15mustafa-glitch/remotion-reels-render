@@ -458,5 +458,40 @@
   "file": "tunnel_ai.jpg",
   "license": "AI generated",
   "artist": ""
+ },
+ "rushkoff_p": {
+  "file": "Sxsw-20230311-rushkoff-PORTRAIT.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Fuzheado"
+ },
+ "zuck_p": {
+  "file": "P20260929DT-1655_(55561811540)_(cropped_2).jpg",
+  "license": "Public domain",
+  "artist": "The White House"
+ },
+ "thiel_p": {
+  "file": "Peter_Thiel_on_March_5_2026.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Kantei (The Prime Minister Office of Japan)"
+ },
+ "hoffman_p": {
+  "file": "2022_Reid_Hoffman_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "artist": "U.S. Secretary of Defense"
+ },
+ "trump_p": {
+  "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+  "license": "Public domain",
+  "artist": "Daniel Torok"
+ },
+ "karenhao_p": {
+  "file": "Karen_Hao_at_author_talk_on_\"Empire_of_AI_Dreams_and_Nightmares_in_Sam_Altman's_OpenAI\"_at_Politics_and_Prose.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sdkb"
+ },
+ "zuck_s": {
+  "file": "P20260929DT-1655_(55561811540)_(cropped_2).jpg",
+  "license": "Public domain",
+  "artist": "The White House"
  }
 }
