@@ -12,7 +12,7 @@ env:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     strategy:
       fail-fast: true
       matrix:
@@ -44,15 +44,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "horror/${{ inputs.vid }}" }
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_intro" }
       - uses: actions/download-artifact@v4
         with: { path: parts, merge-multiple: true }
       - name: Jodo + aawaz
         run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null
           for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done
-          ffmpeg -v error -y -f concat -safe 0 -i list.txt -i "horror/${{ inputs.vid }}/mix.flac" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "${{ inputs.out }}"
+          # channel ka intro (Teesri Saans) har video ke shuru mein; mix.flac mein intro ki jagah MAT chhoro
+          A="horror/${{ inputs.vid }}/mix.flac"; I=horror/_intro/intro.mp4
+          if [ -f "$I" ] && [ "${{ inputs.vid }}" != "ts_intro" ]; then
+            ffmpeg -v error -y -i "$I" -an -c:v libx264 -threads 1 -preset fast -crf 22 -pix_fmt yuv420p -r 24 intro_v.mp4
+            V=$(ffprobe -v error -select_streams v -show_entries stream=duration -of csv=p=0 intro_v.mp4)
+            ffmpeg -v error -y -i "$I" -i "$A" -filter_complex "[0:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:$V[a];[1:a]aresample=48000,aformat=channel_layouts=stereo[b];[a][b]concat=n=2:v=0:a=1" full.flac
+            A=full.flac; (echo "file 'intro_v.mp4'"; cat list.txt) > l2.txt; mv l2.txt list.txt
+          fi
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -i "$A" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "${{ inputs.out }}"
           ffprobe -v error -count_frames -show_entries stream=codec_name,nb_read_frames,duration -of csv=p=0 "${{ inputs.out }}"
-          ffmpeg -v error -y -i "${{ inputs.out }}" -vf "fps=2,scale=320:-1,crop=320:160:0:20,tile=9x12" -frames:v 1 "check_${{ inputs.vid }}.jpg"
+          ffmpeg -v error -y -i "${{ inputs.out }}" -vf "fps=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "${{ inputs.out }}" | awk '{f=107/$1; print (f<2?f:2)}'),scale=320:-1,crop=320:160:0:20,tile=9x12" -frames:v 1 "check_${{ inputs.vid }}.jpg"
           T=horror-${{ inputs.vid }}; gh release view $T >/dev/null 2>&1 || gh release create $T --title $T --notes "horror render"
           gh release upload $T "${{ inputs.out }}" "check_${{ inputs.vid }}.jpg" --clobber
