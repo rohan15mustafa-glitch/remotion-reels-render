@@ -1,0 +1,58 @@
+# 2D horror animation: horror/<vid>/ ki tasveeron se video, 10 hisson mein parallel, phir jod + aawaz -> release horror-<vid>
+name: horror
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "horror/ ke andar folder ka naam", required: true }
+      out: { description: "Final file name", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: true
+      matrix:
+        idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nfonts" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq & pip install -q opencv-python-headless numpy pillow & wait
+          sudo apt-get install -y -qq ffmpeg fonts-open-sans >/dev/null
+          F=$(fc-list | grep -i "OpenSans-Bold.ttf" | head -1 | cut -d: -f1); test -n "$F"; echo "CAPFONT=$F" >> $GITHUB_ENV
+      - name: Tasveerein tayyar
+        working-directory: horror/${{ inputs.vid }}
+        run: python cut.py && if [ -f hand.py ]; then python hand.py; fi
+      - name: Render hissa
+        working-directory: horror/${{ inputs.vid }}
+        run: |
+          I=${{ matrix.idx }}; P=$(nproc); [ "$P" -gt 2 ] && P=2; T=$((10 * P)); pids=""
+          for j in $(seq 0 $((P - 1))); do python anim.py $((I * P + j)) $T & pids="$pids $!"; done
+          for p in $pids; do wait $p; done
+          mkdir -p parts; for j in $(seq 0 $((P - 1))); do k=$((I * P + j)); mv seg$k.mp4 parts/seg$(printf %03d $k).mp4; done
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.idx }}", path: "horror/${{ inputs.vid }}/parts/", retention-days: 1 }
+  join:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}" }
+      - uses: actions/download-artifact@v4
+        with: { path: parts, merge-multiple: true }
+      - name: Jodo + aawaz
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null
+          for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -i "horror/${{ inputs.vid }}/mix.flac" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "${{ inputs.out }}"
+          ffprobe -v error -count_frames -show_entries stream=codec_name,nb_read_frames,duration -of csv=p=0 "${{ inputs.out }}"
+          ffmpeg -v error -y -i "${{ inputs.out }}" -vf "fps=2,scale=320:-1,crop=320:160:0:20,tile=9x12" -frames:v 1 "check_${{ inputs.vid }}.jpg"
+          T=horror-${{ inputs.vid }}; gh release view $T >/dev/null 2>&1 || gh release create $T --title $T --notes "horror render"
+          gh release upload $T "${{ inputs.out }}" "check_${{ inputs.vid }}.jpg" --clobber
