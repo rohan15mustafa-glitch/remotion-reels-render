@@ -118,6 +118,9 @@ for ev in evs:
         keys.append({"at": ev["at"] + ev["dur"], "box": "FULL", "morph": 0})
     elif k == "end":
         keys.append({"at": ev["at"], "box": "LEFT", "morph": 0.5})
+_BG = ("side", "full", "stageC", "chapter", "freeze", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth")
+# pichle scene ka "FULL wapas" agle scene ke andar na gire (warna speaker us ke upar aa jata hai)
+keys = [k for k in keys if not (k["box"] == "FULL" and any(e["kind"] in _BG and e["at"] - 0.01 <= k["at"] < e["at"] + e["dur"] - 0.45 for e in evs))]
 keys.sort(key=lambda k: k["at"])
 for i in INS:
     a, b = i["cut"], i["cut"] + i["D"]
@@ -251,6 +254,12 @@ for m in MUSIC:
     b = remap(m["at"] + m["dur"]) if m["at"] + m["dur"] < 10000 else DUR
     music.append({**m, "at": a, "dur": round(min(DUR, b) - a, 3)})
 
+for e in evs:
+    if e["kind"] in _BG:
+        for q in (0.3, 0.5, 0.65):
+            if e["dur"] > 1 or q == 0.5:
+                b = [k for k in keys if k["at"] <= e["at"] + e["dur"] * q][-1]["box"]
+                assert b != "FULL", ("speaker scene ke upar", e["kind"], e["at"], e.get("title") or e.get("label"))
 plan = {
     "dur": DUR,
     "endAt": remap(END_AT),

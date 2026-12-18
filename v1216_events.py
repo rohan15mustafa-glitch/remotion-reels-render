@@ -67,7 +67,7 @@ full("Mausam ki tabahi", 1.2, "storm", "Mausam", tone="red"); full("khaane ki ka
 full("nuclear jung", 1.1, "nuke", "Nuclear jung", tone="red", s="L"); full("koi aisa computer hack", "band kar de", "hacker", "Computer hack", tone="teal")
 fact("Yeh sirf yeh pooch", "khud kaise bachenge", "ASAL BAAT", "Tabahi se nahi,", "BACHNE KA SAWAL")
 # ---------- 02 HAWAII ----------
-ch("Hawaii mein ek", "02", "Hawaii ka raaz"); X("jazeera hai Kauai", 3.2, "minimap", lon=-159.5, lat=22.05, speed=45, place="KAUAI · HAWAII")
+ch("Hawaii mein ek", "02", "Hawaii ka raaz"); X("jazeera hai Kauai", 3.2, "glossary", img="kauai", title="Kauai", sub="Hawaii · satellite se", side="L")
 full("Hara bhara", "ghira hua", "napali", "Kauai", "Hawaii, America", tone="teal"); date("Yahan 2014", "shuru hua", "2014 · KO'OLAU RANCH")
 side("Maalik the", "tech founder", "zuck", "R", "Mark Zuckerberg", "FACEBOOK KE FOUNDER", "Ko'olau Ranch, Kauai", tone="amber", icon="eye")
 num("Zameen takreeban 1,400", "sama jaayein", 1400, "ACRE", "kai gaon sama jaayein"); full("chhe foot oonchi", "dekh sake", "wall", "6 foot oonchi deewar", s="L")
