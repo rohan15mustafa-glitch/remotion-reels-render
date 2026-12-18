@@ -130,6 +130,7 @@ X("Ek taraf poori", "akele bachne ki", "cnsplit", imgs=["shelter_all", "bo_bunke
 full("duniya ke khatam hone", "raaz pata hai", "bo_bunker", "Koi raaz nahi", "Phir tayyari kyun?", tone="teal"); fact("insaanon par bharosa", "nahi raha", "ASAL WAJAH", "Insaanon par", "BHAROSA NAHI RAHA"); full("tareekh gawah", "haath pakadte hain", "hands_ai", "Haath pakadne wale", "Wohi bachte hain")
 X("koi bunker itna", "bacha sake", "depth", cells=["koi bunker itna", "jo insaan ko"], title="KOI BUNKER ITNA GEHRA NAHI", sub="NEECHE", imgs=["tunnel_ai", "bo_bunker"], lines=["GEHRA", "AKELA"])
 _e = find("Agar is kahani", cur); END_AT = round(WORDS[_e[0]][1], 2) if _e else 1e5
+X("channel subscribe karo", 5.0, "sub")
 END = {"lines": ["TAALE", "COLLAR", "BHAROSA"], "title": "DUNIYA KA", "sub": "AKHRI DIN?"}
 SILENCE_HITS = []
 DROPS = list(_D)

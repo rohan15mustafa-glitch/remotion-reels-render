@@ -205,6 +205,8 @@ for ev in evs:
             sfx.append([c, "click/interface-device-click.mp3", 0.3])
     elif k == "face":
         sfx.append([a + 0.1, "pop/dry-pop-up.mp3", 0.25])
+    elif k == "sub":
+        sfx.append([a + 0.55, "click/classic-click.mp3", 0.4])
     elif k == "dip":
         dips.append([a, a + ev["dur"]])
     elif k == "flash":
@@ -239,6 +241,8 @@ for rj in raw_joins:
     k = seq.pop(0)
     if k in ("echo", "strips") and any(e["kind"] in BGK and e["at"] - 0.5 <= t <= e["at"] + e["dur"] + 0.5 for e in evs):
         k = "zoom" if last != "zoom" else "defocus"  # ghost/pattiyan sirf jab speaker poori screen par ho
+    if k == last:
+        k = "fade" if last != "fade" else "zoom"
     joins.append([round(t, 3), k])
     last = k
 music = []

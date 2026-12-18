@@ -60,7 +60,7 @@ Achanak har kisi ko life jacket chahiye.|To deewarein ban gayin.|Concrete daal d
 kisi bhi plan mein theek nahi baith rahi thi.|Wapas chalte hain us registan wale kamre mein.|Woh sawal yaad hai?|Main apne guards
 ko qaabu mein kaise rakhun?|Woh paanch aadmi jaante the ke bunker ki hifazat ke liye hathiyar band guards chahiye honge.|*Bahar
 *bhare log honge.|Lekin phir unke saamne ek masla khada hua.|Jab duniya khatam ho chuki ho,|to guards ko tankhwah kis cheez mein doge?
-*mein doge?|Paisa to bekaar ho chuka hoga.|Aur agar guards ne soch liya ke unhein tumhari zaroorat hi nahi,|to unhein kaun rokega? Kya
+*mein doge?|Paisa to bekaar ho chuka hoga.|Aur agar guards ne soch liya ke unhein tumhari zaroorat hi nahi,|to unhein kaun rokega?
 woh apna naya leader nahi chun lenge?|Rushkoff ke mutabiq un ameeron ne khud apne hal bataye.|Khaane ke godaam par aise taale lagao jin
 ka code sirf boss ko pata ho.|Guards ke gale mein kisi qisam ka disciplinary collar daal do.|Ya phir guards ki jagah robots
 rakh lo,|agar time par ban jaayein to.|Aur phir BBC ki ek reporter ki mulaqat ek billionaire ke purane bodyguard se hui. Us
@@ -87,4 +87,5 @@ for i, row in enumerate(R):
         if t[0] == "*":
             DROPS.append((i * 8.0 if q == 0 else (sg[q - 1][1] + s[0]) / 2, (s[1] + sg[q + 1][0]) / 2 if q + 1 < len(sg) else i * 8 + 8.0)); continue
         LINES.append((s[0], min(s[1], i * 8 + 8.0), t, str(i + 1)))
+LINES.append((487.7, 488.05, "Kya", "61")); LINES.sort()  # ASR ne yeh lafz chhora tha
 if __name__ == "__main__": print(len(LINES), DROPS)

@@ -1505,6 +1505,11 @@ export const V1216: React.FC = () => {
         else if (ev.kind === "source") el = <SourceChip text={ev.text ?? ""} />;
         else if (ev.kind === "ledger") el = <CNLedger ev={ev} />;
         else if (ev.kind === "face") el = <FaceCard ev={ev} />;
+        else if (ev.kind === "sub") el = (
+          <AbsoluteFill style={{ transform: "translate(380px, -340px) scale(2)", transformOrigin: "140px 664px" }}>
+            <Subscribe />
+          </AbsoluteFill>
+        );
         else if (ev.kind === "end") el = <EndScreen recap={ev.lines ?? []} next={[ev.title ?? "", ev.sub ?? ""]} />;
         if (!el) return null;
         return (

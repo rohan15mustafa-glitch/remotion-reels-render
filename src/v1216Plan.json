@@ -1,6 +1,6 @@
 {
- "dur": 540.666,
- "endAt": 531.588,
+ "dur": 541.0,
+ "endAt": 531.921,
  "chapters": [
   {
    "at": 0.0,
@@ -35,7 +35,7 @@
    "name": "07 · GUARD KA SAWAL"
   },
   {
-   "at": 465.471,
+   "at": 465.805,
    "name": "08 · ASAL JAWAB"
   }
  ],
@@ -976,232 +976,232 @@
    "morph": 0
   },
   {
-   "at": 429.791,
+   "at": 429.91700000000003,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 430.406,
+   "at": 430.74,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 431.79200000000003,
+   "at": 432.125,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 435.163,
+   "at": 435.496,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 435.413,
+   "at": 435.746,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 439.083,
+   "at": 439.417,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 439.131,
+   "at": 439.465,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 439.381,
+   "at": 439.715,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 442.292,
+   "at": 442.625,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 442.85,
+   "at": 443.183,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 443.1,
+   "at": 443.433,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 446.125,
+   "at": 446.45799999999997,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 446.693,
+   "at": 447.026,
    "box": "RIGHT",
    "morph": 0.45
   },
   {
-   "at": 450.38,
+   "at": 450.713,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 458.871,
+   "at": 459.205,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 463.042,
+   "at": 463.375,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 465.471,
+   "at": 465.805,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 466.621,
+   "at": 466.955,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 468.776,
+   "at": 469.11,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 476.76700000000005,
+   "at": 477.1,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 477.215,
+   "at": 477.548,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 477.465,
+   "at": 477.798,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 478.95799999999997,
+   "at": 479.29200000000003,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 479.021,
+   "at": 479.355,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 479.921,
+   "at": 480.255,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 485.995,
+   "at": 486.328,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 486.245,
+   "at": 486.578,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 488.074,
+   "at": 488.407,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 488.481,
+   "at": 488.815,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 488.731,
+   "at": 489.065,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 490.375,
+   "at": 490.70799999999997,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 496.308,
+   "at": 496.641,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 499.968,
+   "at": 500.30100000000004,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 505.625,
+   "at": 505.958,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 505.875,
+   "at": 506.208,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 506.833,
-   "box": "FULL",
-   "morph": 0
-  },
-  {
-   "at": 506.833,
+   "at": 507.167,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 513.375,
+   "at": 507.16700000000003,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 514.256,
+   "at": 513.708,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 514.59,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 514.506,
+   "at": 514.84,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 518.5419999999999,
+   "at": 518.875,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 522.356,
+   "at": 522.69,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 522.606,
+   "at": 522.94,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 526.912,
+   "at": 527.2460000000001,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 527.875,
+   "at": 528.208,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 531.542,
+   "at": 531.875,
    "box": "FULL",
    "morph": 0
   }
@@ -2253,7 +2253,7 @@
   },
   {
    "at": 425.778,
-   "dur": 4.013,
+   "dur": 4.139,
    "kind": "stageC",
    "img": "gu_turn",
    "side": "R",
@@ -2261,14 +2261,14 @@
    "sub": "Phir kaun rokega"
   },
   {
-   "at": 430.406,
-   "dur": 1.386,
+   "at": 430.74,
+   "dur": 1.385,
    "kind": "freeze",
    "title": "NAYA LEADER?"
   },
   {
-   "at": 435.163,
-   "dur": 3.92,
+   "at": 435.496,
+   "dur": 3.921,
    "kind": "full",
    "img": "padlock",
    "title": "Hal 1: Taale",
@@ -2277,8 +2277,8 @@
    "side": "R"
   },
   {
-   "at": 439.131,
-   "dur": 3.161,
+   "at": 439.465,
+   "dur": 3.16,
    "kind": "full",
    "img": "collar",
    "title": "Hal 2: Collar",
@@ -2287,7 +2287,7 @@
    "side": "L"
   },
   {
-   "at": 442.85,
+   "at": 443.183,
    "dur": 3.275,
    "kind": "full",
    "img": "robots",
@@ -2297,7 +2297,7 @@
    "side": "R"
   },
   {
-   "at": 446.693,
+   "at": 447.026,
    "dur": 4.087,
    "kind": "side",
    "img": "bbc",
@@ -2312,8 +2312,8 @@
    "icon": "eye"
   },
   {
-   "at": 453.101,
-   "dur": 3.399,
+   "at": 453.435,
+   "dur": 3.398,
    "kind": "face",
    "img": "gu_face",
    "title": "Bodyguard",
@@ -2321,8 +2321,8 @@
    "side": "R"
   },
   {
-   "at": 458.871,
-   "dur": 4.171,
+   "at": 459.205,
+   "dur": 4.17,
    "kind": "cnslam",
    "lines": [
     "PEHLA KAAM:",
@@ -2333,23 +2333,23 @@
    "label": "BODYGUARD"
   },
   {
-   "at": 463.313,
-   "dur": 2.145,
+   "at": 463.646,
+   "dur": 2.146,
    "kind": "fact",
    "label": "BBC",
    "text": "Woh mazaq",
    "hi": "NAHI KAR RAHA THA"
   },
   {
-   "at": 465.471,
+   "at": 465.805,
    "dur": 1.15,
    "kind": "chapter",
    "num": "08",
    "title": "Asal jawab"
   },
   {
-   "at": 468.776,
-   "dur": 8.391,
+   "at": 469.11,
+   "dur": 8.39,
    "kind": "side",
    "img": "rushkoff",
    "side": "R",
@@ -2362,8 +2362,8 @@
    "icon": "light"
   },
   {
-   "at": 477.215,
-   "dur": 1.743,
+   "at": 477.548,
+   "dur": 1.744,
    "kind": "full",
    "img": "bo_guard_ok",
    "title": "Ghar walon ki tarah",
@@ -2372,19 +2372,19 @@
    "side": "L"
   },
   {
-   "at": 479.021,
+   "at": 479.355,
    "dur": 0.9,
    "kind": "freeze",
    "title": "COLLAR NAHI"
   },
   {
-   "at": 481.515,
+   "at": 481.848,
    "dur": 1.233,
    "kind": "quote",
    "by": "JAWAB"
   },
   {
-   "at": 485.995,
+   "at": 486.328,
    "dur": 2.079,
    "kind": "full",
    "img": "crowd",
@@ -2394,8 +2394,8 @@
    "side": "R"
   },
   {
-   "at": 488.481,
-   "dur": 1.894,
+   "at": 488.815,
+   "dur": 1.893,
    "kind": "full",
    "img": "gu_turn",
    "title": "Khatra andar hai",
@@ -2404,15 +2404,15 @@
    "side": "L"
   },
   {
-   "at": 494.876,
-   "dur": 1.432,
+   "at": 495.21,
+   "dur": 1.431,
    "kind": "minimap",
    "lon": 8.2,
    "lat": 46.8,
    "place": "SWITZERLAND"
   },
   {
-   "at": 496.308,
+   "at": 496.641,
    "dur": 4.06,
    "kind": "side",
    "img": "swiss",
@@ -2427,8 +2427,8 @@
    "icon": "shield"
   },
   {
-   "at": 505.625,
-   "dur": 1.208,
+   "at": 505.958,
+   "dur": 1.209,
    "kind": "full",
    "img": "shelter_all",
    "title": "Sab ke liye",
@@ -2437,8 +2437,8 @@
    "side": "L"
   },
   {
-   "at": 506.833,
-   "dur": 6.542,
+   "at": 507.167,
+   "dur": 6.541,
    "kind": "cnsplit",
    "imgs": [
     "shelter_all",
@@ -2459,8 +2459,8 @@
    "label": "DO RAASTE"
   },
   {
-   "at": 514.256,
-   "dur": 4.286,
+   "at": 514.59,
+   "dur": 4.285,
    "kind": "full",
    "img": "bo_bunker",
    "title": "Koi raaz nahi",
@@ -2469,15 +2469,15 @@
    "side": "R"
   },
   {
-   "at": 520.576,
-   "dur": 1.424,
+   "at": 520.91,
+   "dur": 1.423,
    "kind": "fact",
    "label": "ASAL WAJAH",
    "text": "Insaanon par",
    "hi": "BHAROSA NAHI RAHA"
   },
   {
-   "at": 522.356,
+   "at": 522.69,
    "dur": 4.556,
    "kind": "full",
    "img": "hands_ai",
@@ -2487,7 +2487,7 @@
    "side": "R"
   },
   {
-   "at": 527.875,
+   "at": 528.208,
    "dur": 3.667,
    "kind": "depth",
    "title": "KOI BUNKER ITNA GEHRA NAHI",
@@ -2501,9 +2501,14 @@
     "AKELA"
    ],
    "cellsAt": [
-    527.875,
-    529.475
+    528.208,
+    529.808
    ]
+  },
+  {
+   "at": 535.108,
+   "dur": 5.0,
+   "kind": "sub"
   }
  ],
  "punch": [
@@ -2546,14 +2551,14 @@
   380.505,
   392.192,
   399.792,
-  453.101,
-  464.283,
-  481.515,
-  491.861,
-  503.858,
-  519.956,
-  533.028,
-  540.098
+  453.435,
+  464.616,
+  481.848,
+  492.195,
+  504.191,
+  520.29,
+  533.361,
+  540.431
  ],
  "leaks": [
   1.042,
@@ -2600,22 +2605,22 @@
   415.667,
   420.701,
   424.286,
-  429.791,
-  435.163,
-  439.131,
-  442.85,
-  477.215,
-  485.995,
-  488.481,
-  505.625,
-  514.256,
-  522.356
+  429.91700000000003,
+  435.496,
+  439.465,
+  443.183,
+  477.548,
+  486.328,
+  488.815,
+  505.958,
+  514.59,
+  522.69
  ],
  "flashes": [
   21.225,
   195.778,
   408.242,
-  479.021
+  479.355
  ],
  "dips": [],
  "sfx": [
@@ -3350,174 +3355,179 @@
    0.28
   ],
   [
-   430.37600000000003,
+   430.71000000000004,
    "impact/short-bass-hit.mp3",
    0.45
   ],
   [
-   430.406,
+   430.74,
    "camera/camera-shutter.mp3",
    0.3
   ],
   [
-   434.913,
+   435.246,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   438.881,
+   439.215,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   442.6,
+   442.933,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   446.693,
+   447.026,
    "slide/tech-transition-slide.mp3",
    0.15
   ],
   [
-   447.293,
+   447.62600000000003,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   453.201,
+   453.535,
    "pop/dry-pop-up.mp3",
    0.25
   ],
   [
-   458.841,
+   459.175,
    "impact/hard-horror-hit.mp3",
    0.4
   ],
   [
-   458.871,
+   459.205,
    "camera/camera-shutter.mp3",
    0.3
   ],
   [
-   463.313,
+   463.646,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   463.393,
+   463.726,
    "click/select-click.mp3",
    0.4
   ],
   [
-   465.471,
+   465.805,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   469.37600000000003,
+   469.71000000000004,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   476.965,
+   477.298,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   478.99100000000004,
+   479.32500000000005,
    "impact/short-bass-hit.mp3",
    0.45
   ],
   [
-   479.021,
+   479.355,
    "camera/camera-shutter.mp3",
    0.3
   ],
   [
-   481.515,
+   481.848,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
   [
-   481.515,
+   481.848,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   485.745,
+   486.078,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   488.231,
+   488.565,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   496.308,
+   496.641,
    "slide/tech-transition-slide.mp3",
    0.15
   ],
   [
-   496.908,
+   497.24100000000004,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   505.375,
+   505.708,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   506.833,
+   507.167,
    "impact/whoosh-deep-impact.mp3",
    0.3
   ],
   [
-   507.333,
+   507.667,
    "glitch/small-electric-glitch.mp3",
    0.25
   ],
   [
-   514.006,
+   514.34,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   519.956,
+   520.29,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
   [
-   520.576,
+   520.91,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   520.6560000000001,
+   520.99,
    "click/select-click.mp3",
    0.4
   ],
   [
-   522.106,
+   522.44,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   527.875,
+   528.208,
    "impact/short-bass-hit.mp3",
    0.28
   ],
   [
-   527.875,
+   528.208,
    "whoosh/air-woosh.mp3",
    0.28
   ],
   [
-   529.475,
+   529.808,
    "impact/short-bass-hit.mp3",
    0.28
+  ],
+  [
+   535.6579999999999,
+   "click/classic-click.mp3",
+   0.4
   ]
  ],
  "amber": [
@@ -3627,12 +3637,12 @@
   },
   {
    "at": 404.905,
-   "dur": 60.566,
+   "dur": 60.9,
    "file": "horror-piano.mp3",
    "vol": 0.07
   },
   {
-   "at": 465.471,
+   "at": 465.805,
    "dur": 75.195,
    "file": "sad-fallen.mp3",
    "vol": 0.07
@@ -3678,7 +3688,7 @@
   ],
   [
    91.0,
-   "strips"
+   "fade"
   ],
   [
    98.625,
@@ -3730,7 +3740,7 @@
   ],
   [
    191.042,
-   "strips"
+   "fade"
   ],
   [
    197.083,
@@ -3821,43 +3831,43 @@
    "push"
   ],
   [
-   437.333,
+   437.666,
    "fade"
   ],
   [
-   444.166,
+   444.5,
    "flash"
   ],
   [
-   457.541,
+   457.875,
    "iris"
   ],
   [
-   464.25,
+   464.583,
    "strips"
   ],
   [
-   470.666,
+   471.0,
    "zoom"
   ],
   [
-   484.625,
+   484.958,
    "whip"
   ],
   [
-   491.791,
+   492.125,
    "defocus"
   ],
   [
-   498.958,
+   499.291,
    "push"
   ],
   [
-   519.917,
+   520.25,
    "echo"
   ],
   [
-   532.958,
+   533.291,
    "flash"
   ]
  ]
