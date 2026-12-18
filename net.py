@@ -98,14 +98,14 @@ def download(tag, pattern, folder):
                                     "--timeout=30", "--connect-timeout=20", "--file-allocation=none",
                                     "--auto-file-renaming=false", "--console-log-level=error", "--summary-interval=30",
                                     "--download-result=hide", "-d", str(folder)],
-                                   input=f"{url}\n  out={part.name}\n", text=True)
+                                   input=f"{url}\n  out={part.name}\n", text=True, capture_output=True)
                 if r.returncode == 0 and not ctrl.exists():
                     if same(part, a):
                         os.replace(part, dest)
                         print("OK", dest, flush=True)
                         break
                     part.unlink(missing_ok=True)
-                why = f"aria2 code {r.returncode}"
+                why = f"aria2 code {r.returncode} {(r.stdout + r.stderr)[-120:]}".replace(url, "")
             except OSError as e:
                 why = e
             if n == TRIES:
@@ -122,11 +122,14 @@ def upload(tag, path):
     print("OK upload", path.name, flush=True)
 
 
-def wait(run_id, every=30):
+def wait(run_id, every=30, quiet=False):
     """True = cloud kaam kamyab. Net toote to sirf intezar lamba hota hai."""
+    last = None
     while True:
         s = json.loads(retry([GH, "run", "view", run_id, "-R", REPO, "--json", "status,conclusion"]))
-        print(time.strftime("%H:%M:%S"), s["status"], s["conclusion"] or "", flush=True)
+        if s["status"] != last and not quiet:  # sirf haal badalne par likho
+            print(time.strftime("%H:%M:%S"), s["status"], s["conclusion"] or "", flush=True)
+        last = s["status"]
         if s["status"] == "completed":
             return s["conclusion"] == "success"
         time.sleep(every)

@@ -22,8 +22,11 @@ jobs:
       - name: Download
         run: |
           gh release download "render-${{ inputs.vid }}" -p "${{ inputs.vid }}-raw.mkv" -D . --clobber
-          gh release download "render-${{ inputs.vid }}" -p "${{ inputs.vid }}vo.zip" -D . --clobber
-          mkdir -p vo && unzip -q -o ${{ inputs.vid }}vo.zip -d vo
+          mkdir -p vo
+          if [ "$(tr -d '[:space:]' < cloudprep/${{ inputs.vid }}.inserts.json)" != "[]" ]; then   # clone lines na hon to vo.zip ki zaroorat nahi
+            gh release download "render-${{ inputs.vid }}" -p "${{ inputs.vid }}vo.zip" -D . --clobber
+            unzip -q -o ${{ inputs.vid }}vo.zip -d vo
+          fi
       - name: Cut
         run: python3 cloudprep/vcut.py ${{ inputs.vid }}-raw.mkv cloudprep/${{ inputs.vid }}.keep.json cloudprep/${{ inputs.vid }}.inserts.json vo ${{ inputs.vid }}.mp4
       - name: Upload
