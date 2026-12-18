@@ -1,0 +1,29 @@
+# Final ka khud-kaar check -> release "render-<vid>" par check_<vid>.json + check_<vid>.jpg
+name: check
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "v1216", required: true }
+      frames: { description: "Plan ke frames", required: true }
+      out: { description: "Final file name", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: cloudprep }
+      - name: Tools + files
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) & A=$!
+          pip install -q numpy scipy
+          gh release download "render-${{ inputs.vid }}" -p "${{ inputs.out }}" -p "${{ inputs.vid }}.mp4" -D . --clobber
+          wait $A
+      - name: Check
+        run: python3 cloudprep/check.py ${{ inputs.vid }} "${{ inputs.out }}" ${{ inputs.vid }}.mp4 ${{ inputs.frames }} out
+      - name: Upload
+        run: for t in 1 2 3; do gh release upload "render-${{ inputs.vid }}" out/* --clobber && break; sleep 10; done
