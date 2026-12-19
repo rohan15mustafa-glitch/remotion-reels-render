@@ -1,0 +1,20 @@
+# Nayi free aawaz (OmniVoice) ka test, sirf haath se chalta hai
+name: tts_test
+on: { workflow_dispatch: {} }
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/test30" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          nproc; free -g | head -2; sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q omnivoice soundfile transformers
+      - { working-directory: horror/test30, run: python tts.py }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tts, path: horror/test30/out, retention-days: 3 }
