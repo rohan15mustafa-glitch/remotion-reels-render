@@ -1,0 +1,136 @@
+0.1|R|Raat ke teen baje, dukaan mein main akela tha.|रात के तीन बजे, दुकान में मैं अकेला था।
+0.2|R|Aur peeche se koi mera naap le raha tha.|और पीछे से कोई मेरा नाप ले रहा था।
+0.3|R|Thandi ungliyan. Kandhe se kohni tak. Phir kohni se agli kohni tak.|ठंडी उंगलियां। कंधे से कोहनी तक। फिर कोहनी से अगली कोहनी तक।
+0.4|R|Us baazu mein do kohniyan thin.|उस बाज़ू में दो कोहनियां थीं।
+0.5|R|Phir mere kaan ke paas, kisi ne saans li.|फिर मेरे कान के पास, किसी ने सांस ली।
+0.6|D|Hilna mat.|हिलना मत।
+1.1|R|Yeh sab gyarah raat pehle shuru hua. Ek muft ke jore se.|ये सब ग्यारह रात पहले शुरू हुआ। एक मुफ़्त के जोड़े से।
+1.2|R|Mera naam Sameer hai. Rawalpindi, san do hazaar gyarah. Main darzi tha, aur meri behan Hina ki shaadi mein barah din baqi the.|मेरा नाम समीर है। रावलपिंडी, सन दो हज़ार ग्यारह। मैं दर्ज़ी था, और मेरी बहन हिना की शादी में बारह दिन बाक़ी थे।
+1.3|R|Doosron ki behnon ke jore main raat raat bhar seeta tha. Apni behan ke jore ke paise mere paas nahi the.|दूसरों की बहनों के जोड़े मैं रात रात भर सीता था। अपनी बहन के जोड़े के पैसे मेरे पास नहीं थे।
+1.4|H|Bhai, Ammi wala purana jora theek hai. Bas neeche se chhota kar dena. Paanch foot ek inch ki dulhan hoon, gir jaungi.|भाई, अम्मी वाला पुराना जोड़ा ठीक है। बस नीचे से छोटा कर देना। पांच फ़ुट एक इंच की दुल्हन हूं, गिर जाऊंगी।
+1.5|R|Woh hans rahi thi, magar sar daayen taraf jhuka hua tha. Bachpan ke bukhaar ne us ka baayan kaan le liya tha. Woh hamesha sar jhuka kar sunti thi.|वो हंस रही थी, मगर सर दाएं तरफ़ झुका हुआ था। बचपन के बुख़ार ने उसका बायां कान ले लिया था। वो हमेशा सर झुका कर सुनती थी।
+1.6|R|Usi shaam, purane bazaar ki aakhri gali mein, main ne ek board dekha. Dulhan ka jora. Bilkul muft.|उसी शाम, पुराने बाज़ार की आख़री गली में, मैंने एक बोर्ड देखा। दुल्हन का जोड़ा। बिल्कुल मुफ़्त।
+1.7|R|Khirki mein ek dulhan khari thi. Laal jora, naak mein nath, haathon par mehndi. Putla tha.|खिड़की में एक दुल्हन खड़ी थी। लाल जोड़ा, नाक में नथ, हाथों पर मेहंदी। पुतला था।
+1.8|R|Magar putlon ki hatheli par lakeerein nahi hotin. Us ki hatheli par thin.|मगर पुतलों की हथेली पर लकीरें नहीं होतीं। उसकी हथेली पर थीं।
+1.9|U|Andar aa jao, beta. Usay itni der tak nahi dekhte.|اندر آ جاؤ، بیٹا۔ اسے اتنی دیر تک نہیں دیکھتے۔
+1.10|R|Ustad Nazeer. Sattar saal ke, jhuki hui kamar. Aur un ki ungliyan kabhi nahi rukti thin. Baat karte hue bhi hawa mein hilti rehti thin.|उस्ताद नज़ीर। सत्तर साल के, झुकी हुई कमर। और उनकी उंगलियां कभी नहीं रुकती थीं। बात करते हुए भी हवा में हिलती रहती थीं।
+1.11|U|Jora muft hai. Badle mein gyarah raat dukaan ki chowkidari. Aur is kaghaz par dulhan ka naap likh do.|جوڑا مفت ہے۔ بدلے میں گیارہ رات دکان کی چوکیداری۔ اور اس کاغذ پر دلہن کا ناپ لکھ دو۔
+1.12|R|Main ne Hina ka naap likha. Ustad ne kaghaz bina parhe, khirki wali dulhan ki aasteen mein pin kar diya.|मैंने हिना का नाप लिखा। उस्ताद ने काग़ज़ बिना पढ़े, खिड़की वाली दुल्हन की आस्तीन में पिन कर दिया।
+1.13|U|Taake gum na ho. Ab ek usool sun lo. Raat ko agar tak, tak, tak ki awaaz aaye, to hilte rehna.|تاکہ گم نہ ہو۔ اب ایک اصول سن لو۔ رات کو اگر ٹک، ٹک، ٹک کی آواز آئے، تو ہلتے رہنا۔
+1.14|S|Kis cheez ki awaaz?|किस चीज़ की आवाज़?
+1.15|U|Ungliyon ki. Woh baalisht se naapti hai. Aur naap sirf us ka hota hai, jo hilta nahi.|انگلیوں کی۔ وہ بالشت سے ناپتی ہے۔ اور ناپ صرف اس کا ہوتا ہے، جو ہلتا نہیں۔
+1.16|R|Main hans para. Aur mere peeche, khirki wali dulhan ki chooriyan baj uthin.|मैं हंस पड़ा। और मेरे पीछे, खिड़की वाली दुल्हन की चूड़ियां बज उठीं।
+2.1|R|Pehli raat. Shutter neeche, ek peela bulb, aur khirki mein us ki peeth.|पहली रात। शटर नीचे, एक पीला बल्ब, और खिड़की में उसकी पीठ।
+2.2|R|Ustad ka ek kaam aur tha. Har raat us ka qad naap kar register mein likhna. Wajah unhon ne nahi batayi.|उस्ताद का एक काम और था। हर रात उसका क़द नाप कर रजिस्टर में लिखना। वजह उन्होंने नहीं बताई।
+2.3|R|Main ne feeta us ke sar se paon tak lagaya. Paanch foot, chhe inch. Likh diya.|मैंने फ़ीता उसके सर से पांव तक लगाया। पांच फ़ुट, छह इंच। लिख दिया।
+2.3b|R|Feeta lagate waqt ek baat ajeeb lagi. Jitni dafa main us ke qareeb jata, mujhe chaand raat wali mehndi ki khushbu aati thi. Taaza. Jaise abhi lagi ho.|फ़ीता लगाते वक़्त एक बात अजीब लगी। जितनी दफ़ा मैं उसके क़रीब जाता, मुझे चांद रात वाली मेहंदी की ख़ुशबू आती थी। ताज़ा। जैसे अभी लगी हो।
+2.4|R|Do baje meri aankh lagne lagi. Sar deewar se tik gaya. Haath dheele par gaye. Aur tab.|दो बजे मेरी आंख लगने लगी। सर दीवार से टिक गया। हाथ ढीले पड़ गए। और तब।
+2.5|R|Tak. Tak. Tak.|टक। टक। टक।
+2.6|R|Jaise koi deewar par ungliyan rakhta hua chal raha ho. Aahista. Ginta hua.|जैसे कोई दीवार पर उंगलियां रखता हुआ चल रहा हो। आहिस्ता। गिनता हुआ।
+2.7|R|Main ne paon hilaya. Awaaz ruk gayi. Main ne paon roka. Tak.|मैंने पांव हिलाया। आवाज़ रुक गई। मैंने पांव रोका। टक।
+2.8|R|Bulb jhapka, aur bujh gaya.|बल्ब झपका, और बुझ गया।
+2.9|R|Jab jala, to woh mere saamne thi. Chhat tak oonchi. Raakh jaisa safed chehra. Aur haath itne lambe ke zameen ko chhoo rahe the.|जब जला, तो वो मेरे सामने थी। छत तक ऊंची। राख जैसा सफ़ेद चेहरा। और हाथ इतने लंबे कि ज़मीन को छू रहे थे।
+2.10|R|Bulb phir jhapka. Aur wahan koi nahi tha. Dulhan khirki mein khari thi, apni jagah par.|बल्ब फिर झपका। और वहां कोई नहीं था। दुल्हन खिड़की में खड़ी थी, अपनी जगह पर।
+2.11|R|Bas us ka chehra ab sarak ki taraf nahi tha. Andar ki taraf tha. Meri taraf.|बस उसका चेहरा अब सड़क की तरफ़ नहीं था। अंदर की तरफ़ था। मेरी तरफ़।
+3.1|U|Hilte rahe the?|ہلتے رہے تھے؟
+3.2|S|Ustad ji, woh cheez kya hai?|उस्ताद जी, वो चीज़ क्या है?
+3.3|U|Tum hilte rahe, to tumhare liye kuch bhi nahi. Likho, aaj qad kitna hai.|تم ہلتے رہے، تو تمہارے لیے کچھ بھی نہیں۔ لکھو، آج قد کتنا ہے۔
+3.4|R|Main ne kaanpte haathon se feeta lagaya. Paanch foot, paanch inch.|मैंने कांपते हाथों से फ़ीता लगाया। पांच फ़ुट, पांच इंच।
+3.5|S|Yeh kal se ek inch chhoti hai.|ये कल से एक इंच छोटी है।
+3.6|U|Feeta purana hai, beta. Khinch jata hai.|فیتہ پرانا ہے، بیٹا۔ کھنچ جاتا ہے۔
+3.7|R|Magar feeta mera tha. Bilkul naya. Aur Ustad ki ungliyan ab bohat tez chal rahi thin.|मगर फ़ीता मेरा था। बिल्कुल नया। और उस्ताद की उंगलियां अब बहुत तेज़ चल रही थीं।
+3.8|R|Teesri raat. Paanch foot, chaar inch. Mere haath se pencil gir gayi.|तीसरी रात। पांच फ़ुट, चार इंच। मेरे हाथ से पेंसिल गिर गई।
+3.9|R|Mujhe laga woh chhoti nahi ho rahi. Woh jhuk rahi hai. Ghutne, kamar, gardan. Har raat thora sa. Jaise billi jhapatne se pehle jhukti hai.|मुझे लगा वो छोटी नहीं हो रही। वो झुक रही है। घुटने, कमर, गर्दन। हर रात थोड़ा सा। जैसे बिल्ली झपटने से पहले झुकती है।
+3.10|R|Us raat main ne Hina ko phone kiya. Sirf kisi zinda insaan ki awaaz sunne ke liye.|उस रात मैंने हिना को फ़ोन किया। सिर्फ़ किसी ज़िंदा इंसान की आवाज़ सुनने के लिए।
+3.11|H|Bhai? Zor se bolo. Phone ulte haath mein hai, seedhi kalai jal gayi hai. Roti banate hue.|भाई? ज़ोर से बोलो। फ़ोन उल्टे हाथ में है, सीधी कलाई जल गई है। रोटी बनाते हुए।
+3.12|S|Dhyaan rakha karo. Aur awaaz itni thaki hui kyun hai?|ध्यान रखा करो। और आवाज़ इतनी थकी हुई क्यों है?
+3.13|H|Pata nahi. Subah uthti hoon to jism akra hua hota hai. Jaise raat bhar khari rahi hoon.|पता नहीं। सुबह उठती हूं तो जिस्म अकड़ा हुआ होता है। जैसे रात भर खड़ी रही हूं।
+3.14|S|Shaadi ki thakan hai, pagli. So jao. Aur aaram se leti raho.|शादी की थकन है, पगली। सो जाओ। और आराम से लेटी रहो।
+3.15|R|Us ne phone rakh diya. Aur mere peeche, sheeshe par, kisi ne ek dafa ungli mari. Tak.|उसने फ़ोन रख दिया। और मेरे पीछे, शीशे पर, किसी ने एक दफ़ा उंगली मारी। टक।
+4.1|R|Paanchvi raat main ne kursi us ke bilkul saamne rakhi. Socha, aaj aankh nahi jhapkunga. Aur dono pair hilata raha.|पांचवीं रात मैंने कुर्सी उसके बिल्कुल सामने रखी। सोचा, आज आंख नहीं झपकूंगा। और दोनों पैर हिलाता रहा।
+4.2|R|Ek bajay. Do bajay. Teen bajay. Bulb kaanpa. Main khara ho gaya. Saans rok li.|एक बजे। दो बजे। तीन बजे। बल्ब कांपा। मैं खड़ा हो गया। सांस रोक ली।
+4.3|R|Ek patanga tha. Bulb se takra raha tha. Main apne aap par hans diya.|एक पतंगा था। बल्ब से टकरा रहा था। मैं अपने आप पर हंस दिया।
+4.4|R|Chai banayi. Do ghoont piye. Bahar koi kutta bhi nahi bhonk raha tha. Aur phir meri nazar us ke haath par gayi.|चाय बनाई। दो घूंट पिए। बाहर कोई कुत्ता भी नहीं भौंक रहा था। और फिर मेरी नज़र उसके हाथ पर गई।
+4.5|R|Kalai par jale ka nishan tha. Kal tak nahi tha.|कलाई पर जले का निशान था। कल तक नहीं था।
+4.6|R|Garam istri paas hi pari thi. Main ne socha lag gayi hogi. Aur nishan ko chhoo kar dekha.|गरम इस्त्री पास ही पड़ी थी। मैंने सोचा लग गई होगी। और निशान को छू कर देखा।
+4.7|R|Putle ki kalai garam thi. Aur phir, mere angoothe ke neeche, us ki nabz chali.|पुतले की कलाई गरम थी। और फिर, मेरे अंगूठे के नीचे, उसकी नब्ज़ चली।
+4.8|R|Main peeche gira. Aur darr ke maare jam gaya. Bas do second.|मैं पीछे गिरा। और डर के मारे जम गया। बस दो सेकंड।
+4.9|D|Kandha. Solah inch.|कंधा। सोलह इंच।
+4.10|R|Awaaz khirki se nahi aayi thi. Khirki khaali thi. Awaaz oopar se aayi thi.|आवाज़ खिड़की से नहीं आई थी। खिड़की ख़ाली थी। आवाज़ ऊपर से आई थी।
+4.11|R|Main ne sar uthaya.|मैंने सर उठाया।
+4.12|R|Woh chhat se ulti chipki hui thi. Laal dupatta neeche latak raha tha. Aur woh muskura rahi thi. Itne saare daant. Sab insaani.|वो छत से उल्टी चिपकी हुई थी। लाल दुपट्टा नीचे लटक रहा था। और वो मुस्कुरा रही थी। इतने सारे दांत। सब इंसानी।
+4.13|R|Us ka ek haath chhat par tha. Doosra, teen kohniyon wala, meri gardan ki taraf aa raha tha. Ungliyan khulti, band hotin. Baalisht. Baalisht.|उसका एक हाथ छत पर था। दूसरा, तीन कोहनियों वाला, मेरी गर्दन की तरफ़ आ रहा था। उंगलियां खुलतीं, बंद होतीं। बालिश्त। बालिश्त।
+4.14|R|Main ne dono baazu hawa mein maare. Paagalon ki tarah. Aur woh ruk gayi. Us ki aankhein mujhe dhoondne lagin. Jaise main ghayab ho gaya hoon.|मैंने दोनों बाज़ू हवा में मारे। पागलों की तरह। और वो रुक गई। उसकी आंखें मुझे ढूंढने लगीं। जैसे मैं ग़ायब हो गया हूं।
+4.15|R|Subah tak main ne apne haath nahi roke. Aur subah tak woh wahin latki rahi, sar ghumati hui, dhoondti hui.|सुबह तक मैंने अपने हाथ नहीं रोके। और सुबह तक वो वहीं लटकी रही, सर घुमाती हुई, ढूंढती हुई।
+5.1|R|Subah main ne Ustad ka girebaan pakar liya.|सुबह मैंने उस्ताद का गिरेबान पकड़ लिया।
+5.2|S|Kaun hai woh? Sach bolo!|कौन है वो? सच बोलो!
+5.3|U|Meri beti. Mehrunnisa.|میری بیٹی۔ مہرالنسا۔
+5.4|R|Aur pehli dafa, un ki ungliyan ruk gayin.|और पहली दफ़ा, उनकी उंगलियां रुक गईं।
+5.5|U|Satrah rishte aaye us ke. Har koi us ka naap le kar jata tha. Qad chhota hai. Kandhe chaure hain. Rang dabta hai. Satrah dafa woh chai ki tray le kar khari hui. Satrah dafa na hui.|سترہ رشتے آئے اس کے۔ ہر کوئی اس کا ناپ لے کر جاتا تھا۔ قد چھوٹا ہے۔ کندھے چوڑے ہیں۔ رنگ دبتا ہے۔ سترہ دفعہ وہ چائے کی ٹرے لے کر کھڑی ہوئی۔ سترہ دفعہ نہ ہوئی۔
+5.6|U|Phir main ne kaha, khirki mein khari ho ja. Log jora dekhenge, to shayad tujhe bhi dekh lein.|پھر میں نے کہا، کھڑکی میں کھڑی ہو جا۔ لوگ جوڑا دیکھیں گے، تو شاید تجھے بھی دیکھ لیں۔
+5.7|U|Main ne us se kaha tha, hilna mat. Grahak samjhen ke putla hai.|میں نے اس سے کہا تھا، ہلنا مت۔ گاہک سمجھیں کہ پتلا ہے۔
+5.8|R|June ka mahina tha. Woh subah se raat tak khari rehti. Na hilti, na bolti. Kehte hain us saal sab se zyada jore bike.|जून का महीना था। वो सुबह से रात तक खड़ी रहती। न हिलती, न बोलती। कहते हैं उस साल सबसे ज़्यादा जोड़े बिके।
+5.9|U|Ek raat main ne kaha, bas beti, ab neeche aa ja. Woh nahi aayi.|ایک رات میں نے کہا، بس بیٹی، اب نیچے آ جا۔ وہ نہیں آئی۔
+5.10|U|Teen din tak log us khirki ke saamne ruke. Jore ka daam poocha. Kisi ne nahi kaha, ke is larki ki saans nahi chal rahi.|تین دن تک لوگ اس کھڑکی کے سامنے رکے۔ جوڑے کا دام پوچھا۔ کسی نے نہیں کہا، کہ اس لڑکی کی سانس نہیں چل رہی۔
+5.11|S|Aur aap ne?|और आप ने?
+5.12|U|Main ne bhi nahi dekha tha, beta.|میں نے بھی نہیں دیکھا تھا، بیٹا۔
+5.13|R|Dukaan mein sirf deewar ki ghari chal rahi thi. Mera ghussa kahin gum ho gaya.|दुकान में सिर्फ़ दीवार की घड़ी चल रही थी। मेरा ग़ुस्सा कहीं गुम हो गया।
+5.14|S|To ab woh kya chahti hai?|तो अब वो क्या चाहती है?
+5.15|U|Wahi, jo har dulhan chahti hai. Is khirki se utar kar, apne ghar jana.|وہی، جو ہر دلہن چاہتی ہے۔ اس کھڑکی سے اتر کر، اپنے گھر جانا۔
+5.16|U|Bas chhe raatein aur. Phir jora tumhara. Phir sab khatam.|بس چھ راتیں اور۔ پھر جوڑا تمہارا۔ پھر سب ختم۔
+6.1|R|Mujhe bhaag jana chahiye tha. Main bhaga bhi. Bazaar ke mor tak.|मुझे भाग जाना चाहिए था। मैं भागा भी। बाज़ार के मोड़ तक।
+6.2|R|Phir mujhe Hina yaad aayi. Ammi ke purane jore mein, sab ke saamne sharminda. Aur main wapas mur gaya. Us ek mor par main ne sab kuch haar diya.|फिर मुझे हिना याद आई। अम्मी के पुराने जोड़े में, सब के सामने शर्मिंदा। और मैं वापस मुड़ गया। उस एक मोड़ पर मैंने सब कुछ हार दिया।
+6.2b|R|Ustad darwaze par hi khare the. Jaise unhein pata ho ke main laut kar aaunga. Unhon ne chaabi meri hatheli par rakh di.|उस्ताद दरवाज़े पर ही खड़े थे। जैसे उन्हें पता हो कि मैं लौट कर आऊंगा। उन्होंने चाबी मेरी हथेली पर रख दी।
+6.2c|U|Sab laut aate hain, beta. Jin ke ghar mein behnein hoti hain.|سب لوٹ آتے ہیں، بیٹا۔ جن کے گھر میں بہنیں ہوتی ہیں۔
+6.3|R|Saatvi raat main ne feeta uthaya hi nahi. Register mein jhooti ginti likh di. Mujhe jaan na hi nahi tha.|सातवीं रात मैंने फ़ीता उठाया ही नहीं। रजिस्टर में झूठी गिनती लिख दी। मुझे जानना ही नहीं था।
+6.4|R|Magar ek cheez main ne dekh li. Us ka sar ab ek taraf jhuka hua tha. Jaise woh kisi ki baat bohat ghaur se sun rahi ho.|मगर एक चीज़ मैंने देख ली। उसका सर अब एक तरफ़ झुका हुआ था। जैसे वो किसी की बात बहुत ग़ौर से सुन रही हो।
+6.5|R|Main baayen jata, woh sunti. Main daayen jata, woh sunti. Main ne baat karna chhor diya. Woh phir bhi sunti rahi.|मैं बाएं जाता, वो सुनती। मैं दाएं जाता, वो सुनती। मैंने बात करना छोड़ दिया। वो फिर भी सुनती रही।
+6.5b|R|Us raat us ne mujhe naapne ki koshish bhi nahi ki. Jaise use mera naap chahiye hi nahi tha. Mujhe us waqt yeh achhi khabar lagi thi.|उस रात उसने मुझे नापने की कोशिश भी नहीं की। जैसे उसे मेरा नाप चाहिए ही नहीं था। मुझे उस वक़्त ये अच्छी ख़बर लगी थी।
+6.6|R|Aathvi raat, main ne shutter uthaya, aur khirki khaali thi.|आठवीं रात, मैंने शटर उठाया, और खिड़की ख़ाली थी।
+6.7|R|Sirf laal dupatta zameen par para tha. Aur sheeshe par, andar ki taraf se, das ungliyon ke nishan. Har ungli meri kalai jitni lambi.|सिर्फ़ लाल दुपट्टा ज़मीन पर पड़ा था। और शीशे पर, अंदर की तरफ़ से, दस उंगलियों के निशान। हर उंगली मेरी कलाई जितनी लंबी।
+6.8|R|Phir bulb bujh gaya. Aur chaaron deewaron se awaaz aane lagi. Tak. Tak. Tak. Tak.|फिर बल्ब बुझ गया। और चारों दीवारों से आवाज़ आने लगी। टक। टक। टक। टक।
+6.9|R|Main hilta raha. Haath, paon, gardan. Andhere mein akela, jaise koi paagal naach raha ho. Ek ghanta. Do ghante. Meri taangein jawab dene lagin.|मैं हिलता रहा। हाथ, पांव, गर्दन। अंधेरे में अकेला, जैसे कोई पागल नाच रहा हो। एक घंटा। दो घंटे। मेरी टांगें जवाब देने लगीं।
+6.10|D|Thak gaye?|थक गए?
+6.11|R|Awaaz mere moonh ke bilkul saamne se aayi thi.|आवाज़ मेरे मुंह के बिल्कुल सामने से आई थी।
+6.12|R|Main ne machis nikali. Pehli teeli toot gayi. Doosri bhi. Teesri jal gayi.|मैंने माचिस निकाली। पहली तीली टूट गई। दूसरी भी। तीसरी जल गई।
+6.13|R|Us ka chehra ek baalisht door tha. Jabra khula. Aur khulta gaya. Thori se seene tak. Aur us andhere ke andar se, ungliyan bahar aa rahi thin.|उसका चेहरा एक बालिश्त दूर था। जबड़ा खुला। और खुलता गया। ठोड़ी से सीने तक। और उस अंधेरे के अंदर से, उंगलियां बाहर आ रही थीं।
+6.14|R|Teeli bujh gayi. Main cheekha, aur cheekhte hue bhi hilta raha. Subah doodh wale ne shutter bajaya, tab bhi main hil raha tha.|तीली बुझ गई। मैं चीख़ा, और चीख़ते हुए भी हिलता रहा। सुबह दूध वाले ने शटर बजाया, तब भी मैं हिल रहा था।
+6.15|R|Woh wapas khirki mein thi. Us ka gaal geela tha. Main ne socha, os hogi.|वो वापस खिड़की में थी। उसका गाल गीला था। मैंने सोचा, ओस होगी।
+7.1|R|Dasvi raat. Teen baje. Is dafa phone Hina ka tha. Aur dukaan ki khirki phir khaali thi.|दसवीं रात। तीन बजे। इस दफ़ा फ़ोन हिना का था। और दुकान की खिड़की फिर ख़ाली थी।
+7.2|H|Bhai. Mere kamre mein koi hai.|भाई। मेरे कमरे में कोई है।
+7.3|S|Kaun? Hina, kaun hai?|कौन? हिना, कौन है?
+7.4|H|Andhera hai. Koi deewar par ungliyan mar raha hai. Tak, tak. Bistar ke paas aa raha hai.|अंधेरा है। कोई दीवार पर उंगलियां मार रहा है। टक, टक। बिस्तर के पास आ रहा है।
+7.5|S|Hina, hilti reh! Suna? Hilti reh!|हिना, हिलती रह! सुना? हिलती रह!
+7.6|H|Kya? Awaaz nahi aa rahi. Phone kharab kaan par hai. Seedha haath nahi uth raha.|क्या? आवाज़ नहीं आ रही। फ़ोन ख़राब कान पर है। सीधा हाथ नहीं उठ रहा।
+7.7|S|Hilti reh, Hina! Hilti reh!|हिलती रह, हिना! हिलती रह!
+7.8|H|Hilna mat? Achha. Theek hai bhai. Main nahi hilti.|हिलना मत? अच्छा। ठीक है भाई। मैं नहीं हिलती।
+7.9|R|Us ke baad phone par sirf ek awaaz thi. Tak. Tak. Tak. Aur phir woh bhi nahi.|उसके बाद फ़ोन पर सिर्फ़ एक आवाज़ थी। टक। टक। टक। और फिर वो भी नहीं।
+8.1|R|Main nange paon bhaga. Chaar galiyan. Do kilometre. Zindagi mein pehli dafa main ne dua maangi ke koi mera naap le le, us ka nahi.|मैं नंगे पांव भागा। चार गलियां। दो किलोमीटर। ज़िंदगी में पहली दफ़ा मैंने दुआ मांगी कि कोई मेरा नाप ले ले, उसका नहीं।
+8.2|R|Ghar ka darwaza khula tha. Kamre mein roshni thi. Aur Hina bistar par seedhi baithi thi.|घर का दरवाज़ा खुला था। कमरे में रोशनी थी। और हिना बिस्तर पर सीधी बैठी थी।
+8.3|H|Kya hua bhai? Main ne bura khwab dekha tha. Bas.|क्या हुआ भाई? मैंने बुरा ख़्वाब देखा था। बस।
+8.4|R|Main ne usay gale laga liya, aur bachon ki tarah roya. Us ke haath thande the. December tha. Main ne kambal urha diya.|मैंने उसे गले लगा लिया, और बच्चों की तरह रोया। उसके हाथ ठंडे थे। दिसंबर था। मैंने कंबल ओढ़ा दिया।
+8.5|R|Gyarahvi raat main dukaan nahi gaya. Subah Ustad khud jora le kar hamare ghar aaye. Un ki ungliyan bilkul saakit thin.|ग्यारहवीं रात मैं दुकान नहीं गया। सुबह उस्ताद ख़ुद जोड़ा लेकर हमारे घर आए। उनकी उंगलियां बिल्कुल साकित थीं।
+8.6|U|Gyarah poori ho gayin. Yeh lo, jora tumhara.|گیارہ پوری ہو گئیں۔ یہ لو، جوڑا تمہارا۔
+8.7|R|Phir unhon ne Hina ke sar par haath rakha, aur phoot phoot kar ro pare.|फिर उन्होंने हिना के सर पर हाथ रखा, और फूट फूट कर रो पड़े।
+8.8|U|Khush reh, beti. Apne ghar ja.|خوش رہ، بیٹی۔ اپنے گھر جا۔
+8.9|R|Main ne socha, boorhe aadmi ko apni beti yaad aa gayi.|मैंने सोचा, बूढ़े आदमी को अपनी बेटी याद आ गई।
+8.9b|R|Us raat main das din baad soya. Gehri neend. Bina hile. Aur kisi ne mera naap nahi liya.|उस रात मैं दस दिन बाद सोया। गहरी नींद। बिना हिले। और किसी ने मेरा नाप नहीं लिया।
+9.1|R|Barat aayi. Dhol, roshniyan, biryani ki khushbu. Aur Hina laal jore mein. Jora aisa fit tha, jaise us ke jism par hi siya gaya ho.|बारात आई। ढोल, रोशनियां, बिरयानी की ख़ुशबू। और हिना लाल जोड़े में। जोड़ा ऐसा फ़िट था, जैसे उसके जिस्म पर ही सिया गया हो।
+9.2|R|Sab keh rahe the, kitni achhi dulhan hai. Ghanton se baithi hai, zara bhi nahi hili.|सब कह रहे थे, कितनी अच्छी दुल्हन है। घंटों से बैठी है, ज़रा भी नहीं हिली।
+9.3|R|Rukhsati par main us ke peeche khara tha. Us ke baayen kandhe ke paas. Dhol itna tez tha ke apni awaaz nahi aa rahi thi. Main ne bas honton mein kaha.|रुख़सती पर मैं उसके पीछे खड़ा था। उसके बाएं कंधे के पास। ढोल इतना तेज़ था कि अपनी आवाज़ नहीं आ रही थी। मैंने बस होंठों में कहा।
+9.4|S|Hina.|हिना।
+9.5|R|Aur woh foran mur gayi. Baayen kaan se.|और वो फ़ौरन मुड़ गई। बाएं कान से।
+9.6|R|Woh naap meri behan ka tha.|वो नाप मेरी बहन का था।
+9.7|H|Shukriya, bhai. Bohat saal khari rahi thi main.|शुक्रिया, भाई। बहुत साल खड़ी रही थी मैं।
+9.8|R|Gaari chal pari. Aur peeche wale sheeshe par, mehndi wali ek ungli ne, teen dafa dastak di. Tak. Tak. Tak.|गाड़ी चल पड़ी। और पीछे वाले शीशे पर, मेहंदी वाली एक उंगली ने, तीन दफ़ा दस्तक दी। टक। टक। टक।
+10.1|R|Main dukaan pahuncha to shutter khula tha. Ustad ja chuke the. Register mein aakhri ginti un ke haath ki thi. Paanch foot, ek inch.|मैं दुकान पहुंचा तो शटर खुला था। उस्ताद जा चुके थे। रजिस्टर में आख़री गिनती उनके हाथ की थी। पांच फ़ुट, एक इंच।
+10.2|R|Khirki mein dulhan khari thi. Kalai par jale ka nishan. Aur sar, daayen taraf jhuka hua.|खिड़की में दुल्हन खड़ी थी। कलाई पर जले का निशान। और सर, दाएं तरफ़ झुका हुआ।
+10.3|R|Main us ke daayen kaan ke paas gaya, aur us ka naam liya. Us ki aankh se ek aansoo gira.|मैं उसके दाएं कान के पास गया, और उसका नाम लिया। उसकी आंख से एक आंसू गिरा।
+10.4|R|Counter par chaabi thi, aur ek kaghaz.|काउंटर पर चाबी थी, और एक काग़ज़।
+10.5|U|Main ne apni beti ko ghar bhej diya. Tum bhi bhej sakte ho.|میں نے اپنی بیٹی کو گھر بھیج دیا۔ تم بھی بھیج سکتے ہو۔
+10.6|R|Pandrah saal ho gaye. Dukaan ab main chalata hoon. Har raat us ke haath paon hilata hoon, taake woh akre nahi. Meri ungliyan bhi ab nahi rukti.|पंद्रह साल हो गए। दुकान अब मैं चलाता हूं। हर रात उसके हाथ पांव हिलाता हूं, ताकि वो अकड़े नहीं। मेरी उंगलियां भी अब नहीं रुकतीं।
+10.7|R|Main ne bohat bardasht kiya. Magar woh roti hai. Har raat.|मैंने बहुत बर्दाश्त किया। मगर वो रोती है। हर रात।
+10.8|R|Is liye is hafte, main ne khirki par ek board lagaya hai. Dulhan ka jora. Bilkul muft.|इसलिए इस हफ़्ते, मैंने खिड़की पर एक बोर्ड लगाया है। दुल्हन का जोड़ा। बिल्कुल मुफ़्त।
+10.9|R|Sach batana. Meri jagah aap hote, to board lagate? Haan, ya nahi?|सच बताना। मेरी जगह आप होते, तो बोर्ड लगाते? हां, या नहीं?
+10.10|R|Aur haan. Aap ke ghar mein, kis ki shaadi hai?|और हां। आप के घर में, किस की शादी है?
+10.11|D|Hilna mat.|हिलना मत।
