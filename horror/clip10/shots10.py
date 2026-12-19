@@ -158,7 +158,7 @@ def sh2(t, i):
 def sh3(t, i):
     d = t - TL["s3"]
     p = ss(0, 1.7, d)
-    cx, cy, w = lerp(3350, 3250, p), lerp(2010, 1990, p), lerp(4100, 3700, p)
+    cx, cy, w = lerp(3350, 3250, p), lerp(2085, 2120, p), lerp(4150, 3850, p)
     f = room(cx, cy, w, t)
     s = 1.5 * W / w
     k = d - .72
@@ -201,10 +201,6 @@ def sh4(t, i):
         q = (d * FPS / 8 - j * .25) % 1
         f = over(f, np.exp(-((xx - (X - 130 - 420 * q)) / (40 + 90 * q)) ** 2 - ((yy - (Y - 20 - 34 * q)) / (14 + 34 * q)) ** 2) * .2 * (1 - q), (120, 118, 122))
     f = rain(f, t, 260, .34, .3)
-    # samne se guzarte kaale khambe/patte: gehrai
-    for j in range(3):
-        x = (j * 1500 + 2600 - d * 3300) % 4500 - 900
-        f = over(f, np.exp(-np.abs((xx - x - 30 * np.sin(yy / 160)) / 62) ** 4) * .93, (9, 7, 6))
     return f
 
 
