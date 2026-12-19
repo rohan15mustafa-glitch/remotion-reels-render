@@ -102,7 +102,7 @@ for f0, g in ((310, 1.), (467, .7), (733, .5), (1170, .35)):
     ph = 2 * np.pi * np.cumsum(f0 * (1 + .5 * np.exp(-q * 5) + .05 * np.sin(2 * np.pi * 31 * q) + .1 * q)) / SR
     sc += g * np.sign(np.sin(ph)) * (.6 + .4 * np.sin(2 * np.pi * 57 * q))
 sc = nrm(bp(sc + 1.6 * r.normal(size=len(q)), 260, 6500)) * np.minimum(1, q / .03) * np.minimum(1, (1.75 - q) / .02)
-add(sc, A_, .34, -.25); add(np.roll(sc, 300), A_, .3, .25)
+add(sc, A_, .6, -.25); add(np.roll(sc, 300), A_, .54, .25)
 add(nrm(bp(nz(.3), 300, 4000)) * np.hanning(int(.3 * SR)), TL["s8"] + .2, .34); add(breath(.5, 1.5, .1), TL["s8"] + .45, .16)
 for j in range(3):
     add(breath(.5, 1.2, .1), TL["s8"] + 1.1 + j * .85, .045)
@@ -127,6 +127,10 @@ mus("mystery-echoes", .2, TL["s3"], .4); mus("horror-piano", TL["s3"], TL["s6"] 
 gate = 1 - seg(TL["s7"] - .3, TL["s7"] - .01, .02) - seg(TL["blk"], TL["s8"] + .12, .015)         # hamle se pehle aur baad mukammal khamoshi
 m = np.stack([Lc, Rc], 1) * gate.clip(0, 1)[:, None]
 m = np.tanh(m * 1.25); m[-int(.4 * SR):] *= np.linspace(1, 0, int(.4 * SR))[:, None]; m *= .9 / np.abs(m).max()
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", "loudnorm=I=-15:TP=-1.2:LRA=11", "-ar", "48000", "-c:a", "pcm_s16le", "mix30.wav"], input=m.astype(np.float32).tobytes(), check=True)
+raw = m.astype(np.float32).tobytes(); IN = ["-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-"]
+e = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *IN, "-af", "ebur128", "-f", "null", "-"], input=raw, capture_output=True).stderr.decode()
+I = float(e[e.rindex("I:") + 2:].split()[0])          # ek hi gain: khamoshi khamosh, hamla sab se ooncha
+subprocess.run(["ffmpeg", "-y", "-v", "error", *IN, "-af", f"volume={-15.5 - I}dB,alimiter=limit=0.87:attack=2:release=60:level=0", "-ar", "48000", "-c:a", "pcm_s16le", "mix30.wav"], input=raw, check=True)
+print("asal loudness", I)
 g = np.abs(m).max(1)
 print("mix ok", DUR, "khamoshi:", round(float(g[int((A_ - .25) * SR):int((A_ - .05) * SR)].max()), 4))
