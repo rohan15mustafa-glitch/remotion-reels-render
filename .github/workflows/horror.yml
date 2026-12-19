@@ -51,10 +51,10 @@ jobs:
         run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null
           for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done
-          # jhalak -> intro -> disclaimer -> kahani -> intro (har horror video); mix.flac mein intro ki jagah MAT chhoro
+          # poora intro -> disclaimer -> jhalak + kahani -> poora intro (har horror video, user ka hukm); mix.flac mein intro ki jagah MAT chhoro
           A="horror/${{ inputs.vid }}/mix.flac"; I=horror/_intro/intro.mp4
           if [ -f "$I" ] && [ "${{ inputs.vid }}" != "ts_intro" ] && [ ! -f "horror/${{ inputs.vid }}/NO_INTRO" ]; then
-            bash horror/_intro/wrap.sh list.txt "$A" "horror/${{ inputs.vid }}/data.json"; A=full.flac
+            bash horror/_intro/wrap.sh list.txt "$A"; A=full.flac
           fi
           ffmpeg -v error -y -f concat -safe 0 -i list.txt -i "$A" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "${{ inputs.out }}"
           ffprobe -v error -count_frames -show_entries stream=codec_name,nb_read_frames,duration -of csv=p=0 "${{ inputs.out }}"
