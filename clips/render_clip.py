@@ -103,7 +103,10 @@ BROLL = []
 if MODE == "aroll":
     BROLL = [(e["at"], e["at"] + e["dur"], e["img"]) for e in EVENTS
              if e["kind"] in ("full", "stageC") and e.get("img") and (IMG / f"{e['img']}.jpg").exists()]
-    if spec.get("people"):  # naam wale log (side/face card) aur Gehrai Meter ki manzilein bhi clip mein aayein
+    if spec.get("people"):
+        # "<naam>_s" 16:9 stage ke liye bani thi, 9:16 mein kat-ti hai: asal khari photo lo
+        BROLL = [(s, e, n[:-2] if n.endswith("_s") and (IMG / f"{n[:-2]}.jpg").exists() else n) for s, e, n in BROLL]
+        # naam wale log (side/face card) aur Gehrai Meter ki manzilein bhi clip mein aayein
         for e in EVENTS:
             if e["kind"] in ("side", "face") and e.get("img"):
                 n = e["img"][:-2] if e["img"].endswith("_p") else e["img"]  # 9:16 mein asal khari photo
