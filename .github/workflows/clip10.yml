@@ -27,14 +27,14 @@ jobs:
       matrix: { idx: [0, 1, 2] }
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "horror/clip10" }
+        with: { sparse-checkout: "horror/clip10\nhorror/test30/up" }
       - { uses: actions/cache/restore@v4, with: { fail-on-cache-miss: true, path: horror/clip10/up, key: "${{ env.KEY }}" } }
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans >/dev/null; pip install -q numpy opencv-python-headless pillow
           echo "CAPFONT=$(fc-list | grep -i 'OpenSans-Bold.ttf' | head -1 | cut -d: -f1)" >> $GITHUB_ENV
       - working-directory: horror/clip10
         run: |
-          python cut10.py; mkdir -p out; I=${{ matrix.idx }}
+          python cut10.py; cp ../test30/up/house.jpg house.jpg; mkdir -p out; I=${{ matrix.idx }}
           if [ "${{ inputs.mode }}" = final ]; then
             python cine.py $((I*2)) 6 & a=$!; python cine.py $((I*2+1)) 6 & b=$!; wait $a; wait $b; mv seg*.mp4 out/
           else
@@ -42,25 +42,14 @@ jobs:
             [ -n "$S" ] && COLS=2 Z=.5 python cine.py test out/t$I.jpg $S; [ $I = 0 ] && cp sprites.jpg out/ || true
           fi
       - { uses: actions/upload-artifact@v4, with: { name: "p-${{ matrix.idx }}", path: horror/clip10/out, retention-days: 2 } }
-  mix:
-    if: inputs.mode != 'up'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with: { sparse-checkout: "horror/clip10\npublic/sfx-library\npublic/music/mixkit" }
-      - working-directory: horror/clip10
-        run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q numpy scipy
-          python mix10.py; mkdir -p out; mv mix.wav out/
-      - { uses: actions/upload-artifact@v4, with: { name: mix, path: horror/clip10/out, retention-days: 2 } }
   join:
     if: inputs.mode == 'final'
-    needs: [compose, mix]
+    needs: [compose]
     runs-on: ubuntu-latest
     steps:
       - { uses: actions/download-artifact@v4, with: { path: p, merge-multiple: true } }
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; mkdir o
           for f in $(ls p/seg*.mp4 | sort); do echo "file '$f'"; done > l.txt
-          ffmpeg -v error -y -f concat -safe 0 -i l.txt -i p/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest o/clip10.mp4
+          ffmpeg -v error -y -f concat -safe 0 -i l.txt -c:v copy -movflags +faststart o/clip10.mp4
       - { uses: actions/upload-artifact@v4, with: { name: final, path: o, retention-days: 5 } }
