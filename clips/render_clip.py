@@ -103,6 +103,15 @@ BROLL = []
 if MODE == "aroll":
     BROLL = [(e["at"], e["at"] + e["dur"], e["img"]) for e in EVENTS
              if e["kind"] in ("full", "stageC") and e.get("img") and (IMG / f"{e['img']}.jpg").exists()]
+    if spec.get("people"):  # naam wale log (side/face card) aur Gehrai Meter ki manzilein bhi clip mein aayein
+        for e in EVENTS:
+            if e["kind"] in ("side", "face") and e.get("img"):
+                n = e["img"][:-2] if e["img"].endswith("_p") else e["img"]  # 9:16 mein asal khari photo
+                if (IMG / f"{n}.jpg").exists():
+                    BROLL.append((e["at"], e["at"] + min(e["dur"], 3.2), n))
+            elif e["kind"] == "depth":
+                c = e["cellsAt"] + [e["at"] + e["dur"]]
+                BROLL += [(c[i], c[i + 1], n) for i, n in enumerate(e["imgs"]) if c[i + 1] - c[i] > 0.4]
 _img = {}
 
 
