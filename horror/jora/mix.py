@@ -21,7 +21,7 @@ PRE={"0.1":.5,"0.4":.6,"0.5":.8,"0.6":.9,"1.1":2.2,"1.6":.8,"1.7":.5,"1.9":.7,"1
 T=0.;M=[];A={};prev=None
 for i,s,ro in L:
     x=load(f"vo/{i}.mp3");w=json.load(open(f"vo/{i}.json",encoding="utf-8"));a=max(0,w[0][0]-.04);b=w[-1][0]+w[-1][1]+.14
-    x=x[int(a*SR):int(b*SR)].copy();k=1.0 if s in "DU" else 1.06
+    x=x[int(a*SR):int(b*SR)].copy();k=1.0 if s=="D" else 1.05 if s=="U" else 1.13
     if k>1:x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-af",f"atempo={k}","-f","f32le","-"],input=x.astype(np.float32).tobytes(),capture_output=True,check=True).stdout,np.float32).astype(np.float64).copy()
     x[:480]*=np.linspace(0,1,480);x[-1500:]*=np.linspace(1,0,1500)
     sc=int(i.split(".")[0]);g=PRE.get(i,1.2 if prev and prev[0]!=sc else (.42 if prev and prev[1]!=s else .32));T+=g
