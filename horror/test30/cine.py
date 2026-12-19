@@ -309,7 +309,13 @@ if __name__ == "__main__":
         T = []
         z = float(os.environ.get("Z", ".333"))
         for x in sys.argv[3:]:
-            m = cv2.resize(full(int(round(float(x) * FPS))), None, fx=z, fy=z, interpolation=cv2.INTER_AREA)
+            try:
+                m = full(int(round(float(x) * FPS)))
+            except Exception:
+                import traceback
+                traceback.print_exc()
+                m = np.zeros((1080, W, 3), np.uint8)
+            m = cv2.resize(m, None, fx=z, fy=z, interpolation=cv2.INTER_AREA)
             cv2.putText(m, x, (5, 16), 0, .5, (0, 255, 255), 1, cv2.LINE_AA)
             T.append(m)
         c = int(os.environ.get("COLS", "3"))

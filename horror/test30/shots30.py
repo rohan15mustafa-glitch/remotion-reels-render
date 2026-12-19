@@ -331,7 +331,7 @@ def s7(t, i):
         f, _ = place(f, spr, W / 2 + 60 * np.sin(d * 34), H * .46 + 40 * np.sin(d * 27), s, L, rot=6 * np.sin(d * 21), anchor=(.498, .44))
         f = zoomblur(f, .05 + .12 * q)
     else:
-        q = ((d - .62) / 1.06).clip(0, 1)
+        q = float(np.clip((d - .62) / 1.06, 0, 1))
         spr = once("leap", lambda: png("leap.png"))
         s = lerp(.5, 1.0, ss(0, .3, q)) + 9.5 * ss(.42, 1., q) ** 2.4
         L = relight((1.15, 1.02, 1.04), (60, 40, 255), (.4, .33, .42), (.5, -.8), 24)
