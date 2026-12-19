@@ -19,7 +19,7 @@ jobs:
         idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "horror/${{ inputs.vid }}\nfonts" }
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_fx\nfonts" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Tools
@@ -29,7 +29,11 @@ jobs:
           F=$(fc-list | grep -i "OpenSans-Bold.ttf" | head -1 | cut -d: -f1); test -n "$F"; echo "CAPFONT=$F" >> $GITHUB_ENV
       - name: Tasveerein tayyar
         working-directory: horror/${{ inputs.vid }}
-        run: python cut.py && if [ -f hand.py ]; then python hand.py; fi && if [ -f walk.py ]; then python walk.py; fi
+        run: |
+          cp ../_fx/horror_fx.py .
+          # user ka hukm: transitions + darr ke effects har video mein. Purani video: khali file NO_FX
+          if [ ! -f NO_FX ] && [ "${{ inputs.vid }}" != ts_intro ]; then for k in lights_out ink scare dread; do ls *.py | grep -v horror_fx.py | xargs grep -q "$k(" || { echo "::error::$k use nahi hua (horror_fx.py)"; exit 1; }; done; fi
+          python cut.py && if [ -f hand.py ]; then python hand.py; fi && if [ -f walk.py ]; then python walk.py; fi
       - name: Render hissa
         working-directory: horror/${{ inputs.vid }}
         run: |
