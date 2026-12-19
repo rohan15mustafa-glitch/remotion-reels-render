@@ -234,25 +234,27 @@ def breath(f, t, ts, x, y, dx, dy, a=.5):
     return f
 
 
-def leaves(f, t, off, dark=(9, 7, 6), n=3, seed=0, blur=9, al=.97):
-    """samne ke dhundle kele ke patte, hawa mein"""
-    m = np.zeros((H // 2, W // 2), np.uint8)
-    r = np.random.default_rng(seed)
-    for i in range(n):
-        side = -1 if i % 2 == 0 else 1
-        bx = (W / 4 if 0 else 0) + (0 if side < 0 else W / 2) - side * -1 * 0
-        by = r.uniform(.05, .95) * H / 2
-        L, wd = r.uniform(300, 470), r.uniform(40, 66)
-        an = r.uniform(-.75, .55)
-        u = np.linspace(0, 1, 22)
-        sw = (9 + 26 * u ** 2) * np.sin(t * 1.9 + i * 1.3 + u * 1.6)
-        cxs = bx - side * (u * L * np.cos(an)) + off[0] / 2 * (1 if side < 0 else 1)
-        cys = by + u * L * np.sin(an) + 70 * u ** 2 + sw + off[1] / 2
-        wv = wd * np.sin(np.pi * np.clip(u * .93 + .07, 0, 1)) ** .7 * (1 + .16 * np.sign(np.sin(u * 38 + i)))
-        P = np.r_[np.c_[cxs, cys - wv], np.c_[cxs, cys + wv * .9][::-1]]
-        cv2.fillPoly(m, [np.int32(P * 8)], 255, cv2.LINE_AA, 3)
-    m = cv2.resize(cv2.GaussianBlur(m, (0, 0), blur / 2), (W, H)).astype(np.float32) / 255 * al
-    return over(f, m, dark)
+LEAF = [(-70, 760, 520, 74, -.5), (-50, 860, 560, 80, -.12), (1990, 800, 600, 84, .42), (1980, 900, 520, 76, .1), (1900, -60, 420, 60, -.95)]
+
+
+def leaves(f, t, off, dark=(9, 7, 6)):
+    """samne kone ke kele ke patte: beech ki dandi, kate hue kinare, hawa mein jhoolte hue"""
+    m = np.zeros((H, W), np.uint8)
+    u = np.linspace(0, 1, 60)
+    for i, (bx, by, L, wd, an) in enumerate(LEAF):
+        sd = 1 if bx < W / 2 else -1
+        a = (an if sd > 0 else -an) + .05 * np.sin(t * 1.7 + i * 1.3) - sd * 0
+        th = a + sd * (.75 * u ** 1.6 + .07 * u * np.sin(t * 2.6 + i))
+        x = bx + off[0] + np.cumsum(np.cos(th)) * L / 60 * sd
+        y = by + off[1] + np.cumsum(np.sin(th) * sd) * L / 60 - 0
+        nx, ny = -np.sin(th) * sd, np.cos(th)
+        w_ = wd * np.sin(np.pi * np.clip(u * .95 + .05, 0, 1)) ** .6
+        for q in (-1, 1):
+            cut = 1 - .5 * (np.sin(u * 47 + i * 2 + q) > .93)
+            P = np.r_[np.c_[x, y], np.c_[x + nx * q * w_ * cut + 10 * np.cos(th), y + ny * q * w_ * cut + 10][::-1]]
+            cv2.fillPoly(m, [np.int32(P * 8)], 255, cv2.LINE_AA, 3)
+    m = cv2.GaussianBlur(m, (0, 0), 3.6).astype(np.float32) / 255
+    return over(f, m * .98, dark)
 
 
 def shake(f, dx, dy, a=0., z=1.):

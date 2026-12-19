@@ -41,8 +41,8 @@ def house_giant():
 
 def s1(t, i):
     d = t - TL["s1"]
-    p = ss(-.6, 6.6, d)
-    cx, cy, w = lerp(2950, 2050, p), lerp(1760, 1180, p), lerp(4750, 3150, p)
+    p = ss(-.6, 5.4, d)
+    cx, cy, w = lerp(2950, 2000, p), lerp(1760, 775, p), lerp(4750, 3200, p)
     hx, hy = hand(t, 2.2)
     D = once("hd", house_depth)
     v = fl(t, FLASH[:3])
@@ -58,7 +58,7 @@ def s1(t, i):
         f = f * .9 + shoot(up("house"), cx + hx, cy + hy, w, D, par=(-90 * (p - .5), 34 * (p - .5)), zoomp=.10 * p, extra=sway) * .1
     g = f.mean(2, keepdims=True)
     f = f * np.float32((1.02, .86, .8)) * .82
-    f = f + (g * .55 + f * .75) * np.float32((1.7, 1.45, 1.25)) * v * 1.5
+    f = f + (g * .55 + f * .75) * np.float32((1.7, 1.45, 1.25)) * v * .92
     if big:                      # laal aankhein bijli ke baad bhi kuch der
         e = ss(4.2, 4.5, t) * (1 - ss(5.0, 5.3, t))
         s = 2050 / 2184
@@ -77,10 +77,10 @@ def s1(t, i):
     f = glow(f, X, Y, 34 * 4000 / w, (60, 160, 255), .5 * k)
     gy = s2(cx, cy, w, 0, 2350)[1]
     f = over(f, mist(t, 42) * ss(gy - 330, gy + 60, yy) * .5, (150 + 90 * v, 118 + 80 * v, 92 + 70 * v))
-    f = rain(f, t, 260, .34, lit=.4 + v * 1.4)
+    f = rain(f, t, 340, .42, lit=.4 + v * 1.4)
     if gy < H - 30:
         f = drops(f, t, max(gy, 380), H, 60, .45 + .3 * v)
-    f = leaves(f, t, (-150 * (p - .2), 60 * p), n=4, seed=3, blur=11, dark=(9 + 34 * v, 7 + 28 * v, 6 + 22 * v))
+    f = leaves(f, t, (-150 * (p - .2), 60 * p), dark=(8 + 22 * v, 6 + 17 * v, 5 + 13 * v))
     f = rain(f, t + 3, 60, .6, .2, 1.25, .5 + v)
     j = fl(t, [(4.15, 1.)]) * 7
     return shake(f, j * np.sin(t * 61), j * np.sin(t * 53 + 1)) * ss(0, .7, d)
@@ -125,7 +125,7 @@ def s2_(t, i):
     g = f.mean(2, keepdims=True)
     f = f * np.float32((1.0, .8, .74)) * .98 + (g * .4 + f * .8) * np.float32((1.5, 1.3, 1.15)) * v * .9
     X, Y = s2(cx, cy, w, 3600, 150)
-    f = beam(f, t, X, Y, 4200 / w, .22 + 1.1 * v)
+    f = beam(f, t, X, Y, 4200 / w, .22 + .3 * v)
     f = glow(f, -60, 520, 520, (22, 84, 190), .2 * flick(t, 2))
     f = dust(f, t, 55, .4)
     return dust(f, t + 9, 10, .55, (120, 150, 190), big=True)
@@ -220,7 +220,7 @@ def s4(t, i):
     f, A = place(f, spr, x, y, s, L, anchor=an)
     f = f * (1 + np.float32((.5, .36, .26)) * v)
     f = dust(f, t, 46, .42, (120, 180, 230))
-    f = breath(f, t, [TL["s4"] + .1, VO["d1"] + .25, VO["d1"] + 1.4, VO["d1"] + 2.6], x - 150 * s, y + 120 * s, -130, -46, .34)
+    f = breath(f, t, [TL["s4"] + .1, VO["d1"] + .25, VO["d1"] + 1.4, VO["d1"] + 2.6], x - 150 * s, y + 120 * s, -130, -46, .15)
     return dust(f, t + 4, 9, .6, (70, 130, 210), big=True)
 
 
@@ -230,8 +230,8 @@ def s5(t, i):
     v = fl(t, FLASH[5:6])
     hx, hy = hand(t, 4.5)
     tr = 2.2 * np.sin(t * 47) * (.4 + p)
-    f = shoot(blurbg("bedhand", 8), 520 - 30 * p, 330, lerp(760, 690, p)) * np.float32((.86, .62, .56)) * .72 * (1 + 1.5 * v)
-    f = beam(f, t, 1750, -60, 1.15, .24 + .8 * v)
+    f = shoot(blurbg("bedhand", 6), 800 - 16 * p, 112, lerp(500, 455, p)) * np.float32((.86, .62, .56)) * .72 * (1 + 1.5 * v)
+    f = beam(f, t, 1750, -60, 1.15, .24 + .4 * v)
     spr = frame("hamz3", int(round(d * FPS)))
     s = lerp(1.0, 1.2, p)
     x, y, an = lerp(1130, 1170, p) + hx + tr, lerp(380, 400, p) + hy, (696 / spr.shape[1], 492 / spr.shape[0])
@@ -239,7 +239,7 @@ def s5(t, i):
     L = relight((1.0, .84, .78), np.float32((215, 160, 110)) * (.75 + 1.1 * v), (.34, .26, .25), (.72, -.5), 20)
     f, A = place(f, spr, x, y, s, L, anchor=an)
     f = f * (1 + np.float32((.5, .36, .26)) * v)
-    f = breath(f, t, [TL["s5"] + .3, TL["s5"] + 1.0, TL["s5"] + 1.6, TL["s5"] + 2.2, TL["s5"] + 2.75], x - 70 * s, y + 92 * s, -170, -22, .46)
+    f = breath(f, t, [TL["s5"] + .3, TL["s5"] + 1.0, TL["s5"] + 1.6, TL["s5"] + 2.2, TL["s5"] + 2.75], x - 70 * s, y + 92 * s, -170, -22, .2)
     f = dust(f, t, 40, .36)
     return shake(f, 0, 0, .5 * np.sin(t * 2.1), 1.02)
 
@@ -249,7 +249,8 @@ def ub():
     m = up("underbed").astype(np.float32)
     a = soft([(2860, 1180), (2960, 950), (3180, 800), (3420, 810), (3640, 960), (3790, 1250), (3830, 1600), (3740, 2060), (3640, 2430), (3440, 2560), (3230, 2510), (3080, 2230), (2880, 1900), (2820, 1580)], m.shape, 22, 4)
     F = cv2.resize(np.dstack([m * a[..., None], a])[700:2700, 2650:4000], None, fx=.8, fy=.8, interpolation=cv2.INTER_AREA)
-    return (m * (1 - a[..., None])).clip(0, 255).astype(np.uint8), F
+    z = soft([(2745, 900), (2960, 745), (3650, 745), (3960, 1000), (4010, 2540), (3400, 2640), (2745, 2560)], m.shape, 14, 4)
+    return (m * (1 - z[..., None])).clip(0, 255).astype(np.uint8), F
 
 
 def s6(t, i):
@@ -280,7 +281,7 @@ def s6(t, i):
     px, py = lerp(3820, 3330, e), lerp(1760, 1690, e) + 12 * np.sin(d * 2)
     sc = lerp(.84, 1.06, e) * (1 + .16 * ss(3.15, 3.6, d)) / .8 * W / w
     x, y = s2(cx + hx, cy + hy, w, px, py)
-    lum = (.02 + .5 * e ** 1.5 + .4 * ss(2.9, 3.3, d)) * (1 + 1.2 * v)
+    lum = (.5 * e ** 1.5 + .24 * ss(2.9, 3.3, d)) * (1 + .25 * v)
     anc = (544 / F.shape[1], 800 / F.shape[0])
     spr = F.copy()
     spr[..., :3] *= np.float32((1.06, .9, .84)) * lum
@@ -308,14 +309,11 @@ def lines(f, t, i, a, col=(20, 12, 60)):
     return over(f, m.astype(np.float32) / 255 * a, col)
 
 
-def zoomblur(f, a, n=5, c=(W / 2, H * .5)):
-    if a < .004:
-        return f
-    o = f.copy()
-    for j in range(1, n):
-        M = cv2.getRotationMatrix2D(c, 0, 1 + a * j / n)
-        o += cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)
-    return o / n
+def zoomblur(f, a, c=(W / 2, H * .5)):
+    """har dafa dugna: 16 tehein sirf 4 dafa mein, is liye lakeerein dohri nahi dikhti"""
+    for j in range(4):
+        f = (f + cv2.warpAffine(f, cv2.getRotationMatrix2D(c, 0, 1 + a / 2 ** (j + 1)), (W, H), borderMode=cv2.BORDER_REFLECT)) / 2
+    return f
 
 
 def s7(t, i):
@@ -329,14 +327,14 @@ def s7(t, i):
         s = lerp(.55, 1.75, q ** 1.7)
         L = relight((1.12, 1.0, 1.02), (60, 40, 255), (.42, .34, .44), (-.5, -.8), 26)
         f, _ = place(f, spr, W / 2 + 60 * np.sin(d * 34), H * .46 + 40 * np.sin(d * 27), s, L, rot=6 * np.sin(d * 21), anchor=(.498, .44))
-        f = zoomblur(f, .05 + .12 * q)
+        f = zoomblur(f, .02 + .09 * q)
     else:
         q = float(np.clip((d - .62) / 1.06, 0, 1))
         spr = once("leap", lambda: png("leap.png"))
         s = lerp(.5, 1.0, ss(0, .3, q)) + 9.5 * ss(.42, 1., q) ** 2.4
         L = relight((1.15, 1.02, 1.04), (60, 40, 255), (.4, .33, .42), (.5, -.8), 24)
         f, _ = place(f, spr, W / 2 + 30 * np.sin(d * 40), H * lerp(.5, .5, q) + 24 * np.sin(d * 33), s, L, rot=5 * np.sin(d * 25), anchor=(1358 / 2688, 715 / 1512))
-        f = zoomblur(f, .1 + .16 * q)
+        f = zoomblur(f, .04 + .16 * q)
     if k in (0, 15):                      # impact frame
         g = f.mean(2, keepdims=True)
         f = np.repeat(np.where(g > 70, 8., 250.), 3, 2) * np.float32((.92, .9, 1.))
@@ -349,7 +347,10 @@ def s8base():
     b = up("bedhand").astype(np.float32)
     m = soft(HP, b.shape, 11, 2)[..., None]
     fill = np.roll(b, -370, 1)
-    h = np.dstack([b * m, m[..., 0]])[1560:2320, 1780:2460]
+    k = cv2.GaussianBlur(cv2.dilate((b.max(2) > 46).astype(np.uint8) * 255, np.ones((9, 9), np.uint8)), (0, 0), 2).astype(np.float32)[..., None] / 255
+    Y = np.arange(b.shape[0], dtype=np.float32)[:, None, None]
+    m2 = m * np.where(Y > 1860, k, 1.)          # charpai ke neeche sirf haath, kaala dabba nahi
+    h = np.dstack([b * m2, m2[..., 0]])[1560:2320, 1780:2460]
     return (b * (1 - m) + fill * m).clip(0, 255).astype(np.uint8), h
 
 
@@ -368,7 +369,7 @@ def s8(t, i):
         return mx + b * 34 * q, my + b * (30 * q + 7 * br)
     f = shoot(base, cx + hx, cy + hy, w, extra=ex)
     if d < .52:                           # haath jhatke se andar
-        q = ss(.2, .46, d) ** 1.5
+        q = ss(.2, .42, d) ** 1.3
         s = W / w
         x, y = s2(cx + hx, cy + hy, w, 1780 + 120 * q, 1560 - 760 * q)
         spr = h.copy()
