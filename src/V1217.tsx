@@ -969,7 +969,7 @@ const musicVolAt = (tAbs: number, m: { at: number; dur: number; vol: number }) =
 // V1 Caption News: slam captions + freeze + bug + brackets + timecode
 const CNBug: React.FC<{ topic: string }> = ({ topic }) => (
   <div style={{ position: "absolute", left: 34, top: 30, display: "flex", alignItems: "stretch", boxShadow: "0 8px 24px rgba(0,0,0,0.5)" }}>
-    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>BUNKER FILES</div>
+    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>DIMAGH FILES</div>
     <div style={{ background: "#0b0b0a", color: P.white, ...cond, fontSize: 20, padding: "6px 14px", textTransform: "uppercase" }}>{topic}</div>
   </div>
 );
@@ -1041,7 +1041,7 @@ const CNSplit: React.FC<{ ev: Ev }> = ({ ev }) => {
       </div>
       <div style={{ position: "absolute", inset: 0, background: tint ? "rgba(140,10,10,0.35)" : "rgba(0,0,0,0.25)" }} />
       <div style={{ position: "absolute", left: 40, top: 110, background: tint ? P.red : P.amber, color: tint ? "#fff" : "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 30, padding: "4px 16px" }}>{lbl}</div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 230, textAlign: "center", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 150, color: P.white, textShadow: "0 8px 30px #000" }}>{val}</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 230 + Math.max(0, 150 - Math.min(150, 1050 / Math.max(1, String(val).length))) / 2, textAlign: "center", fontFamily: "Impact, 'Arial Black', Arial", fontSize: Math.min(150, 1050 / Math.max(1, String(val).length)), color: P.white, textShadow: "0 8px 30px #000" }}>{val}</div>
       <div style={{ position: "absolute", left: 30, right: 30, top: 430, textAlign: "center", ...cond, fontSize: 40, color: P.white, textTransform: "uppercase", textShadow: "0 4px 14px #000" }}>{(ev.lines ?? [])[i]}</div>
     </div>
   );
@@ -1459,7 +1459,7 @@ const BrainScan: React.FC<{ ev: Ev }> = ({ ev }) => {
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 55% 50%, #12233A 0%, #070B12 75%)", opacity: fin * out }}>
       <AbsoluteFill style={{ backgroundImage: "linear-gradient(rgba(25,195,179,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(25,195,179,0.07) 1px, transparent 1px)", backgroundSize: "40px 40px" }} />
-      <svg width={W} height={H} viewBox="0 0 700 460" style={{ position: "absolute", left: 0, top: 30, transform: `scale(${1 + f * 0.0006})` }}>
+      <svg width={W} height={H} viewBox="0 0 700 460" style={{ position: "absolute", left: 0, top: 60, transform: `scale(${0.92 + f * 0.0005})`, transformOrigin: "50% 55%" }}>
         <defs>
           <filter id="bglow"><feGaussianBlur stdDeviation="9" /></filter>
           <clipPath id="bclip"><path d="M150,250 C130,150 230,70 360,70 C480,70 570,130 575,225 C580,290 545,330 500,335 C470,380 420,390 385,365 C330,370 250,360 200,330 C165,310 150,285 150,250 Z" /></clipPath>
@@ -1483,8 +1483,8 @@ const BrainScan: React.FC<{ ev: Ev }> = ({ ev }) => {
             <g key={k} opacity={lit}>
               <ellipse cx={r[0]} cy={r[1]} rx={r[2]} ry={r[3]} fill={col} opacity={on ? glow * (0.8 + 0.2 * Math.sin(f / 6)) : 0.85} filter="url(#bglow)" />
               <ellipse cx={r[0]} cy={r[1]} rx={r[2] * 0.6} ry={r[3] * 0.6} fill={on ? "#FFE3A0" : "#0A1626"} opacity={on ? glow * 0.7 : 0.9} filter="url(#bglow)" />
-              {lb[i] ? (<g><line x1={r[0]} y1={r[1] - r[3]} x2={r[0] + (i % 2 ? 40 : -40)} y2={r[1] - r[3] - 40 - i * 6} stroke={P.white} strokeWidth={1.2} opacity={0.8} />
-                <text x={r[0] + (i % 2 ? 44 : -44)} y={r[1] - r[3] - 44 - i * 6} fill={on ? P.amber : "#8FA6C0"} fontSize={17} fontFamily="Oswald, Arial Narrow, sans-serif" textAnchor={i % 2 ? "start" : "end"}>{lb[i]}{on ? "" : " · ANDHERA"}</text></g>) : null}
+              {lb[i] ? (() => { const L = k === "pfc"; const lx = L ? r[0] - r[2] - 14 : r[0] + r[2] + 14; const ly = r[1] + (k === "acc" ? -30 : k === "amy" ? 34 : 0); return (<g><line x1={L ? r[0] - r[2] * 0.6 : r[0] + r[2] * 0.6} y1={r[1]} x2={lx} y2={ly} stroke={P.white} strokeWidth={1.2} opacity={0.8} />
+                <text x={lx + (L ? -4 : 4)} y={ly + 6} fill={on ? P.amber : "#8FA6C0"} fontSize={17} fontFamily="Oswald, Arial Narrow, sans-serif" textAnchor={L ? "end" : "start"}>{lb[i]}{on ? "" : " · ANDHERA"}</text></g>); })() : null}
             </g>
           );
         })}
@@ -1492,7 +1492,7 @@ const BrainScan: React.FC<{ ev: Ev }> = ({ ev }) => {
         <rect x={sweep * 700 - 1} y={40} width={2} height={400} fill="#BFFFF8" opacity={sweep < 1.05 ? 1 : 0} />
       </svg>
       <div style={{ position: "absolute", left: 40, top: 40, background: P.navy, borderLeft: `6px solid ${tone}`, color: P.white, ...cond, fontSize: 34, padding: "8px 18px" }}>{ev.title}</div>
-      {ev.sub ? <div style={{ position: "absolute", left: 40, top: 100, color: tone, ...cond, fontSize: 22, letterSpacing: 2 }}>{ev.sub}</div> : null}
+      {ev.sub ? <div style={{ position: "absolute", left: 46, top: 112, color: tone, ...cond, fontSize: 22, letterSpacing: 2 }}>{ev.sub}</div> : null}
       <div style={{ position: "absolute", right: 40, top: 46, display: "flex", alignItems: "center", gap: 8, fontFamily: "Consolas, monospace", fontSize: 15, color: P.white, background: "rgba(0,0,0,0.55)", padding: "4px 10px" }}>
         <span style={{ width: 10, height: 10, borderRadius: 10, background: P.red, opacity: f % 30 < 18 ? 1 : 0.2 }} />SCAN · LIVE
       </div>

@@ -1914,7 +1914,7 @@
    "dur": 4.802,
    "kind": "cd",
    "imgs": [
-    "newspaper",
+    "letter_desk",
     "lahore",
     "handcuffs"
    ],
@@ -2422,12 +2422,12 @@
     "child_alone"
    ],
    "vals": [
-    "DIMAGH + KHOON",
-    "BACHPAN + FAISLA"
+    "DIMAGH",
+    "BACHPAN"
    ],
    "tags": [
-    "THORA THORA",
-    "AAKHIR MEIN"
+    "THORA KHOON",
+    "AAKHIR MEIN: FAISLA"
    ],
    "lines": [
     "qudrat",

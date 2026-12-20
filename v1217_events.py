@@ -107,7 +107,7 @@ ch("To kya koi aisa case", "05", "Lahore, 1999"); full("Aur woh case kisi Hollyw
 full("Khat mein", "jaan li hai", "letter_desk", "Ek khat, ek iqraar", tone="red", s="L"); num("ne sau bachon", "ke larke", 100, "BACHAY", "us ka apna iqraar · 6-16 saal", "red")
 full("bohat se aise bachay", "rehte thay", "child_alone", "Ghar se bhaage bachay", tone="teal")
 full("Police us ke ghar", "aur tasveerein", "evidence", "Saboot", "Kapre aur tasveerein", tone="red", s="L"); X("Poora mulk hil", 1.3, "freeze", title="MULK HIL GAYA")
-X("Tees December ko", "pakra jata hai", "cd", cells=["Tees December", "akhbar ke daftar", "wahin se pakra"], imgs=["newspaper", "lahore", "handcuffs"], speed=1, **{"from": 0})
+X("Tees December ko", "pakra jata hai", "cd", cells=["Tees December", "akhbar ke daftar", "wahin se pakra"], imgs=["letter_desk", "lahore", "handcuffs"], speed=1, **{"from": 0})
 q("Us ne kaha ke ek purane", "chal basi", "US KA DAWA"); slam("ke jaise us ki", "maayen royengi", ["SAU MAAYEN", "ROYENGI"], "royengi", "US KI QASAM", "LAHORE")
 full("Kitni aasani se", "bana liya", "jail_cell", "Khud ko mazloom bana liya", tone="red", s="L")
 X("Woh wajah nahi deta", "bahana deta hai", "cnsplit", imgs=["comfort", "jail_cell"], vals=["WAJAH", "BAHANA"], tags=["NAHI", "HAAN"], lines=["jo samjhaye", "jo bachaye"], label="DIMAGH KI CHAAL")
@@ -143,7 +143,7 @@ fact("Genes ke test mein", "mil gayin", "GENE TEST", "Wahan bhi", "KHATRE KI NIS
 brain("Dimagh wohi", "kyun nahi bana", "DIMAGH WOHI. KHOON WOHI.", "PHIR QATIL KYUN NAHI?", ["pfc", "acc", "amy"], ["off", "off", "off"], ["ZAMEER", "HAMDARDI", "QABOO"], tone="red")
 full("Woh professor bana", "Baap bana", "dad_kid", "Professor. Shohar. Baap.", tone="teal"); q("Usay bachpan mein pyaar", "bacha liya", "FALLON KA JAWAB")
 full("Barood maujood tha", "kabhi nahi lagi", "gunpowder", "Barood tha, chingari nahi", tone="amber", s="L")
-X("Thora dimagh", "apna faisla", "cnsplit", imgs=["brain", "child_alone"], vals=["DIMAGH + KHOON", "BACHPAN + FAISLA"], tags=["THORA THORA", "AAKHIR MEIN"], lines=["qudrat", "zindagi"], label="KOI EK WAJAH NAHI")
+X("Thora dimagh", "apna faisla", "cnsplit", imgs=["brain", "child_alone"], vals=["DIMAGH", "BACHPAN"], tags=["THORA KHOON", "AAKHIR MEIN: FAISLA"], lines=["qudrat", "zindagi"], label="KOI EK WAJAH NAHI")
 full("Gene bandooq bhar", "zindagi dabati hai", "gun_load", "Gene bandooq bharta hai", "Trigger zindagi dabati hai", tone="red")
 full("Is liye agar aap ke ghar", "laga lijiye", "hug_home", "Aaj gale laga lijiye", tone="amber", s="L")
 END_AT = 1e5
