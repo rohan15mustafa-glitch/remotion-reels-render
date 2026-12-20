@@ -1,4 +1,114 @@
-{"01_haris":["s_haris","h_haris"],"02_haris_chaal":["run_haris","walk_haris"],"03_faisal_bareabba":["s_faisal","s_bareabba"],"04_bibijaan_sikandar":["s_bibijaan","s_sikandar"],
-"05_bhoot":["b_full","b_khula"],"06_bhoot_sheet":["s_bhoot","h_bhoot"],"07_saya_aadha":["b_saya","b_aadha"],"08_chhat_lariyan":["b_ceil","b_haath"],"09_band_chaal":["b_band","b_chaal"],"10_peeth_aankh":["b_peeth","k_aankh"],"11_insaan_bhoot":["k_insaan","k_bhoot"],"12_daraar_raakh":["k_daraar","k_raakh"],
-"13_sehra":["p_sehra","p_sehra_jalta"],"14_tasveer":["p_tasveer","p_jooti"],"15_jawan_kaalar":["p_jawan","p_kaalar"],"16_sui_billi":["p_sui","p_billi"],"17_ghori_mehman":["p_ghori","p_mehman"],"18_samne":["fg_chaukhat","fg_lari"],
-"19_haveli":["m_haveli_din","m_haveli_raat"],"20_sehan":["m_sehan_din","m_sehan_raat"],"21_mehndi_baramda":["m_mehndi","m_baramda"],"22_kuan":["m_kuan","m_takhta"],"23_kuan_andar":["m_kuan_neeche","m_kuan_upar"],"24_baithak":["m_baithak","m_baithak_andhera"],"25_kothri":["m_kothri","m_darwaza"],"26_kamra":["m_kamra","m_chhat"],"27_sheesha_farsh":["m_sheesha","m_farsh"],"28_tandoor_subah":["m_tandoor","m_subah"]}
+{
+"01_haris": [
+"s_haris",
+"h_haris"
+],
+"02_haris_chaal": [
+"run_haris",
+"walk_haris"
+],
+"03_faisal_bareabba": [
+"s_faisal",
+"s_bareabba"
+],
+"04_bibijaan_sikandar": [
+"s_bibijaan",
+"s_sikandar"
+],
+"05_bhoot": [
+"m_full",
+"m_khula"
+],
+"06_bhoot_sheet": [
+"s_bhoot",
+"h_bhoot"
+],
+"07_saya_aadha": [
+"m_saya",
+"m_aadha"
+],
+"08_chhat_lariyan": [
+"m_ceil",
+"m_haath"
+],
+"09_band_chaal": [
+"m_band",
+"m_chaal"
+],
+"10_peeth_aankh": [
+"m_peeth",
+"m_k_aankh"
+],
+"11_insaan_bhoot": [
+"m_k_insaan",
+"m_k_bhoot"
+],
+"12_daraar_raakh": [
+"m_k_daraar",
+"m_k_raakh"
+],
+"13_sehra": [
+"p_sehra",
+"p_sehra_jalta"
+],
+"14_tasveer": [
+"p_tasveer",
+"p_jooti"
+],
+"15_jawan_kaalar": [
+"p_jawan",
+"p_kaalar"
+],
+"16_sui_billi": [
+"p_sui",
+"p_billi"
+],
+"17_ghori_mehman": [
+"p_ghori",
+"p_mehman"
+],
+"18_samne": [
+"fg_chaukhat",
+"fg_lari"
+],
+"19_haveli": [
+"haveli_din",
+"haveli_raat"
+],
+"20_sehan": [
+"sehan_din",
+"sehan_raat"
+],
+"21_mehndi_baramda": [
+"mehndi",
+"baramda"
+],
+"22_kuan": [
+"kuan",
+"takhta"
+],
+"23_kuan_andar": [
+"kuan_neeche",
+"kuan_upar"
+],
+"24_baithak": [
+"baithak",
+"baithak_andhera"
+],
+"25_kothri": [
+"kothri",
+"darwaza"
+],
+"26_kamra": [
+"kamra",
+"chhat"
+],
+"27_sheesha_farsh": [
+"sheesha",
+"farsh"
+],
+"28_tandoor_subah": [
+"tandoor",
+"subah"
+]
+}
