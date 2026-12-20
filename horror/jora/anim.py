@@ -28,7 +28,16 @@ _I = {}
 def up(k, w=None):
     key = (k, w)
     if key not in _I:
-        m = cv2.imread(f"up/{k}.jpg")
+        m = cv2.imread(f"up/{k.replace('homeday', 'home').replace('homelit', 'home')}.jpg")
+        if k in ("homeday", "homelit"):                        # wahi kamra: din / batti jali hui
+            f = m.astype(np.float32)
+            if k == "homeday":
+                b = cv2.GaussianBlur(np.clip((f[..., 0] - f[..., 2] * 1.25 - 26) / 40, 0, 1), (0, 0), 2)[..., None]
+                f = 255 * (f / 255) ** .56 * np.float32((.88, 1.0, 1.08))
+                f = f * (1 - b) + np.float32((205, 232, 240)) * b
+            else:
+                f = 255 * (f / 255) ** .68 * np.float32((.82, 1.04, 1.22))
+            m = f.clip(0, 255).astype(np.uint8)
         if w:
             m = cv2.resize(m, (w, int(m.shape[0] * w / m.shape[1])), interpolation=cv2.INTER_AREA)
         _I[key] = m
@@ -105,7 +114,7 @@ def relight(key, rim, amb, L, rw=26, t=0.):
         nd = cv2.resize(-(gx * L[0] + gy * L[1]), (W, H), interpolation=cv2.INTER_LINEAR)
         side = np.clip(nd * 2.2 + .5, 0, 1)[..., None]
         M = np.float32([[1, 0, -L[0] * rw * .42], [0, 1, -L[1] * rw * .42]])
-        sh = cv2.warpAffine(a, M, (W, H))
+        sh = cv2.warpAffine(a, M, (W, H), borderMode=cv2.BORDER_REPLICATE)
         ed = cv2.GaussianBlur(np.clip(a - sh, 0, 1), (0, 0), 2.2)[..., None] * a[..., None]
         c = o[..., :3] * (np.float32(amb) * (1 - side) + np.float32(key) * side)
         return c + ed * np.float32(rim)
@@ -353,7 +362,7 @@ def shadow(f, n, x, y, s, rot=0., anchor=(.5, 1.), fl=False, a=.7, bl=9):
 # ------------------------------------------------ chehra: asal drawings, munh aur palak doosri drawing se
 EMO = dict(neu=("neu", "neu", "oo", "talk"), smi=("smi", "smi", "talk", "talk"), worry=("worry", "worry", "fear", "fear"), fear=("fear", "worry", "fear", "yell"), yell=("yell", "fear", "yell", "yell"),
            cry=("cry", "cry", "fear", "fear"), angry=("angry", "angry", "fear", "yell"), sus=("sus", "sus", "oo", "talk"), shut=("shut", "shut", "oo", "talk"), tired=("tired", "tired", "oo", "talk"))
-EMO2 = dict(dulhan=dict(neu=("neu", "neu", "talk", "talk")), bride=dict(neu=("neu", "neu", "talk", "talk"), soft=("soft", "soft", "talk", "talk"), cold=("cold", "cold", "talk", "talk"), bgrin=("bgrin", "bgrin", "bgrin", "bgrin"), black=("black", "black", "talk", "talk")))
+EMO2 = dict(dulhan=dict(neu=("neu", "neu", "talk", "talk")), bride=dict(neu=("neu", "neu", "talk", "talk"), soft=("smi", "smi", "talk", "talk"), cold=("cold", "cold", "talk", "talk"), bgrin=("bgrin", "bgrin", "bgrin", "bgrin"), black=("black", "black", "talk", "talk")))
 SPK = dict(sameer="S", hina="H", ustad="U", dulhan="D", bride="H")
 
 
@@ -382,6 +391,12 @@ def head(ch, base, mouth, lid):
         y0 = (C["hneck"] - C["hy"][0] + 7) * 4               # neeche ka hissa jism mein ghul jata hai
         Y = np.arange(o.shape[0], dtype=np.float32)[:, None, None]
         o = o * np.clip(1 - (Y - y0) / 60, 0, 1)
+        if ch in ("sameer", "ustad", "hina"):                # kandhon ke konay jism se aate hain, collar chehre se
+            X_ = np.arange(o.shape[1], dtype=np.float32)[None, :, None]
+            side = np.clip((np.abs(X_ - 212) - (27 if ch != "hina" else 22) * 4) / 26, 0, 1) * np.clip((Y - (C["hneck"] - C["hy"][0] - 7) * 4) / 22, 0, 1)
+            if ch == "hina":
+                side = side * (X_ < 212)                     # choti apni jagah rahe
+            o = o * (1 - side)
         _S[k] = o
     return _S[k]
 
@@ -474,7 +489,7 @@ def written(bg, L):
             q = np.array(im.rotate(rot, expand=True, resample=Image.BICUBIC)).astype(np.float32) / 255
             q[:, int(q.shape[1] * pr):] = 0
             x0, y0 = int(x - q.shape[1] / 2 if sz < 0 else x), int(y - q.shape[0] / 2)
-            c = q[..., None] * .88
+            c = q[..., None] * .96
             z = m[y0:y0 + q.shape[0], x0:x0 + q.shape[1]]
             z[:] = z * (1 - c[:z.shape[0], :z.shape[1]]) + np.float32(col) * c[:z.shape[0], :z.shape[1]]
         _I[k] = m.clip(0, 255).astype(np.uint8)
@@ -484,7 +499,7 @@ def written(bg, L):
 # ------------------------------------------------ shots
 SH, SCARE, TR, BLK, DREAD = [], [], [], [], []
 Q = lambda v, p: lerp(v[0], v[1], p) if isinstance(v, tuple) else v
-GR_ = dict(night=(.95, .86, .82), dark=(.42, .36, .36), black=(.12, .10, .11), day=(1.5, 1.42, 1.36), old=(.82, 1.10, 1.32), home=(1.5, 1.35, 1.3), warm=(1.25, 1.75, 2.1), n=(1., 1., 1.), hday=(2.1, 2.1, 2.2))
+GR_ = dict(night=(.95, .86, .82), dark=(.42, .36, .36), black=(.12, .10, .11), day=(1.5, 1.42, 1.36), old=(.82, 1.10, 1.32), home=(1.5, 1.35, 1.3), warm=(1.25, 1.75, 2.1), n=(1., 1., 1.), reg=(1.1, 1.4, 1.6), hday=(2.1, 2.1, 2.2))
 ZS = ((1., 0), (.70, .03), (.84, -.04), (.60, .0))
 
 
@@ -494,7 +509,7 @@ def seg(d, L, cut):
     return k, float(np.clip(d / L * n - k, 0, 1))
 
 
-def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr=None, fogg=0., lamp=None, blur=0, ease=True, cut=4.9, mot=1, pre=None):
+def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr=None, fogg=0., lamp=None, blur=0, ease=True, cut=4.9, mot=1, pre=None, hd=True):
     """manzar + kirdar. it = [(naam, x, y, h, {fl,l,m,dx,dy,rot,al,at})]"""
     light = light or {"dark": "dim", "day": "day", "old": "old", "home": "cold", "warm": "day", "hday": "day", "black": "dim"}.get(g, "warm")
 
@@ -511,6 +526,9 @@ def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr
         hx, hy = hand(t, 2.2)
         cx, cy = cx + hx * w / W, cy + hy * w / W
         hh = w * H / W / 2
+        for n, x, y, h, *o in it[:1] if hd else ():            # sar frame se bahar na ho
+            if not n.startswith("m_") and "_sit" not in n:
+                cy = min(cy, Q(y, e) - Q(h, e) - .03 * w + hh)
         cx, cy = float(np.clip(cx, min(w / 2, 1344), max(2688 - w / 2, 1344))), float(np.clip(cy, min(hh, 756), max(1512 - hh, 756)))
         im = written(bg, [(*q[:6], round(float(np.clip((d - q[6]) / q[7], 0, 1)) * 20) / 20) if len(q) > 6 else (*q, 1.) for q in wr]) if wr else up(bg)
         f = shoot(im, cx, cy, w) * np.float32(GR_[g] if isinstance(g, str) else g)
@@ -560,7 +578,7 @@ def ground(f, x, y, r, a=.55):
     return f * (1 - a * np.exp(-((xx - x) / max(r, 1)) ** 2 - ((yy - y) / max(r * .16, 1)) ** 2))[..., None]
 
 
-BGC = dict(shop=(1500, 720, 1500), window=(1344, 640, 1500), front=(1500, 760, 1500), home=(1250, 600, 1500), bazaar=(1400, 800, 1600), lane=(1300, 700, 1500), wedding=(1344, 640, 1500), ceiling=(1344, 700, 1700), register=(1344, 800, 1800), car=(1344, 700, 1600))
+BGC = dict(shop=(1500, 720, 1500), window=(1344, 640, 1500), front=(1500, 760, 1500), home=(1250, 600, 1500), homeday=(1250, 600, 1500), homelit=(1250, 600, 1500), bazaar=(1400, 800, 1600), lane=(1300, 700, 1500), wedding=(1344, 640, 1500), ceiling=(1344, 700, 1700), register=(1344, 800, 1800), car=(1344, 700, 1600))
 
 
 def k(t0, ch, emo, bg="shop", z=1.12, x=0, y=0, rot=0., fl=False, g="night", light=None, talk=None, still=False, bh=None, post=None, tr=0., emo2=None, push=.07, cut=4.9, bl=11):

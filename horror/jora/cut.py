@@ -69,11 +69,24 @@ def up2(m):
 
 def one(ch):
     C, S, out = SHEET[ch], cv2.imread(f"up/s_{ch}.jpg"), []
+    PK = np.median(S[:40, :400].reshape(-1, 3), 0)
+
+    def only(n):                                             # jo do pose aapas mein jure hue hain
+        q = S.copy()
+        if ch == "hina" and n == "sit":
+            q[:178 * Z], q[:, 1003 * Z:], q[178 * Z:238 * Z, 985 * Z:] = PK, PK, PK
+        elif ch == "hina" and n == "cover":
+            q[:, :986 * Z], q[186 * Z:, :1001 * Z] = PK, PK
+        elif ch == "bride" and n == "sofa":
+            q[:, :1037 * Z], q[:203 * Z, :1060 * Z] = PK, PK
+        else:
+            return S
+        return q
     y0, y1 = C["y"]
     X = C["x"]
     for i, (n, x) in enumerate(zip(C["n"], X)):
         a, b = max(0, x - 110), min(1344, x + 110)
-        o = key(S[y0 * Z:y1 * Z, a * Z:b * Z], ((x - a) * Z, (170 if n not in ("sit",) else 250) * Z - y0 * Z if ch != "bride" else ((215 if n != "sit" else 265) - y0) * Z))
+        o = key(only(n)[y0 * Z:y1 * Z, a * Z:b * Z], ((x - a) * Z, (170 if n not in ("sit",) else 250) * Z - y0 * Z if ch != "bride" else ((215 if n != "sit" else 265) - y0) * Z))
         out.append((n, save(f"{ch}_{n}", o)))
     for n, (x, y) in PROP[ch].items():
         a, b, c, d = max(0, x - 62), min(1344, x + 62), y - 95, y + 95
@@ -98,6 +111,8 @@ def one(ch):
             _, v, _, (mx, my) = cv2.minMaxLoc(r)
             if v > .45:
                 dx, dy = mx - 60, my - 24
+            if ch == "hina" and n == "tired":
+                dx, dy = -15, 26
             print(ch, n, dx, dy, round(v, 2))
         M = np.float32([[1, 0, -dx], [0, 1, -dy]])
         raw = cv2.warpAffine(raw, M, (raw.shape[1], raw.shape[0]), borderMode=cv2.BORDER_REPLICATE)
