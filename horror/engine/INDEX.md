@@ -11,6 +11,8 @@ QANOON
 8. PUTLI kabhi na kate: aankh `chehra.py` se, purani nazar wali warp (lookwarp) mana.
 9. Shock/darr par chehra normal nahi: `jazba.py` jumle se jazba chunta hai, `chehra.jhatka` aankhein bahar nikalta hai.
 
+10. SAKHT CUT MANA (user, 2026-12-20): har scene `jor.py` se narmi se badle; sirf SCARE par sakht cut. Saamne wala banda side par jane se pehle mure (`manzar.murna`). Test clip hamesha EK musalsal hissa ho, alag tukre jor kar nahi.
+
 | File | Kaam |
 |---|---|
 | core.py | buniyadi auzaar |
@@ -28,6 +30,7 @@ QANOON
 | thehrao.py | lehar band, ruk ruk kar harkat |
 | body.py | golai, motai, daman |
 | light.py, visual.py | background se roshni, saya, kinare |
+| jor.py | narm scene jor, lambe shot mein narm camera |
 | manzar.py | yeh sab shots.py wali video mein khud lagata hai |
 | kirdar.py | side wala kirdar (sameer, hina, ustad) |
 | prep.py | sheet se naya kirdar kaatna + nuqton ki jaali |

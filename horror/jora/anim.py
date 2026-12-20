@@ -17,7 +17,7 @@ yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 
 ENG = next((q for q in ("engine", "../engine") if os.path.isdir(q)), None)
 sys.path.insert(0, ENG)
-import eyes as EY, manzar as MZ, thehrao as TH, chehra as CH, jazba as JZ, lipsync as LS
+import eyes as EY, manzar as MZ, thehrao as TH, chehra as CH, jazba as JZ, lipsync as LS, jor as JR
 
 def ss(a, b, x):
     q = np.clip((x - a) / (b - a), 0, 1)
@@ -411,7 +411,7 @@ def lip(t):
 
 
 LIPS = LS.Lip(D["lines"], LIP)
-MZ.LIP, MZ.WHO = LIPS, dict(sameer="S", hina="H", ustad="U")
+MZ.SPR, MZ.LIP, MZ.WHO = spr, LIPS, dict(sameer="S", hina="H", ustad="U")
 
 
 def speaker(t):
@@ -587,11 +587,12 @@ def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr
         P = float(np.clip(d / L, 0, 1))
         e = ss(0, 1, P) if ease else P
         cx, cy, w = [lerp(a, b, e) for a, b in zip(c0, c1 or (c0[0], c0[1], c0[2] * .93))]
-        z, ox = ZS[k % 4]
-        if k:
+        z, ox = JR.camera(d, L, cut, ZS)
+        if L > cut:
+            g = float(np.clip((1 - z) / .16, 0, 1))             # 0 = poora manzar, 1 = kirdar par
             fx, fy = foc or ((Q(it[0][1], e), Q(it[0][2], e) - Q(it[0][3], e) * .62) if it else (cx, cy))
-            w *= z * (1 - .04 * p)
-            cx, cy = lerp(cx, fx, .85) + ox * w, lerp(cy, fy, .8)
+            w *= z
+            cx, cy = lerp(cx, fx, .85 * g) + ox * w, lerp(cy, fy, .8 * g)
         hx, hy = hand(t, 2.2)
         cx, cy = cx + hx * w / W, cy + hy * w / W
         hh = w * H / W / 2
@@ -667,12 +668,13 @@ def k(t0, ch, emo, bg="shop", z=1.12, x=0, y=0, rot=0., fl=False, g="night", lig
 
     def fn(d, L, t, i):
         j, p = seg(d, L, cut)
-        zz_ = z * (1 + push * p) * (1., 1.22, .9, 1.3)[j % 4]
+        zc, xc = JR.camera(d, L, cut, ((1., 0), (1.16, -70), (.94, 60), (1.22, 0)), 1.1)
+        zz_ = z * (1 + push * float(np.clip(d / L, 0, 1))) * zc
         c = BGC[bg]
         kb = ("kb", bg, bl)
         if kb not in _I:
             _I[kb] = cv2.GaussianBlur(up(bg), (0, 0), bl)
-        f = shoot(_I[kb], c[0] + 60 * j, c[1], c[2] * (1 - .05 * p)) * np.float32(GR_[g] if isinstance(g, str) else g) * .8
+        f = shoot(_I[kb], c[0] - xc * .4, c[1], c[2] * (1 - .05 * float(np.clip(d / L, 0, 1)))) * np.float32(GR_[g] if isinstance(g, str) else g) * .8
         if bh:
             f = bh(f, d, L, t, i)
         e = emo2[1] if emo2 and d >= emo2[0] else emo
@@ -680,7 +682,7 @@ def k(t0, ch, emo, bg="shop", z=1.12, x=0, y=0, rot=0., fl=False, g="night", lig
         r = rot + (0 if still else TH.ruk(t, seed=len(ch), amp=1.5))
         C = SHEET[ch]
         q = (C["eye"][1] - C["hy"][0]) * 4 * zz_
-        f = face(f, ch, e, W / 2 + x + (0, -70, 60, 0)[j % 4] + tx, max(330 + y, 60 + q * .86) + ty, zz_, t, lit(light, t), r, fl, talk, still, sum(map(ord, ch)) % 7)
+        f = face(f, ch, e, W / 2 + x + xc + tx, max(330 + y, 60 + q * .86) + ty, zz_, t, lit(light, t), r, fl, talk, still, sum(map(ord, ch)) % 7)
         if post:
             f = post(f, d, L, t, i)
         return dust(f, t, 20, .28)
@@ -763,6 +765,7 @@ TS = [q[0] for q in SH]
 
 def shot(j, t, i):
     j = max(0, j)
+    MZ.SAAMNE = {q.split(":")[0] for q in SH[j - 1][3] if ":" in q} | {q[:-6] for q in SH[j - 1][3] if q.endswith("_front")} if j else set()
     e = TS[j + 1] if j + 1 < len(SH) else D["dur"]
     return SH[j][1](max(0., t - TS[j]), max(.1, e - TS[j]), t, i)
 
@@ -782,7 +785,21 @@ def scene(i):
             f = X.lights_out(a_, b_, p, *o) if kd == "lights_out" else X.ink(a_, b_, p) if kd == "ink" else X.match(a_, b_, p, *o)
             break
     else:
-        f = shot(bisect.bisect_right(TS, t) - 1, t, i)
+        j = bisect.bisect_right(TS, t) - 1
+        f = None
+        for q in (j, j + 1):                                    # sab se qareeb wala jor
+            if not 0 < q < len(SH):
+                continue
+            c = TS[q]
+            la, lb = c - TS[q - 1], (TS[q + 1] if q + 1 < len(SH) else D["dur"]) - c
+            same = SH[q][2].replace("lit", "").replace("day", "") == SH[q - 1][2].replace("lit", "").replace("day", "")
+            m_ = JR.muddat(la, lb, same)
+            hard = any(abs(c - v[0]) < .2 for v in SCARE) or any(v[0] - .1 <= c <= v[0] + X.DUR[v[1]] + .1 for v in TR) or any(a - .1 <= c <= b + .1 for a, b in BLK)
+            if abs(t - c) < m_ / 2 and not hard:
+                f = JR.ghulo(shot(q - 1, t, i), shot(q, t, i), (t - c) / m_ + .5, same)
+                break
+        if f is None:
+            f = shot(j, t, i)
     for q in DREAD + [q[0] for q in SCARE]:
         if 0 < q - t < 1.6:
             f = X.dread(f, q - t)
