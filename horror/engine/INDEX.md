@@ -7,23 +7,39 @@ QANOON
 5. `python check.py <kirdar>` FAIL ho to render nahi.
 6. Chehra/jism khenchna mana. Tukre poore ghoomte hain, jor kapre ke neeche, taangein har frame nayi.
 
-| File | Kaam | Haal |
-|---|---|---|
-| core.py | buniyadi auzaar | azmaya |
-| foot.py | eri, talwa, panja; zameen par 0 px phisalna | azmaya |
-| walk.py | taang, ghutna, shikan | azmaya |
-| hands.py | baazu jhoolna, kaanpna | jhoolna azmaya, kaanpna nahi |
-| eyes.py | palak, nazar, darr ki putli (side chehra) | palak azmayi |
-| mouth.py | bolna (side chehra) | sirf still dekha, aawaz ke saath nahi |
-| body.py | golai, motai, daman, saans | golai + daman azmaye; motai, saans nahi |
-| light.py | background se roshni, rang, simt | azmaya (andheri gali) |
-| visual.py | paon ka saya, zameen ka saya, kinare, daana | azmaya |
-| check.py | phisalna, alag tukre, gulabi dhabba, roshni | azmaya |
-| kirdar.py | sab jor kar kirdar. naya = kirdar/<naam>.png + .json (pehle prep.py) | azmaya (sameer) |
-| demo.py | `sheet`, `still <bg> <sec..>`, `shot <bg> <sec> <out>` | azmaya |
+7. LEHAR MANA (user, 2026-12-20): poora jism, sar, background ya screen kabhi lagataar sin() par nahi hilte. Pose ruke, jhat se badle, phir ruke (`thehrao.py`).
+8. PUTLI kabhi na kate: aankh `chehra.py` se, purani nazar wali warp (lookwarp) mana.
+9. Shock/darr par chehra normal nahi: `jazba.py` jumle se jazba chunta hai, `chehra.jhatka` aankhein bahar nikalta hai.
 
-Chalna faasle se: `ph = faasla / (foot.STRIDE * scale)`. Is ke ilawa kirdar ko kabhi mat sarkao.
-Raftaar: ~1 sec fi frame 1080p par, is liye lambi video sirf GitHub par.
+| File | Kaam |
+|---|---|
+| core.py | buniyadi auzaar |
+| foot.py, walk.py | paon, taang, ghutna |
+| steps.py | qadam ka planner: walk, run, sneak, old, limp; khud shuru hona aur rukna |
+| act.py | uthao, piyo, ishara, gussa, daro, dastak, kholo, baitho, haanpo; `Kahani` = amal ki tarteeb |
+| hands.py | baazu, kaanpna |
+| props.py | botal, laltain, phone (nayi cheez = naya function) |
+| front.py | saamne aur peeth: chalna, khare rehna (abhi sirf sameer) |
+| rengna.py | bhoot ka rengna; shots.py mein `dict(reng=True)` |
+| chehra.py | saamne ka chehra: aankhein, jhatka, paseena, neela saya |
+| jazba.py | jumle se jazba aur shock ka lafz |
+| lipsync.py, mouth.py | huroof se munh ki shakal, saamne aur side |
+| eyes.py | palak, side wali aankh |
+| thehrao.py | lehar band, ruk ruk kar harkat |
+| body.py | golai, motai, daman |
+| light.py, visual.py | background se roshni, saya, kinare |
+| manzar.py | yeh sab shots.py wali video mein khud lagata hai |
+| kirdar.py | side wala kirdar (sameer, hina, ustad) |
+| prep.py | sheet se naya kirdar kaatna + nuqton ki jaali |
+| check.py | `python check.py <naam>`: phisalna, putli, alag tukre, gulabi |
+| demo.py, demo2.py, demo3.py | dekhne ki sheets `out/` mein |
 
-## BAQI (abhi nahi bana)
-daurna, rukna aur khara hona, saamne/peeth wali chaal, aurat ke lambe kapre, bhoot ki chaal, jora engine (shots.py) mein jorna, haath se cheez pakarna.
+## shots.py mein
+- `sameer_walk`, `sameer_run`, `sameer_right` khud asli ho jate hain; x = (shuru, aakhir).
+- `dict(do="piyo", act=3.)` ya `dict(do=[("walk", 1500), ("khara", .5), ("uthao", 3), ("piyo", 3)])`.
+- Purana tareeqa chahiye to `dict(engine=False)`.
+- Chhota clip aawaz ke saath: `horror_sheet.yml -f mode=clip -f times="28.9 35"`.
+- Naya kirdar: `prep.py` side walk pose -> nuqte `kirdar/<naam>.json` (sameer.json misaal) -> `check.py`.
+
+## BAQI
+lehnga/saari wali aurat ki chaal, girna, seedhi charhna, peeche se haath, do logon ka ek doosre ko pakarna, hina/ustad ka saamna aur peeth.

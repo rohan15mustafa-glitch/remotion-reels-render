@@ -49,8 +49,11 @@ class Kahani:
             if n in steps.STY: p = steps.Plan(x, a[1], t, t+a[2] if len(a) > 2 else None, n); s.S.append((t, p.t1, lambda q, p=p: p(q))); x, t = a[1], p.t1
             else:
                 d = a[1]; kw = a[2] if len(a) > 2 else {}; f = (lambda q, x=x, kw=kw: stand(x, q, **kw)) if n == 'khara' else (lambda q, x=x, n=n, t_=t, d=d, kw=kw: ACT[n](x, q, float(np.clip((q-t_)/d, 0, 1)), **kw)); s.S.append((t, t+d, f)); t += d
-        s.end = t
+        s.end = t; u = next(((q[0], i) for i, q in enumerate(L) if q[0] == 'uthao'), None); s.obj = None
+        if u: i = u[1]; kw = L[i][2] if len(L[i]) > 2 else {}; ob = kw.get('obj', (172, -20)); s.obj = (kw.get('prop', 'bottle'), s.S[i][2](s.S[i][0])['x']+ob[0], ob[1], s.S[i][0], s.S[i][1])
     def __call__(s, t, B=.16):
         i = next((i for i, q in enumerate(s.S) if t < q[1]), len(s.S)-1); a = s.S[i][2](t)
         if i and t < s.S[i][0]+B: a = mix(s.S[i-1][2](t), a, float(ss(0, B, t-s.S[i][0])))
+        if s.obj and t < s.obj[3]: a = dict(a, prop=(s.obj[0], (s.obj[1]-a['x'], s.obj[2])))       # cheez pehle se wahin pari hai
+        elif s.obj and t >= s.obj[4] and 'prop' not in a: a = dict(a, prop=(s.obj[0], 'hand'))      # uthane ke baad haath mein rahe
         return a

@@ -587,6 +587,13 @@ def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr
         for n, x, y, h, *o in it[:1] if hd else ():            # sar frame se bahar na ho
             if not n.startswith("m_") and "_sit" not in n:
                 cy = min(cy, Q(y, e) - Q(h, e) - .03 * w + hh)
+        for n, x, y, h, *o in it[:1]:                           # chalte waqt paon aur sar dono frame mein
+            o = o[0] if o else {}
+            if (o.get("m") in ("walk", "run") or "do" in o) and "_hands" not in n and o.get("paon", True):
+                h_ = Q(h, e)
+                w = min(2688., max(w, h_ * 1.24 * W / H))
+                hh = w * H / W / 2
+                cy = Q(y, e) - h_ * .5 + .01 * h_
         cx, cy = float(np.clip(cx, min(w / 2, 1344), max(2688 - w / 2, 1344))), float(np.clip(cy, min(hh, 756), max(1512 - hh, 756)))
         im = written(bg, [(*q[:6], round(float(np.clip((d - q[6]) / q[7], 0, 1)) * 20) / 20) if len(q) > 6 else (*q, 1.) for q in wr]) if wr else up(bg)
         f = shoot(im, cx, cy, w) * np.float32(GR_[g] if isinstance(g, str) else g)
@@ -818,6 +825,11 @@ def full(i):
     return o
 
 
+if os.environ.get("CLIP"):                                      # amal ka namoona: asal video ke baad, sirf clip mode mein
+    z_ = D["dur"]
+    s(z_, "lane", (1344, 900, 2300), (1500, 900, 2100), [("sameer_walk", 700, 1400, 800, dict(do=[("walk", 1230), ("khara", .5), ("uthao", 2.6), ("khara", .3), ("piyo", 3.2), ("khara", .5), ("daro", 1.8), ("run", 2500)]))], g=(1.5, 1.35, 1.25), fogg=.35, cut=99)
+    TS = sorted(q[0] for q in SH)
+    D["dur"] += 16
 if __name__ == "__main__":
     if sys.argv[1] == "list":
         for j, q in enumerate(SH):
@@ -841,8 +853,9 @@ if __name__ == "__main__":
     else:
         kk, n = int(sys.argv[1]), int(sys.argv[2])
         p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1920x1080", "-r", "24", "-i", "-", "-c:v", "libx264", "-threads", "1", "-preset", "fast", "-crf", "21", "-pix_fmt", "yuv420p", f"seg{kk}.mp4"], stdin=subprocess.PIPE)
-        a_, b_ = [int(float(q) * FPS) for q in os.environ.get("CLIP", f"0 {N / FPS}").split()]
-        for i in range(a_ + (b_ - a_) * kk // n, a_ + (b_ - a_) * (kk + 1) // n):
+        c_ = [int(float(q) * FPS) for q in os.environ.get("CLIP", f"0 {N / FPS}").split()]
+        I_ = [i for a, b in zip(c_[::2], c_[1::2]) for i in range(a, b)]
+        for i in I_[len(I_) * kk // n:len(I_) * (kk + 1) // n]:
             p.stdin.write(full(i).tobytes())
         p.stdin.close()
         sys.exit(p.wait())

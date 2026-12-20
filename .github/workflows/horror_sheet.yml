@@ -69,8 +69,11 @@ jobs:
             ffmpeg -v info -i "$O" -vf blackdetect=d=1.2:pix_th=.08 -af volumedetect -f null - 2>&1 | grep -E "black_start|volume" | tail -30 | tee check.txt
             gh release upload "horror-$V" "$O" "check_$V.jpg" check.txt --clobber
           elif [ "${{ inputs.mode }}" = clip ]; then
-            for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done; set -- ${{ inputs.times }}
-            ffmpeg -v error -y -f concat -safe 0 -i list.txt -ss $1 -to $2 -i "horror/$V/mix.flac" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 224k -movflags +faststart -shortest "$O"
+            for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done; set -- ${{ inputs.times }}; n=0; F=""; C=""
+            while [ $# -ge 2 ]; do F="$F[0:a]atrim=$1:$2,asetpts=PTS-STARTPTS,aresample=48000[a$n];"; C="$C[a$n]"; n=$((n+1)); shift 2; done
+            ffmpeg -v error -y -i "horror/$V/mix.flac" -af "apad=pad_dur=20" long.wav
+            ffmpeg -v error -y -i long.wav -filter_complex "$F${C}concat=n=$n:v=0:a=1[o]" -map "[o]" a.wav
+            ffmpeg -v error -y -f concat -safe 0 -i list.txt -i a.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 224k -movflags +faststart "$O"
             ffmpeg -v error -y -i "$O" -vf "fps=2,scale=480:-1,tile=6x12" -frames:v 1 "check_clip.jpg"; gh release upload "horror-$V" "$O" check_clip.jpg --clobber
           else
             pip install -q pillow; python - <<'PY'
