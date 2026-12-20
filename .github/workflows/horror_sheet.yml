@@ -15,8 +15,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "horror/${{ inputs.vid }}" }
-      - { id: c, uses: actions/cache@v4, with: { path: "horror/${{ inputs.vid }}/sp", key: "sp-${{ inputs.vid }}-${{ hashFiles(format('horror/{0}/cut.py', inputs.vid), format('horror/{0}/src9/*', inputs.vid)) }}" } }
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/engine" }
+      - { id: c, uses: actions/cache@v4, with: { path: "horror/${{ inputs.vid }}/sp", key: "sp-${{ inputs.vid }}-${{ hashFiles(format('horror/{0}/cut.py', inputs.vid), format('horror/{0}/names.json', inputs.vid), format('horror/{0}/src9/*', inputs.vid), 'horror/engine/kinara.py') }}" } }
       - working-directory: horror/${{ inputs.vid }}
         run: |
           mkdir -p up; gh release download "horror-${{ inputs.vid }}" -p 'up_*.jpg' -D up; cd up; for f in up_*; do mv "$f" "${f#up_}"; done; cd ..; ls up
