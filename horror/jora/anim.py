@@ -15,6 +15,10 @@ LN = {q["id"]: q for q in D["lines"]}
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 
 
+ENG = next((q for q in ("engine", "../engine") if os.path.isdir(q)), None)
+sys.path.insert(0, ENG)
+import eyes as EY, manzar as MZ, thehrao as TH, chehra as CH, jazba as JZ, lipsync as LS
+
 def ss(a, b, x):
     q = np.clip((x - a) / (b - a), 0, 1)
     return q * q * (3 - 2 * q)
@@ -284,7 +288,7 @@ def shake(f, dx, dy, a=0., z=1.):
 
 def hand(t, a=3.):
     """haath mein pakre camera ki halki harkat"""
-    return a * (np.sin(t * 1.3) + .5 * np.sin(t * 2.9 + 1)), a * (np.sin(t * 1.7 + 2) + .5 * np.sin(t * 3.3))
+    return 0., 0.                                            # thehrao.py ka qanoon: screen lagataar nahi hilti
 
 
 
@@ -406,27 +410,81 @@ def lip(t):
     return LIP[i]
 
 
+LIPS = LS.Lip(D["lines"], LIP)
+MZ.LIP, MZ.WHO = LIPS, dict(sameer="S", hina="H", ustad="U")
+
+
 def speaker(t):
     return next((q["s"] for q in D["lines"] if q["t0"] - .04 <= t <= q["t1"] + .05), None)
+
+
+IRIS = dict(sameer=(38, 62, 96), hina=(30, 48, 80), ustad=(50, 70, 100), dulhan=(30, 40, 70))
+_E = {}
+
+
+def eyeset(ch):
+    """aankhon ki jagah sheet ke 'yell' chehre se khud"""
+    if ch not in _E:
+        C, E_, sk = SHEET[ch], None, None
+        if "yell" in C["hn"]:
+            cy = (C["eye"][1] - C["hy"][0]) * 4
+            u = lambda n: np.dstack([spr(n)[..., :3] / np.maximum(spr(n)[..., 3:], .02), spr(n)[..., 3]])
+            E_ = CH.dhoondo(u(f"h_{ch}_yell"), 212 + (C["eye"][0] - C["hx"]) * 4, cy, 36)
+            if E_:
+                cx = int((E_["c"][0][0] + E_["c"][1][0]) / 2)
+                q = u(f"h_{ch}_neu")[int(cy + E_["r"] * 1.5):int(cy + E_["r"] * 2.1), int(E_["c"][0][0] - 22):int(E_["c"][0][0] + 12), :3]
+                sk = np.median(q.reshape(-1, 3), 0)
+        _E[ch] = (E_, sk)
+    return _E[ch]
+
+
+def shocked(t, ch):
+    """is kirdar ko abhi jhatka laga hai? SCARE ke waqt, ya apne jumle ke shock lafz par"""
+    z = [t - q for q, v in SCARE if 0 <= t - q < 3.2]
+    for q in D["lines"]:
+        if q["t0"] - .1 <= t <= q["t1"] + 1.5 and JZ.jazba(q["ro"]) == "shock":
+            z.append(t - JZ.kab(q, q["w"], q["ro"]))
+    z = [q for q in z if q >= 0]
+    return min(z) if z else -1.
 
 
 def face(f, ch, emo, x, y, s, t, light, rot=0., fl=False, talk=None, still=False, seed=0):
     """x,y = aankhon ke beech ki jagah (screen), s = sar ka naap (1 = 4x sheet)"""
     C = SHEET[ch]
+    E_, sk = eyeset(ch)
+    if E_ and not still and emo in ("neu", "worry", "fear", "smi"):                    # kahani ke hisaab se jazba khud
+        L_ = next((q for q in D["lines"] if q["t0"] - .3 <= t <= q["t1"] + .6), None)
+        j = JZ.jazba(L_["ro"], emo) if L_ else emo
+        emo = {"shock": "fear"}.get(j, j) if emo == "neu" or j in ("fear", "shock") else emo
+    d_ = shocked(t, ch) if E_ and not still and emo not in ("smi", "shut", "tired") else -1.
+    J = CH.jhatka(d_) if 0 <= d_ < 3. else None
     e = EMO2.get(ch, {}).get(emo) or EMO.get(emo) or (emo,) * 4
+    if J:
+        e = (J[0],) * 4 if d_ < .9 else (J[0], J[0], "fear", "yell")
     mo = e[1]
-    if talk or (talk is None and speaker(t) == SPK[ch]):
-        v = lip(t)
-        mo = e[1] if v < .14 else (e[2] if (v < .42 or int(t * 6) % 4 == 0) else e[3])
-    b = (t * 1. + seed * 1.7) % 3.4
-    lid = 0 if still else int(b < .13)
-    h = head(ch, e[0], mo, lid)
+    if (talk or (talk is None and speaker(t) == SPK[ch])) and not (J and d_ < .9):
+        mo = LIPS.front(t, SPK[ch], e[1], e[2] if e[2] != "oo" else ("talk" if "talk" in C["hn"] else e[2]), "oo" if "oo" in C["hn"] else e[2], e[3])
+    lid = 0. if still else EY.lid(t, seed, 1. if emo in ("fear", "yell") else 0.)
+    if E_ and not still and e[0] not in ("shut", "cry"):
+        k = ("gz", ch)
+        look = (round(TH.ruk(t, seed + 3, 1., .7, 2.2, .09) * .8 * 4) / 4, 0.) if not J or d_ > 1.5 else (0., 0.)
+        if talk or speaker(t) == SPK[ch]:
+            look = (look[0] * .4, 0.)
+        h = head(ch, e[0], mo, 0)
+        h = np.dstack([h[..., :3] / np.maximum(h[..., 3:], .02), h[..., 3]]).astype(np.float32)
+        pop, pu, fx = (J[1], J[2], J[5]) if J else (1.06, .85, .45) if emo in ("fear", "yell") else (1., 1., 0.)
+        h = CH.aankhein(h, E_, e[0], (-look[0] if fl else look[0], 0.), pop, max(lid, J[3] if J else 0.), t, pu, IRIS.get(ch, (38, 62, 96)), sk, 50 if ch == "ustad" else None)
+        h = CH.asar(h, E_, fx, t)
+        h[..., :3] *= h[..., 3:]
+        y = y - (J[4] if J else 0) * s
+    else:
+        h = head(ch, e[0], mo, int(lid > .5))
     if fl:
         h = h[:, ::-1]
     B = spr("b_" + ch)
     nx, ny = C["neck"]
     q = 1 if not fl else -1
-    by = 0 if still else 2.5 * np.sin(t * 2.2 + seed)
+    by = 0 if still else TH.saans(t)
     px, py = x - q * (C["eye"][0] - C["hx"]) * 4 * s, y + (C["hneck"] - C["eye"][1]) * 4 * s + by
     bs = 4 * s * C["r"] / 10
     k = ("bd", ch, fl)
@@ -449,7 +507,7 @@ def mon(f, n, x, y, s, t, light="under", rot=0., anchor=(.5, .5), fl=False, al=1
     o = spr(n, fl)
     h, w = o.shape[:2]
     if br:
-        s = s * (1 + .006 * np.sin(t * 2.1))
+        pass
     f, _ = put(f, n, x, y, s, lit(light, t), rot, anchor, fl, al)
     for ex, ey in EYES.get(n, ()) if red else ():
         u, v = ((1 - ex if fl else ex) - (1 - anchor[0] if fl else anchor[0])) * w * s, (ey - anchor[1]) * h * s
@@ -545,10 +603,14 @@ def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr
             o = o[0] if o else {}
             if d < o.get("at", 0) or d > o.get("till", 1e9):
                 continue
+            g_ = MZ.kirdar(f, n, x, y, h, o, d, L, t, S, W / w, Q)
+            if g_ is not None:
+                f = g_
+                continue
             x, y, h = Q(x, e) + o.get("dx", 0) * d, Q(y, e) + o.get("dy", 0) * d, Q(h, e)
             m, rot, sc = o.get("m", "idle"), o.get("rot", 0.), 1.
             if m == "idle":
-                sc, rot = 1 + .004 * np.sin(t * 2.3 + x), rot + .35 * np.sin(t * 1.1 + x)
+                sc = 1.                                      # lehar band (poora jism kabhi nahi jhoolta)
             elif m == "shake":
                 x, rot = x + 2.6 * np.sin(t * 47), rot + .5 * np.sin(t * 2)
             elif m == "walk":
@@ -592,12 +654,12 @@ def k(t0, ch, emo, bg="shop", z=1.12, x=0, y=0, rot=0., fl=False, g="night", lig
         kb = ("kb", bg, bl)
         if kb not in _I:
             _I[kb] = cv2.GaussianBlur(up(bg), (0, 0), bl)
-        f = shoot(_I[kb], c[0] + 30 * np.sin(t * .4) + 60 * j, c[1], c[2] * (1 - .05 * p)) * np.float32(GR_[g] if isinstance(g, str) else g) * .8
+        f = shoot(_I[kb], c[0] + 60 * j, c[1], c[2] * (1 - .05 * p)) * np.float32(GR_[g] if isinstance(g, str) else g) * .8
         if bh:
             f = bh(f, d, L, t, i)
         e = emo2[1] if emo2 and d >= emo2[0] else emo
         tx, ty = (tr * np.sin(t * 47), tr * .7 * np.sin(t * 53)) if tr else (0, 0)
-        r = rot + (0 if still else .9 * np.sin(t * 1.3 + 1))
+        r = rot + (0 if still else TH.ruk(t, seed=len(ch), amp=1.5))
         C = SHEET[ch]
         q = (C["eye"][1] - C["hy"][0]) * 4 * zz_
         f = face(f, ch, e, W / 2 + x + (0, -70, 60, 0)[j % 4] + tx, max(330 + y, 60 + q * .86) + ty, zz_, t, lit(light, t), r, fl, talk, still, sum(map(ord, ch)) % 7)
@@ -779,7 +841,8 @@ if __name__ == "__main__":
     else:
         kk, n = int(sys.argv[1]), int(sys.argv[2])
         p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1920x1080", "-r", "24", "-i", "-", "-c:v", "libx264", "-threads", "1", "-preset", "fast", "-crf", "21", "-pix_fmt", "yuv420p", f"seg{kk}.mp4"], stdin=subprocess.PIPE)
-        for i in range(N * kk // n, N * (kk + 1) // n):
+        a_, b_ = [int(float(q) * FPS) for q in os.environ.get("CLIP", f"0 {N / FPS}").split()]
+        for i in range(a_ + (b_ - a_) * kk // n, a_ + (b_ - a_) * (kk + 1) // n):
             p.stdin.write(full(i).tobytes())
         p.stdin.close()
         sys.exit(p.wait())

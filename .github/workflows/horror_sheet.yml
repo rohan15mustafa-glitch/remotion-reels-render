@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       vid: { description: "folder", required: true }
-      mode: { description: "cut, test ya final", required: true, default: "test" }
+      mode: { description: "cut, test, clip (times = 'shuru aakhir') ya final", required: true, default: "test" }
       times: { description: "test ke waqt (sec), ya all", required: false, default: "all" }
       out: { description: "final file", required: false, default: "out.mp4" }
 permissions: { contents: write }
@@ -33,7 +33,7 @@ jobs:
       matrix: { idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_fx\nfonts" }
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_fx\nhorror/engine\nfonts" }
       - { uses: actions/download-artifact@v4, with: { name: sp, path: "horror/${{ inputs.vid }}" } }
       - run: |
           (sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans >/dev/null) & pip install -q numpy opencv-python-headless pillow & wait
@@ -43,7 +43,8 @@ jobs:
           tar xf sp.tar; cp ../_fx/horror_fx.py .; mkdir -p parts; I=${{ matrix.idx }}
           for k in lights_out ink scare dread; do grep -q "$k(" anim.py shots.py || { echo "::error::$k use nahi hua"; exit 1; }; done
           P=$(nproc); [ $P -gt 4 ] && P=4
-          if [ "${{ inputs.mode }}" = final ]; then
+          if [ "${{ inputs.mode }}" = final ] || [ "${{ inputs.mode }}" = clip ]; then
+            if [ "${{ inputs.mode }}" = clip ]; then export CLIP="${{ inputs.times }}"; fi
             p=""; for j in $(seq 0 $((P-1))); do python anim.py $((I*P+j)) $((20*P)) & p="$p $!"; done; for q in $p; do wait $q; done
             for j in $(seq 0 $((P-1))); do k=$((I*P+j)); mv seg$k.mp4 parts/seg$(printf %03d $k).mp4; done
           else python anim.py test $I 20 "${{ inputs.times }}"; fi
@@ -67,6 +68,10 @@ jobs:
             ffmpeg -v error -y -i "$O" -vf "fps=$(awk "BEGIN{print 119/$D}"),scale=320:-1,tile=10x12" -frames:v 1 "check_$V.jpg"
             ffmpeg -v info -i "$O" -vf blackdetect=d=1.2:pix_th=.08 -af volumedetect -f null - 2>&1 | grep -E "black_start|volume" | tail -30 | tee check.txt
             gh release upload "horror-$V" "$O" "check_$V.jpg" check.txt --clobber
+          elif [ "${{ inputs.mode }}" = clip ]; then
+            for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done; set -- ${{ inputs.times }}
+            ffmpeg -v error -y -f concat -safe 0 -i list.txt -ss $1 -to $2 -i "horror/$V/mix.flac" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 224k -movflags +faststart -shortest "$O"
+            ffmpeg -v error -y -i "$O" -vf "fps=2,scale=480:-1,tile=6x12" -frames:v 1 "check_clip.jpg"; gh release upload "horror-$V" "$O" check_clip.jpg --clobber
           else
             pip install -q pillow; python - <<'PY'
           import glob
