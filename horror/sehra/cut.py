@@ -44,32 +44,36 @@ def save(n, o, crop=True):
 
 
 def parts(S, minf=.0012):
-    """sheet ke alag alag hisse: (x0,y0,x1,y1) row-wise tarteeb mein"""
+    """sheet ke alag alag hisse: [(box, ids)] row-wise tarteeb mein; LBL = component map"""
+    global LBL
     o = key(S, all_=True); a = (o[..., 3] > 90).astype(np.uint8)
-    j = cv2.dilate(a, np.ones((15, 15), np.uint8))
-    n, l, st, _ = cv2.connectedComponentsWithStats(j)
-    B = [tuple(st[i, :4]) for i in range(1, n) if st[i, 4] > minf * a.size]
-    B = [(x, y, x + w, y + h) for x, y, w, h in B]
+    j = cv2.dilate(a, np.ones((11, 11), np.uint8))
+    n, LBL, st, _ = cv2.connectedComponentsWithStats(j)
+    B = [[(st[i, 0], st[i, 1], st[i, 0] + st[i, 2], st[i, 1] + st[i, 3]), [i], st[i, 4]] for i in range(1, n) if st[i, 4] > .00015 * a.size]
     ch = True
-    while ch:                                                   # ek hi kirdar ke tukre (haath, laltain) jor do
+    while ch:                                                   # chhota tukra (haath, laltain) apne kirdar se jure; bare (chehra) nahi
         ch = False
         for i in range(len(B)):
-            for k in range(i + 1, len(B)):
-                p, q = B[i], B[k]; ov = min(p[2], q[2]) - max(p[0], q[0]); w = min(p[2] - p[0], q[2] - q[0])
-                gap = max(p[1], q[1]) - min(p[3], q[3])
-                if ov > .55 * w and gap < 40:
-                    B[i] = (min(p[0], q[0]), min(p[1], q[1]), max(p[2], q[2]), max(p[3], q[3])); B.pop(k); ch = True; break
+            for k in range(len(B)):
+                if i == k: continue
+                p, q = B[i][0], B[k][0]
+                if B[k][2] > .22 * B[i][2]: continue
+                ov = min(p[2], q[2]) - max(p[0], q[0]); gx = max(p[0], q[0]) - min(p[2], q[2]); gy = max(p[1], q[1]) - min(p[3], q[3])
+                if (ov > 0 and gy < 30) or (gy < 0 and gx < 30):
+                    B[i] = [(min(p[0], q[0]), min(p[1], q[1]), max(p[2], q[2]), max(p[3], q[3])), B[i][1] + B[k][1], B[i][2] + B[k][2]]; B.pop(k); ch = True; break
             if ch: break
-    B.sort(key=lambda b: (b[1] + b[3]) / 2); rows = []
+    B = [b for b in B if b[2] > minf * a.size]
+    B.sort(key=lambda b: (b[0][1] + b[0][3]) / 2); rows = []
     for b in B:
-        if rows and abs((b[1] + b[3]) / 2 - np.mean([(q[1] + q[3]) / 2 for q in rows[-1]])) < .5 * (b[3] - b[1]): rows[-1].append(b)
+        if rows and abs((b[0][1] + b[0][3]) / 2 - np.mean([(q[0][1] + q[0][3]) / 2 for q in rows[-1]])) < .5 * (b[0][3] - b[0][1]): rows[-1].append(b)
         else: rows.append([b])
-    return o, [b for r in rows for b in sorted(r)]
+    return o, [(b[0], b[1]) for r in rows for b in sorted(r, key=lambda q: q[0][0])]
 
 
 def crop(o, b, pad=10):
-    x0, y0, x1, y1 = b; h, w = o.shape[:2]
-    return o[max(0, y0 - pad):min(h, y1 + pad), max(0, x0 - pad):min(w, x1 + pad)].copy()
+    (x0, y0, x1, y1), ids = b; h, w = o.shape[:2]; ya, yb, xa, xb = max(0, y0 - pad), min(h, y1 + pad), max(0, x0 - pad), min(w, x1 + pad)
+    m = o[ya:yb, xa:xb].copy(); m[..., 3] *= np.isin(LBL[ya:yb, xa:xb], ids)
+    return m
 
 
 def label(m, t):
@@ -114,7 +118,7 @@ def body(ch, m, C):
     """front pose se qareeb wale scene ka jism (10x, gardan (620,60) par) + r"""
     a = m[..., 3] > 90; h = a.shape[0]; wd = a.sum(1)
     top = np.argmax(wd > 0); hh = h - top
-    hw = np.median(wd[top + int(.04 * hh):top + int(.11 * hh)])
+    hw = np.percentile(wd[top:top + int(.12 * hh)], 90)
     nb = top + int(.12 * hh) + int(np.argmin(wd[top + int(.12 * hh):top + int(.2 * hh)]))
     xs = np.where(a[nb])[0]; nx = int((xs.min() + xs.max()) / 2) if len(xs) else m.shape[1] // 2
     r = C["hw"] / max(hw, 1)
@@ -142,7 +146,9 @@ if __name__ == "__main__":
                 elif q != "-":
                     NM.setdefault("_got", {})[f"{n}:{q}"] = m
         elif n.startswith(("m_", "p_", "fg_")):
-            o = key(cv2.imread(f), all_=n.startswith(("p_mehman", "fg_", "m_haath")))
+            im = cv2.imread(f)
+            try: o = key(im, all_=n.startswith(("p_mehman", "fg_", "m_haath", "m_k_aankh", "m_k_raakh")))
+            except ValueError: o = np.dstack([im.astype(np.float32), np.full(im.shape[:2], 255, np.float32)])   # pink nahi: poori tasveer
             if max(o.shape[:2]) > 3600: o = cv2.resize(o, None, fx=.6, fy=.6, interpolation=cv2.INTER_AREA)
             G2.append(label(save(n, o), n))
     got = NM.pop("_got", {})
