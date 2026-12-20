@@ -457,8 +457,8 @@ def mon(f, n, x, y, s, t, light="under", rot=0., anchor=(.5, .5), fl=False, al=1
         px, py = x + u * np.cos(a) - v * np.sin(a), y + u * np.sin(a) + v * np.cos(a)
         r = .016 * w * s if n in ("m_grin", "m_jaw") else .010 * w * s
         g = red * al * (.75 + .25 * np.sin(t * 5.3))
-        f = glow(f, px, py, r * 2.6, (30, 18, 190), .55 * g)
-        f = glow(f, px, py, r * .55, (150, 120, 255), .9 * g)
+        f = glow(f, px, py, r * 1.25, (26, 14, 190), .42 * g)
+        f = glow(f, px, py, r * .3, (130, 100, 255), .9 * g)
     return f
 
 
