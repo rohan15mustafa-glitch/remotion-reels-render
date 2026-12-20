@@ -99,7 +99,7 @@ m(CUE["s0"], "m_grin", y=470, z=(1.35, 1.5), tr=3)
 BLK += [(CUE["s0"] + 1.15, A("1.1", -.45))]
 # ================================================================ 1 MUFT KA JORA
 s(A("1.1", -.45), "front", (1344, 800, 2650), (1200, 800, 1900), [bahar()], lamp=FLAMP, fogg=.35)
-s(A("1.2", -.1), "bazaar", (1500, 900, 2300), (1400, 900, 2000), [("sameer_walk", (1000, 1500), 1640, 1000, dict(m="walk", l="side"))], g="n", ease=False)
+s(A("1.2", -.1), "bazaar", (1500, 900, 2300), (1400, 900, 2000), [("sameer_walk", (1000, 1500), 1640, 1000, dict(m="walk", l="side", muro=True))], g="n", ease=False)
 k(T("1.2", "main", 0, -.1), "sameer", "smi", "homelit", 1.05, g="n", light="day")
 k(T("1.2", "aur", 0, -.1), "hina", "smi", "homelit", 1.15, g="n", light="day")
 s(A("1.3", -.1), "homelit", (1400, 900, 1900), (1400, 900, 1600), [("sameer_tape", 1450, 1500, 1050)], g="n", light="day")

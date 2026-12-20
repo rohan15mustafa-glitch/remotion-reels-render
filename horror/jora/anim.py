@@ -589,10 +589,10 @@ def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr
         cx, cy, w = [lerp(a, b, e) for a, b in zip(c0, c1 or (c0[0], c0[1], c0[2] * .93))]
         z, ox = JR.camera(d, L, cut, ZS)
         if L > cut:
-            g = float(np.clip((1 - z) / .16, 0, 1))             # 0 = poora manzar, 1 = kirdar par
+            pas = float(np.clip((1 - z) / .16, 0, 1))             # 0 = poora manzar, 1 = kirdar par
             fx, fy = foc or ((Q(it[0][1], e), Q(it[0][2], e) - Q(it[0][3], e) * .62) if it else (cx, cy))
             w *= z
-            cx, cy = lerp(cx, fx, .85 * g) + ox * w, lerp(cy, fy, .8 * g)
+            cx, cy = lerp(cx, fx, .85 * pas) + ox * w, lerp(cy, fy, .8 * pas)
         hx, hy = hand(t, 2.2)
         cx, cy = cx + hx * w / W, cy + hy * w / W
         hh = w * H / W / 2
