@@ -157,7 +157,7 @@ _M = [(_at[n], f, v) for n, f, v in _M if n in _at]
 MUSIC = [{"at": a, "dur": (_M[i + 1][0] - a if i + 1 < len(_M) else 1e5), "file": f, "vol": v} for i, (a, f, v) in enumerate(_M)]
 INSERTS = [
  {"at": 336.0, "vs": 336.0, "key": "vo1", "text": "Woh Lahore ka hai. December 1999. Lahore mein police aur ek akhbar ko ek khat milta hai. Likhne wale ka naam hai Javed Iqbal.", "kind": "full", "img": "lahore", "title": "Lahore · December 1999", "sub": "Ek khat", "tone": "red"},
- {"at": 607.9, "vs": 607.9, "key": "vo2", "text": "ke us ek lamhe ne kya kuch rok diya. Video achhi lagi ho to like karein, aur channel ko subscribe kar lein. Apna khayal rakhiye.", "kind": "full", "img": "hug_home", "title": "Ek lamha", "sub": "Apna khayal rakhiye", "tone": "amber"},
+ {"at": 607.9, "vs": 596.0, "key": "vo2", "text": "ke us ek lamhe ne kya kuch rok diya. Video achhi lagi ho to like karein, aur channel ko subscribe kar lein. Apna khayal rakhiye.", "kind": "full", "img": "hug_home", "title": "Ek lamha", "sub": "Apna khayal rakhiye", "tone": "amber"},
 ]
 BG = {"brain", "side", "full", "stageC", "chapter", "freeze", "cnslam", "cnsplit", "cd", "depth"}
 EVENTS.sort(key=lambda e: e["at"])
