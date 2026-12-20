@@ -1,0 +1,134 @@
+0.1|R|Laash gaari wapsi par khaali honi chahiye.|लाश गाड़ी वापसी पर ख़ाली होनी चाहिए।
+0.2|R|Us raat peeche ke shishe par kisi ne thapki di. Thak. Thak. Thak.|उस रात पीछे के शीशे पर किसी ने थपकी दी। ठक। ठक। ठक।
+0.3|R|Ustad ne kaha tha, peeche mat dekhna. Main ne shishe mein dekh liya.|उस्ताद ने कहा था, पीछे मत देखना। मैं ने शीशे में देख लिया।
+0.4|R|Peeche koi tah kiya hua para tha. Aur us ka sar, us ke apne ghutnon ke neeche se mujhe dekh raha tha.|पीछे कोई तह किया हुआ पड़ा था। और उस का सर, उस के अपने घुटनों के नीचे से मुझे देख रहा था।
+1.1|R|Yeh sab teen raat pehle shuru hua. San do hazaar chaar, Multan. Mera naam Saleem hai. Ikkees saal, bekaar.|ये सब तीन रात पहले शुरू हुआ। सन दो हज़ार चार, मुल्तान। मेरा नाम सलीम है। इक्कीस साल, बेकार।
+1.2|R|Abba ke baad ghar mein teen pet the. Ustad Bashir ne poocha, laash gaari par chalega? Main ne haan kar di.|अब्बा के बाद घर में तीन पेट थे। उस्ताद बशीर ने पूछा, लाश गाड़ी पर चलेगा? मैं ने हाँ कर दी।
+1.3|B|Kaam aasan hai, Saleem. Murda bolta nahi, bhaagta nahi, mol bhao nahi karta. Bas uthao, rakho, pahunchao.|کام آسان ہے، سلیم۔ مردہ بولتا نہیں، بھاگتا نہیں، مول بھاؤ نہیں کرتا۔ بس اٹھاؤ، رکھو، پہنچاؤ۔
+1.4|R|Peeche ek stretcher tha, aur ek purana kaala taboot, jo kabhi utarta nahi tha.|पीछे एक स्ट्रेचर था, और एक पुराना काला ताबूत, जो कभी उतरता नहीं था।
+1.5|R|Pehli raat Ustad ne teen usool bataye.|पहली रात उस्ताद ने तीन उसूल बताए।
+1.6|B|Ek. Laash utaarne ke baad, wapsi par, shishe mein peeche mat dekhna.|ایک۔ لاش اتارنے کے بعد، واپسی پر، شیشے میں پیچھے مت دیکھنا۔
+1.7|B|Do. Peeche se koi thapki de, aur apna pata bataye, to na gaari rokna, na jawab dena.|دو۔ پیچھے سے کوئی تھپکی دے، اور اپنا پتا بتائے، تو نہ گاڑی روکنا، نہ جواب دینا۔
+1.8|B|Teen. Raat ko nehar wala pul kabhi paar nahi karna. Aur Basti Lal Shah ka mod, woh to bhool hi jao.|تین۔ رات کو نہر والا پل کبھی پار نہیں کرنا۔ اور بستی لال شاہ کا موڑ، وہ تو بھول ہی جاؤ۔
+1.9|S|Aur agar koi rok de to?|और अगर कोई रोक दे तो?
+1.10|B|Mithu ne roki thi.|مٹھو نے روکی تھی۔
+2.1|R|Laash Shujabad chhor kar, raat do baje hum wapas chale.|लाश शुजाबाद छोड़ कर, रात दो बजे हम वापस चले।
+2.2|R|Peeche ab sirf khaali stretcher tha. Aur woh taboot.|पीछे अब सिर्फ़ ख़ाली स्ट्रेचर था। और वो ताबूत।
+2.3|R|Thak.|ठक।
+2.4|R|Thak. Thak.|ठक। ठक।
+2.5|R|Main ne gardan ghumai hi thi ke Ustad ka haath mere sar par aaya, aur use zor se aage daba diya.|मैं ने गर्दन घुमाई ही थी कि उस्ताद का हाथ मेरे सर पर आया, और उसे ज़ोर से आगे दबा दिया।
+2.6|B|Saamne dekh. Saamne.|سامنے دیکھ۔ سامنے۔
+2.7|R|Peeche se ek awaz aayi. Thandi, bhaari, jaise kisi ka gala geeli mitti se bhara ho.|पीछे से एक आवाज़ आई। ठंडी, भारी, जैसे किसी का गला गीली मिट्टी से भरा हो।
+2.8|G|Kiraya de diya hai. Ghar chhor do.|किराया दे दिया है। घर छोड़ दो।
+2.9|R|Ustad ne radio poori awaz par khol diya. Pandrah minute kisi ne saans nahi li.|उस्ताद ने रेडियो पूरी आवाज़ पर खोल दिया। पंद्रह मिनट किसी ने साँस नहीं ली।
+2.10|R|Subah shishe par andar ki taraf mitti ke nishan the. Haath ke nahi. Ungliyon ke jor ke.|सुबह शीशे पर अंदर की तरफ़ मिट्टी के निशान थे। हाथ के नहीं। उंगलियों के जोड़ के।
+2.11|R|Aur stretcher par hari kaai lagi thi. Wahi jo nehar ke kinare patthron par hoti hai.|और स्ट्रेचर पर हरी काई लगी थी। वही जो नहर के किनारे पत्थरों पर होती है।
+2.12|S|Ustad, yeh taboot kis ka hai?|उस्ताद, ये ताबूत किस का है?
+2.13|B|Khaali hai. Barkat ke liye. Haath mat lagana.|خالی ہے۔ برکت کے لیے۔ ہاتھ مت لگانا۔
+2.14|R|Mithu Ustad ka pichhla shagird tha. Mohalle ka sab se hansmukh larka. Ab woh raat ko batti nahi bujhne deta tha.|मिट्ठू उस्ताद का पिछला शागिर्द था। मोहल्ले का सब से हँसमुख लड़का। अब वो रात को बत्ती नहीं बुझने देता था।
+2.15|R|Main ne us se poocha tha, kya hua. Us ne kuch nahi kaha. Bas deewar par teen dafa thapki di, aur ro para.|मैं ने उस से पूछा था, क्या हुआ। उस ने कुछ नहीं कहा। बस दीवार पर तीन दफ़ा थपकी दी, और रो पड़ा।
+3.1|R|Agli raat Ustad ko bukhar tha. Van main akela le gaya. Ek boorhi aurat ki laash, Lodhran tak.|अगली रात उस्ताद को बुख़ार था। वैन मैं अकेला ले गया। एक बूढ़ी औरत की लाश, लोधरां तक।
+3.2|R|Wapsi par kohra itna ghana tha ke headlight apni hi roshni mein doob rahi thi.|वापसी पर कोहरा इतना घना था कि हेडलाइट अपनी ही रोशनी में डूब रही थी।
+3.3|R|Thak. Thak. Thak.|ठक। ठक। ठक।
+3.4|G|Basti Lal Shah. Amma fajr tak jaagti hai. Ghar chhor do.|बस्ती लाल शाह। अम्मा फ़ज्र तक जागती है। घर छोड़ दो।
+3.5|R|Main ne jawab nahi diya. Main ne peeche bhi nahi dekha. Main ne bas ek nazar, upar wale shishe mein daali.|मैं ने जवाब नहीं दिया। मैं ने पीछे भी नहीं देखा। मैं ने बस एक नज़र, ऊपर वाले शीशे में डाली।
+3.6|R|Woh stretcher par tha. Insaan jaisa, magar ulta tah kiya hua. Kamar peeche ki taraf mori hui, ghutne seene mein ghuse, aur sar dono taangon ke beech se latak kar mujhe dekh raha tha.|वो स्ट्रेचर पर था। इंसान जैसा, मगर उल्टा तह किया हुआ। कमर पीछे की तरफ़ मुड़ी हुई, घुटने सीने में घुसे, और सर दोनों टांगों के बीच से लटक कर मुझे देख रहा था।
+3.7|R|Chehra nehar ki sookhi mitti ka tha, daraaron se bhara. Ek gaal se pani ki ghaas ki jarein nikli hui thin. Aankhein geeli thin. Zinda.|चेहरा नहर की सूखी मिट्टी का था, दरारों से भरा। एक गाल से पानी की घास की जड़ें निकली हुई थीं। आँखें गीली थीं। ज़िंदा।
+3.8|R|Aur gale mein, laal oon ka ek bunna hua muffler. Ghar ka bana. Is sab ke beech woh muffler bilkul saaf tha.|और गले में, लाल ऊन का एक बुना हुआ मफ़लर। घर का बना। इस सब के बीच वो मफ़लर बिल्कुल साफ़ था।
+3.9|R|Main ne accelerator dabaya. Ek mukka shishe par aaya, aur shishe mein lamba baal jitna bareek daraar aa gaya.|मैं ने एक्सीलेरेटर दबाया। एक मुक्का शीशे पर आया, और शीशे में लंबी, बाल जितनी बारीक दरार आ गई।
+3.10|R|Shehar ki batti aate hi sab khamosh. Stretcher khaali tha. Geela.|शहर की बत्ती आते ही सब ख़ामोश। स्ट्रेचर ख़ाली था। गीला।
+4.1|R|Ustad raat ko wardon mein ghoomte the. Jahan saans toot'ti, wahan pahunchte. Gharwalon ke saath rote. Phir aahista se kiraya bata dete. Dugna.|उस्ताद रात को वार्डों में घूमते थे। जहाँ साँस टूटती, वहाँ पहुँचते। घरवालों के साथ रोते। फिर आहिस्ता से किराया बता देते। दुगना।
+4.2|B|Dukh mein insaan mol bhao nahi karta, beta. Yaad rakhna.|دکھ میں انسان مول بھاؤ نہیں کرتا، بیٹا۔ یاد رکھنا۔
+4.3|R|Murda-ghar ka chowkidar Gaama tha. Moti tond, munh mein beedi, har baat par hansi.|मुर्दाघर का चौकीदार गामा था। मोटी तोंद, मुँह में बीड़ी, हर बात पर हँसी।
+4.4|K|Bashir ki gaari mein bhoot? Arre, Bashir khud bhoot hai. Paise ka. Murde ki jeb bhi khaali kar de.|بشیر کی گاڑی میں بھوت؟ ارے، بشیر خود بھوت ہے۔ پیسے کا۔ مردے کی جیب بھی خالی کر دے۔
+4.5|S|Gaama chacha, kisi ne kabhi Basti Lal Shah ki koi laash bheji thi?|गामा चाचा, किसी ने कभी बस्ती लाल शाह की कोई लाश भेजी थी?
+4.6|R|Gaama ki hansi beech mein ruk gayi. Ek second ke liye. Phir pehle se zyada zor se hansa.|गामा की हँसी बीच में रुक गई। एक सेकंड के लिए। फिर पहले से ज़्यादा ज़ोर से हँसा।
+4.7|K|Yahan roz das aati hain, puttar. Main naam yaad rakhoon ya chai piyoon?|یہاں روز دس آتی ہیں، پتر۔ میں نام یاد رکھوں یا چائے پیوں؟
+4.8|R|Us ke peeche, steel ki teesri daraaz, apne aap thori si bahar sarki. Gaama ne mur kar dekha bhi nahi.|उस के पीछे, स्टील की तीसरी दराज़, अपने आप थोड़ी सी बाहर सरकी। गामा ने मुड़ कर देखा भी नहीं।
+5.1|B|Tu ne dekha?|تو نے دیکھا؟
+5.2|R|Main ne sar hila diya. Ustad ka rang safed par gaya.|मैं ने सर हिला दिया। उस्ताद का रंग सफ़ेद पड़ गया।
+5.3|B|Pehli raat woh peeche rehta hai. Doosri raat shishe tak aata hai. Teesri raat, aage wali seat par.|پہلی رات وہ پیچھے رہتا ہے۔ دوسری رات شیشے تک آتا ہے۔ تیسری رات، آگے والی سیٹ پر۔
+5.4|S|Aur phir?|और फिर?
+5.5|B|Mithu ki teesri raat thi, jab us ne gaari roki.|مٹھو کی تیسری رات تھی، جب اس نے گاڑی روکی۔
+5.6|R|Us din main ne dashboard ka khana saaf kiya. Kaagazon ke neeche ek purana paanch sau ka note tha, chaar tah mein mora hua. Us par laal oon ka ek dhaaga, teen gaanth laga kar bandha tha.|उस दिन मैं ने डैशबोर्ड का ख़ाना साफ़ किया। काग़ज़ों के नीचे एक पुराना पाँच सौ का नोट था, चार तह में मोड़ा हुआ। उस पर लाल ऊन का एक धागा, तीन गाँठ लगा कर बंधा था।
+5.7|R|Woh rang main ne kahin dekha tha.|वो रंग मैं ने कहीं देखा था।
+5.8|B|Yeh kahan se nikala? Rakh wapas. Pehli kamaai hai meri. Barkat ka note. Is ko kabhi kharch nahi karna.|یہ کہاں سے نکالا؟ رکھ واپس۔ پہلی کمائی ہے میری۔ برکت کا نوٹ۔ اس کو کبھی خرچ نہیں کرنا۔
+5.9|R|Ustad ne note apni jeb mein rakha, aur pehli dafa main ne dekha, un ke haath kaanp rahe the.|उस्ताद ने नोट अपनी जेब में रखा, और पहली दफ़ा मैं ने देखा, उन के हाथ काँप रहे थे।
+5.10|R|Doosri raat ham dono gaye. Wapsi par thapki shishe par nahi aayi. Shishe ke andar se aayi.|दूसरी रात हम दोनों गए। वापसी पर थपकी शीशे पर नहीं आई। शीशे के अंदर से आई।
+5.11|R|Shishe ki daraar mein se teen ungliyan nikli hui thin. Mitti se lipti. Har ungli mein ek jor zyada, aur sab ulti taraf mori hui.|शीशे की दरार में से तीन उंगलियाँ निकली हुई थीं। मिट्टी से लिपटी। हर उंगली में एक जोड़ ज़्यादा, और सब उल्टी तरफ़ मुड़ी हुई।
+5.12|G|Kiraya de diya hai. Amma intezar kar rahi hai.|किराया दे दिया है। अम्मा इंतज़ार कर रही है।
+5.13|R|Ungliyan aahista aahista meri gardan ki taraf barh rahi thin. Ek inch. Phir ek aur.|उंगलियाँ आहिस्ता आहिस्ता मेरी गर्दन की तरफ़ बढ़ रही थीं। एक इंच। फिर एक और।
+5.14|R|Ustad ne gaari pul se pehle kachay raaste par mor di. Pul peeche raha, to ungliyan wapas daraar mein chali gayin.|उस्ताद ने गाड़ी पुल से पहले कच्चे रास्ते पर मोड़ दी। पुल पीछे रहा, तो उंगलियाँ वापस दरार में चली गईं।
+5.15|R|Main ne pehli dafa socha, Ustad ko pul se itna darr kyun hai?|मैं ने पहली दफ़ा सोचा, उस्ताद को पुल से इतना डर क्यों है?
+6.1|R|Teesri raat hum ek laash murda-ghar le gaye.|तीसरी रात हम एक लाश मुर्दाघर ले गए।
+6.2|K|Bashir, teri gaari ka bhoot idhar aaye na, to main use chai pilaunga. Bhoot bhi, aur kiraya bhi, dono aadhe aadhe.|بشیر، تیری گاڑی کا بھوت ادھر آئے نا، تو میں اسے چائے پلاؤں گا۔ بھوت بھی، اور کرایہ بھی، دونوں آدھے آدھے۔
+6.3|R|Ustad ne jawab nahi diya. Main laash ko daraaz mein rakh raha tha, jab tube light bujh gayi.|उस्ताद ने जवाब नहीं दिया। मैं लाश को दराज़ में रख रहा था, जब ट्यूब लाइट बुझ गई।
+6.4|R|Andhere mein zanjeer ki awaz aayi. Jaise koi bhaari cheez ghaseet raha ho. Aur phir, kat. Kat. Kat. Haddiyan khulne ki awaz.|अंधेरे में ज़ंजीर की आवाज़ आई। जैसे कोई भारी चीज़ घसीट रहा हो। और फिर, कट। कट। कट। हड्डियाँ खुलने की आवाज़।
+6.5|R|Batti jali to woh Gaama ke saamne khara tha. Ab tah kiya hua nahi. Khula hua. Chhat ko chhoota. Har jor ke beech ek aur jor. Aur us ke gird zang lagi zanjeer lipti hui thi.|बत्ती जली तो वो गामा के सामने खड़ा था। अब तह किया हुआ नहीं। खुला हुआ। छत को छूता। हर जोड़ के बीच एक और जोड़। और उस के गिर्द ज़ंग लगी ज़ंजीर लिपटी हुई थी।
+6.6|K|Rafiq?|رفیق؟
+6.7|R|Gaama ne naam liya tha. Us ne usay pehchana tha.|गामा ने नाम लिया था। उस ने उसे पहचाना था।
+6.8|R|Phir batti phir bujhi. Deewar par ek lamba saya Gaama ke saye par jhuka, aur use morne laga. Jaise koi kapra tah karta hai.|फिर बत्ती फिर बुझी। दीवार पर एक लंबा साया गामा के साये पर झुका, और उसे मोड़ने लगा। जैसे कोई कपड़ा तह करता है।
+6.9|R|Gaama ki cheekh aadhi mein toot gayi.|गामा की चीख़ आधी में टूट गई।
+6.10|R|Subah Gaama steel ki teesri daraaz mein mila. Tah kiya hua. Ghutne seene mein, sar taangon ke beech. Farsh par khoon ki ek lakeer daraaz tak jaati thi.|सुबह गामा स्टील की तीसरी दराज़ में मिला। तह किया हुआ। घुटने सीने में, सर टांगों के बीच। फ़र्श पर ख़ून की एक लकीर दराज़ तक जाती थी।
+7.1|R|Police ne kaha, Gaama nashe mein tha. Main ne us ka register utha liya.|पुलिस ने कहा, गामा नशे में था। मैं ने उस का रजिस्टर उठा लिया।
+7.2|R|December do hazaar ek. Ek line par kisi ne syahi se likha tha. Rafiq walad Noor, mazdoor, Basti Lal Shah. Ward mein faut. Laash hawaale, Bashir Laash Gaari Service.|दिसंबर दो हज़ार एक। एक लाइन पर किसी ने स्याही से लिखा था। रफ़ीक़ वलद नूर, मज़दूर, बस्ती लाल शाह। वार्ड में फ़ौत। लाश हवाले, बशीर लाश गाड़ी सर्विस।
+7.3|R|Aur neeche, Ustad ka angootha.|और नीचे, उस्ताद का अंगूठा।
+7.4|S|Aap jaante the woh kaun hai. Shuru se.|आप जानते थे वो कौन है। शुरू से।
+7.5|B|Haan. Rafiq tha. Main hi le gaya tha. Gaon tak. Us ki maa ne khud dafnaya. Main ne apni aankhon se dekha.|ہاں۔ رفیق تھا۔ میں ہی لے گیا تھا۔ گاؤں تک۔ اس کی ماں نے خود دفنایا۔ میں نے اپنی آنکھوں سے دیکھا۔
+7.6|S|To woh ghar kyun maangta hai, Ustad? Woh to ghar pahunch chuka hai.|तो वो घर क्यों माँगता है, उस्ताद? वो तो घर पहुँच चुका है।
+7.7|B|Murda kya maangta hai, kaun jaane. Gaama laawaris laashein bechta tha. Yeh us ka gunah tha. Ab woh mar gaya, baat khatam.|مردہ کیا مانگتا ہے، کون جانے۔ گاما لاوارث لاشیں بیچتا تھا۔ یہ اس کا گناہ تھا۔ اب وہ مر گیا، بات ختم۔
+7.8|R|Do raaste the. Ya Gaama ka gunah tha, ya Ustad ka. Aur dono mein se ek mar chuka tha.|दो रास्ते थे। या गामा का गुनाह था, या उस्ताद का। और दोनों में से एक मर चुका था।
+7.9|R|Us din dopahar hum Bahawalpur ki taraf ja rahe the. Raasta nehar ke pul se guzarta tha. Din tha, dhoop thi.|उस दिन दोपहर हम बहावलपुर की तरफ़ जा रहे थे। रास्ता नहर के पुल से गुज़रता था। दिन था, धूप थी।
+7.10|R|Pul ke beech mein Ustad ne khirki se nehar mein thooka. Phir teen dafa. Phir laal patthar wale khambe ki taraf dekha, aur nazar hata li.|पुल के बीच में उस्ताद ने खिड़की से नहर में थूका। फिर तीन दफ़ा। फिर लाल पत्थर वाले खंभे की तरफ़ देखा, और नज़र हटा ली।
+7.11|S|Wahan kya hai, Ustad?|वहाँ क्या है, उस्ताद?
+7.12|B|Nehar hai. Nehar mein kya hota hai? Paani.|نہر ہے۔ نہر میں کیا ہوتا ہے؟ پانی۔
+8.1|R|Agli subah Ustad ne faisla suna diya.|अगली सुबह उस्ताद ने फ़ैसला सुना दिया।
+8.2|B|Gaari hi manhoos hai. Bech dunga. Taboot jala dunga. Na gaari, na sawari.|گاڑی ہی منحوس ہے۔ بیچ دوں گا۔ تابوت جلا دوں گا۔ نہ گاڑی، نہ سواری۔
+8.3|R|Taboot khula to andar kuch nahi tha. Sirf neeche lakri par ek purana nishan, jaise kabhi koi bhaari cheez rakhi gayi ho. Eenton jaisi.|ताबूत खुला तो अंदर कुछ नहीं था। सिर्फ़ नीचे लकड़ी पर एक पुराना निशान, जैसे कभी कोई भारी चीज़ रखी गई हो। ईंटों जैसी।
+8.4|R|Ustad ne zanjeer apni jeb mein rakhi, aur taboot ko aag laga di. Shaam ko van kabaar wale ke ahate mein khari thi, bik chuki thi.|उस्ताद ने ज़ंजीर अपनी जेब में रखी, और ताबूत को आग लगा दी। शाम को वैन कबाड़ वाले के अहाते में खड़ी थी, बिक चुकी थी।
+8.5|R|Teen raatein kuch nahi hua. Amma ne meri pasand ki daal banai. Behan ne chappal chhupa di. Main nau ghante soya.|तीन रातें कुछ नहीं हुआ। अम्मा ने मेरी पसंद की दाल बनाई। बहन ने चप्पल छुपा दी। मैं नौ घंटे सोया।
+8.6|R|Chauthi raat meri aankh khuli. Ghar ki khirki par.|चौथी रात मेरी आँख खुली। घर की खिड़की पर।
+8.7|R|Kuch nahi. Sirf hawa.|कुछ नहीं। सिर्फ़ हवा।
+8.8|R|Phir gali mein ek horn baja. Lamba. Mere darwaze ke bilkul saamne.|फिर गली में एक हॉर्न बजा। लंबा। मेरे दरवाज़े के बिल्कुल सामने।
+8.9|R|Wahi safed van khari thi. Toote shishe ke saath. Headlight jal rahi thi. Engine chal raha tha. Aur driver ki seat khaali thi.|वही सफ़ेद वैन खड़ी थी। टूटे शीशे के साथ। हेडलाइट जल रही थी। इंजन चल रहा था। और ड्राइवर की सीट ख़ाली थी।
+9.1|R|Main bhaagna chahta tha. Magar peeche Amma thin. Behan thi.|मैं भागना चाहता था। मगर पीछे अम्मा थीं। बहन थी।
+9.2|R|Main van mein baitha. Shayad isi liye ke woh mere ghar ke andar na aaye.|मैं वैन में बैठा। शायद इसी लिए कि वो मेरे घर के अंदर न आए।
+9.3|R|Steering apne aap ghooma. Van chal pari. Aur meri bagal wali seat par, kuch tah kiya hua baitha tha.|स्टीयरिंग अपने आप घूमा। वैन चल पड़ी। और मेरी बग़ल वाली सीट पर, कुछ तह किया हुआ बैठा था।
+9.4|G|Kiraya de diya hai.|किराया दे दिया है।
+9.5|R|Van nehar ke pul par ja kar ruki. Laal patthar wale khambe ke bilkul oopar. Jhatke se dashboard ka khana khul gaya.|वैन नहर के पुल पर जा कर रुकी। लाल पत्थर वाले खंभे के बिल्कुल ऊपर। झटके से डैशबोर्ड का ख़ाना खुल गया।
+9.6|R|Andar wahi note tha. Ustad ki barkat. Chaar tah, laal oon ki teen gaanthein.|अंदर वही नोट था। उस्ताद की बरकत। चार तह, लाल ऊन की तीन गाँठें।
+9.7|R|Main ne note ko dekha. Phir us ke gale ke muffler ko. Wahi oon. Wahi rang. Wahi teen gaanthein.|मैं ने नोट को देखा। फिर उस के गले के मफ़लर को। वही ऊन। वही रंग। वही तीन गाँठें।
+9.8|R|Ustad ki barkat ka note, Rafiq ki Amma ka diya hua kiraya tha.|उस्ताद की बरकत का नोट, रफ़ीक़ की अम्मा का दिया हुआ किराया था।
+9.9|R|Kiraya mil gaya tha. Safar kabhi nahi hua.|किराया मिल गया था। सफ़र कभी नहीं हुआ।
+9.10|R|Main ne note us ki taraf barhaya. Le lo. Apna kiraya le lo. Bas mujhe chhor do.|मैं ने नोट उस की तरफ़ बढ़ाया। ले लो। अपना किराया ले लो। बस मुझे छोड़ दो।
+9.11|R|Us ne note ki taraf dekha bhi nahi. Us ki tah ki hui ungli, aahista se, neeche ki taraf uthi. Nehar ki taraf.|उस ने नोट की तरफ़ देखा भी नहीं। उस की तह की हुई उंगली, आहिस्ता से, नीचे की तरफ़ उठी। नहर की तरफ़।
+9.12|R|Woh paise wapas nahi maang raha tha. Woh woh safar maang raha tha, jis ke paise liye gaye the.|वो पैसे वापस नहीं माँग रहा था। वो वो सफ़र माँग रहा था, जिस के पैसे लिए गए थे।
+10.1|R|Main tairna nahi jaanta. Bachpan mein isi nehar mein doobte bacha tha.|मैं तैरना नहीं जानता। बचपन में इसी नहर में डूबते बचा था।
+10.2|R|Main ne pehli dafa usool tora. Main ne us se baat ki.|मैं ने पहली दफ़ा उसूल तोड़ा। मैं ने उस से बात की।
+10.3|S|Pata batao. Main le chalunga.|पता बताओ। मैं ले चलूँगा।
+10.4|R|Main khambe ke saath saath paani mein utra. Thand haddiyon tak gayi. Neeche, mitti mein, meri ungliyan ek bori se takrain. Bori par zanjeer thi. Aur zanjeer par taala.|मैं खंभे के साथ साथ पानी में उतरा। ठंड हड्डियों तक गई। नीचे, मिट्टी में, मेरी उंगलियाँ एक बोरी से टकराईं। बोरी पर ज़ंजीर थी। और ज़ंजीर पर ताला।
+10.5|R|Main bori kheench hi raha tha ke pul par motorcycle ki batti jali.|मैं बोरी खींच ही रहा था कि पुल पर मोटरसाइकिल की बत्ती जली।
+10.6|B|Chhor de usay, Saleem! Teen saal se wahin sukoon se hai! Upar aa!|چھوڑ دے اسے، سلیم! تین سال سے وہیں سکون سے ہے! اوپر آ!
+10.7|S|Us ki maa ne aap ko kiraya diya tha!|उस की माँ ने आप को किराया दिया था!
+10.8|B|Us raat ek seth ki laash bhi thi! Teen guna paise! Do safar ek raat mein nahi hote, Saleem! Mujhe bas gaari halki karni thi!|اس رات ایک سیٹھ کی لاش بھی تھی! تین گنا پیسے! دو سفر ایک رات میں نہیں ہوتے، سلیم! مجھے بس گاڑی ہلکی کرنی تھی!
+10.9|R|Ustad neeche kooda. Unhon ne mera sar paani mein daba diya. Wahi haath jo pehli raat mere sar par aaya tha.|उस्ताद नीचे कूदा। उन्होंने मेरा सर पानी में दबा दिया। वही हाथ जो पहली रात मेरे सर पर आया था।
+10.10|R|Paani mere munh mein tha. Aankhon ke aage andhera. Phir mere haath ko kisi ne pakra. Mitti jaisa thanda haath. Aur kheencha. Oopar.|पानी मेरे मुँह में था। आँखों के आगे अंधेरा। फिर मेरे हाथ को किसी ने पकड़ा। मिट्टी जैसा ठंडा हाथ। और खींचा। ऊपर।
+10.11|R|Main ne saans li to Ustad mere saamne khare the. Kamar tak paani mein. Aur un ke peeche, paani se ek lamba tah kiya hua saya utha.|मैं ने साँस ली तो उस्ताद मेरे सामने खड़े थे। कमर तक पानी में। और उन के पीछे, पानी से एक लंबा तह किया हुआ साया उठा।
+10.12|R|Rafiq ne Ustad ko nahi maara. Us ne bas un ke kandhe par teen dafa thapki di.|रफ़ीक़ ने उस्ताद को नहीं मारा। उस ने बस उन के कंधे पर तीन दफ़ा थपकी दी।
+10.13|R|Ustad wahin jam gaye. Main ne bori kandhe par daali aur bhaaga.|उस्ताद वहीं जम गए। मैं ने बोरी कंधे पर डाली और भागा।
+11.1|R|Fajr mein ek ghanta tha. Main ne zindagi mein pehli dafa Basti Lal Shah ka mod liya.|फ़ज्र में एक घंटा था। मैं ने ज़िंदगी में पहली दफ़ा बस्ती लाल शाह का मोड़ लिया।
+11.2|R|Peeche, bori stretcher par thi. Aur us ke saath, koi sar jhukaye baitha tha. Is dafa thapki nahi aayi.|पीछे, बोरी स्ट्रेचर पर थी। और उस के साथ, कोई सर झुकाए बैठा था। इस दफ़ा थपकी नहीं आई।
+11.3|R|Gaon ke aakhri ghar ke darwaze par ek laltain jal rahi thi. Ek boorhi aurat chaukhat par baithi thi, kambal mein, aankhein sarak par.|गाँव के आख़िरी घर के दरवाज़े पर एक लालटेन जल रही थी। एक बूढ़ी औरत चौखट पर बैठी थी, कंबल में, आँखें सड़क पर।
+11.4|R|Baad mein pata chala, woh teen saal se har raat fajr tak wahin baithti thin.|बाद में पता चला, वो तीन साल से हर रात फ़ज्र तक वहीं बैठती थीं।
+11.5|R|Main ne bori khol kar unhein dikhai. Andar haddiyan thin. Aur un ke gird, laal oon ka muffler. Unhon ne kuch nahi kaha. Bas muffler ki teen gaanthein chhooin, aur cheekh maar kar ro pari.|मैं ने बोरी खोल कर उन्हें दिखाई। अंदर हड्डियाँ थीं। और उन के गिर्द, लाल ऊन का मफ़लर। उन्होंने कुछ नहीं कहा। बस मफ़लर की तीन गाँठें छुईं, और चीख़ मार कर रो पड़ीं।
+11.6|R|Dopahar ko gaon walon ne qabar kholi. Kafan ke andar eentein thin. Teen saal se ek maa, eenton par fateha parh rahi thi.|दोपहर को गाँव वालों ने क़ब्र खोली। कफ़न के अंदर ईंटें थीं। तीन साल से एक माँ, ईंटों पर फ़ातिहा पढ़ रही थी।
+11.7|R|Asr ke waqt Rafiq ko us ki asli jagah dafnaya gaya. Main van mein baitha tha, jab peeche ki seat par koi hila.|अस्र के वक़्त रफ़ीक़ को उस की असली जगह दफ़नाया गया। मैं वैन में बैठा था, जब पीछे की सीट पर कोई हिला।
+11.8|R|Woh ab tah kiya hua nahi tha. Seedha baitha tha. Kamar seedhi. Ghutne apni jagah. Mitti ka chehra aahista aahista ek jawan larke ka chehra ban raha tha.|वो अब तह किया हुआ नहीं था। सीधा बैठा था। कमर सीधी। घुटने अपनी जगह। मिट्टी का चेहरा आहिस्ता आहिस्ता एक जवान लड़के का चेहरा बन रहा था।
+11.9|G|Shukriya, bhai. Kiraya poora hua.|शुक्रिया, भाई। किराया पूरा हुआ।
+11.10|R|Phir us ki ungliyan roshni ban kar bikhrin. Phir baazu. Phir seena. Aakhir mein sirf do aankhein reh gayin. Geeli nahi. Sukoon wali. Phir woh bhi bujh gayin.|फिर उस की उंगलियाँ रोशनी बन कर बिखरीं। फिर बाज़ू। फिर सीना। आख़िर में सिर्फ़ दो आँखें रह गईं। गीली नहीं। सुकून वाली। फिर वो भी बुझ गईं।
+11.11|R|Bahar kahin ek kabootar bola. Aur stretcher, pehli dafa, sookha tha.|बाहर कहीं एक कबूतर बोला। और स्ट्रेचर, पहली दफ़ा, सूखा था।
+12.1|R|Ustad ko police ne subah nehar se nikala. Zinda. Paani mein khare the, khambe ke saath. Baal ek raat mein safed.|उस्ताद को पुलिस ने सुबह नहर से निकाला। ज़िंदा। पानी में खड़े थे, खंभे के साथ। बाल एक रात में सफ़ेद।
+12.2|R|Us din ke baad woh kabhi seedhe khare nahi ho sake. Kamar se tah ho gaye the. Ghutne seene se lage. Aur jo bhi paas aata, us se ek hi baat kehte. Kiraya de diya hai. Ghar chhor do.|उस दिन के बाद वो कभी सीधे खड़े नहीं हो सके। कमर से तह हो गए थे। घुटने सीने से लगे। और जो भी पास आता, उस से एक ही बात कहते। किराया दे दिया है। घर छोड़ दो।
+12.3|R|Paani mein jis haath ne mujhe oopar kheencha tha, mera woh haath aaj tak poora nahi khulta. Teen ungliyan mori rehti hain. Thandi.|पानी में जिस हाथ ने मुझे ऊपर खींचा था, मेरा वो हाथ आज तक पूरा नहीं खुलता। तीन उंगलियाँ मुड़ी रहती हैं। ठंडी।
+12.4|R|Main ab bhi laash gaari chalata hoon. Har sawari ko us ke darwaze tak. Aur kabhi kiraya pehle nahi leta.|मैं अब भी लाश गाड़ी चलाता हूँ। हर सवारी को उस के दरवाज़े तक। और कभी किराया पहले नहीं लेता।
+12.5|R|Ab aap batayein. Ustad ki saza poori hui, ya Gaama ki tarah unhein bhi tah ho jana chahiye tha?|अब आप बताइए। उस्ताद की सज़ा पूरी हुई, या गामा की तरह उन्हें भी तह हो जाना चाहिए था?
