@@ -41,7 +41,7 @@ class Kirdar:
         for k in 'fn':
             sh = R(s.SH+f32([s.c['farx'], 4] if k == 'f' else [0, 0]))+f32([tw if k == 'f' else -tw, 0]); a, e = q['a'+k]+le*-0., q['e'+k]+je; a = a-q['lean']*-.35 if 0 else a; tgt = q.get('h'+k); mh = q.get('mouthhand', 0) if k == 'n' else 0
             if tgt: A, E = s.ik(sh, (s.HX+tgt[0], s.GY+tgt[1]-14)); w = tgt[2]; a, e = a+(A-a)*w, e+(E-e)*w
-            if mh: th_ = np.radians(95*q.get('cup', 0)); mp = R(f32(s.c['mouth']['box'][2:])+f32([2+112*np.sin(th_)+20*(1-q.get('cup', 0)), -8+112*np.cos(th_)])+f32([OX, OY])); A, E = s.ik(sh, mp); a, e = a+(A-a)*mh, e+(E-e)*mh
+            if mh: th_ = np.radians(95*q.get('cup', 0)); mo = s.NK+rot(f32([s.c['mouth']['box'][2], s.c['mouth']['box'][1]+3])+f32([OX, OY])-s.NK, -q.get('head', 0)); mp = R(mo)+f32([4+112*np.sin(th_)+20*(1-q.get('cup', 0)), 112*np.cos(th_)]); A, E = s.ik(sh, mp); a, e = a+(A-a)*mh, e+(E-e)*mh
             c_arm[k] = (sh, a, e)
         def arm(k, sd, out):
             sh, a, e = c_arm[k]; el = sh+rot(s.EL-s.SH, a); p = q.get('prop'); hand = el+rot(s.HA-s.EL, a+e)
@@ -53,6 +53,6 @@ class Kirdar:
         out = arm('f', (.72, .70, .70), out)
         for k, sd in (('f', (.80, .78, .77)), ('n', (1, 1, 1))):
             P, th, hx, _, _ = F[k]; out = over(out, shade(turn(s.ft, s.AK, th-s.c['sole'], P), sd)); out = over(out, shade(walk.leg(out.shape, f32([hx, H]), P, s.cloth, s.HEM+H-s.HY, ink=9), sd))
-        l = eyes.lid(t, seed, fear) if lid is None else lid; hd = turn(s.head(l, talk, look, fear), s.NK, q.get('head', 0)+le*-.0, s.NK); b = body.cloth(over(hd, s.body), q['ph'], s.HX, s.HY, s.HEM, 0, abs(F['n'][0][0]-F['f'][0][0])/300) if q['go'] > .02 else over(hd, s.body)
+        l = eyes.lid(t, seed, fear) if lid is None else lid; hd = turn(s.head(l, talk, look, fear), s.NK, -q.get('head', 0), s.NK); b = body.cloth(over(hd, s.body), q['ph'], s.HX, s.HY, s.HEM, 0, abs(F['n'][0][0]-F['f'][0][0])/300) if q['go'] > .02 else over(hd, s.body)
         out = over(out, turn(b, piv, le, hip+f32([jx, 0]))); out = arm('n', (1, 1, 1), out)
         return out, [(F[k][0][0], F[k][3], F[k][4]) for k in 'fn']

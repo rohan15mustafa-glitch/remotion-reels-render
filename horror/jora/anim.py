@@ -571,6 +571,17 @@ def s(t0, bg, c0, c1=None, it=(), g="night", light=None, foc=None, post=None, wr
     """manzar + kirdar. it = [(naam, x, y, h, {fl,l,m,dx,dy,rot,al,at})]"""
     light = light or {"dark": "dim", "day": "day", "old": "old", "home": "cold", "warm": "day", "hday": "day", "black": "dim"}.get(g, "warm")
 
+    def zameen(q):                                              # chalne wala tasveer ke neeche se bahar na khara ho
+        n, x, y, h, *o = q
+        if not (o and (o[0].get("m") in ("walk", "run") or "do" in o[0]) and "_hands" not in n):
+            return q
+        z = lambda a, b: (min(a, 1462), b * (1 - .55 * max(0, a - 1462) / 1000))
+        if isinstance(y, tuple) or isinstance(h, tuple):
+            (y0, h0), (y1, h1) = z(Q(y, 0), Q(h, 0)), z(Q(y, 1), Q(h, 1))
+            return (n, x, (y0, y1), (h0, h1), *o)
+        return (n, x, *z(y, h), *o)
+    it = [zameen(q) for q in it]
+
     def fn(d, L, t, i):
         k, p = seg(d, L, cut)
         P = float(np.clip(d / L, 0, 1))
