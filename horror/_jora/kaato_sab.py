@@ -25,7 +25,7 @@ for n, kh in json.load(open(f"{v}/khaas.json")).items() if os.path.exists(f"{v}/
         pk = np.median(m[5:40, -40:-5].reshape(-1, 3), 0); wr = (m.min(2) > 205).mean(1) > .3
         r = np.where(wr)[0]; band = np.zeros(len(m), bool)
         for q in r: band[max(0, q - 5):q + 6] = True
-        m[band & (m.min(2) > 150)] = pk; m[wr] = pk; Image.fromarray(m[y0:y1, x0:x1]).save(f"{v}/src9/{nm}.jpg", quality=96, subsampling=0); print("khaas", nm)
+        m[band[:, None] & (m.min(2) > 150)] = pk; m[wr] = pk; Image.fromarray(m[y0:y1, x0:x1]).save(f"{v}/src9/{nm}.jpg", quality=96, subsampling=0); print("khaas", nm)
 W = Image.new("RGB", (4 * 480, -(-len(done) // 4) * 270 or 1)); d = ImageDraw.Draw(W)
 for i, n in enumerate(done):
     im = Image.open(f"{v}/src9/{n}.jpg"); im.thumbnail((476, 250)); x, y = i % 4 * 480, i // 4 * 270
