@@ -1,0 +1,53 @@
+"""v1217: Wikipedia articles ki lead images (sirf free license: PD/CC0/CC-BY/CC-BY-SA) -> public/v1217img/<key>.jpg + credits.json"""
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
+from pathlib import Path
+OUT = Path("public/v1217img"); OUT.mkdir(parents=True, exist_ok=True)
+UA = {"User-Agent": "video-edit-helper/1.0 (personal project)"}
+A = {
+ "fallon": "James Fallon", "uci": "University of California, Irvine", "mri": "Magnetic resonance imaging", "pet": "Positron emission tomography", "brain": "Human brain",
+ "amygdala": "Amygdala", "firealarm": "Fire alarm system", "smokedet": "Smoke detector", "fbi": "Federal Bureau of Investigation", "prison": "Prison", "wedding": "Wedding reception",
+ "dunedin": "Dunedin", "otago": "University of Otago", "dna": "DNA", "maoa": "Monoamine oxidase A", "garbage": "Garbage truck", "gunpowder": "Gunpowder", "match": "Match",
+ "lahore": "Lahore", "minar": "Minar-e-Pakistan", "newspaper": "Newspaper", "iqbal": "Javed Iqbal (serial killer)", "court": "Lahore High Court", "kotlakhpat": "Central Jail Lahore",
+ "netherlands": "Netherlands", "groningen": "University of Groningen", "scanner": "Magnetic resonance imaging", "bulb": "Incandescent light bulb", "switch": "Light switch",
+ "wisconsin": "Wisconsin State Capitol", "madison": "Madison, Wisconsin", "cctv": "Closed-circuit television camera", "mobile": "Mobile phone", "dnaprofile": "DNA profiling",
+ "familytree": "Family tree", "lizzie": "Lizzie Borden", "hug": "Hug", "gavel": "Gavel", "handcuffs": "Handcuffs",
+}
+def get(url):
+    for i in range(6):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429: raise
+            time.sleep(8 * (i + 1))
+    raise RuntimeError("429 baar baar")
+def api(params):
+    return json.loads(get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**params, "format": "json"})))
+credits = {}
+have = {f.stem for f in OUT.glob("*.jpg")}
+for k in (sys.argv[1:] or [k for k in A if k not in have]):
+    time.sleep(3)
+    try:
+        d = api({"action": "query", "titles": A[k], "prop": "pageimages", "piprop": "name", "redirects": 1})
+        pg = next(iter(d["query"]["pages"].values()))
+        name = pg.get("pageimage")
+        if not name: print(k, "NO IMAGE"); continue
+        d = api({"action": "query", "titles": "File:" + name, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
+        ii = next(iter(d["query"]["pages"].values()))["imageinfo"][0]
+        m = ii.get("extmetadata", {})
+        lic = m.get("LicenseShortName", {}).get("value", "")
+        nonfree = m.get("NonFree", {}).get("value", "")
+        if nonfree or not re.search(r"public domain|pd|cc0|cc by|cc-by|fal|attribution|gfdl", lic, re.I) or re.search(r"\bnc\b|-nc|\bnd\b|-nd", lic, re.I):
+            print(k, "SKIP license:", lic or "?", nonfree); continue
+        if name.lower().endswith((".svg",)):
+            pass
+        url = ii.get("thumburl") or ii["url"]
+        data = get(url)
+        (OUT / f"{k}.jpg").write_bytes(data)
+        artist = re.sub("<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:50]
+        credits[k] = {"file": name, "license": lic, "artist": artist}
+        print(k, "OK", name, "|", lic)
+    except Exception as e:
+        print(k, "ERR", str(e)[:80])
+cp = OUT / "credits.json"
+old = json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else {}
+old.update(credits); cp.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding="utf-8")
