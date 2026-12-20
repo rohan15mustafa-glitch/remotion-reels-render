@@ -1,0 +1,21 @@
+# jore wali images (oopar/neeche) horror/<vid>/raw -> src9 + release par kata.jpg
+name: horror_jora
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "folder", required: true }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}", V: "${{ inputs.vid }}" }
+jobs:
+  kaato:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_jora" }
+      - run: |
+          pip install -q numpy pillow; python horror/_jora/kaato_sab.py "horror/$V"
+          gh release view "horror-$V" >/dev/null 2>&1 || gh release create "horror-$V" --title "horror-$V" --notes horror
+          gh release upload "horror-$V" kata.jpg --clobber
+          git config user.name github-actions; git config user.email github-actions@github.com
+          git add --sparse "horror/$V/src9"; git diff --cached --quiet || { git commit -qm "$V: jore kaate"; git pull -q --rebase; git push -q; }
