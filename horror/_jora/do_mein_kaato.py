@@ -7,7 +7,7 @@ src,out=sys.argv[1:3]; os.makedirs(out,exist_ok=True)
 fs=sorted(sum((glob.glob(os.path.join(src,'*.'+e)) for e in('png','jpg','jpeg','webp')),[])) if os.path.isdir(src) else [src]
 for f in fs:
     n=os.path.splitext(os.path.basename(f))[0]; im=Image.open(f).convert('RGB'); a=np.asarray(im).min(2); h=len(a)
-    s=int(h*.42); w=(a[s:int(h*.58)]>205).mean(1); ok=np.where(w>.9)[0]
+    s=int(h*.25); w=(a[s:int(h*.75)]>205).mean(1); ok=np.where(w>.9)[0]
     if not len(ok): print(n,'LAKEER NAHI MILI: dobara banwao ya haath se dekho'); continue
     c=ok[np.argmin(abs(ok+s-h/2))]; t=b=c
     while t>0 and w[t-1]>.5:t-=1

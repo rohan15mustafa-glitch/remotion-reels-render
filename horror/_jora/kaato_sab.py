@@ -15,6 +15,12 @@ for f in sorted(glob.glob(f"{v}/raw/*.*")):
         im = Image.open(f).convert("RGB")
         if im.width / im.height > 1.5: im.save(f"{v}/src9/{n}.jpg", quality=96); done.append(n)
         else: bad.append(n)
+import numpy as np
+for n, kh in json.load(open(f"{v}/khaas.json")).items() if os.path.exists(f"{v}/khaas.json") else []:
+    for nm, (x0, y0, x1, y1) in kh.items():
+        f = glob.glob(f"{v}/raw/{n}.*")[0]; m = np.asarray(Image.open(f).convert("RGB")).copy()
+        pk = np.median(m[5:40, -40:-5].reshape(-1, 3), 0); wr = (m.min(2) > 205).mean(1) > .5
+        m[wr] = pk; Image.fromarray(m[y0:y1, x0:x1]).save(f"{v}/src9/{nm}.jpg", quality=96, subsampling=0); print("khaas", nm)
 W = Image.new("RGB", (4 * 480, -(-len(done) // 4) * 270 or 1)); d = ImageDraw.Draw(W)
 for i, n in enumerate(done):
     im = Image.open(f"{v}/src9/{n}.jpg"); im.thumbnail((476, 250)); x, y = i % 4 * 480, i // 4 * 270
