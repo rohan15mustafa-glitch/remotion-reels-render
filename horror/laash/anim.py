@@ -285,9 +285,8 @@ def scene(i):
         f = f * t / .3
     if t > D["dur"] - 1.2:
         f = f * max(0, (D["dur"] - t) / 1.2)
-    g = np.random.default_rng(i // 2).integers(0, 200, 2)
     f = 255 * (np.clip(f * VG, 0, 255) / 255) ** .86
-    return f + GR[g[0]:g[0] + H, g[1]:g[1] + W]
+    return f + GR[100:100 + H, 100:100 + W]          # grain static (file choti, quality wahi)
 
 
 COL = dict(R=(245, 240, 228), S=(150, 220, 255), B=(140, 200, 255), K=(170, 230, 190), G=(170, 160, 240))
@@ -333,7 +332,7 @@ if __name__ == "__main__":
     else:
         k, n = int(sys.argv[1]), int(sys.argv[2])
         a, b = N * k // n, N * (k + 1) // n
-        p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1920x1080", "-r", "24", "-i", "-", "-c:v", "libx264", "-threads", "1", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p", f"seg{k}.mp4"], stdin=subprocess.PIPE)
+        p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1920x1080", "-r", "24", "-i", "-", "-c:v", "libx264", "-threads", "1", "-preset", "fast", "-crf", "17", "-pix_fmt", "yuv420p", f"seg{k}.mp4"], stdin=subprocess.PIPE)
         for i in range(a, b):
             p.stdin.write(full(i).tobytes())
         p.stdin.close()
