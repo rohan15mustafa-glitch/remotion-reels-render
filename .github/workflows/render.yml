@@ -42,7 +42,7 @@ jobs:
             npx remotion render src/index.ts ${{ inputs.comp }} parts/musicsfx.wav --codec=wav --props='{"noVoice":true}' --log=error
           else
             A=$(( T * I / N )); B=$(( T * (I + 1) / N - 1 ))
-            npx remotion render src/index.ts ${{ inputs.comp }} parts/p$I.mp4 --frames=$A-$B --codec=h264 --crf=18 --muted --concurrency=100% --log=error
+            npx remotion render src/index.ts ${{ inputs.comp }} parts/p$I.mp4 --frames=$A-$B --codec=h264 --crf=15 --jpeg-quality=100 --scale=1.5 --muted --concurrency=100% --log=error
           fi
       - uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.idx }}", path: parts/, retention-days: 1 }

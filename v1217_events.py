@@ -150,7 +150,7 @@ END_AT = 1e5
 
 END = {"lines": ["DIMAGH", "BACHPAN", "PYAAR"], "title": "QATIL", "sub": "KYUN BANTE HAIN?"}
 SILENCE_HITS = []
-DROPS = list(_D)
+DROPS = list(_D) + [(455.64, 455.87)]  # quote ke baad khamoshi
 _at = {c["name"][:2]: c["at"] for c in CHAPTERS}
 _M = [("00", "mystery-echoes.mp3", .08), ("02", "documentary-discover.mp3", .075), ("04", "sad-fallen.mp3", .07), ("05", "dark-unforgiven.mp3", .07), ("06", "mystery-echoes.mp3", .075), ("07", "documentary-discover.mp3", .075), ("08", "sad-fallen.mp3", .07)]
 _M = [(_at[n], f, v) for n, f, v in _M if n in _at]

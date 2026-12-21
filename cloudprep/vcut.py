@@ -32,10 +32,10 @@ for n, s in enumerate(segs):
         i = ins[s[1]]; vs, D = i.get("vs", i["pn"]), i["D"]
         parts.append(f"[0:v]trim=start={max(0, vs - H):.6f}:end={vs + D - H:.6f},setpts=PTS-STARTPTS[v{n}];[{s[1] + 1}:a]loudnorm=I={i.get('lufs', -18.3)}:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay={round(i.get('pad', 0.2) * 1000)}|{round(i.get('pad', 0.2) * 1000)},apad,atrim=0:{D:.6f},asetpts=PTS-STARTPTS[a{n}]")
     labels += f"[v{n}][a{n}]"
-fc = ";".join(parts) + f";{labels}concat=n={len(segs)}:v=1:a=1[v][a];[v]fps=30[vo]"
+fc = ";".join(parts) + f";{labels}concat=n={len(segs)}:v=1:a=1[v][a];[v]fps=30,scale=1920:1080:flags=lanczos,unsharp=5:5:0.45:3:3:0[vo]"
 Path("vcut_fc.txt").write_text(fc)
 subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex_script", "vcut_fc.txt", "-map", "[vo]", "-map", "[a]",
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", outp], check=True)
+                "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", outp], check=True)
 want = sum(b - a for a, b in k) + sum(i["D"] for i in ins)
 for st in ("v:0", "a:0"):
     got = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", st, "-show_entries", "stream=duration", "-of", "csv=p=0", outp], capture_output=True, text=True).stdout)
