@@ -133,7 +133,7 @@ slam("Aur 105 kyun", "kyun nahi", ["105 KYUN?", "100 KYUN NAHI?"], "105", "SAWAL
 full("UN ke data", "bhar mein", "un", "UN ka data", tone="teal"); num("105 ka hindsa", 1.6, 105, "BETE", "har 100 betiyon par")
 # ---------- 09 ----------
 ch("Lekin ab sab se kadwa", "09", "Nar ki qeemat"); fact("Nar khud bachcha", "nahi karta", "KADWA SACH", "Nar khud bachcha", "PAIDA NAHI KARTA")
-q("isay nar ki", "qeemat kaha", "JOHN MAYNARD SMITH"); X("Amreeka ke New Mexico", 2.6, "minimap", lon=-106, lat=34.4, place="NEW MEXICO, USA", speed=300)
+full("isay nar ki", "qeemat kaha", "en_maynard", "Nar ki do guna qeemat", tone="amber"); full("Aur aisi nasl", "New Mexico mein", "whiptail2", "Sach mein maujood", "New Mexico, USA", tone="teal")
 full("whiptail chhipkali ki", "maadayein hain", "whiptail", "13 mein se 9", "Sirf maadayein", tone="red", s="L"); q("Toh qudrat ne nar", "bimari hai", "SAWAL AUR JAWAB")
 date("2011 mein Science", "tajurbe mein", "2011 · SCIENCE"); full("scientists ne ek nanhe", "nanhe keede ko", "celegans", "Nanha keeda", tone="teal"); full("ek aisi bacteria", "badalti thi", "serratia", "Badalti bacteria", "Har nasl ke saath", tone="red", s="L")
 split("Jo keede khud se", "bach gaye", ["serratia", "celegans"], ["KHATAM", "BACH GAYE"], ["APNI NAKAL", "DO MAA BAAP"], ["ek jaise", "naye mix"], "TAJURBE KA NATEEJA")
@@ -149,7 +149,7 @@ full("Wapas usi Karachi", "chalo", "r_empress", "Wapas Karachi", tone="teal"); f
 full("Bagal wale kamre", "khana diya tha", "newborn_girl", "Wohi bara cell", tone="teal"); full("Aur dono milkar", "taala banate hain", "two_cribs", "Dono mil kar", "Har dafa naya taala", tone="amber", s="L")
 END_AT = 1e5
 SILENCE_HITS = []
-DROPS = list(_D)
+DROPS = list(_D) + [(83.62, 84.0), (98.46, 98.88)]  # khamoshi
 _at = {c["name"][:2]: c["at"] for c in CHAPTERS}
 _M = [("00", "mystery-echoes.mp3", .08), ("01", "documentary-discover.mp3", .075), ("03", "mystery-fragments-of-bangkok.mp3", .07), ("05", "tech-cyberpunk-city-2.mp3", .06), ("07", "dark-unforgiven.mp3", .07), ("08", "documentary-discover.mp3", .075), ("09", "mystery-echoes.mp3", .075), ("10", "curiosity-staring-at-night-sky.mp3", .08)]
 _M = [(_at[n], f, v) for n, f, v in _M if n in _at]
@@ -175,6 +175,16 @@ BG = {"brain", "side", "full", "stageC", "chapter", "freeze", "cnslam", "cnsplit
 EVENTS.sort(key=lambda e: e["at"])
 for a, b in zip(EVENTS, EVENTS[1:]):
     if a["at"] + a["dur"] > b["at"]: a["dur"] = round(b["at"] - a["at"], 3)
+# in do clips mein source hi mein alag aadmi hai -> speaker poora chhupa, tasveer se tasveer
+for h0, h1 in ((472.0, 480.0), (488.0, 496.0)):
+    hs = [i for i, e in enumerate(EVENTS) if e["at"] + e["dur"] > h0 + 0.01 and e["at"] < h1]
+    hs = [i for i in hs if EVENTS[i]["at"] >= h0 - 0.01]
+    e0 = EVENTS[hs[0]]; e0["dur"] = round(e0["dur"] + e0["at"] - h0, 3); e0["at"] = h0
+    for i in hs:
+        assert EVENTS[i]["kind"] in BG, EVENTS[i]
+        EVENTS[i]["nobub"] = True
+        if EVENTS[i + 1]["at"] < h1: EVENTS[i]["dur"] = round(EVENTS[i + 1]["at"] - EVENTS[i]["at"], 3)
+    assert EVENTS[hs[-1]]["at"] + EVENTS[hs[-1]]["dur"] >= h1, EVENTS[hs[-1]]
 if __name__ == "__main__":
     import os
     print("NAHI MILE:", MISS)

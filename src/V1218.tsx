@@ -599,6 +599,7 @@ const BigCutaway: React.FC<{ ev: Ev }> = ({ ev }) => {
     <AbsoluteFill>
       {ev.img ? <ImgPlate img={ev.img} /> : ev.icon === "sun" ? <SunPlate /> : <GridBg tone={col} seed={ev.title ?? "d"} />}
       {ev.img ? <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 70%)", opacity: low ? 0.35 : 1 }} /> : null}
+      {low && !ev.img?.startsWith("mx_") ? <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.6) 32%, rgba(0,0,0,0) 62%)" }} /> : null}
       <AbsoluteFill style={{ alignItems: "center", justifyContent: low ? "flex-end" : "center", paddingBottom: low ? 178 : 0, textAlign: "center" }}>
         {ev.icon && ev.icon !== "sun" && !ev.img ? (
           <div style={{ marginBottom: 20, transform: `scale(${spring({ frame: f, fps: V1218_FPS, config: { damping: 12 } })})` }}>

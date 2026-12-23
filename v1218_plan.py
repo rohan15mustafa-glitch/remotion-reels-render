@@ -111,7 +111,8 @@ for ev in evs:
         keys.append({"at": ev["at"] + ev["dur"] - 0.4, "box": "FULL", "morph": 0.4})
     elif k in ("full", "brain"):
         keys.append({"at": ev["at"], "box": "HIDE", "morph": 0})
-        keys.append({"at": ev["at"] + 0.25, "box": "BUBBLE_L" if ev.get("side") == "L" else "BUBBLE", "morph": 0})
+        if not ev.get("nobub"):
+            keys.append({"at": ev["at"] + 0.25, "box": "BUBBLE_L" if ev.get("side") == "L" else "BUBBLE", "morph": 0})
         keys.append({"at": ev["at"] + ev["dur"], "box": "FULL", "morph": 0})
     elif k in ("stageC", "chapter", "freeze", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth", "sizewar", "eggscale", "bars"):
         keys.append({"at": ev["at"], "box": "HIDE", "morph": 0})
