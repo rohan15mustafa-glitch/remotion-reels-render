@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       vid: { description: "v1214", required: true }
-      frames: { description: "Diya ho to baad mein render + clips khud chalao", required: false, default: "" }
+      frames: { description: "Diya ho to baad mein render khud chalao", required: false, default: "" }
 permissions:
   contents: write
   actions: write
@@ -31,6 +31,6 @@ jobs:
         run: python3 cloudprep/vcut.py ${{ inputs.vid }}-raw.mkv cloudprep/${{ inputs.vid }}.keep.json cloudprep/${{ inputs.vid }}.inserts.json vo ${{ inputs.vid }}.mp4
       - name: Upload
         run: for t in 1 2 3 4 5; do gh release upload "render-${{ inputs.vid }}" ${{ inputs.vid }}.mp4 --clobber && break; sleep 15; done
-      - name: Render + clips shuru
+      - name: Render shuru
         if: ${{ inputs.frames != '' }}
-        run: V=${{ inputs.vid }}; gh workflow run render.yml -R ${{ github.repository }} -f comp=${V^^} -f tag=render-$V -f aroll=$V.mp4 -f frames=${{ inputs.frames }} -f out=FINAL_EDIT_$V.mp4 -f clips_vid=$V
+        run: V=${{ inputs.vid }}; gh workflow run render.yml -R ${{ github.repository }} -f comp=${V^^} -f tag=render-$V -f aroll=$V.mp4 -f frames=${{ inputs.frames }} -f out=FINAL_EDIT_$V.mp4
