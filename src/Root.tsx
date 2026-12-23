@@ -17,6 +17,7 @@ import { V1214, V1214_DUR, V1214_FPS } from "./V1214";
 import { V1215, V1215_DUR, V1215_FPS } from "./V1215";
 import { V1216, V1216_DUR, V1216_FPS } from "./V1216";
 import { V1217, V1217_DUR, V1217_FPS } from "./V1217";
+import { V1218, V1218_DUR, V1218_FPS } from "./V1218";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -28,6 +29,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="V1215" component={V1215} width={1280} height={720} fps={V1215_FPS} durationInFrames={V1215_DUR} />
       <Composition id="V1216" component={V1216} width={1280} height={720} fps={V1216_FPS} durationInFrames={V1216_DUR} />
       <Composition id="V1217" component={V1217} width={1280} height={720} fps={V1217_FPS} durationInFrames={V1217_DUR} />
+      <Composition id="V1218" component={V1218} width={1280} height={720} fps={V1218_FPS} durationInFrames={V1218_DUR} />
       <Composition id="V1214" component={V1214} width={1280} height={720} fps={V1214_FPS} durationInFrames={V1214_DUR} />
       <Composition id="V1210" component={V1210} width={1280} height={720} fps={V1210_FPS} durationInFrames={V1210_DUR} defaultProps={{ captions: v1210Caps.captions }} />
       <Composition id="V1208Sheet" component={V1208Sheet} width={1280} height={720} fps={30} durationInFrames={79} />

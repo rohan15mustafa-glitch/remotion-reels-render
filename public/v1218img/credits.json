@@ -1,0 +1,420 @@
+{
+ "parker": {
+  "file": "Geoff_A_Parker_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Geoff Parker"
+ },
+ "baker": {
+  "file": "Dr_Robin_Baker_1998_West_Didsbury.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Elizabeth Oram"
+ },
+ "hurst": {
+  "file": "Professor_Laurence_Daniel_Hurst_FMedSci_FRS.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Royal Society uploader"
+ },
+ "lovell": {
+  "file": "Robin_Lovell-Badge_2017_(cropped).png",
+  "license": "CC BY 3.0",
+  "artist": "PLOS Media"
+ },
+ "fisher": {
+  "file": "Youngronaldfisher2.JPG",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "maynard": {
+  "file": "John_Maynard_Smith.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Web of Stories"
+ },
+ "baffin": {
+  "file": "Baffin.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "created by Online Map Creation: http://www.aquariu"
+ },
+ "chlamy": {
+  "file": "Chlamydomonas6-1.jpg",
+  "license": "Public domain",
+  "artist": "Dartmouth Electron Microscope Facility, Dartmouth "
+ },
+ "chlamy2": {
+  "file": "Chlamydomonas_(10000x).jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "volvox": {
+  "file": "Mikrofoto.de-volvox-4.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Frank Fox"
+ },
+ "volvox2": {
+  "file": "Volvox_carteri.png",
+  "license": "CC BY 3.0",
+  "artist": "Photo courtesy of Aurora M. Nedelcu, from the Volv"
+ },
+ "tetra": {
+  "file": "Tetrahymena_thermophila.png",
+  "license": "CC BY 2.5",
+  "artist": "see source"
+ },
+ "schizo": {
+  "file": "Schizophyllum_commune_(Split_gill)_(33389628036).jpg",
+  "license": "CC0",
+  "artist": "Bernard Spragg. NZ from Christchurch, New Zealand"
+ },
+ "amami": {
+  "file": "Amami_Oshima_ISS019.jpg",
+  "license": "Public domain",
+  "artist": "Image Science and Analysis Laboratory, NASA-Johnso"
+ },
+ "spinyrat": {
+  "file": "Tokudaia_osimensis_2.jpg",
+  "license": "CC0",
+  "artist": "Totti"
+ },
+ "spinyrat2": {
+  "file": "Tokudaia_spp._-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC07082.JPG",
+  "license": "CC0",
+  "artist": "Daderot"
+ },
+ "whiptail": {
+  "file": "New_Mexico_Whiptail,_Rio_Grande_Blvd_NW,_Los_Ranchos_de_Albuquerque,_NM,_US_imported_from_iNaturalist_photo_205773706.jpg",
+  "license": "CC BY 4.0",
+  "artist": "(c) nmoorhatch, some rights reserved (CC BY)"
+ },
+ "whiptail2": {
+  "file": "Aruba-Cnemidophorus-arubensis.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bjørn Christian Tørrissen"
+ },
+ "celegans": {
+  "file": "Adult_Caenorhabditis_elegans.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "The original uploader was Kbradnam at English Wiki"
+ },
+ "serratia": {
+  "file": "Serratia_marcescens.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "de:Benutzer:Brudersohn"
+ },
+ "ychr": {
+  "file": "Human_male_karyotpe_high_resolution_-_Chromosome_Y.png",
+  "license": "Public domain",
+  "artist": "National Human Genome Research Institute"
+ },
+ "xchr": {
+  "file": "Human_male_karyotpe_high_resolution_-_Chromosome_X.png",
+  "license": "Public domain",
+  "artist": "National Human Genome Research Institute"
+ },
+ "xy": {
+  "file": "Mice_X_Y_chromosomes.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Janice Y Ahn, Jeannie T Lee"
+ },
+ "sry": {
+  "file": "SRY_.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "AtikaAtikawa"
+ },
+ "sox9": {
+  "file": "Protein_SOX9_PDB_1S9M.png",
+  "license": "Public domain",
+  "artist": "Pleiotrope"
+ },
+ "mito": {
+  "file": "Animal_mitochondrion_diagram_en.svg",
+  "license": "Public domain",
+  "artist": "Mariana Ruiz Villarreal LadyofHats"
+ },
+ "ovum": {
+  "file": "Gray3.png",
+  "license": "Public domain",
+  "artist": "Henry Vandyke Carter"
+ },
+ "sperm": {
+  "file": "Sperm-egg.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "fert": {
+  "file": "Sperm-egg.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "fert2": {
+  "file": "The_sperm_and_ovum_during_fertilization.svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Atdoan0"
+ },
+ "macaque": {
+  "file": "Macaca_mulatta_(22886604281).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Donald Hobern from Copenhagen, Denmark"
+ },
+ "karachi": {
+  "file": "Clifton_Karachi_View.jpg",
+  "license": "CC0",
+  "artist": "Ktownboy103"
+ },
+ "tandoor": {
+  "file": "Luxury_tandoor.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "GDobriy"
+ },
+ "dna": {
+  "file": "DNA_Structure+Key+Labelled.pn_NoBB.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "Zephyris"
+ },
+ "hokkaido": {
+  "file": "Hokkaido_University_Logo-svg.png",
+  "license": "Public domain",
+  "artist": "Hokkaido university"
+ },
+ "newmexico": {
+  "file": "Flag_of_New_Mexico.svg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "redalgae": {
+  "file": "Sea_grapes_(Botryocladia_pseudodichotoma)_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Coughdrop12"
+ },
+ "karyo": {
+  "file": "NHGRI_human_male_karyotype.png",
+  "license": "Public domain",
+  "artist": "Courtesy: National Human Genome Research Institute"
+ },
+ "un": {
+  "file": "Midtown_Manhattan_Skyline_004_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kidfly182"
+ },
+ "mandi": {
+  "file": "The_Moorish_Bazaar.jpg",
+  "license": "Public domain",
+  "artist": "Rudolf Ernst"
+ },
+ "mouse": {
+  "file": "Mouse_white_background.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author (original) / Ilmari K"
+ },
+ "f_parker": {
+  "file": "Geoff_A_Parker_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Geoff Parker"
+ },
+ "f_baker": {
+  "file": "Dr_Robin_Baker_1998_West_Didsbury.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Elizabeth Oram"
+ },
+ "f_hurst": {
+  "file": "Professor_Laurence_Daniel_Hurst_FMedSci_FRS.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Royal Society uploader"
+ },
+ "f_lovell": {
+  "file": "Robin_Lovell-Badge_2017_(cropped).png",
+  "license": "CC BY 3.0",
+  "artist": "PLOS Media"
+ },
+ "f_fisher": {
+  "file": "Youngronaldfisher2.JPG",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "en_fisher": {
+  "file": "Youngronaldfisher2.JPG",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "en_maynard": {
+  "file": "John_Maynard_Smith.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Web of Stories"
+ },
+ "labour_door": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "nurse_father": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "newborn_boy": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "newborn_girl": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "two_cribs": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "nursery": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "mushrooms": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "egg_sperm": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "marble_ball": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "ancient_sea": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "equal_cells": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "tandoorwala": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "roti_sizes": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "mito_fight": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "mother_child": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "lab_1990": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "switch_house": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "spiny_ai": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "conference": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "fading_chr": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "mandi_pk": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "scale": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "old_book": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "school_kids": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "worm_attack": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "same_locks": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "thief_key": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "many_locks": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "doctors": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "tiny_feet": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "cell_war": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "two_roads": {
+  "license": "AI generated",
+  "artist": ""
+ },
+ "r_lock": {
+  "file": "Padlock_klódka_ubt.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki"
+ },
+ "r_lovelock": {
+  "file": "Love_padlocks_on_the_Butchers'_Bridge_(Ljubljana).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Petar Milošević"
+ },
+ "r_fork": {
+  "file": "Lüdinghausen,_B235,_Abzweig_L835_--_2014_--_7986.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dietmar Rabich"
+ },
+ "r_hall": {
+  "file": "5th_Floor_Lecture_Hall.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Xbxg32000"
+ },
+ "r_mush": {
+  "file": "Sparrige_Schüppling_(Pholiota_squarrosa).jpg",
+  "license": "CC BY 3.0",
+  "artist": "Holger Krisp"
+ },
+ "r_mush2": {
+  "file": "Armillaria_mellea,_Honey_Fungus,_UK_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Stu's Images"
+ },
+ "r_naan": {
+  "file": "Annapurna_Naan.jpg",
+  "license": "CC BY 2.0",
+  "artist": "snowpea&amp;bokchoi"
+ },
+ "r_market": {
+  "file": "Turkey_(68742801).jpeg",
+  "license": "CC BY 3.0",
+  "artist": "Antonio Cristofaro"
+ },
+ "r_infant": {
+  "file": "The_newborn_baby_in_men.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Kimberly Vardeman"
+ },
+ "r_empress": {
+  "file": "PK_Karachi_asv2020-02_img36_Empress_Market.jpg",
+  "license": "FAL",
+  "artist": "A.Savin"
+ }
+}
