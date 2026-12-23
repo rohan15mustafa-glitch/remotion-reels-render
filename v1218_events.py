@@ -122,7 +122,7 @@ slam("Switch badal gaya", "wahi rahe", ["SWITCH BADAL GAYA", "DO JINS WAHI"], "w
 ch("Aur yahin se ek dark", "07", "Kya Y mar raha hai?"); full("Kya insaan ka Y", "raha hai", "mx_chr", "Y ja raha hai?", tone="red")
 fact("Professor Jenny Graves", "ke mutabiq", "PROFESSOR", "Hisaab:", "JENNY GRAVES")
 X("X par takreeban 900", "bache hain", "bars", cells=["X par", "Y par"], title="GENE KI GINTI", vals=["900", "55"], tags=["X", "Y"], lines=["GENE", "BACHE"])
-num("ek crore saal mein", "ho jayega", 10000000, "SAAL", "2002 ka hisaab", "red")
+X("ek crore saal mein", "ho jayega", "ledger", label="Y KHATAM HONE MEIN", value=1, hi="CRORE SAAL", sub="2002 ka hisaab, taqreeban", tone="red", **{"from": 0})
 card("Jennifer Hughes aur", "David Page", "Hughes + Page", "NATURE · 2012", "Jennifer Hughes", "David Page", tone="amber", icon="eye"); full("ne bandar ke Y", "muqabla kiya", "macaque", "Bandar ka Y", tone="teal", s="L")
 fact("ek bhi gene nahi", "nahi gaya", "2.5 CRORE SAAL", "Purane hisson se gaye:", "0 GENE"); full("Ek conference mein", "bant gaya", "conference", "Hall aadha aadha", "Vote", tone="amber")
 # ---------- 08 ----------

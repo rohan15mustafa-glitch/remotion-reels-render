@@ -2256,12 +2256,13 @@
   {
    "at": 403.207,
    "dur": 2.126,
-   "kind": "counter",
-   "value": 10000000,
-   "label": "SAAL",
-   "sub": "2002 ka hisaab",
+   "kind": "ledger",
+   "label": "Y KHATAM HONE MEIN",
+   "value": 1,
+   "hi": "CRORE SAAL",
+   "sub": "2002 ka hisaab, taqreeban",
    "tone": "red",
-   "side": "R"
+   "from": 0
   },
   {
    "at": 407.177,
@@ -3527,9 +3528,14 @@
    0.28
   ],
   [
-   403.307,
-   "pop/dry-pop-up.mp3",
-   0.25
+   403.207,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   404.307,
+   "click/select-click.mp3",
+   0.35
   ],
   [
    407.77700000000004,

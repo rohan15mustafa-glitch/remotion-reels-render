@@ -270,7 +270,7 @@ const MicroPlate: React.FC<{ img: string }> = ({ img }) => {
         <Cell x={900} y={350} r={235} c="a" />
         {Array.from({ length: 26 }).map((_, i) => {
           const a = Math.PI * (0.55 + 0.9 * random("ea" + i));
-          const R = 262 + (1 - Math.min(1, k * 0.9 + random("ek" + i) * 0.35)) * (420 + random("er" + i) * 420);
+          const R = 262 + (1 - Math.min(1, k * 1.7 + random("ek" + i) * 0.35)) * (420 + random("er" + i) * 420);
           return <Swimmer key={i} x={900 + Math.cos(a) * R} y={350 + Math.sin(a) * R * 0.95} a={(a * 180) / Math.PI + 180 + Math.sin(f / 9 + i) * 7} ph={i * 1.7} s={1.05} />;
         })}
       </>
@@ -1115,7 +1115,7 @@ const musicVolAt = (tAbs: number, m: { at: number; dur: number; vol: number }) =
 // V1 Caption News: slam captions + freeze + bug + brackets + timecode
 const CNBug: React.FC<{ topic: string }> = ({ topic }) => (
   <div style={{ position: "absolute", left: 34, top: 30, display: "flex", alignItems: "stretch", boxShadow: "0 8px 24px rgba(0,0,0,0.5)" }}>
-    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>DIMAGH FILES</div>
+    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>JINS FILES</div>
     <div style={{ background: "#0b0b0a", color: P.white, ...cond, fontSize: 20, padding: "6px 14px", textTransform: "uppercase" }}>{topic}</div>
   </div>
 );
@@ -1221,7 +1221,7 @@ const CNLedger: React.FC<{ ev: Ev }> = ({ ev }) => {
         <div style={{ fontFamily: FONT, fontSize: 24, color: "rgba(255,255,255,0.85)" }}>{ev.sub}</div>
         <svg viewBox="0 0 500 60" width={340} height={42} style={{ marginTop: 10 }}>
           <path d="M5 40 C 120 0, 260 60, 420 20" stroke={P.amber} strokeWidth={3} fill="none" strokeDasharray="10 8" pathLength={1} style={{ strokeDasharray: `${dash} 1` }} />
-          <g transform="translate(450 22)" opacity={cross}><line x1={-16} y1={-16} x2={16} y2={16} stroke={P.red} strokeWidth={6} /><line x1={16} y1={-16} x2={-16} y2={16} stroke={P.red} strokeWidth={6} /></g>
+          <g transform="translate(450 22)" opacity={ev.tone === "red" ? cross : 0}><line x1={-16} y1={-16} x2={16} y2={16} stroke={P.red} strokeWidth={6} /><line x1={16} y1={-16} x2={-16} y2={16} stroke={P.red} strokeWidth={6} /></g>
         </svg>
       </div>
     </div>
