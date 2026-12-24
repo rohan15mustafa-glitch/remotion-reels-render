@@ -15,7 +15,7 @@ def mat(name,col,rough=.85,bump=.25,scale=60,dirt=.35,sheen=.3):
     r=N.new("ShaderNodeValToRGB");r.color_ramp.elements[0].position=.35;r.color_ramp.elements[1].position=.65;r.color_ramp.elements[0].color=(*[c*(1-dirt) for c in col],1);r.color_ramp.elements[1].color=(*col,1);K.new(n1.outputs["Fac"],r.inputs[0]);K.new(r.outputs[0],b.inputs["Base Color"])
     f=N.new("ShaderNodeTexNoise");f.inputs["Scale"].default_value=7;f.inputs["Detail"].default_value=3;f.inputs["Distortion"].default_value=1.6;mp=N.new("ShaderNodeMapping");mp.inputs["Scale"].default_value=(1.6,1.6,.45);K.new(tc.outputs["Object"],mp.inputs[0]);K.new(mp.outputs[0],f.inputs["Vector"])
     w=N.new("ShaderNodeTexNoise");w.inputs["Scale"].default_value=scale*6;K.new(tc.outputs["Object"],w.inputs["Vector"])
-    b1=N.new("ShaderNodeBump");b1.inputs["Strength"].default_value=bump*2.4;b1.inputs["Distance"].default_value=.035;K.new(f.outputs["Fac"],b1.inputs["Height"])
+    b1=N.new("ShaderNodeBump");b1.inputs["Strength"].default_value=bump*.9;b1.inputs["Distance"].default_value=.035;K.new(f.outputs["Fac"],b1.inputs["Height"])
     b2=N.new("ShaderNodeBump");b2.inputs["Strength"].default_value=.25;b2.inputs["Distance"].default_value=.002;K.new(w.outputs["Fac"],b2.inputs["Height"]);K.new(b1.outputs[0],b2.inputs["Normal"]);K.new(b2.outputs[0],b.inputs["Normal"]);return m
 def baked(b):
     k=b.shape_key_add(name="_mix",from_mix=True);c=np.empty(len(k.data)*3);k.data.foreach_get("co",c);b.shape_key_remove(k);return c.reshape(-1,3)
