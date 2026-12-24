@@ -14,6 +14,9 @@ R["pose_assets"]={x.name:sorted({fc.data_path.split('"')[1] for fc in (x.fcurves
 R["shapes"]={o.name:[k.name for k in o.data.shape_keys.key_blocks][:200] for o in bpy.data.objects if o.type=="MESH" and o.data.shape_keys}
 R["texts"]=[t.name for t in bpy.data.texts];R["images"]=len(bpy.data.images);R["libs"]=[l.filepath for l in bpy.data.libraries]
 R["addons_needed"]=[t.name for t in bpy.data.texts if t.name.endswith(".py")]
+for o in bpy.data.objects:
+    if o.type=="ARMATURE":
+        open(f"{out}/{n}_{o.name}_bones.txt","w").write("\n".join(f"{b.name}\t{b.parent.name if b.parent else '-'}\t{b.rotation_mode}\t{len(b.constraints)}\t{tuple(round(x,3) for x in o.data.bones[b.name].head_local)}\t{b.bone.use_deform}" for b in o.pose.bones))
 json.dump(R,open(f"{out}/{n}.json","w"),indent=1)
 # tasveer: saamne se
 import mathutils
