@@ -46,7 +46,7 @@ r = subprocess.run(["ffmpeg", "-hide_banner", "-nostdin", "-i", str(raw), "-vn",
 st = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", r.stderr)]; en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
 (O / f"{vid}.sil.json").write_text(json.dumps([[max(s, 0), en[i] if i < len(en) else t] for i, s in enumerate(st)]))
 # ASR (onnx whisper small, ur)
-if ORD.exists():
+if ORD.exists() and not Path(f"cloudprep/{vid}.asr").exists():  # .asr = order ke saath bhi ASR karo
     print("PREPDONE (order)"); sys.exit()
 import numpy as np, onnx_asr
 wav = W / "v.wav"
