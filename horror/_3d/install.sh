@@ -9,7 +9,7 @@ if [ ! -x blender/blender ]; then
 fi
 if [ "$1" = full ] && [ ! -f packs.ok ]; then
   mkdir -p zips "$BLENDER_USER_RESOURCES"
-  get "https://extensions.blender.org/download/sha256:c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad/add-on-mpfb-v2.0.18.zip" mpfb.zip || get "https://github.com/rohan15mustafa-glitch/remotion-reels-render/releases/download/tools3d/mpfb.zip" mpfb.zip
+  get "https://extensions.blender.org/download/sha256:c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad/add-on-mpfb-v2.0.18.zip" mpfb.zip
   echo "c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad  mpfb.zip" | sha256sum -c
   blender/blender -b --command extension install-file -r user_default -e "$PWD/mpfb.zip"
   get "https://github.com/saturday06/VRM-Addon-for-Blender/releases/download/v4.10.7/VRM_Addon_for_Blender-Extension-4_10_7.zip" vrm.zip
