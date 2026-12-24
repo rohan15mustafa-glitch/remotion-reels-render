@@ -55,7 +55,7 @@ class Kirdar:
         L=d.get("dheela",1.);s.cloth=[]
         if "kameez" in d:
             km=mat(name+"_kameez",d["kameez"],dirt=d.get("dirt",.35));hem=knee-.06*h/1.7
-            up=ti&(z>hip-.05)&(z<neck+.035)&(x<wr-.015);s.cloth.append(piece(b,co,up,lambda c:L*(.012+.012*np.clip((neck-c.z)/.4,0,1)),name+"_kameez",km))
+            up=ti&(z>hip-.05)&(z<neck+.035)&(x<wr-.015);s.cloth.append(piece(b,co,up,lambda c:L*(.005+.010*np.clip((neck-.12-c.z)/.4,0,1)),name+"_kameez",km))
             lo=sk&(z>hem);s.cloth.append(piece(b,co,lo,lambda c:L*(.014+.02*np.clip((hip-c.z)/.4,0,1)),name+"_daaman",km))
             sm=mat(name+"_shalwar",d.get("shalwar",d["kameez"]),dirt=d.get("dirt",.35));leg=ti&(z<hip+.10)&(z>ank+.035)
             s.cloth.append(piece(b,co,leg,lambda c:L*(.012+.045*np.sin(np.pi*np.clip((c.z-ank)/(hip-ank),0,1))**.7),name+"_shalwar",sm,smooth=3))

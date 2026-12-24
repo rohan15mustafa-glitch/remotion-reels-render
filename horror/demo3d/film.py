@@ -22,15 +22,15 @@ def shots(L):
    dadi=dict(clip="137_32",at=(-2.35,2.35),face=25,expr={},noblink=True)),cam=dict(pos=((1.0,-3.0,1.0),(.75,-2.6,1.1)),to=((-.1,1.2,1.15),(-.1,.9,1.2)),lens=27,f=4,focus=4.2)),
  dict(t=(2.4,4.9),act=dict(hamza=dict(clip="137_28",t0=1.,at=(.4,.3),face=0,travel=.3,arms=dict(Right=((-.35,-.30,-.88),(-.05,-.75,.62))),curl=(20,65),tremble=.8,look=lambda t,p:(.4+.9*math.sin(t*1.9),-2,1.6),gaze=lambda t,p:(.35*math.sin(t*2.6),0),expr=FEAR)),
    cam=dict(on="hamza",hold=.85,pos=((.28,-1.10,.08),(.20,-.86,.08)),to=(0,0,.06),lens=50,f=2.)),
- dict(t=(4.9,7.3),act=dict(dadi=dict(clip="137_32",t0=2.,at=(-1.7,1.9),face=15,travel=0,lean=8,extra=lambda t,p:dict(Head=(4,-22*max(0,p-.35)/.65,0)),gaze=lambda t,p:(0,.15),noblink=True,
+ dict(t=(4.9,7.3),act=dict(dadi=dict(clip="137_32",t0=2.,at=(-1.7,1.9),face=15,travel=0,extra=lambda t,p:dict(Head=(-8,-18*max(0,p-.35)/.65,0),Neck=(-6,0,0)),gaze=lambda t,p:(0,.15),noblink=True,
    expr=lambda t,p:dict(mouthSmileLeft=.9*max(0,p-.55)/.45,mouthSmileRight=.9*max(0,p-.55)/.45,browDownLeft=.7,browDownRight=.7,eyeWideLeft=.5*p,eyeWideRight=.5*p))),
-   cam=dict(on="dadi",pos=((-.26,-1.0,-.04),(-.12,-.70,.02)),to=(0,0,.05),lens=50,f=2.)),
+   cam=dict(on="dadi",pos=((-.30,-1.45,-.10),(-.15,-1.05,-.04)),to=(0,0,-.08),lens=45,f=2.2)),
  dict(t=(7.3,JH-.05),act=dict(hamza=dict(clip="137_28",t0=3.,at=(-.25,-.6),face=0,travel=.2,arms=dict(Right=((-.35,-.30,-.88),(-.05,-.75,.62))),curl=(20,65),tremble=1.6,look=lambda t,p:(-.25+2.2*p,-1.6+1.6*p,1.6),gaze=lambda t,p:(.9*p,0),expr=dict(FEAR,jawOpen=.2)),
    bhoot=dict(clip="104_41",t0=1.5,at=(.35,.75),face=-5,travel=.35,arms=dict(Left=((.5,-.2,-.8),(.25,-.75,-.3))),curl=(35,35),handscale=1.35,look=(-.2,-1.2,1.6),noblink=True,expr=dict(jawOpen=.35))),
    cam=dict(pos=((.25,-2.0,1.52),(.22,-1.75,1.55)),to=((.02,0,1.58),(.05,0,1.62)),lens=38,f=2.8,focus=1.25)),
- dict(t=(JH-.05,DUR+1),act=dict(bhoot=dict(clip="104_41",t0=3.,at=lambda t,p:(0,.9-1.6*min(1,(t-JH+.05)/.55)**.6),face=0,travel=0,lean=22,arms=dict(Left=((.45,-.85,-.12),(-.1,-.98,-.05)),Right=((-.45,-.85,-.12),(.1,-.98,-.05))),curl=(40,40),handscale=1.5,look=(0,-3,1.55),noblink=True,tremble=3,
+ dict(t=(JH-.05,DUR+1),act=dict(bhoot=dict(clip="104_41",t0=3.,at=lambda t,p:(0,.9-2.05*min(1,(t-JH+.05)/.55)**.6),face=0,travel=0,lean=22,arms=dict(Left=((.45,-.85,-.12),(-.1,-.98,-.05)),Right=((-.45,-.85,-.12),(.1,-.98,-.05))),curl=(40,40),handscale=1.5,look=(0,-3,1.55),noblink=True,tremble=3,
    expr=dict(jawOpen=1.7,mouthStretchLeft=.8,mouthStretchRight=.8,browDownLeft=1,browDownRight=1,eyeWideLeft=1,eyeWideRight=1,mouthUpperUpLeft=.8,mouthUpperUpRight=.8,noseSneerLeft=1,noseSneerRight=1))),
-   cam=dict(pos=(0,-2.6,1.5),to=(0,0,1.55),lens=28,f=4,focus=1.6,shake=6,ease=0))]
+   cam=dict(pos=(0,-2.6,1.5),to=(0,0,1.55),lens=30,f=4,focus=1.3,shake=6,ease=0))]
 def build_set(m):
     global K;m.kamra();m.world((.10,.16,.28),.12)
     m.prop("old_bed_frame",(-2.1,-.2,0),0,w=2.0);c=m.bpy.data.materials.new("gadda");c.use_nodes=True;c.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value=(.20,.17,.14,1)
