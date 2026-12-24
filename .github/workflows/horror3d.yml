@@ -56,10 +56,10 @@ jobs:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_3d" }
       - { uses: actions/download-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}" } }
-      - { uses: actions/cache@v4, with: { path: ~/t3d/blender, key: "t3d-blender-${{ hashFiles('horror/_3d/install.sh') }}" } }
+      - { uses: actions/cache/restore@v4, with: { path: ~/t3d, key: "t3d-full-${{ hashFiles('horror/_3d/install.sh') }}", fail-on-cache-miss: true } }
       - name: Render hissa
         run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1 >/dev/null; bash horror/_3d/install.sh
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1 >/dev/null; export BLENDER_USER_RESOURCES=~/t3d/user
           V=horror/${{ inputs.vid }}; ~/t3d/blender/blender -b $V/scene.blend --python-exit-code 1 -P horror/_3d/render.py -- $V ${{ matrix.idx }} ${{ inputs.parts }} | grep -E "FRAME|Error|Traceback|line" ; ls $V/fr | wc -l
       - { uses: actions/upload-artifact@v4, with: { name: "fr-${{ matrix.idx }}", path: "horror/${{ inputs.vid }}/fr/", retention-days: 2, compression-level: 0 } }
   jod:

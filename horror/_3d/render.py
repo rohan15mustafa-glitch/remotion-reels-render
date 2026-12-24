@@ -14,6 +14,7 @@ for o in bpy.data.objects:
     if "k" in o:O.setdefault(o["k"],[]).append(o)
     if "kirdar" in o:R[o["kirdar"]]=Rig(o)
 cam=bpy.data.objects.new("cam",bpy.data.cameras.new("cam"));S.collection.objects.link(cam);S.camera=cam
+if hasattr(film,"comp"):film.comp(bpy,S)
 rng=np.random.default_rng(5);BL={n:np.cumsum(rng.uniform(1.6,3.6,400))-rng.uniform(0,2) for n in R}
 ev=lambda v,t,p:v(t,p) if callable(v) else v
 def lips(n,t):
@@ -37,7 +38,15 @@ def frame(i,out):
         if not nob:
             b=max([0]+[float(np.interp(t-q,(0,.07,.11,.22),(0,1,1,0))) for q in BL[n]]);v["eyeBlinkLeft"]=max(v.get("eyeBlinkLeft",0),b);v["eyeBlinkRight"]=max(v.get("eyeBlinkRight",0),b)
         x,y=gz;x+=.05*math.sin(t*2.3)+.04*math.sin(t*5.1)
-        for sd,q in(("Left",x),("Right",-x)):v["eyeLookOut"+sd]=max(0,q);v["eyeLookIn"+sd]=max(0,-q);v["eyeLookUp"+sd]=max(0,y);v["eyeLookDown"+sd]=max(0,-y)
+        if R[n].EY:A["eyes"]=(x,y)
+        else:
+            for sd,q in(("Left",x),("Right",-x)):v["eyeLookOut"+sd]=max(0,q);v["eyeLookIn"+sd]=max(0,-q);v["eyeLookUp"+sd]=max(0,y);v["eyeLookDown"+sd]=max(0,-y)
+        FM=getattr(film,"FACEMAP",None)
+        if FM and R[n].EY:
+            u={}
+            for k,x_ in v.items():
+                for kk,w in FM.get(k,((k,1.),)):u[kk]=min(1.,u.get(kk,0)+x_*w)
+            v=u
         R[n].apply(cl,t-s["t"][0],**A);face(O[n],v)
     C=s["cam"];q=p if C.get("ease")==0 else p*p*(3-2*p)*.6+p*.4;lp3=lambda u:np.asarray(u[0],float)*(1-q)+np.asarray(u[1],float)*q if isinstance(u[0],(tuple,list)) else np.asarray(u,float)
     w=C.get("shake",.6);hh=np.array([math.sin(t*1.3)+.5*math.sin(t*2.9),0,math.sin(t*1.7+1)+.5*math.sin(t*3.7)])*.006*w
