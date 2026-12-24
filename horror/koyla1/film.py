@@ -85,7 +85,7 @@ def build_set(m):
     import numpy as np;r=np.random.default_rng(5);trees=[(str(r.choice(["pine1","pine2","pine3"])),float(s*r.uniform(6,22)),float(-y+r.uniform(-4,4)),float(r.uniform(7,13)),float(r.uniform(0,360))) for y in range(-20,520,16) for s in(-1,1) if r.random()<.7]
     w=khaan.sarak(600,road,terr,trees)
     for o in set(bpy.data.objects)-old:o["set"]="jeep"
-    sun=m.lamp("SUN","dhoop",(5,5,10),2.5,(1.,.92,.82),.04,to=(0,0,0));sun["set"]="jeep"
+    sun=m.lamp("SUN","dhoop",(5,5,10),.9,(.75,.85,1.),.06,to=(0,0,0));sun["set"]="jeep"
     t=m.lamp("SPOT","torch",(0,0,-9),0,(1.,.86,.62),.025,spot_size=math.radians(55),spot_blend=.55);t["set"]="surang"
     f=m.lamp("POINT","neeli",(0,0,-9),0,(.4,.55,1.),.5);f["set"]="surang"
     u=m.lamp("POINT","neeche_chehra",(0,0,-9),0,(1.,.78,.55),.12);u["set"]="surang"
@@ -105,7 +105,7 @@ def lights(bpy,R,t,p,s):
     W=bpy.context.scene.world
     if st=="jeep":
         import khaan
-        if not W or W.name!="hdri":khaan.hdri("cloudy_cliffside_road",1.2,0.4)
+        if not W or W.name!="hdri":khaan.hdri("cloudy_cliffside_road",.45,0.4)
         O["duniya"].location.y=(t-T()["te"])*13.;[setattr(w,"rotation_euler",(w.rotation_euler[0]-.0,w.rotation_euler[1],w.rotation_euler[2])) for w in []]
         O["jeep"].location.z=.012*math.sin(t*9)+.008*math.sin(t*23);O["jeep"].rotation_euler=(.006*math.sin(t*7),.008*math.sin(t*5.3),0)
     else:
@@ -150,3 +150,11 @@ def fade(t,L):
     if q["jh"]+.35<t<q["te"]:k=0.
     if q["te"]<=t<q["te"]+.5:k*=(t-q["te"])/.5
     return k
+
+def grade(t,f):
+    """poori video ek jaisa udaas, thanda, andhera mahol: jeep (din) wale hisse bhi dhundle aur neele"""
+    if _L and t>=T()["te"]:
+        g=f.mean(2,keepdims=True);f=f*.55+g*.45;f=f*np.float32((1.12,.98,.86))*.72
+        f=f+(np.float32((38,30,26))-f)*.10
+    return f
+import numpy as np

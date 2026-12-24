@@ -25,6 +25,7 @@ for p in F:
     for q,s in SC:
         if 0<q-t<1.6:f=fx.dread(f,q-t)
         if 0<=t-q<.9:f=fx.scare(f,t-q,s)
+    if hasattr(film,"grade"):f=film.grade(t,np.asarray(f,np.float32))
     f=np.asarray(f,np.float32)*VG*film.fade(t,L);f=f+GR*(.3+.7*np.clip(f.mean(2,keepdims=True)/60,0,1))
     for tx,sz,yy_,al,col in (film.titles(t) if hasattr(film,"titles") else []):
         key=(tx,sz)
