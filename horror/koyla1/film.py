@@ -153,8 +153,8 @@ def fade(t,L):
 
 def grade(t,f):
     """poori video ek jaisa udaas, thanda, andhera mahol: jeep (din) wale hisse bhi dhundle aur neele"""
+    import numpy as np
     if _L and t>=T()["te"]:
         g=f.mean(2,keepdims=True);f=f*.55+g*.45;f=f*np.float32((1.12,.98,.86))*.72
         f=f+(np.float32((38,30,26))-f)*.10
     return f
-import numpy as np
