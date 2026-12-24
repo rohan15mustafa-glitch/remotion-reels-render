@@ -62,7 +62,7 @@ def face_w(n,v,t):
     w={}
     if n=="rida":
         o=max(v.get(k,0) for k in("viseme_aa","viseme_O","viseme_E","viseme_I","viseme_U"))*.9+.35*max(v.get(k,0) for k in("viseme_kk","viseme_DD","viseme_nn","viseme_RR","viseme_SS","viseme_CH"))
-        w["jaw"]=min(1,o);w["act:ACT-Eyelid_Upper.L"]=w["act:ACT-Eyelid_Upper.R"]=max(v.get("eyeBlinkLeft",0),v.get("eyeBlinkRight",0))
+        w["jaw"]=min(1,o)
         return w
     m=dict(aa=v.get("viseme_aa",0),E=v.get("viseme_E",0)+.8*v.get("viseme_I",0)+.4*v.get("viseme_SS",0)+.4*v.get("viseme_CH",0),O=v.get("viseme_O",0)+.4*v.get("viseme_RR",0),U=v.get("viseme_U",0),F=v.get("viseme_FF",0),P=v.get("viseme_PP",0))
     if n=="raza":m["L"]=.5*v.get("viseme_DD",0)+.5*v.get("viseme_nn",0)
@@ -93,6 +93,7 @@ def build_set(m):
     bpy.ops.mesh.primitive_cylinder_add(radius=.13,depth=.035,location=(0,0,-9));bt=bpy.context.object;bt.name="bat";bt.scale=(.28,.28,24);bt.data.materials.append(khaan.pbr("worn_planks",.3,(.95,.8,.6)));bt["set"]="jeep"
     bpy.ops.mesh.primitive_cube_add(size=1,location=(0,0,-9));cm=bpy.context.object;cm.name="camera_prop";cm.scale=(.13,.08,.09);cm.data.materials.append(khaan.plain("cam_m",(.03,.03,.03),.4));cm["set"]="jeep"
 def after_build(bpy):
+    _dbg()
     for o in bpy.data.objects:
         if o.get("k")=="ghoul" or o.get("k")=="saya":o["set2"]="surang"
 GRADE=dict(surang=(.05,.055,.07),jeep=None)
@@ -160,8 +161,10 @@ def grade(t,f):
     return f
 
 def after_char(n,c):
-    if n!="rida":return
-    import bpy
+    if n=="rida":globals()["_RC"]=c
+def _dbg():
+    import bpy;c=globals().get("_RC")
+    if not c:return
     for o in c.objs:
         if o.type=="MESH" and ("eye" in o.name.lower() or "cornea" in o.name.lower()):
             print("RAINEYE",o.name,"render",not o.hide_render,"cols",[x.name for x in o.users_collection],"mats",[(m.name,[n.type for n in m.node_tree.nodes][:12]) for m in o.data.materials if m and m.use_nodes])

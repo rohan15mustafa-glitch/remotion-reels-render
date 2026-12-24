@@ -69,7 +69,10 @@ def breath(n=1.1):n=int(n*SR);return flt(rng.normal(size=n),"bandpass",(500,2600
 def drone(n=None):q=np.arange(int((n or DUR)*SR))/SR;return np.sin(2*np.pi*41*q)+.6*np.sin(2*np.pi*43.3*q)+.35*np.sin(2*np.pi*61.5*q)
 def scream(n=1.):
     n=int(n*SR);q=np.arange(n)/SR;f=np.interp(q,(0,.12,.7,1),(520,1180,980,560))*(1+.03*np.sin(2*np.pi*31*q));ph=2*np.pi*np.cumsum(f)/SR;y=sum(np.sin(k*ph)/k**.7 for k in range(1,9))*(1+.8*np.sin(2*np.pi*68*q));return rev((np.tanh(y*1.3)+.7*flt(rng.normal(size=n),"bandpass",(1500,6500)))*env(((0,0),(.015,1),(.6,.9),(1,0)),n),1.2,.35)
-SYN=dict(knock=knock,step=step,creak=creak,crack=crack,wind=wind,rain=rain,thunder=thunder,breath=breath,drone=drone,scream=scream)
+def tik():y=modal((2400,3900,6100),(.012,.008,.005),(1,.6,.4),.08);return rev(y+.3*flt(rng.normal(size=len(y))*np.exp(-np.arange(len(y))/SR/.002),"highpass",3000),.25,.2)
+def clank():y=modal((310,520,890,1450,2300),(.3,.22,.15,.1,.06),(1,.8,.6,.4,.3),1.);return rev(y,1.,.35)
+def drip():y=modal((1800,2600),(.03,.02),(1,.5),.12);return rev(y,1.4,.4)
+SYN=dict(tik=tik,clank=clank,drip=drip,knock=knock,step=step,creak=creak,crack=crack,wind=wind,rain=rain,thunder=thunder,breath=breath,drone=drone,scream=scream)
 for t,n,g,*o in film.sfx(ld):
     if n in SYN:x=SYN[n]()
     else:x=rd(f"{PUB}/sfx-library/{n}.mp3");x=x/np.abs(x).max()
