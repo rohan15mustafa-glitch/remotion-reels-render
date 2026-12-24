@@ -54,9 +54,9 @@ def shots(L):
  dict(t=(L["s1"]["t0"]-.1,L["z1"]["t0"]-.15),act=dict(saad=sit("d",clip="18_08",t0=2.,arms=dict(Right=WHEEL["Right"]),look=(-.42,-1.05,1.2),lookw=.85,expr=lambda t,p:dict(sm=.6,blink=1. if .45<p<.48 else 0)),rida=sit("a",look=(1.5,-3,1.3),lookw=.5),raza=sit("p",look=(-.4,-1,1.4),lookw=.4)),
    set="jeep",cam=dict(pos=((-.42,-1.0,1.42),(-.42,-.95,1.42)),to=((-.42,.05,1.32),(-.42,.05,1.32)),lens=28,f=2.8,shake=1.5)),
  dict(t=(L["z1"]["t0"]-.15,L["r2"]["t0"]-.15),act=dict(raza=sit("p",t0=20.,arms=lambda t,p:dict(Right=((-.3,-.2+.25*math.sin(t*5),.95),(-.1,.1*math.cos(t*5),1.))) if p<.45 else dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))),look=(0,-1,1.6),expr=dict(sm=1.)),saad=sit("d",arms=WHEEL),rida=sit("a",look=(0,1,1.4),lookw=.6)),
-   set="jeep",cam=dict(pos=((.62,-.35,1.55),(.6,-.3,1.55)),to=((0,1.0,1.4),(0,1.0,1.45)),lens=24,f=2.8,shake=1.5)),
- dict(t=(L["r2"]["t0"]-.15,DUR+1),act=dict(rida=sit("a",arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.6,1.05) if p<.35 else (0,1,1.45),lookw=.7),saad=sit("d",arms=WHEEL),raza=sit("p",arms=lambda t,p:dict(Right=((-.3,.3,.9),(-.2,.4,.9)) if p<.45 else ((-.3,-.2,-.9),(-.1,-.95,.3))))),
-   set="jeep",cam=dict(pos=((1.25,-.15,1.32),(1.2,-.1,1.32)),to=((.42,.05,1.35),(.42,.05,1.35)),lens=45,f=2.,shake=1.5))]
+   set="jeep",cam=dict(pos=((.08,-.55,1.85),(.06,-.45,1.85)),to=((0,1.0,1.45),(0,1.0,1.5)),lens=30,f=2.8,shake=1.5)),
+ dict(t=(L["r2"]["t0"]-.15,DUR+1),act=dict(rida=sit("a",arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.9,1.1) if p<.35 else (-.3,1.2,1.5),lookw=.6),saad=sit("d",arms=WHEEL),raza=sit("p",arms=lambda t,p:dict(Right=((-.3,.3,.9),(-.2,.4,.9)) if p<.45 else ((-.3,-.2,-.9),(-.1,-.95,.3))))),
+   set="jeep",cam=dict(pos=((1.35,-.75,1.4),(1.3,-.7,1.4)),to=((.42,.05,1.38),(.42,.05,1.38)),lens=38,f=2.4,shake=1.5))]
 def face_w(n,v,t):
     """mocap/lip v (viseme_* aur expr) -> kirdar ke pose wazan"""
     w={}
