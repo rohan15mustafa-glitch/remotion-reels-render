@@ -1,11 +1,11 @@
 """Gali (10 sec): anime 3D larka raat ki blocky gali mein, dhund mein laal aankhon wala saya. Andaz: user ka reference (sirf dekh kar)."""
 import math
 DUR=10.0
-QUALITY=dict(res=(1280,720),spp=20,exposure=.6)
+QUALITY=dict(res=(1280,720),spp=20,exposure=0.)
 MODELS=[];TEXTURES=[]
 CAST=dict(
  rehan=dict(vrm="Sakurada_Fumiriya",scale=1.0,tint=dict(Tops=(.035,.035,.04),Bottoms=(.03,.03,.035),Shoes=(.05,.05,.05),HAIR=(.05,.05,.06),AccessoryNeck=(.9,.08,.06),FaceBrow=(.3,.3,.3)),rough=.6),
- saya=dict(vrm="Darkness_Shibu",scale=1.45,black=True,glow=dict(EyeIris=(1.,.04,.02,40),EyeWhite=(1.,.06,.03,8))))
+ saya=dict(vrm="Sakurada_Fumiriya",scale=1.6,black=True,shaggy=.06,glow=dict(EyeIris=(1.,.04,.02,40),EyeWhite=(1.,.06,.03,8))))
 VOICES=dict(rehan=("ur-PK-AsadNeural","+6%","+10Hz"),saya=("hi-IN-MadhurNeural","-12%","-20Hz"))
 CAPCOL=dict(rehan=(255,225,190),saya=(240,60,60))
 LINES=[dict(id="1",who="rehan",tts="کوئی... ہے وہاں؟",ro="Koi... hai wahan?",at=3.55),
@@ -18,16 +18,16 @@ SCARE=dict(BRW_Surprised=1.,EYE_Surprised=1.,MTH_Surprised=.6,MTH_A=.3)
 G=(1.5,9.5)                                         # saya ki jagah
 def shots(L):
     return [
- dict(t=(0,3.0),act=dict(rehan=dict(clip="91_18",t0=1.,at=(.1,4.6),face=0,travel=1.,look=lambda t,p:(-2+4*p,-3,1.4),expr=dict(BRW_Sorrow=.5),curl=(25,25))),
+ dict(t=(0,3.0),act=dict(rehan=dict(clip="91_18",t0=1.,at=(.1,4.6),face=0,travel=1.,look=lambda t,p:(-2+4*p,-3,1.4),expr=dict(BRW_Sorrow=.5),curl=(6,6))),
    cam=dict(pos=((.9,-1.6,.55),(.7,-1.1,.6)),to=((0,4.,1.15),(0,3.2,1.2)),lens=24,f=2.8,focus=4.6)),
- dict(t=(3.0,5.6),act=dict(rehan=dict(clip="137_28",t0=1.,at=(.1,2.2),face=-12,travel=.2,look=lambda t,p:(G[0],G[1],1.9) if p>.12 else (0,-4,1.5),lookw=.85,gaze=lambda t,p:(.75,.05) if p>.12 else (0,0),expr=lambda t,p:{k:v*min(1,p/.25) for k,v in FEAR.items()},curl=(35,35),tremble=.6),
+ dict(t=(3.0,5.6),act=dict(rehan=dict(clip="137_28",t0=1.,at=(.1,2.2),face=-12,travel=.2,look=lambda t,p:(3.,1.2,1.7) if p>.15 else (0,-4,1.5),lookw=.9,gaze=lambda t,p:(.8,.05) if p>.15 else (0,0),arms=dict(Right=((-.35,-.25,-.9),(-.1,-.75,-.65)),Left=((.3,-.2,-.93),(.15,-.7,-.7))),expr=lambda t,p:{k:v*min(1,p/.25) for k,v in FEAR.items()},curl=(6,6),tremble=.6),
    saya=dict(clip="137_41",t0=1.,at=G,face=-8,travel=0,look=(0,0,1.4),noblink=True)),
    cam=dict(on="rehan",pos=((-.55,-1.55,-.35),(-.48,-1.30,-.30)),to=((.15,0,-.12),(.12,0,-.1)),lens=35,f=2.4)),
- dict(t=(5.6,7.3),act=dict(rehan=dict(clip="137_28",t0=4.,at=(.1,2.2),face=-12,travel=.2,look=lambda t,p:(G[0],G[1],1.9),lookw=.7,gaze=lambda t,p:(.6+.25*math.sin(t*9),0),expr=dict(FEAR,EYE_Surprised=.9,MTH_A=.15),curl=(45,45),tremble=1.3)),
+ dict(t=(5.6,7.3),act=dict(rehan=dict(clip="137_28",t0=4.,at=(.1,2.2),face=-12,travel=.2,look=(3.,1.0,1.7),lookw=.75,gaze=lambda t,p:(.7+.2*math.sin(t*9),0),arms=dict(Right=((-.35,-.25,-.9),(-.1,-.75,-.65)),Left=((.3,-.2,-.93),(.15,-.7,-.7))),expr=dict(FEAR,EYE_Surprised=.9,MTH_A=.15),curl=(6,6),tremble=1.3)),
    cam=dict(on="rehan",pos=((-.22,-.70,.02),(-.18,-.58,.03)),to=(.02,0,.0),lens=55,f=2.)),
  dict(t=(7.3,JH-.05),act=dict(saya=dict(clip="104_41",t0=1.5,at=(1.5,8.2),face=-8,travel=.45,look=(.3,2.,1.6),noblink=True,curl=(40,40),handscale=1.3,expr=dict(MTH_A=.15))),
    cam=dict(pos=((.6,3.2,1.35),(.65,3.5,1.4)),to=((1.4,8.,2.0),(1.4,7.8,2.05)),lens=42,f=2.8,focus=4.7)),
- dict(t=(JH-.05,DUR+1),act=dict(saya=dict(clip="104_41",t0=3.,at=lambda t,p:(.2,5.5-3.3*min(1,(t-JH+.05)/.5)**.6),face=0,travel=0,lean=18,arms=dict(Left=((.45,-.85,-.05),(-.1,-.98,0)),Right=((-.45,-.85,-.05),(.1,-.98,0))),curl=(45,45),handscale=1.5,look=(.2,-.5,1.5),noblink=True,tremble=3,
+ dict(t=(JH-.05,DUR+1),act=dict(saya=dict(clip="104_41",t0=3.,at=lambda t,p:(.2,5.0-4.2*min(1,(t-JH+.05)/.4)**.6),face=0,travel=0,lean=18,arms=dict(Left=((.45,-.85,-.05),(-.1,-.98,0)),Right=((-.45,-.85,-.05),(.1,-.98,0))),curl=(45,45),handscale=1.5,look=(.2,-.5,1.5),noblink=True,tremble=3,
    expr=dict(MTH_A=1.,HA_Fung1=1.,EYE_Surprised=1.,BRW_Angry=1.))),
    cam=dict(pos=(.2,-.6,1.45),to=(.2,4,1.75),lens=26,f=4,focus=2.,shake=6,ease=0))]
 def build_set(m):
@@ -91,7 +91,7 @@ def build_set(m):
     C.make("baadal",voxel.vmat("baadal_m",1))
     for o in("chaand","baadal"):bpy.data.objects[o].visible_shadow=False
     m.world((.015,.025,.07),1.)
-    bpy.ops.mesh.primitive_cube_add(size=1,location=(0,14,3));f=bpy.context.object;f.name="dhund";f.scale=(14,40,6);v=bpy.data.materials.new("dhund_m");v.use_nodes=True;N=v.node_tree.nodes;N.remove(N["Principled BSDF"]);pv=N.new("ShaderNodeVolumePrincipled");pv.inputs["Density"].default_value=.045;pv.inputs["Color"].default_value=(.55,.65,1.,1);pv.inputs["Anisotropy"].default_value=.35;v.node_tree.links.new(pv.outputs[0],N["Material Output"].inputs["Volume"]);f.data.materials.append(v);f.visible_shadow=False
+    bpy.ops.mesh.primitive_cube_add(size=1,location=(0,12,3));f=bpy.context.object;f.name="dhund";f.scale=(14,36,6);v=bpy.data.materials.new("dhund_m");v.use_nodes=True;N=v.node_tree.nodes;N.remove(N["Principled BSDF"]);pv=N.new("ShaderNodeVolumePrincipled");pv.inputs["Density"].default_value=.016;pv.inputs["Color"].default_value=(.45,.55,1.,1);pv.inputs["Anisotropy"].default_value=.35;v.node_tree.links.new(pv.outputs[0],N["Material Output"].inputs["Volume"]);f.data.materials.append(v);f.visible_shadow=False
     m.lamp("SUN","chaandni",(0,50,20),2.2,(.45,.6,1.),.03,to=(0,0,0));m.lamp("POINT","batti",(2.25,3.,3.05),220,(1.,.10,.05),.15)
     for i,(a,b) in enumerate(((-.2,1.4),(3.2,4.8),(6.6,8.2))):m.lamp("AREA",f"khirki{i}",(-2.7,(a+b)/2,1.7),70,(1.,.1,.06),1.4,to=(1,(a+b)/2,1.2))
     m.lamp("AREA","chehra",(0,0,-9),0,(1.,.78,.72),.9);m.lamp("POINT","laal_neeche",(0,0,-9),0,(1.,.08,.05),.2)
@@ -100,14 +100,14 @@ def lights(bpy,R,t,p,s):
     O=bpy.data.objects;fl=1+.06*math.sin(t*17)
     for a_,w in((6.2,.05),(6.5,.08),(7.0,.05),(7.9,.07),(8.2,.05),(8.45,.09)):fl*=1-.85*math.exp(-((t-a_)/w)**2)
     if t>=JH:fl=1.6
-    O["batti"].data.energy=220*fl
+    O["batti"].data.energy=160*fl
     for o in("lalten",):
         for sl in O[o].material_slots:sl.material.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value=30*fl
     k=O["chehra"];k.data.energy=0;n=O["laal_neeche"];n.data.energy=0
     if "rehan" in s["act"]:
         h=Vector(R["rehan"].X["Head"].tolist());F=R["rehan"].F;q=h+Vector((F@[.9,-1.3,.25]).tolist());k.location=q;k.rotation_euler=(h-q).to_track_quat("-Z","Y").to_euler();k.data.energy=22*(1 if s["t"][0]<5.6 else .8)
     if "saya" in s["act"] and t>=JH-.05:
-        h=Vector(R["saya"].X["Head"].tolist());n.location=h+Vector((0,-.7,-.6));n.data.energy=60 if t>=JH else 0
+        h=Vector(R["saya"].X["Head"].tolist());n.location=h+Vector((0,-.7,-.6));n.data.energy=30 if t>=JH else 0
 def comp(bpy,S):
     S.use_nodes=True;T=S.node_tree;N,K=T.nodes,T.links;rl=N.get("Render Layers") or N.new("CompositorNodeRLayers");co=N.get("Composite") or N.new("CompositorNodeComposite")
     g=N.new("CompositorNodeGlare");g.glare_type="FOG_GLOW"

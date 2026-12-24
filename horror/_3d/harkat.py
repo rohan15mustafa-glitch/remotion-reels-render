@@ -107,8 +107,12 @@ class Rig:
         fk()
         if look is not None:
             hp=pos[s.N["Head"]]*sc+np.array([*at,z])+tr*sc;d=np.asarray(look,float)-hp;d/=np.linalg.norm(d)
-            fw=want["Head"]@s.r("Head").T@np.array([0,-1,0.]);r=Matrix(align(fw,d)).to_quaternion();a=min(1,np.radians(62)/max(r.angle,1e-6))*lookw
-            want["Neck"]=np.array(Quaternion().slerp(r,.4*a).to_matrix())@want["Neck"];want["Head"]=np.array(Quaternion().slerp(r,a).to_matrix())@want["Head"];fk()
+            fw=want["Head"]@s.r("Head").T@np.array([0,-1,0.])
+            yw=np.clip(np.arctan2(d[0],-d[1])-np.arctan2(fw[0],-fw[1]),-np.pi,np.pi);yw=np.clip((yw+np.pi)%(2*np.pi)-np.pi,-np.radians(80),np.radians(80))*lookw
+            pt=np.clip(np.arcsin(np.clip(d[2],-1,1))-np.arcsin(np.clip(fw[2],-1,1)),-np.radians(30),np.radians(30))*lookw
+            Rz=lambda q:axis([0,0,1],-q);side=np.cross(fw,[0,0,1]);side=side/(np.linalg.norm(side)+1e-9)
+            for b_,w_ in(("Neck",.4),("Head",.6)):want[b_]=axis(side,-pt*w_)@Rz(yw*w_)@want[b_]
+            fk()
         hz=0.
         if ground:hz=-min(pos[s.N[k]][2]-s.h(k)[2] for k in("LeftFoot","RightFoot","LeftToeBase","RightToeBase"))
         else:hz=(P[2]-clip.P[0,2])*f

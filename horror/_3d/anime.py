@@ -23,6 +23,9 @@ class Anime:
             if o.type=="MESH":
                 for p in o.data.polygons:p.use_smooth=True
                 if not d.get("black"):q=o.modifiers.new("sub","SUBSURF");q.levels=0;q.render_levels=1
+                else:
+                    tx=bpy.data.textures.get("jhabar") or bpy.data.textures.new("jhabar","CLOUDS");tx.noise_scale=.035;tx.noise_depth=3
+                    q=o.modifiers.new("jhabar","DISPLACE");q.texture=tx;q.strength=d.get("shaggy",.05);q.mid_level=.35
         print("ANIME",name,len(s.objs),[b.name for b in s.arm.data.bones if "Bip_C" in b.name][:8],[(o.name,len(o.data.shape_keys.key_blocks)) for o in s.objs if o.type=="MESH" and o.data.shape_keys])
     def mat(s,m,d):
         n=m.name;im=_img(m);al=_alpha(m);M=bpy.data.materials.new(s.name+"_"+n);M.use_nodes=True;N,K=M.node_tree.nodes,M.node_tree.links;b=N["Principled BSDF"]
