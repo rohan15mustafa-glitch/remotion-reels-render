@@ -23,7 +23,8 @@ def skin(g):
             sep=N.new("ShaderNodeSeparateXYZ");K.new(tc.outputs["Object"],sep.inputs[0]);rm=N.new("ShaderNodeMapRange");rm.inputs[1].default_value=g.H["hip"]+.10;rm.inputs[2].default_value=g.H["hip"]+.16;K.new(sep.outputs["Z"],rm.inputs[0])
             rm2=N.new("ShaderNodeMapRange");rm2.inputs[1].default_value=g.H["neck"]-.08;rm2.inputs[2].default_value=g.H["neck"]-.16;K.new(sep.outputs["Z"],rm2.inputs[0]);mul=N.new("ShaderNodeMath");mul.operation="MULTIPLY";K.new(rm.outputs[0],mul.inputs[0]);K.new(rm2.outputs[0],mul.inputs[1])
             rib=N.new("ShaderNodeMath");rib.operation="MULTIPLY";K.new(wv.outputs["Fac"],rib.inputs[0]);K.new(mul.outputs[0],rib.inputs[1])
-            ad=N.new("ShaderNodeMath");ad.operation="MULTIPLY_ADD";K.new(w.outputs["Fac"],ad.inputs[0]);ad.inputs[1].default_value=.35;K.new(rib.outputs[0],ad.inputs[2])
+            rb=N.new("ShaderNodeMath");rb.operation="MULTIPLY";K.new(rib.outputs[0],rb.inputs[0]);rb.inputs[1].default_value=.22
+            ad=N.new("ShaderNodeMath");ad.operation="MULTIPLY_ADD";K.new(w.outputs["Fac"],ad.inputs[0]);ad.inputs[1].default_value=.45;K.new(rb.outputs[0],ad.inputs[2])
             bp=N.new("ShaderNodeBump");bp.inputs["Strength"].default_value=1.;bp.inputs["Distance"].default_value=.02;K.new(ad.outputs[0],bp.inputs["Height"]);K.new(bp.outputs[0],b.inputs["Normal"])
             o.data.materials[i]=M
 def ribs(g):
@@ -40,7 +41,7 @@ def teeth(g):
     b=g.b;co=baked(b);H=g.H;i=np.arange(13380);c=co[:13380]
     fz=H["neck"]+.075;mouth=c[(c[:,2]>fz-.02)&(c[:,2]<fz+.03)&(np.abs(c[:,0])<.03)];
     yl=c[(np.abs(c[:,0])<.004)&(c[:,2]>H["neck"]+.02)&(c[:,2]<H["neck"]+.16)];front=yl[np.argmin(yl[:,1])] if len(yl) else np.array([0,-.1,H["neck"]+.09])
-    M=bpy.data.materials.new("daant");M.use_nodes=True;p=M.node_tree.nodes["Principled BSDF"];p.inputs["Base Color"].default_value=(.55,.40,.14,1);p.inputs["Roughness"].default_value=.3;p.inputs["Subsurface Weight"].default_value=.2
+    M=bpy.data.materials.new("daant");M.use_nodes=True;p=M.node_tree.nodes["Principled BSDF"];p.inputs["Base Color"].default_value=(.40,.26,.06,1);p.inputs["Roughness"].default_value=.45;p.inputs["Subsurface Weight"].default_value=.2
     rng=np.random.default_rng(3);objs=[]
     for row,sgn in(("upar",-1),("neeche",1)):
         bm=bmesh.new()
@@ -59,6 +60,11 @@ def ghoul(name="ghoul"):
     g=Kirdar(name,dict(GHOUL,tint=(.9,.9,.92),eyeglow=(1.,.35,.05,6.),eyetint=(1.,.45,.1),rough=.42))
     co=baked(g.b);H={x.name[10:]:np.array(x.head_local) for x in g.arm.data.bones};g.H=dict(neck=H["Neck"][2],hip=H["LeftUpLeg"][2])
     skin(g);ribs(g);phata(g);t=teeth(g);g.objs+=t
+    for k in("Tongue","Teeth"):                                   # munh ke andar andhera, gulabi nahi
+        o=g.part.get(k)
+        if o:
+            M=bpy.data.materials.new("ghoul_"+k);M.use_nodes=True;q=M.node_tree.nodes["Principled BSDF"];q.inputs["Base Color"].default_value=(.10,.02,.02,1) if k=="Tongue" else (.38,.25,.06,1);q.inputs["Roughness"].default_value=.35
+            o.data.materials.clear();o.data.materials.append(M)
     for o in t:o["k"]=name
     # ek aankh phati: baayen aankh bari
     e=g.part.get("Eyes")

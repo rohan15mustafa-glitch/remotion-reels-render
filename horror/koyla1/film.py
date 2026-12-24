@@ -158,3 +158,10 @@ def grade(t,f):
         g=f.mean(2,keepdims=True);f=f*.55+g*.45;f=f*np.float32((1.12,.98,.86))*.72
         f=f+(np.float32((38,30,26))-f)*.10
     return f
+
+def after_char(n,c):
+    if n!="rida":return
+    import bpy
+    for o in c.objs:
+        if o.type=="MESH" and ("eye" in o.name.lower() or "cornea" in o.name.lower()):
+            print("RAINEYE",o.name,"render",not o.hide_render,"cols",[x.name for x in o.users_collection],"mats",[(m.name,[n.type for n in m.node_tree.nodes][:12]) for m in o.data.materials if m and m.use_nodes])
