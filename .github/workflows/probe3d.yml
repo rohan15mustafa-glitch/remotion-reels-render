@@ -1,0 +1,25 @@
+# Jaanch: Blender kirdar/rig ko kholna, list aur tasveerein -> artifact "probe"
+name: probe3d
+on:
+  workflow_dispatch:
+    inputs:
+      chars: { description: "slug/vN ki list, jaise rain/v4 snow/v5", required: true }
+      ver: { description: "Blender version folder", required: false, default: "5.2" }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/_3d" }
+      - { uses: actions/cache@v4, with: { path: ~/b52, key: "blender-${{ inputs.ver }}-v1" } }
+      - name: Blender
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1 >/dev/null
+          if [ ! -x ~/b52/blender ]; then B=https://download.blender.org/release/Blender${{ inputs.ver }}; F=$(curl -fsSL $B/ | grep -oE "blender-${{ inputs.ver }}\.[0-9]+-linux-x64\.tar\.xz" | sort -uV | tail -1); curl -fsSL --retry 5 -o b.tar.xz $B/$F; mkdir -p ~/b52; tar xf b.tar.xz -C ~/b52 --strip-components=1; fi
+      - name: Kirdar
+        run: |
+          mkdir -p out
+          for c in ${{ inputs.chars }}; do n=${c%%/*}; python3 horror/_3d/studio.py $c rigs/$n; for f in $(find rigs/$n -name "*.blend" | head -3); do ~/b52/blender -b --python-exit-code 1 -P horror/_3d/probe_rigs.py -- "$f" "${n}_$(basename "$f" .blend)" out 2>&1 | grep -vE "^Fra:|Remaining" | tail -15; done; done
+          du -sh rigs/*; find rigs -maxdepth 3 | head -60
+      - { uses: actions/upload-artifact@v4, with: { name: probe, path: out/, retention-days: 3 } }
