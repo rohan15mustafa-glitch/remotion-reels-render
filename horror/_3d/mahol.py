@@ -27,7 +27,7 @@ def prop(name,at,face=0,h=None,w=None,tag=None):
     e=bpy.data.objects.new(tag or name,None);bpy.context.collection.objects.link(e);c=(lo+hi)/2
     for o in new:
         if o.parent not in new:o.parent=e;o.location=Vector(o.location)-Vector((c[0],c[1],lo[2]))
-    e.scale=(s,)*3;e.location=at;e.rotation_euler=(0,0,np.radians(face));print("PROP",name,((hi-lo)*s).round(2));return e
+    e.scale=(s,)*3;e.location=at;e.rotation_euler=(0,0,np.radians(face));print("PROP",name,((hi-lo)*s).round(2),"tris",sum(len(o.data.polygons) for o in new if o.type=="MESH"));return e
 def lamp(kind,name,at,energy,col,size=.1,to=None,**k):
     d=bpy.data.lights.new(name,kind);d.energy=energy;d.color=col
     if kind in("POINT","SPOT"):d.shadow_soft_size=size

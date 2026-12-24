@@ -9,6 +9,14 @@ D=json.load(open("data.json",encoding="utf-8"));FPS=24;N=int(film.DUR*FPS);L={l[
 Q=dict(res=(1920,1080),spp=40,**{});Q.update(getattr(film,"QUALITY",{}));test=a[1]=="t"
 S.render.engine="CYCLES";c=S.cycles;c.device="CPU";c.samples=Q["spp"];c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.denoiser="OPENIMAGEDENOISE";c.max_bounces=5;c.diffuse_bounces=3;c.glossy_bounces=2;c.transparent_max_bounces=12;c.sample_clamp_indirect=3;c.caustics_reflective=c.caustics_refractive=False
 S.render.use_persistent_data=True;S.render.resolution_x,S.render.resolution_y=Q["res"];S.render.resolution_percentage=50 if test else 100;S.render.image_settings.file_format="PNG";S.view_settings.view_transform="AgX";S.view_settings.look="AgX - Medium High Contrast";S.view_settings.exposure=Q.get("exposure",0)
+tot=0
+for o in bpy.data.objects:                           # memory: subsurf/baal halke
+    for m in o.modifiers:
+        if m.type=="SUBSURF":m.render_levels=min(m.render_levels,Q.get("subsurf",1))
+        if m.type=="PARTICLE_SYSTEM":
+            ps=m.particle_system.settings;ps.rendered_child_count=min(ps.rendered_child_count,Q.get("hairchild",8));ps.display_step=min(ps.display_step,3)
+    if o.type=="MESH":tot+=len(o.data.polygons)
+print("POLYS",tot);S.render.use_persistent_data=Q.get("persistent",False)
 O={};R={}
 for o in bpy.data.objects:
     if "k" in o:O.setdefault(o["k"],[]).append(o)

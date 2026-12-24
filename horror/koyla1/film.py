@@ -81,7 +81,7 @@ def build_set(m):
     old=set(bpy.data.objects)
     J,W=khaan.jeep((0,0,0));B=bpy.data.objects
     road=khaan.pbr("worn_asphalt",3.,(.7,.7,.7),bump=.6);terr=khaan.pbr("aerial_grass_rock",9.,(.85,.88,.78),bump=.8)
-    import numpy as np;r=np.random.default_rng(5);trees=[(str(r.choice(MODELS,p=[.45,.45,.1])),float(s*r.uniform(6,22)),float(-y+r.uniform(-4,4)),float(r.uniform(7,13)),float(r.uniform(0,360))) for y in range(-20,560,9) for s in(-1,1) if r.random()<.7]
+    import numpy as np;r=np.random.default_rng(5);trees=[(str(r.choice(MODELS,p=[.45,.45,.1])),float(s*r.uniform(6,22)),float(-y+r.uniform(-4,4)),float(r.uniform(7,13)),float(r.uniform(0,360))) for y in range(-20,520,16) for s in(-1,1) if r.random()<.7]
     w=khaan.sarak(600,road,terr,trees)
     for o in set(bpy.data.objects)-old:o["set"]="jeep"
     sun=m.lamp("SUN","dhoop",(5,5,10),2.5,(1.,.92,.82),.04,to=(0,0,0));sun["set"]="jeep"
