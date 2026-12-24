@@ -7,7 +7,13 @@ import harkat,film
 from harkat import Clip,Rig,face
 D=json.load(open("data.json",encoding="utf-8"));FPS=24;N=int(film.DUR*FPS);L={l["id"]:l for l in D["lines"]};SH=film.shots(L);S=bpy.context.scene
 Q=dict(res=(1920,1080),spp=40,**{});Q.update(getattr(film,"QUALITY",{}));test=a[1]=="t"
-S.render.engine="CYCLES";c=S.cycles;c.device="CPU";c.samples=Q["spp"];c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.denoiser="OPENIMAGEDENOISE";c.max_bounces=5;c.diffuse_bounces=3;c.glossy_bounces=2;c.transparent_max_bounces=12;c.sample_clamp_indirect=3;c.caustics_reflective=c.caustics_refractive=False
+S.render.engine="CYCLES";c=S.cycles;c.device="CPU"
+GPU=os.environ.get("CYCLES_GPU")
+if GPU:                                              # Colab/Kaggle: NVIDIA GPU par
+    pr=bpy.context.preferences.addons["cycles"].preferences;pr.compute_device_type=GPU;pr.get_devices()
+    for d_ in pr.devices:d_.use=d_.type!="CPU"
+    c.device="GPU";print("GPU",[d_.name for d_ in pr.devices if d_.use])
+c=S.cycles;c.samples=Q["spp"];c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.denoiser="OPENIMAGEDENOISE";c.max_bounces=5;c.diffuse_bounces=3;c.glossy_bounces=2;c.transparent_max_bounces=12;c.sample_clamp_indirect=3;c.caustics_reflective=c.caustics_refractive=False
 S.render.use_persistent_data=True;S.render.resolution_x,S.render.resolution_y=Q["res"];S.render.resolution_percentage=50 if test else 100;S.render.image_settings.file_format="PNG";S.view_settings.view_transform="AgX";S.view_settings.look="AgX - Medium High Contrast";S.view_settings.exposure=Q.get("exposure",0)
 tot=0
 for o in bpy.data.objects:                           # memory: subsurf/baal halke
