@@ -40,8 +40,8 @@ def shots(L):
  dict(t=(L["r1"]["t0"]-.2,L["r1"]["t1"]+.3),act=dict(rida=dict(clip="137_28",t0=1.,at=(-.2,3.4),face=-8,travel=0,arms=dict(Right=((-.2,-.5,-.85),(-.1,-.95,-.3))),look=lambda t,p:(.6,2.2,1.55),lookw=.6,gaze=(.6,0),expr=dict(fear=.8)),
    saad=dict(clip="137_28",t0=3.,at=(.38,3.55),face=10,travel=0,arms=dict(Right=((-.15,-.75,-.4),(.55,-.35,.75))),look=(-.4,2.,1.55),lookw=.5,expr=dict(fear=1.))),
    set="surang",cam=dict(pos=((.1,2.35,1.38),(.1,2.45,1.38)),to=((.08,3.45,1.42),(.08,3.45,1.42)),lens=40,f=2.)),
- dict(t=(L["r1"]["t1"]+.3,L["n2"]["t0"]+.6),act=dict(rida=dict(clip="137_28",t0=2.,at=(-.2,3.4),face=0,travel=0,arms=dict(Right=TORCH),noblink=True,expr=dict(fear=1.)),saad=dict(clip="137_28",t0=4.,at=(.38,3.6),face=0,travel=0,expr=dict(fear=1.)),
-   saya=dict(clip="137_41",t0=1.,at=(.1,-1.4),face=180,travel=0,noblink=True)),
+ dict(t=(L["r1"]["t1"]+.3,L["n2"]["t0"]+.6),act=dict(rida=dict(clip="137_28",t0=2.,at=(-.2,3.4),face=0,travel=0,arms=dict(Right=((-.12,-.97,-.2),(-.03,-1,.08))),noblink=True,expr=dict(fear=1.)),saad=dict(clip="137_28",t0=4.,at=(.38,3.6),face=0,travel=0,expr=dict(fear=1.)),
+   saya=dict(clip="137_41",t0=1.,at=(.1,-1.4),face=0,travel=0,noblink=True)),
    set="surang",cam=dict(pos=((.0,4.9,1.55),(.0,4.75,1.55)),to=((0,0,1.4),(0,0,1.4)),lens=30,f=4,focus=4.5)),
  dict(t=(L["n2"]["t0"]+.6,T(L)["jh"]+.6),act=dict(ghoul=dict(clip="104_41",t0=1.,speed=.25,at=(0,1.0),face=0,travel=0,lean=25,curl=(50,50),handscale=1.3,noblink=True,
    expr=lambda t,p:dict(eyeBlinkLeft=1-min(1,max(0,(t-T()["jh"]+4.2)/.25)),eyeBlinkRight=1.,jawOpen=1.6*min(1,max(0,(t-T()["jh"]+1.5)/1.1))**1.5,mouthStretchLeft=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),mouthStretchRight=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),noseSneerLeft=.8,noseSneerRight=.8,browDownLeft=1,browDownRight=1))),
@@ -87,6 +87,7 @@ def build_set(m):
     sun=m.lamp("SUN","dhoop",(5,5,10),2.5,(1.,.92,.82),.04,to=(0,0,0));sun["set"]="jeep"
     t=m.lamp("SPOT","torch",(0,0,-9),0,(1.,.86,.62),.025,spot_size=math.radians(55),spot_blend=.55);t["set"]="surang"
     f=m.lamp("POINT","neeli",(0,0,-9),0,(.4,.55,1.),.5);f["set"]="surang"
+    u=m.lamp("POINT","neeche_chehra",(0,0,-9),0,(1.,.78,.55),.12);u["set"]="surang"
     bpy.ops.mesh.primitive_cylinder_add(radius=.028,depth=.22);tb=bpy.context.object;tb.name="torch_body";tb.visible_shadow=False;tb.data.materials.append(khaan.plain("torch_m",(.05,.05,.05),.35,.6));tb["set"]="surang"
     bpy.ops.mesh.primitive_cylinder_add(radius=.13,depth=.035,location=(0,0,-9));bt=bpy.context.object;bt.name="bat";bt.scale=(.28,.28,24);bt.data.materials.append(khaan.pbr("worn_planks",.3,(.95,.8,.6)));bt["set"]="jeep"
     bpy.ops.mesh.primitive_cube_add(size=1,location=(0,0,-9));cm=bpy.context.object;cm.name="camera_prop";cm.scale=(.13,.08,.09);cm.data.materials.append(khaan.plain("cam_m",(.03,.03,.03),.4));cm["set"]="jeep"
@@ -114,7 +115,10 @@ def lights(bpy,R,t,p,s):
             X=R["rida"].X;h=Vector(X["RightHand"].tolist());fa=Vector(X["RightForeArm"].tolist());d=(h-fa).normalized()
             fl=1+.05*math.sin(t*31)
             if s["t"][0]>=_L["r1"]["t1"]:fl*=.55+.45*math.sin(t*60)**2
-            tl.location=h+d*.2;tl.rotation_euler=(d+Vector((0,0,-.08))).to_track_quat("-Z","Y").to_euler();tl.data.energy=320*fl;tb.location=h+d*.05;tb.rotation_euler=d.to_track_quat("Z","Y").to_euler()
+            tl.location=h+d*.2;tl.rotation_euler=(d+Vector((0,0,-.08))).to_track_quat("-Z","Y").to_euler();tl.data.energy=(700 if s["t"][0]>=_L["r1"]["t1"] else 380)*fl;tb.location=h+d*.05;tb.rotation_euler=d.to_track_quat("Z","Y").to_euler()
+        u=O["neeche_chehra"];u.data.energy=0
+        if s["t"][0]==_L["r1"]["t0"]-.2:                                   # do chehre: torch neeche se
+            X=R["rida"].X;u.location=Vector(((X["Head"]+R["saad"].X["Head"])/2).tolist())+Vector((0,-.45,-.55));u.data.energy=22
         if "ghoul" in s["act"]:
             hd=Vector(R["ghoul"].X["Head"].tolist());tl.location=hd+Vector((.35,-1.4,-.45));tl.rotation_euler=(hd-tl.location).to_track_quat("-Z","Y").to_euler();tl.data.energy=140*(1 if t<T()["jh"] else 0)
         if s["t"][0]>=T()["jh"]+.5:tl.data.energy=0;nl.data.energy=1.5

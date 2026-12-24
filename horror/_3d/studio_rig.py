@@ -83,6 +83,11 @@ def write(r):
             new.translation=Vector((np.array(arm.data.bones[n].head_local)+r.hipoff).tolist()) if n==hp else M.translation
             P[n].matrix=new
         bpy.context.view_layer.update()
+    hd=P[r.N["Head"]];F=r.F;g=getattr(r,"gaze",(0,0))                       # aankhon ka nishana chehre ke saamne
+    fw=Vector((F@np.array([.35*g[0],-1.,.25*g[1]])).tolist());hp=arm.matrix_world@hd.head
+    for tn in("MSTR-TGT-Eyes","TGT-Eyes","MSTR-Eyes_Target","Eyes_Target"):
+        if tn in P:
+            M=P[tn].matrix.copy();M.translation=arm.matrix_world.inverted()@(hp+fw*1.2);P[tn].matrix=M;bpy.context.view_layer.update();break
     r.X={k:np.array(arm.matrix_world@P[n].head) for k,n in r.N.items()};r.X.update({k+"_tail":np.array(arm.matrix_world@P[n].tail) for k,n in r.N.items()})
 class Face:
     """chehra: pose assets ka mel (Snow/Rex/Einar) ya ACT/jaw controls (Rain)"""

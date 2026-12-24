@@ -50,6 +50,7 @@ def frame(i,out):
         if not nob:
             b=max([0]+[float(np.interp(t-q,(0,.07,.11,.22),(0,1,1,0))) for q in BL[n]]);v["eyeBlinkLeft"]=max(v.get("eyeBlinkLeft",0),b);v["eyeBlinkRight"]=max(v.get("eyeBlinkRight",0),b)
         x,y=gz;x+=.05*math.sin(t*2.3)+.04*math.sin(t*5.1)
+        R[n].gaze=(x,y)
         if R[n].EY:A["eyes"]=(x,y)
         else:
             for sd,q in(("Left",x),("Right",-x)):v["eyeLookOut"+sd]=max(0,q);v["eyeLookIn"+sd]=max(0,-q);v["eyeLookUp"+sd]=max(0,y);v["eyeLookDown"+sd]=max(0,-y)
