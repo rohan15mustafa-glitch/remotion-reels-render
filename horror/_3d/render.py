@@ -7,6 +7,7 @@ import harkat,film
 from harkat import Clip,Rig,face
 D=json.load(open("data.json",encoding="utf-8"));FPS=24;N=int(film.DUR*FPS);L={l["id"]:l for l in D["lines"]};SH=film.shots(L);S=bpy.context.scene
 Q=dict(res=(1920,1080),spp=40,**{});Q.update(getattr(film,"QUALITY",{}));test=a[1]=="t"
+if os.environ.get("PREVIEW"):Q.update(res=(640,360),spp=8)
 S.render.engine="CYCLES";c=S.cycles;c.device="CPU"
 GPU=os.environ.get("CYCLES_GPU")
 if GPU:                                              # Colab/Kaggle: NVIDIA GPU par

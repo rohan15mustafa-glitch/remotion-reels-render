@@ -7,10 +7,12 @@ on:
       out: { description: "Final file name", required: true }
       stills: { description: "sirf test frames, sec mein (0.5 3 6). Khali = poori video", required: false, default: "" }
       parts: { description: "kitne hisse (max 20)", required: false, default: "10" }
+      preview: { description: "1 = jaldi wali halki preview (640x360)", required: false, default: "" }
 permissions:
   contents: write
 env:
   GH_TOKEN: ${{ github.token }}
+  PREVIEW: ${{ inputs.preview }}
 jobs:
   tayyari:
     runs-on: ubuntu-latest
