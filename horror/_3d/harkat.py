@@ -136,7 +136,7 @@ class Rig:
         o.location=(at[0],at[1],z);s.R=R
         s.X={s.K.get(n,n):(pos[n]+tr+np.array([0,0,hz]))*sc+np.array([at[0],at[1],z]) for n in pos};s.F=F;return s
     def dirn(s,b):return s.h(KID[b])-s.h(b)
-FACE=__import__("re").compile(r"(viseme_|(brow|cheek|eye|jaw|mouth|nose|tongue)[A-Z]|.*Fcl_)")
+FACE=__import__("re").compile(r"(viseme_|(brow|cheek|eye|jaw|mouth|nose|tongue)[A-Z]|.*Fcl_|phata$)")
 def face(objs,v):
     """munh, aankh, taasurat: {'viseme_aa':.8,'eyeBlinkLeft':1}"""
     for o in objs:

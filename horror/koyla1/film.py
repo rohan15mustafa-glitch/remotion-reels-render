@@ -45,8 +45,8 @@ def shots(L):
    saya=dict(clip="137_41",t0=1.,at=(.1,.4),face=0,travel=0,noblink=True)),
    set="surang",cam=dict(pos=((.05,5.5,1.2),(.05,5.35,1.2)),to=((.05,.4,1.6),(.05,.4,1.6)),lens=24,f=4,focus=5.)),
  dict(t=(L["n2"]["t0"]+.6,T(L)["jh"]+.6),act=dict(ghoul=dict(clip="104_41",t0=1.,speed=.25,at=(0,1.0),face=0,travel=0,lean=25,curl=(50,50),handscale=1.3,noblink=True,
-   expr=lambda t,p:dict(eyeBlinkLeft=1-min(1,max(0,(t-T()["jh"]+4.2)/.25)),eyeBlinkRight=1.,jawOpen=1.6*min(1,max(0,(t-T()["jh"]+1.5)/1.1))**1.5,mouthStretchLeft=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),mouthStretchRight=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),noseSneerLeft=.8,noseSneerRight=.8,browDownLeft=1,browDownRight=1))),
-   set="surang",cam=dict(on="ghoul",pos=((.10,-.75,.12),(.05,-.58,.08)),to=((.03,-.1,.10),(.0,-.1,.04)),lens=45,f=2.4,ease=0)),
+   expr=lambda t,p:dict(eyeBlinkLeft=1-min(1,max(0,(t-T()["jh"]+4.2)/.25)),eyeBlinkRight=1.,jawOpen=2.0*min(1,max(0,(t-T()["jh"]+1.5)/1.1))**1.5,phata=1.6*min(1,max(0,(t-T()["jh"]+1.3)/1.1)),mouthUpperUpLeft=.9,mouthUpperUpRight=.9,mouthLowerDownLeft=1.,mouthLowerDownRight=1.,mouthStretchLeft=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),mouthStretchRight=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),noseSneerLeft=.8,noseSneerRight=.8,browDownLeft=1,browDownRight=1))),
+   set="surang",cam=dict(on="ghoul",pos=((.12,-1.0,.10),(.06,-.78,.06)),to=((.03,-.1,.06),(.0,-.1,0)),lens=42,f=2.8,ease=0)),
  dict(t=(T(L)["jh"]+.6,T(L)["te"]),act={},set="surang",cam=dict(pos=(0,-3,1.4),to=(0,-12,1.4),lens=35,f=8)),
  # --- jeep, din
  dict(t=(T(L)["te"],L["s1"]["t0"]-.1),act=dict(saad=sit("d",arms=WHEEL,expr=dict(sm=.5),look=(-.42,-1.05,1.2),lookw=lambda t,p:.3+.4*(math.sin(t*.9)>0)),rida=sit("a",look=(2,-3,1.3),lookw=.5),raza=sit("p",look=(0,-3,1.3),lookw=.4)),
