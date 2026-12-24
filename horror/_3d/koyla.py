@@ -1,6 +1,8 @@
 """Koyla Khaan: mushtarka kirdar, aawazein, chehra, set aur roshni. Har minute ki film.py isay import karti hai."""
 import math,json,os
-import numpy as np
+try:
+    import numpy as np
+except ImportError:np=None
 SEAT=dict(d=(-.42,.05),a=(.42,.05),p=(0.,.95))
 CAST=dict(
  rida=dict(studio="rain",slug="rain/v4",coll="CH-rain",face=dict(jaw=("MSTR-Jaw","X",16))),
