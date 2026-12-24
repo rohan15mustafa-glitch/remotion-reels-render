@@ -24,6 +24,7 @@ jobs:
           sudo apt-get install -y -qq libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2 fontconfig >/dev/null
           mkdir -p ~/.local/share/fonts && cp fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f >/dev/null
       - run: npm ci --no-audit --no-fund
+        env: { ONNXRUNTIME_NODE_INSTALL: skip, ONNXRUNTIME_NODE_INSTALL_CUDA: skip }
       - name: a-roll download
         run: mkdir -p public/a-roll && gh release download "${{ inputs.tag }}" -p "${{ inputs.aroll }}" -D public/a-roll --clobber
       - name: Stills
