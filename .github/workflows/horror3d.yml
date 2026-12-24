@@ -1,0 +1,84 @@
+# 3D horror: horror/<vid>/film.py -> aawaz + kirdar + set (tayyari) -> 10-20 hisson mein render -> jod -> release horror-<vid>
+name: horror3d
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "horror/ ke andar folder", required: true }
+      out: { description: "Final file name", required: true }
+      stills: { description: "sirf test frames, sec mein (0.5 3 6). Khali = poori video", required: false, default: "" }
+      parts: { description: "kitne hisse (max 20)", required: false, default: "10" }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  tayyari:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs: { idx: "${{ steps.m.outputs.idx }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_3d\nhorror/_fx\npublic/sfx-library\npublic/music" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - { id: c, uses: actions/cache@v4, with: { path: ~/t3d, key: "t3d-full-${{ hashFiles('horror/_3d/install.sh') }}" } }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1 >/dev/null
+          pip install -q numpy scipy edge-tts pillow opencv-python-headless
+          bash horror/_3d/install.sh full
+      - name: Aawaz + harkat + props
+        run: python horror/_3d/awaz.py horror/${{ inputs.vid }} && python horror/_3d/fetch.py horror/${{ inputs.vid }}
+      - name: Kirdar + set
+        run: BLENDER_USER_RESOURCES=~/t3d/user ~/t3d/blender/blender -b --python-exit-code 1 -P horror/_3d/build.py -- horror/${{ inputs.vid }} | grep -vE "^(Info|INFO)" | tail -80; test -f horror/${{ inputs.vid }}/scene.blend
+      - name: Test frames
+        if: inputs.stills != ''
+        run: |
+          V=horror/${{ inputs.vid }}; time ~/t3d/blender/blender -b $V/scene.blend --python-exit-code 1 -P horror/_3d/render.py -- $V t ${{ inputs.stills }} | grep -vE "^Fra:" | tail -40
+          python - <<'P'
+          import cv2,glob,numpy as np
+          F=sorted(glob.glob("horror/${{ inputs.vid }}/fr/*.png"));I=[cv2.putText(cv2.imread(f),f"{int(f[-9:-4])/24:.1f}",(12,34),0,1,(0,255,255),2) for f in F];I+=[I[0]*0]*(-len(I)%2)
+          cv2.imwrite("test.jpg",np.vstack([np.hstack(I[i:i+2]) for i in range(0,len(I),2)]),[1,88])
+          P
+      - { if: "inputs.stills != ''", uses: actions/upload-artifact@v4, with: { name: test, path: test.jpg, retention-days: 3 } }
+      - { if: "inputs.stills == ''", uses: actions/upload-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}/scene.blend\nhorror/${{ inputs.vid }}/data.json\nhorror/${{ inputs.vid }}/mix.flac\nhorror/${{ inputs.vid }}/lib/*.bvh", retention-days: 2, compression-level: 1 } }
+      - { id: m, run: "echo idx=$(python -c 'print(list(range(${{ inputs.parts }})))') >> $GITHUB_OUTPUT" }
+  render:
+    if: inputs.stills == ''
+    needs: tayyari
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: true
+      matrix: { idx: "${{ fromJSON(needs.tayyari.outputs.idx) }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_3d" }
+      - { uses: actions/download-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}" } }
+      - { uses: actions/cache@v4, with: { path: ~/t3d/blender, key: "t3d-blender-${{ hashFiles('horror/_3d/install.sh') }}" } }
+      - name: Render hissa
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1 >/dev/null; bash horror/_3d/install.sh
+          V=horror/${{ inputs.vid }}; ~/t3d/blender/blender -b $V/scene.blend --python-exit-code 1 -P horror/_3d/render.py -- $V ${{ matrix.idx }} ${{ inputs.parts }} | grep -E "FRAME|Error|Traceback|line" ; ls $V/fr | wc -l
+      - { uses: actions/upload-artifact@v4, with: { name: "fr-${{ matrix.idx }}", path: "horror/${{ inputs.vid }}/fr/", retention-days: 2, compression-level: 0 } }
+  jod:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_3d\nhorror/_fx\nhorror/_intro" }
+      - { uses: actions/download-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}" } }
+      - { uses: actions/download-artifact@v4, with: { pattern: "fr-*", path: "horror/${{ inputs.vid }}/fr", merge-multiple: true } }
+      - name: Rang, jhatke, aawaz, intro
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans >/dev/null; pip install -q opencv-python-headless numpy pillow
+          export CAPFONT=$(fc-list | grep -i "OpenSans-Bold.ttf" | head -1 | cut -d: -f1); V=horror/${{ inputs.vid }}; O="${{ inputs.out }}"
+          python -c "
+          import glob,sys;sys.path.insert(0,'$V');import film;n=len(glob.glob('$V/fr/*.png'));print(n,'frames');assert n==int(film.DUR*24)"
+          if [ -f $V/NO_INTRO ]; then python horror/_3d/post.py $V "$PWD/$O"; else
+            python horror/_3d/post.py $V "$PWD/kahani.mp4" --mute; echo "file 'kahani.mp4'" > list.txt; bash horror/_intro/wrap.sh list.txt $V/mix.flac
+            ffmpeg -v error -y -f concat -safe 0 -i list.txt -i full.flac -map 0:v -map 1:a -c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p -c:a aac -b:a 256k -movflags +faststart -shortest "$O"; fi
+          ffmpeg -v error -y -i "$O" -vf "fps=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$O" | awk '{f=24/$1; print (f<4?f:4)}'),scale=480:-1,tile=4x6" -frames:v 1 "check_${{ inputs.vid }}.jpg"
+          T=horror-${{ inputs.vid }}; gh release view $T >/dev/null 2>&1 || gh release create $T --title $T --notes "3D horror render"
+          gh release upload $T "$O" "check_${{ inputs.vid }}.jpg" --clobber
