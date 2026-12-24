@@ -30,31 +30,32 @@ LINES=[
 SITLEG=dict(Left=((0,-1,-.08),(0,-.3,-1)),Right=((0,-1,-.08),(0,-.3,-1)))
 WHEEL=dict(Right=((.05,-.62,-.78),(.35,-.93,.1)),Left=((-.05,-.62,-.78),(-.35,-.93,.1)))
 TORCH=((-.15,-.75,-.64),(-.05,-1,.05))
-def sit(n,clip="137_28",t0=1.,**k):
+def sit(n,clip="18_08",t0=None,**k):
+    t0=t0 if t0 is not None else dict(d=2.,a=9.,p=15.)[n]
     x,y=SEAT[n];return dict(clip=clip,t0=t0,at=(x,y),face=0,travel=0,ground=False,sit=.70,legs=SITLEG,**k)
 def shots(L):
     return [
  # --- jhalak: surang
  dict(t=(0,L["r1"]["t0"]-.2),act=dict(rida=dict(clip="77_28",t0=1.,speed=.55,at=(0,6.),face=0,travel=.55,arms=dict(Right=TORCH),look=lambda t,p:(0,-2,1.3),expr=dict(fear=.6)),saad=dict(clip="77_28",t0=2.,speed=.55,at=(.55,7.),face=0,travel=.55,expr=dict(fear=.7))),
    set="surang",cam=dict(on="rida",pos=((.32,.62,.12),(.3,.5,.1)),to=((-.05,-3,-.25),(-.05,-3,-.3)),lens=28,f=2.8)),
- dict(t=(L["r1"]["t0"]-.2,L["r1"]["t1"]+.3),act=dict(rida=dict(clip="137_28",t0=1.,at=(-.2,3.4),face=-8,travel=0,arms=dict(Right=((-.2,-.5,-.85),(-.1,-.95,-.3))),look=lambda t,p:(.6,2.2,1.55),lookw=.6,gaze=(.6,0),expr=dict(fear=.8)),
-   saad=dict(clip="137_28",t0=3.,at=(.38,3.55),face=10,travel=0,arms=dict(Right=((-.15,-.75,-.4),(.55,-.35,.75))),look=(-.4,2.,1.55),lookw=.5,expr=dict(fear=1.))),
+ dict(t=(L["r1"]["t0"]-.2,L["r1"]["t1"]+.3),act=dict(rida=dict(clip="137_28",t0=1.,at=(-.2,3.4),face=-8,travel=0,arms=dict(Right=((-.2,-.5,-.85),(-.1,-.95,-.3))),look=lambda t,p:(.6,2.4,1.6),lookw=.7,gaze=(.6,.1),extra=dict(Head=(-8,0,0)),expr=dict(fear=.8)),
+   saad=dict(clip="137_28",t0=3.,at=(.38,3.55),face=10,travel=0,arms=dict(Right=((-.12,-.8,-.45),(.5,-.6,.5))),look=(-.4,2.,1.55),lookw=.5,expr=dict(fear=1.))),
    set="surang",cam=dict(on="rida",pos=((.32,-1.15,-.06),(.3,-1.0,-.05)),to=((.28,0,-.02),(.27,0,-.02)),lens=35,f=2.)),
  dict(t=(L["r1"]["t1"]+.3,L["n2"]["t0"]+.6),act=dict(rida=dict(clip="137_28",t0=2.,at=(-.2,3.4),face=0,travel=0,arms=dict(Right=((-.12,-.97,-.2),(-.03,-1,.08))),noblink=True,expr=dict(fear=1.)),saad=dict(clip="137_28",t0=4.,at=(.38,3.6),face=0,travel=0,expr=dict(fear=1.)),
    saya=dict(clip="137_41",t0=1.,at=(.1,.4),face=0,travel=0,noblink=True)),
-   set="surang",cam=dict(pos=((.0,4.9,1.55),(.0,4.75,1.55)),to=((0,0,1.4),(0,0,1.4)),lens=30,f=4,focus=4.5)),
+   set="surang",cam=dict(pos=((.05,5.5,1.2),(.05,5.35,1.2)),to=((.05,.4,1.6),(.05,.4,1.6)),lens=24,f=4,focus=5.)),
  dict(t=(L["n2"]["t0"]+.6,T(L)["jh"]+.6),act=dict(ghoul=dict(clip="104_41",t0=1.,speed=.25,at=(0,1.0),face=0,travel=0,lean=25,curl=(50,50),handscale=1.3,noblink=True,
    expr=lambda t,p:dict(eyeBlinkLeft=1-min(1,max(0,(t-T()["jh"]+4.2)/.25)),eyeBlinkRight=1.,jawOpen=1.6*min(1,max(0,(t-T()["jh"]+1.5)/1.1))**1.5,mouthStretchLeft=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),mouthStretchRight=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),noseSneerLeft=.8,noseSneerRight=.8,browDownLeft=1,browDownRight=1))),
    set="surang",cam=dict(on="ghoul",pos=((.10,-.75,.12),(.05,-.58,.08)),to=((.03,-.1,.10),(.0,-.1,.04)),lens=45,f=2.4,ease=0)),
  dict(t=(T(L)["jh"]+.6,T(L)["te"]),act={},set="surang",cam=dict(pos=(0,-3,1.4),to=(0,-12,1.4),lens=35,f=8)),
  # --- jeep, din
- dict(t=(T(L)["te"],L["s1"]["t0"]-.1),act=dict(saad=sit("d",arms=WHEEL,expr=dict(sm=.5),look=(-.42,-1.05,1.2),lookw=lambda t,p:.3+.4*(math.sin(t*.9)>0)),rida=sit("a",clip="137_28",t0=5.,look=(2,-3,1.3),lookw=.5),raza=sit("p",clip="137_28",t0=8.,look=(0,-3,1.3),lookw=.3)),
+ dict(t=(T(L)["te"],L["s1"]["t0"]-.1),act=dict(saad=sit("d",arms=WHEEL,expr=dict(sm=.5),look=(-.42,-1.05,1.2),lookw=lambda t,p:.3+.4*(math.sin(t*.9)>0)),rida=sit("a",look=(2,-3,1.3),lookw=.5),raza=sit("p",look=(0,-3,1.3),lookw=.4)),
    set="jeep",cam=dict(pos=((-.42,-1.02,1.42),(-.38,-1.0,1.42)),to=((-.42,.05,1.3),(-.3,.05,1.3)),lens=24,f=4,shake=1.5)),
- dict(t=(L["s1"]["t0"]-.1,L["z1"]["t0"]-.15),act=dict(saad=sit("d",clip="18_08",t0=2.,arms=dict(Right=WHEEL["Right"]),look=(-.42,-1.05,1.2),lookw=.85,expr=lambda t,p:dict(sm=.6,blink=1. if .45<p<.48 else 0)),rida=sit("a",clip="137_28",t0=5.),raza=sit("p",clip="137_28",t0=8.)),
+ dict(t=(L["s1"]["t0"]-.1,L["z1"]["t0"]-.15),act=dict(saad=sit("d",clip="18_08",t0=2.,arms=dict(Right=WHEEL["Right"]),look=(-.42,-1.05,1.2),lookw=.85,expr=lambda t,p:dict(sm=.6,blink=1. if .45<p<.48 else 0)),rida=sit("a",look=(1.5,-3,1.3),lookw=.5),raza=sit("p",look=(-.4,-1,1.4),lookw=.4)),
    set="jeep",cam=dict(pos=((-.42,-1.0,1.42),(-.42,-.95,1.42)),to=((-.42,.05,1.32),(-.42,.05,1.32)),lens=28,f=2.8,shake=1.5)),
- dict(t=(L["z1"]["t0"]-.15,L["r2"]["t0"]-.15),act=dict(raza=sit("p",clip="18_10",t0=1.,arms=lambda t,p:dict(Right=((-.3,-.2+.25*math.sin(t*5),.95),(-.1,.1*math.cos(t*5),1.))) if p<.45 else dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))),look=(0,-1,1.6),expr=dict(sm=1.)),saad=sit("d",arms=WHEEL),rida=sit("a",clip="137_28",t0=5.,look=(0,1,1.4),lookw=.6)),
+ dict(t=(L["z1"]["t0"]-.15,L["r2"]["t0"]-.15),act=dict(raza=sit("p",t0=20.,arms=lambda t,p:dict(Right=((-.3,-.2+.25*math.sin(t*5),.95),(-.1,.1*math.cos(t*5),1.))) if p<.45 else dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))),look=(0,-1,1.6),expr=dict(sm=1.)),saad=sit("d",arms=WHEEL),rida=sit("a",look=(0,1,1.4),lookw=.6)),
    set="jeep",cam=dict(pos=((.62,-.35,1.55),(.6,-.3,1.55)),to=((0,1.0,1.4),(0,1.0,1.45)),lens=24,f=2.8,shake=1.5)),
- dict(t=(L["r2"]["t0"]-.15,DUR+1),act=dict(rida=sit("a",clip="137_28",t0=5.,arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.6,1.05) if p<.35 else (0,1,1.45),lookw=.7),saad=sit("d",arms=WHEEL),raza=sit("p",arms=lambda t,p:dict(Right=((-.3,.3,.9),(-.2,.4,.9)) if p<.45 else ((-.3,-.2,-.9),(-.1,-.95,.3))))),
+ dict(t=(L["r2"]["t0"]-.15,DUR+1),act=dict(rida=sit("a",arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.6,1.05) if p<.35 else (0,1,1.45),lookw=.7),saad=sit("d",arms=WHEEL),raza=sit("p",arms=lambda t,p:dict(Right=((-.3,.3,.9),(-.2,.4,.9)) if p<.45 else ((-.3,-.2,-.9),(-.1,-.95,.3))))),
    set="jeep",cam=dict(pos=((1.25,-.15,1.32),(1.2,-.1,1.32)),to=((.42,.05,1.35),(.42,.05,1.35)),lens=45,f=2.,shake=1.5))]
 def face_w(n,v,t):
     """mocap/lip v (viseme_* aur expr) -> kirdar ke pose wazan"""

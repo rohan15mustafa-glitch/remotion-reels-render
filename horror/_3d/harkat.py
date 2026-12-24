@@ -73,7 +73,7 @@ class Rig:
         s.W={};s.X={}
     def h(s,k):return s.hd[s.N[k]]
     def r(s,k):return s.rest[s.N[k]]
-    def apply(s,clip,t,at=(0,0),face=0.,speed=1.,t0=0.,travel=1.,ground=True,look=None,lookw=1.,arms=None,curl=(18,18),handscale=1.,extra=None,z=0.,lean=0.,mix=None,eyes=(0,0),legs=None,sit=None,turn=0.,calm=.75):
+    def apply(s,clip,t,at=(0,0),face=0.,speed=1.,t0=0.,travel=1.,ground=True,look=None,lookw=1.,arms=None,curl=(18,18),handscale=1.,extra=None,z=0.,lean=0.,mix=None,eyes=(0,0),legs=None,sit=None,turn=0.,calm=.75,upright=.5):
         """clip ko kirdar par: at/face = jagah aur rukh (0 = -Y), look = duniya ka nuqta jise sar dekhe, arms={'Right':(upar,agla)} simt kirdar ke apne nazariye se, extra={'Head':(x,y,z deg)}"""
         o=s.o;sc=o.scale[0];D,P=clip.pose(t0+t*speed);h0=clip.head(t0+t*speed if travel<=.05 else t0,travel);Y=rz(np.radians(face)-h0+0.)
         if turn:Y=rz(np.radians(turn))@Y
@@ -87,10 +87,11 @@ class Rig:
         for b,j in MAP.items():
             C=align(s.dirn(b),clip.dir[b]) if b in KID else (align(s.dirn(b[:-4]+"ForeArm"),clip.dir[b[:-4]+"ForeArm"]) if b.endswith("Hand") else np.eye(3))
             want[b]=Y@D[j]@C@s.r(b)
-        if calm:                                                  # mocap ka sar/gardan ghoomna kam: seene ki seedh mein
-            for b_,pa in(("Neck","Spine2"),("Head","Neck")):
+        if calm or upright:                                       # mocap ka jhukna/sar ghoomna kam: seedha baitha/khara
+            for b_,pa in([("Spine1","Spine"),("Spine2","Spine1")] if upright else [])+([("Neck","Spine2"),("Head","Neck")] if calm else []):
+                if b_ not in want or pa not in want:continue
                 nt=want[pa]@s.r(pa).T@s.r(b_);q=Matrix(want[b_]).to_quaternion();qn=Matrix(nt).to_quaternion()
-                want[b_]=np.array(q.slerp(qn,calm).to_matrix())
+                want[b_]=np.array(q.slerp(qn,calm if b_ in("Neck","Head") else upright).to_matrix())
         if lean:want["Spine2"]=axis(F@[1,0,0],np.radians(lean))@want["Spine2"];want["Spine1"]=axis(F@[1,0,0],np.radians(lean*.5))@want["Spine1"]
         for sd,v in(arms or {}).items():
             w=v[2] if len(v)>2 else 1.
@@ -119,7 +120,7 @@ class Rig:
             hp=pos[s.N["Head"]]*sc+np.array([*at,z])+tr*sc;d=np.asarray(look,float)-hp;d/=np.linalg.norm(d)
             fw=want["Head"]@s.r("Head").T@np.array([0,-1,0.])
             yw=np.clip(np.arctan2(d[0],-d[1])-np.arctan2(fw[0],-fw[1]),-np.pi,np.pi);yw=np.clip((yw+np.pi)%(2*np.pi)-np.pi,-np.radians(80),np.radians(80))*lookw
-            pt=np.clip(np.arcsin(np.clip(d[2],-1,1))-np.arcsin(np.clip(fw[2],-1,1)),-np.radians(30),np.radians(30))*lookw
+            pt=np.clip(np.arcsin(np.clip(d[2],-1,1))-np.arcsin(np.clip(fw[2],-1,1)),-np.radians(40),np.radians(40))*lookw
             Rz=lambda q:axis([0,0,1],-q);side=np.cross(fw,[0,0,1]);side=side/(np.linalg.norm(side)+1e-9)
             for b_,w_ in(("Neck",.4),("Head",.6)):want[b_]=axis(side,-pt*w_)@Rz(yw*w_)@want[b_]
             fk()

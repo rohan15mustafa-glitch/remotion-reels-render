@@ -46,9 +46,8 @@ class Studio:
         for pb in s.arm.pose.bones:                                     # IK -> FK, quality ooncha
             for k in list(pb.keys()):
                 if re.match(r"^ik_(left|right|arm|leg|spine|fingers)",k) and not re.search("stretch|pole|parents",k):pb[k]=0.
-                if k in("Quality","$Quality"):
-                    try:pb[k]=d.get("quality",2)
-                    except Exception:pass
+                if k in d.get("props",{}):pb[k]=d["props"][k]
+                if k=="Dummy_Eyes":pb[k]=0
         bpy.context.view_layer.update();print("STUDIO",name,len(s.objs),"bones",len(s.arm.pose.bones))
     @staticmethod
     def rigify(arm):
