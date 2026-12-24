@@ -7,6 +7,12 @@ import mahol,film
 film.build_set(mahol)
 for n,k in film.CAST.items():
     if "vrm" in k:import anime;c=anime.Anime(n,k)
+    elif "studio" in k:
+        import studio_rig,glob;f=sorted(glob.glob(os.path.join(d,"rigs",k["studio"],"**","*.blend"),recursive=True))[0];c=studio_rig.Studio(n,k,f)
+    elif k.get("ghoul"):import ghoul;c=ghoul.ghoul(n)
+    elif k.get("saya"):import ghoul;c=ghoul.saya(n,k.get("h",2.6))
     else:import kirdar;c=kirdar.Kirdar(n,k)
+    if hasattr(film,"after_char"):film.after_char(n,c)
     for o in c.objs:o["k"]=n
+if hasattr(film,"after_build"):film.after_build(bpy)
 bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=os.path.join(d,"scene.blend"),compress=True);print("BUILD OK")

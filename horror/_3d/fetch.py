@@ -17,10 +17,17 @@ for c in sorted(set(re.findall(r"['\"](\d{2,3}_\d{2})['\"]",src))):
     p=f"{L}/{c}.bvh"
     if not os.path.exists(p):get(f"https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/{int(c.split('_')[0]):03d}/{c}.bvh",p)
     print("harkat",c)
+import subprocess
+for n,k in film.CAST.items():
+    if "studio" in k:subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),"studio.py"),k["slug"],os.path.join(d,"rigs",k["studio"])],check=True)
 for m in film.MODELS:
     j=json.loads(get(f"https://api.polyhaven.com/files/{m}"))["gltf"]["1k"]["gltf"];get(j["url"],f"{L}/{m}/{m}.gltf")
     for k,v in j["include"].items():get(v["url"],f"{L}/{m}/{k}")
     print("prop",m)
+for h in getattr(film,"HDRIS",[]):
+    j=json.loads(get(f"https://api.polyhaven.com/files/{h}"))["hdri"]["2k"]["hdr"];p=f"{L}/{h}.hdr"
+    if not os.path.exists(p):get(j["url"],p)
+    print("hdri",h)
 for t in film.TEXTURES:
     j=json.loads(get(f"https://api.polyhaven.com/files/{t}"))
     for a,b in(("Diffuse","diff"),("nor_gl","nor"),("Rough","rough")):

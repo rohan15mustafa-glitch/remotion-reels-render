@@ -31,11 +31,11 @@ jobs:
       - name: Aawaz + harkat + props
         run: python horror/_3d/awaz.py horror/${{ inputs.vid }} && python horror/_3d/fetch.py horror/${{ inputs.vid }}
       - name: Kirdar + set
-        run: BLENDER_USER_RESOURCES=~/t3d/user ~/t3d/blender/blender -b --python-exit-code 1 -P horror/_3d/build.py -- horror/${{ inputs.vid }} | grep -vE "^(Info|INFO)" | tail -80; test -f horror/${{ inputs.vid }}/scene.blend
+        run: BLENDER_USER_RESOURCES=~/t3d/user ~/t3d/blender/blender -b -y --python-exit-code 1 -P horror/_3d/build.py -- horror/${{ inputs.vid }} | grep -vE "^(Info|INFO)" | tail -80; test -f horror/${{ inputs.vid }}/scene.blend
       - name: Test frames
         if: inputs.stills != ''
         run: |
-          V=horror/${{ inputs.vid }}; time ~/t3d/blender/blender -b $V/scene.blend --python-exit-code 1 -P horror/_3d/render.py -- $V t ${{ inputs.stills }} | grep -vE "^Fra:" | tail -40
+          V=horror/${{ inputs.vid }}; time ~/t3d/blender/blender -b -y $V/scene.blend --python-exit-code 1 -P horror/_3d/render.py -- $V t ${{ inputs.stills }} | grep -vE "^Fra:" | tail -40
           python - <<'P'
           import cv2,glob,numpy as np
           F=sorted(glob.glob("horror/${{ inputs.vid }}/fr/*.png"));I=[cv2.putText(cv2.imread(f),f"{int(f[-9:-4])/24:.1f}",(12,34),0,1,(0,255,255),2) for f in F];I+=[I[0]*0]*(-len(I)%2)
@@ -48,7 +48,7 @@ jobs:
     if: inputs.stills == ''
     needs: tayyari
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 340
     strategy:
       fail-fast: true
       matrix: { idx: "${{ fromJSON(needs.tayyari.outputs.idx) }}" }
@@ -60,7 +60,7 @@ jobs:
       - name: Render hissa
         run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1 >/dev/null; export BLENDER_USER_RESOURCES=~/t3d/user
-          V=horror/${{ inputs.vid }}; ~/t3d/blender/blender -b $V/scene.blend --python-exit-code 1 -P horror/_3d/render.py -- $V ${{ matrix.idx }} ${{ inputs.parts }} | grep -E "FRAME|Error|Traceback|line" ; ls $V/fr | wc -l
+          V=horror/${{ inputs.vid }}; ~/t3d/blender/blender -b -y $V/scene.blend --python-exit-code 1 -P horror/_3d/render.py -- $V ${{ matrix.idx }} ${{ inputs.parts }} | grep -E "FRAME|Error|Traceback|line" ; ls $V/fr | wc -l
       - { uses: actions/upload-artifact@v4, with: { name: "fr-${{ matrix.idx }}", path: "horror/${{ inputs.vid }}/fr/", retention-days: 2, compression-level: 0 } }
   jod:
     needs: render
