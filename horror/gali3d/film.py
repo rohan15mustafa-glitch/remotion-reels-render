@@ -20,16 +20,16 @@ def shots(L):
     return [
  dict(t=(0,3.0),act=dict(rehan=dict(clip="91_18",t0=1.,at=(.1,4.6),face=0,travel=1.,look=lambda t,p:(-2+4*p,-3,1.4),expr=dict(BRW_Sorrow=.5),curl=(6,6))),
    cam=dict(pos=((.9,-1.6,.55),(.7,-1.1,.6)),to=((0,4.,1.15),(0,3.2,1.2)),lens=24,f=2.8,focus=4.6)),
- dict(t=(3.0,5.6),act=dict(rehan=dict(clip="137_28",t0=1.,at=(.1,2.2),face=-12,travel=.2,look=lambda t,p:(3.,1.2,1.7) if p>.15 else (0,-4,1.5),lookw=.9,gaze=lambda t,p:(.8,.05) if p>.15 else (0,0),arms=dict(Right=((-.35,-.25,-.9),(-.1,-.75,-.65)),Left=((.3,-.2,-.93),(.15,-.7,-.7))),expr=lambda t,p:{k:v*min(1,p/.25) for k,v in FEAR.items()},curl=(6,6),tremble=.6),
+ dict(t=(3.0,5.6),act=dict(rehan=dict(clip="137_28",t0=1.,at=(.1,2.2),face=-12,travel=.2,look=lambda t,p:(3.,1.2,1.7) if p>.15 else (0,-4,1.5),lookw=.9,gaze=lambda t,p:(.8,.05) if p>.15 else (0,0),extra=dict(Head=(-9,0,0)),arms=dict(Right=((-.35,-.25,-.9),(-.1,-.75,-.65)),Left=((.3,-.2,-.93),(.15,-.7,-.7))),expr=lambda t,p:{k:v*min(1,p/.25) for k,v in FEAR.items()},curl=(6,6),tremble=.6),
    saya=dict(clip="137_41",t0=1.,at=G,face=-8,travel=0,look=(0,0,1.4),noblink=True)),
    cam=dict(on="rehan",pos=((-.55,-1.55,-.35),(-.48,-1.30,-.30)),to=((.15,0,-.12),(.12,0,-.1)),lens=35,f=2.4)),
- dict(t=(5.6,7.3),act=dict(rehan=dict(clip="137_28",t0=4.,at=(.1,2.2),face=-12,travel=.2,look=(3.,1.0,1.7),lookw=.75,gaze=lambda t,p:(.7+.2*math.sin(t*9),0),arms=dict(Right=((-.35,-.25,-.9),(-.1,-.75,-.65)),Left=((.3,-.2,-.93),(.15,-.7,-.7))),expr=dict(FEAR,EYE_Surprised=.9,MTH_A=.15),curl=(6,6),tremble=1.3)),
-   cam=dict(on="rehan",pos=((-.22,-.70,.02),(-.18,-.58,.03)),to=(.02,0,.0),lens=55,f=2.)),
+ dict(t=(5.6,7.3),act=dict(rehan=dict(clip="137_28",t0=4.,at=(.1,2.2),face=-12,travel=.2,look=(3.,1.0,1.7),lookw=.75,extra=dict(Head=(9,0,0)),gaze=lambda t,p:(.7+.2*math.sin(t*9),0),arms=dict(Right=((-.35,-.25,-.9),(-.1,-.75,-.65)),Left=((.3,-.2,-.93),(.15,-.7,-.7))),expr=dict(FEAR,EYE_Surprised=.9,MTH_A=.15),curl=(6,6),tremble=1.3)),
+   cam=dict(on="rehan",pos=((.42,-.62,.0),(.36,-.52,.01)),to=(.02,0,.0),lens=55,f=2.)),
  dict(t=(7.3,JH-.05),act=dict(saya=dict(clip="104_41",t0=1.5,at=(1.5,8.2),face=-8,travel=.45,look=(.3,2.,1.6),noblink=True,curl=(40,40),handscale=1.3,expr=dict(MTH_A=.15))),
    cam=dict(pos=((.6,3.2,1.35),(.65,3.5,1.4)),to=((1.4,8.,2.0),(1.4,7.8,2.05)),lens=42,f=2.8,focus=4.7)),
- dict(t=(JH-.05,DUR+1),act=dict(saya=dict(clip="104_41",t0=3.,at=lambda t,p:(.2,5.0-4.2*min(1,(t-JH+.05)/.4)**.6),face=0,travel=0,lean=18,arms=dict(Left=((.45,-.85,-.05),(-.1,-.98,0)),Right=((-.45,-.85,-.05),(.1,-.98,0))),curl=(45,45),handscale=1.5,look=(.2,-.5,1.5),noblink=True,tremble=3,
+ dict(t=(JH-.05,DUR+1),act=dict(saya=dict(clip="104_41",t0=3.,at=lambda t,p:(.2,5.2-3.6*min(1,(t-JH+.05)/.4)**.6),face=0,travel=0,lean=18,arms=dict(Left=((.45,-.85,-.05),(-.1,-.98,0)),Right=((-.45,-.85,-.05),(.1,-.98,0))),curl=(45,45),handscale=1.5,look=(.2,-.5,1.5),noblink=True,tremble=3,
    expr=dict(MTH_A=1.,HA_Fung1=1.,EYE_Surprised=1.,BRW_Angry=1.))),
-   cam=dict(pos=(.2,-.6,1.45),to=(.2,4,1.75),lens=26,f=4,focus=2.,shake=6,ease=0))]
+   cam=dict(pos=(.2,-.7,1.35),to=(.2,4,2.45),lens=24,f=4,focus=2.,shake=6,ease=0))]
 def build_set(m):
     import voxel;bpy=m.bpy;V=voxel.Vox(.5,3);s=.25
     for x in range(-14,14):                                     # sarak + footpath
@@ -81,10 +81,10 @@ def build_set(m):
     M=voxel.Vox(.6,11)                                          # chaand + baadal
     for i in range(-5,6):
         for k in range(-5,6):
-            if i*i+k*k<=27:M.add(-3.5+i*.6,60,13+k*.6,(.85,.9,1.) if M.r.random()<.7 else (.65,.72,.85),(.6,.6,.6),.08)
+            if i*i+k*k<=27:M.add(-2.+i*.6,45,13+k*.6,(.85,.9,1.) if M.r.random()<.7 else (.65,.72,.85),(.6,.6,.6),.08)
     M.make("chaand",voxel.vmat("chaand_m",1,emit=6))
     C=voxel.Vox(1.,12)
-    for cx,cz,w in((-12,16,7),(6,18,9),(-2,20,5),(14,15,6)):
+    for cx,cz,w in((-12,16,7),(6,18,9),(14,15,6)):
         for i in range(w):
             for k in range(2):
                 if C.r.random()<.8:C.add(cx+i,58,cz+k*.7-(i%3==0)*.6,(.10,.12,.2),(1.,1.,.7),.1)
