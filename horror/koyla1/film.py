@@ -7,8 +7,8 @@ def T(L=None):
     """waqt aawaz se: jhatka, title ka khatma"""
     L=L or _L;jh=L["n2"]["t1"]+.35;return dict(jh=jh,te=jh+4.6)
 QUALITY=dict(res=(1280,720),spp=24,exposure=0.)
-MODELS=["dead_tree_trunk","dead_tree_trunk_02","dead_quiver_trunk"]
-TEXTURES=["rock_wall_08","dark_rock","worn_planks","rusty_metal_02","worn_asphalt","rocky_terrain","brown_leather"]
+MODELS=["pine_tree_01","fir_tree_01","dead_quiver_trunk"]
+TEXTURES=["rock_wall_08","dark_rock","worn_planks","rusty_metal_02","worn_asphalt","aerial_grass_rock","brown_leather"]
 HDRIS=["cloudy_cliffside_road"]
 SEAT=dict(d=(-.42,.05),a=(.42,.05),p=(0.,.95))
 CAST=dict(
@@ -45,7 +45,7 @@ def shots(L):
    set="surang",cam=dict(pos=((.0,4.9,1.55),(.0,4.75,1.55)),to=((0,0,1.4),(0,0,1.4)),lens=30,f=4,focus=4.5)),
  dict(t=(L["n2"]["t0"]+.6,T(L)["jh"]+.6),act=dict(ghoul=dict(clip="104_41",t0=1.,speed=.25,at=(0,1.0),face=0,travel=0,lean=25,curl=(50,50),handscale=1.3,noblink=True,
    expr=lambda t,p:dict(eyeBlinkLeft=1-min(1,max(0,(t-T()["jh"]+4.2)/.25)),eyeBlinkRight=1.,jawOpen=1.6*min(1,max(0,(t-T()["jh"]+1.5)/1.1))**1.5,mouthStretchLeft=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),mouthStretchRight=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),noseSneerLeft=.8,noseSneerRight=.8,browDownLeft=1,browDownRight=1))),
-   set="surang",cam=dict(on="ghoul",pos=((.06,-.30,.06),(.03,-.22,.02)),to=((.035,0,.06),(.0,0,-.02)),lens=60,f=2.,ease=0)),
+   set="surang",cam=dict(on="ghoul",pos=((.10,-.75,.12),(.05,-.58,.08)),to=((.03,-.1,.10),(.0,-.1,.04)),lens=45,f=2.4,ease=0)),
  dict(t=(T(L)["jh"]+.6,T(L)["te"]),act={},set="surang",cam=dict(pos=(0,-3,1.4),to=(0,-12,1.4),lens=35,f=8)),
  # --- jeep, din
  dict(t=(T(L)["te"],L["s1"]["t0"]-.1),act=dict(saad=sit("d",arms=WHEEL,expr=dict(sm=.5),look=(-.42,-1.05,1.2),lookw=lambda t,p:.3+.4*(math.sin(t*.9)>0)),rida=sit("a",clip="137_28",t0=5.,look=(2,-3,1.3),lookw=.5),raza=sit("p",clip="137_28",t0=8.,look=(0,-3,1.3),lookw=.3)),
@@ -54,7 +54,7 @@ def shots(L):
    set="jeep",cam=dict(pos=((-.42,-1.0,1.22),(-.42,-.95,1.24)),to=((-.42,.05,1.35),(-.42,.05,1.35)),lens=26,f=2.8,shake=1.5)),
  dict(t=(L["z1"]["t0"]-.15,L["r2"]["t0"]-.15),act=dict(raza=sit("p",clip="18_10",t0=1.,arms=lambda t,p:dict(Right=((-.3,-.2+.25*math.sin(t*5),.95),(-.1,.1*math.cos(t*5),1.))) if p<.45 else dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))),look=(0,-1,1.6),expr=dict(sm=1.)),saad=sit("d",arms=WHEEL),rida=sit("a",clip="137_28",t0=5.,look=(0,1,1.4),lookw=.6)),
    set="jeep",cam=dict(pos=((.62,-.35,1.55),(.6,-.3,1.55)),to=((0,1.0,1.4),(0,1.0,1.45)),lens=24,f=2.8,shake=1.5)),
- dict(t=(L["r2"]["t0"]-.15,DUR+1),act=dict(rida=sit("a",clip="137_28",t0=5.,arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.6,1.05) if p<.35 else (0,1,1.45),lookw=.7),saad=sit("d",arms=WHEEL),raza=sit("p",arms=dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))))),
+ dict(t=(L["r2"]["t0"]-.15,DUR+1),act=dict(rida=sit("a",clip="137_28",t0=5.,arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.6,1.05) if p<.35 else (0,1,1.45),lookw=.7),saad=sit("d",arms=WHEEL),raza=sit("p",arms=lambda t,p:dict(Right=((-.3,.3,.9),(-.2,.4,.9)) if p<.45 else ((-.3,-.2,-.9),(-.1,-.95,.3))))),
    set="jeep",cam=dict(pos=((1.25,-.15,1.32),(1.2,-.1,1.32)),to=((.42,.05,1.35),(.42,.05,1.35)),lens=45,f=2.,shake=1.5))]
 def face_w(n,v,t):
     """mocap/lip v (viseme_* aur expr) -> kirdar ke pose wazan"""
@@ -80,14 +80,14 @@ def build_set(m):
     bpy.ops.mesh.primitive_cube_add(size=1,location=(0,2,1.3));d=bpy.context.object;d.name="dhool_box";d.scale=(3,32,2.6);d.data.materials.append(v);d.visible_shadow=False;d["set"]="surang"
     old=set(bpy.data.objects)
     J,W=khaan.jeep((0,0,0));B=bpy.data.objects
-    road=khaan.pbr("worn_asphalt",3.,(.7,.7,.7),bump=.6);terr=khaan.pbr("rocky_terrain",6.,(.75,.7,.62),bump=1.)
-    import numpy as np;r=np.random.default_rng(5);trees=[(r.choice(MODELS),float(s*r.uniform(5,11)),float(-y),float(r.uniform(3,6)),float(r.uniform(0,360))) for y in range(-20,560,14) for s in(-1,1) if r.random()<.6]
+    road=khaan.pbr("worn_asphalt",3.,(.7,.7,.7),bump=.6);terr=khaan.pbr("aerial_grass_rock",9.,(.85,.88,.78),bump=.8)
+    import numpy as np;r=np.random.default_rng(5);trees=[(str(r.choice(MODELS,p=[.45,.45,.1])),float(s*r.uniform(6,22)),float(-y+r.uniform(-4,4)),float(r.uniform(7,13)),float(r.uniform(0,360))) for y in range(-20,560,9) for s in(-1,1) if r.random()<.7]
     w=khaan.sarak(600,road,terr,trees)
     for o in set(bpy.data.objects)-old:o["set"]="jeep"
     sun=m.lamp("SUN","dhoop",(5,5,10),2.5,(1.,.92,.82),.04,to=(0,0,0));sun["set"]="jeep"
     t=m.lamp("SPOT","torch",(0,0,-9),0,(1.,.86,.62),.025,spot_size=math.radians(55),spot_blend=.55);t["set"]="surang"
     f=m.lamp("POINT","neeli",(0,0,-9),0,(.4,.55,1.),.5);f["set"]="surang"
-    bpy.ops.mesh.primitive_cylinder_add(radius=.028,depth=.22);tb=bpy.context.object;tb.name="torch_body";tb.data.materials.append(khaan.plain("torch_m",(.05,.05,.05),.35,.6));tb["set"]="surang"
+    bpy.ops.mesh.primitive_cylinder_add(radius=.028,depth=.22);tb=bpy.context.object;tb.name="torch_body";tb.visible_shadow=False;tb.data.materials.append(khaan.plain("torch_m",(.05,.05,.05),.35,.6));tb["set"]="surang"
     bpy.ops.mesh.primitive_cylinder_add(radius=.13,depth=.035,location=(0,0,-9));bt=bpy.context.object;bt.name="bat";bt.scale=(.28,.28,24);bt.data.materials.append(khaan.pbr("worn_planks",.3,(.95,.8,.6)));bt["set"]="jeep"
     bpy.ops.mesh.primitive_cube_add(size=1,location=(0,0,-9));cm=bpy.context.object;cm.name="camera_prop";cm.scale=(.13,.08,.09);cm.data.materials.append(khaan.plain("cam_m",(.03,.03,.03),.4));cm["set"]="jeep"
 def after_build(bpy):
@@ -114,9 +114,9 @@ def lights(bpy,R,t,p,s):
             X=R["rida"].X;h=Vector(X["RightHand"].tolist());fa=Vector(X["RightForeArm"].tolist());d=(h-fa).normalized()
             fl=1+.05*math.sin(t*31)
             if s["t"][0]>=_L["r1"]["t1"]:fl*=.55+.45*math.sin(t*60)**2
-            tl.location=h+d*.12;tl.rotation_euler=(d+Vector((0,0,-.08))).to_track_quat("-Z","Y").to_euler();tl.data.energy=320*fl;tb.location=h+d*.05;tb.rotation_euler=d.to_track_quat("Z","Y").to_euler()
+            tl.location=h+d*.2;tl.rotation_euler=(d+Vector((0,0,-.08))).to_track_quat("-Z","Y").to_euler();tl.data.energy=320*fl;tb.location=h+d*.05;tb.rotation_euler=d.to_track_quat("Z","Y").to_euler()
         if "ghoul" in s["act"]:
-            hd=Vector(R["ghoul"].X["Head"].tolist());tl.location=hd+Vector((.15,-1.,-.35));tl.rotation_euler=(hd-tl.location).to_track_quat("-Z","Y").to_euler();tl.data.energy=60*(1 if t<T()["jh"] else 0)
+            hd=Vector(R["ghoul"].X["Head"].tolist());tl.location=hd+Vector((.35,-1.4,-.45));tl.rotation_euler=(hd-tl.location).to_track_quat("-Z","Y").to_euler();tl.data.energy=140*(1 if t<T()["jh"] else 0)
         if s["t"][0]>=T()["jh"]+.5:tl.data.energy=0;nl.data.energy=1.5
     if st=="jeep":
         b,cp=O["bat"],O["camera_prop"]

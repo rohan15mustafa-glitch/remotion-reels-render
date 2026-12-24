@@ -56,10 +56,10 @@ class Clip:
         for j,R in s.R.items():
             q=Matrix(R[i]).to_quaternion().slerp(Matrix(R[i+1]).to_quaternion(),u);o[j]=np.array(q.to_matrix())
         return o,s.P[i]*(1-u)+s.P[i+1]*u
-    def head(s,t,travel=.0):
-        """shuru mein rukh: chal raha ho to chalne ki simt, warna seene ki simt"""
+    def head(s,t,travel=1.):
+        """shuru mein rukh: chal raha ho to chalne ki simt, warna kulhon (seene) ki simt"""
         i,_=s.at(t);e,_=s.at(t+1.2);d=s.P[e]-s.P[i]
-        if np.hypot(*d[:2])<s.hip*.35:d=s.R["Hips"][i]@np.array([0,-1,0.])
+        if travel<=.05 or np.hypot(*d[:2])<s.hip*.6:d=s.R["Hips"][i]@np.array([0,-1,0.])
         return np.arctan2(d[0],-d[1])
 class Rig:
     def __init__(s,arm,vbones=None,nmap=None):
@@ -75,7 +75,7 @@ class Rig:
     def r(s,k):return s.rest[s.N[k]]
     def apply(s,clip,t,at=(0,0),face=0.,speed=1.,t0=0.,travel=1.,ground=True,look=None,lookw=1.,arms=None,curl=(18,18),handscale=1.,extra=None,z=0.,lean=0.,mix=None,eyes=(0,0),legs=None,sit=None,turn=0.):
         """clip ko kirdar par: at/face = jagah aur rukh (0 = -Y), look = duniya ka nuqta jise sar dekhe, arms={'Right':(upar,agla)} simt kirdar ke apne nazariye se, extra={'Head':(x,y,z deg)}"""
-        o=s.o;sc=o.scale[0];D,P=clip.pose(t0+t*speed);h0=clip.head(t0);Y=rz(np.radians(face)-h0+0.)
+        o=s.o;sc=o.scale[0];D,P=clip.pose(t0+t*speed);h0=clip.head(t0,travel);Y=rz(np.radians(face)-h0+0.)
         if turn:Y=rz(np.radians(turn))@Y
         if mix:
             c2,q0,w=mix;D2,_=c2.pose(q0+t*speed);Y2=rz(np.radians(face)-c2.head(q0));Yi=Y.T
