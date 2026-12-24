@@ -40,6 +40,7 @@ class Studio:
         for o in s.objs:
             o["k"]=name
             if any(f in o.name for f in d.get("hide",())):o.hide_render=True
+            if "cornea" in o.name.lower():o.visible_shadow=False          # sheeshe jaisi cornea: roshni iris tak jaye
             cn=" ".join(c.name.lower() for c in o.users_collection)
             if any(w in cn for w in("viewport","widget","helper","wgt")) or any(w in o.name.lower() for w in("viewport","nomask","wgt-")):o.hide_render=True;print("CHHUPA",o.name)
             if o.type=="ARMATURE" and o is not s.arm:o.hide_render=True
