@@ -1,0 +1,521 @@
+{
+ "freud": {
+  "file": "Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Max Halberstadt"
+ },
+ "freudbook": {
+  "file": "Die_Traumdeutung_(Congress_scan).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "hoel": {
+  "file": "Erik-hoel.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dotori1001"
+ },
+ "jouvet": {
+  "file": "Michel_Jouvet.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Diane DJ"
+ },
+ "lincoln": {
+  "file": "Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+  "license": "Public domain",
+  "artist": "Alexander Gardner"
+ },
+ "lamon": {
+  "file": "Ward_Hill_Lamon_-_Brady-Handy.jpg",
+  "license": "Public domain",
+  "artist": "Mathew Benjamin Brady"
+ },
+ "whitehouse": {
+  "file": "White_House_north_and_south_sides.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "(top)Cezary p(bottom)MattWade"
+ },
+ "assass": {
+  "file": "Lincoln_assassination_slide_c1900_-_Restoration.jpg",
+  "license": "Public domain",
+  "artist": "Adam Cuerden"
+ },
+ "ford": {
+  "file": "Ford's_Theatre_-_2026_(55266858418).jpg",
+  "license": "CC BY 4.0",
+  "artist": "ajay_suresh"
+ },
+ "lincolnfun": {
+  "file": "Lincoln's_Tomb.JPG",
+  "license": "CC BY-SA 2.5",
+  "artist": ""
+ },
+ "chicagocity": {
+  "file": "Chicago_River_ferry_b.jpg",
+  "license": "CC BY 2.0",
+  "artist": "File:Chicago River ferry.jpg: John Picken\nderivati"
+ },
+ "buffalo": {
+  "file": "Buffalo,_NY_skyline.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Quintin Soloviev"
+ },
+ "nightmare": {
+  "file": "Johann_Heinrich_Füssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg",
+  "license": "Public domain",
+  "artist": "Henry Fuseli"
+ },
+ "paralysis": {
+  "file": "Nachtmahr_(Abildgaard).jpg",
+  "license": "Public domain",
+  "artist": "Nicolai Abildgaard"
+ },
+ "cairo": {
+  "file": "Cairo_From_Tower_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Wael El Sisi"
+ },
+ "turkey": {
+  "file": "Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+  "license": "CC0",
+  "artist": "Hunanuk"
+ },
+ "italy": {
+  "file": "Flag_of_Italy.svg",
+  "license": "PD",
+  "artist": ""
+ },
+ "eeg": {
+  "file": "Spike-waves.png",
+  "license": "CC BY-SA 2.0",
+  "artist": ""
+ },
+ "remhyp": {
+  "file": "Sleep_Hypnogram.svg",
+  "license": "CC BY-SA 3.0",
+  "artist": "RazerM"
+ },
+ "psg": {
+  "file": "Sleep_Stage_REM.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "NascarEd"
+ },
+ "neuron": {
+  "file": "Blausen_0657_MultipolarNeuron.png",
+  "license": "CC BY 3.0",
+  "artist": "BruceBlaus"
+ },
+ "hypo": {
+  "file": "Hypothalamus.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "hippo": {
+  "file": "Gray739-emphasizing-hippocampus.png",
+  "license": "Public domain",
+  "artist": "Henry Vandyke Carter"
+ },
+ "mouse": {
+  "file": "Vector_diagram_of_laboratory_mouse_(black_and_white).svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Gwilz"
+ },
+ "cat": {
+  "file": "Siam_lilacpoint.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Karin Langner-Bahmann, upload von Martin Bahmann"
+ },
+ "catsleep": {
+  "file": "The_mother_cat_breastfeeds_her_children.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ogidzatul Azis Sueb"
+ },
+ "parkinson": {
+  "file": "Parkinson’s_disease_1880s.jpg",
+  "license": "Public domain",
+  "artist": "William Gowers; retouched by User:Dustfreeworld"
+ },
+ "brainstem": {
+  "file": "1311_Brain_Stem.jpg",
+  "license": "CC BY 4.0",
+  "artist": "OpenStax"
+ },
+ "sleep": {
+  "file": "Domenico_Fetti_-_Sleeping_Girl_-_WGA7863.jpg",
+  "license": "Public domain",
+  "artist": "Domenico Fetti"
+ },
+ "dream": {
+  "file": "A_dream_(BM_1868,0808.9057).jpg",
+  "license": "Public domain",
+  "artist": "Print made by: Robert Seymour (?)\n\nPublished by: T"
+ },
+ "saber": {
+  "file": "Smilodon_populator_fossil,_Tellus_Science_Museum_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "JJonahJackalope"
+ },
+ "cave": {
+  "file": "Lascaux_painting.jpg",
+  "license": "Public domain",
+  "artist": "EU"
+ },
+ "moon": {
+  "file": "FullMoon2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Gregory H. Revera"
+ },
+ "braille": {
+  "file": "Reading_Braille.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Stefan Malmesjö"
+ },
+ "lyon": {
+  "file": "Lyon-part-dieu-2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Aldg692VX"
+ },
+ "copenhagen": {
+  "file": "2018_-_Christiansborg_from_the_Marble_Bridge.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Moahim"
+ },
+ "northwestern": {
+  "file": "Northwestern_University_seal.svg",
+  "license": "Public domain",
+  "artist": "Northwestern University"
+ },
+ "faisal": {
+  "file": "Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ali Mujtaba"
+ },
+ "crowd": {
+  "file": "Crowd_in_street.jpg",
+  "license": "CC BY 2.5",
+  "artist": ""
+ },
+ "medina": {
+  "file": "Masjid_Nabawi_The_Prophet's_Mosque,_Madina.jpg",
+  "license": "GFDL 1.2",
+  "artist": "Muhammad Mahdi Karim"
+ },
+ "tea": {
+  "file": "Chai_In_Sakora.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dadhichbittu007"
+ },
+ "cinema": {
+  "file": "Ptuj,_city_cinema.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ajznponar"
+ },
+ "potato": {
+  "file": "Patates.jpg",
+  "license": "Public domain",
+  "artist": "Scott Bauer, USDA ARS"
+ },
+ "nightsky": {
+  "file": "ESO-VLT-Laser-phot-33a-07.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/Y. Beletsky"
+ },
+ "mouse2": {
+  "file": "Mouse_white_background.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author (original) / Ilmari K"
+ },
+ "cat2": {
+  "file": "Juvenile_Ragdoll.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Leijurv"
+ },
+ "rome": {
+  "file": "Rom_(IT),_Kolosseum_--_2024_--_0610.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Anil Öztas"
+ },
+ "buffalo2": {
+  "file": "View_of_Buffalo_City_Hall_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "artist": "xiquinhosilva"
+ },
+ "badshahi": {
+  "file": "Badshahi_Mosque_front_picture.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Romero Maia"
+ },
+ "clock": {
+  "file": "Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
+  "license": "CC0",
+  "artist": "Christoph Braun"
+ },
+ "eye": {
+  "file": "Human_eye_with_blood_vessels.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "ROTFLOLEB"
+ },
+ "psg1": {
+  "file": "File:Polysomnography model.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Clinique Somnomed",
+  "src": "Wikimedia Commons"
+ },
+ "psg2": {
+  "file": "File:Polysomnography model on his side.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Clinique Somnomed",
+  "src": "Wikimedia Commons"
+ },
+ "psg3": {
+  "file": "File:Polysomnography tester.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "邱鈺鋒",
+  "src": "Wikimedia Commons"
+ },
+ "eegcap": {
+  "file": "File:EEG Recording Cap.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Chris Hope",
+  "src": "Wikimedia Commons"
+ },
+ "lab_old": {
+  "file": "File:NO CAPTION LCCN2016887659.jpg",
+  "license": "Public domain",
+  "artist": "Harris &amp; Ewing, photographer",
+  "src": "Wikimedia Commons"
+ },
+ "paraglide": {
+  "file": "File:Ebenalp paraglider 20210528 03.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Daniel Kraft",
+  "src": "Wikimedia Commons"
+ },
+ "clouds": {
+  "file": "File:Paragliding Tenerife (67046097).jpeg",
+  "license": "CC BY 3.0",
+  "artist": "Jonas Wagner",
+  "src": "Wikimedia Commons"
+ },
+ "falling": {
+  "file": "File:Mascia Ferri in Speed Skydiving.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Carla Petrarca",
+  "src": "Wikimedia Commons"
+ },
+ "shop": {
+  "file": "File:Awami General Store - panoramio (1).jpg",
+  "license": "CC BY 3.0",
+  "artist": "Naeem Subhani",
+  "src": "Wikimedia Commons"
+ },
+ "shutter": {
+  "file": "File:Chatime Keelung Baifu Store closed 20251126 T1739.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Solomon203",
+  "src": "Wikimedia Commons"
+ },
+ "classroom": {
+  "file": "File:Classroom 3rd floor.JPG",
+  "license": "Public domain",
+  "artist": "Motown31",
+  "src": "Wikimedia Commons"
+ },
+ "haveli": {
+  "file": "File:Udaipur Moon Rising in the courtyard of Bagore ki Haveli.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Pallav.journo",
+  "src": "Wikimedia Commons"
+ },
+ "hall": {
+  "file": "File:UniversityofthePhilippinesCollegeofLawjf2738 07.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ramon FVelasquez",
+  "src": "Wikimedia Commons"
+ },
+ "chai": {
+  "file": "File:Chai-ya-maziwa-wikimania-2025-nairobi.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Kaethe17",
+  "src": "Wikimedia Commons"
+ },
+ "rose": {
+  "file": "File:Touching the rose (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Jake Thacker jaketthacker",
+  "src": "Wikimedia Commons"
+ },
+ "scared": {
+  "file": "File:Charles Bell, Essays on the anatomy of Wellcome L0031951.jpg",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "src": "Wikimedia Commons"
+ },
+ "darkbed": {
+  "file": "File:Master Bedroom accent wall (2181639201).jpg",
+  "license": "CC BY 2.0",
+  "artist": "ilovebutter from Houston, TX, USA",
+  "src": "Wikimedia Commons"
+ },
+ "lock": {
+  "file": "File:Old door locked.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Annatsach",
+  "src": "Wikimedia Commons"
+ },
+ "cathiss": {
+  "file": "File:Hannibal Poenaru - Nasty cat ! (by-sa).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Hannibal Poenaru from near Paris, France",
+  "src": "Wikimedia Commons"
+ },
+ "gypsy": {
+  "file": "File:La Bohémienne endormie.jpg",
+  "license": "Public domain",
+  "artist": "Henri Rousseau",
+  "src": "Wikimedia Commons"
+ },
+ "fogroad": {
+  "file": "File:Trees around Brastad soccer arena in fog (10).jpg",
+  "license": "CC0",
+  "artist": "W.carter",
+  "src": "Wikimedia Commons"
+ },
+ "door": {
+  "file": "File:Storehouse Door Oulu Market Square 20140321.JPG",
+  "license": "CC0",
+  "artist": "Estormiz",
+  "src": "Wikimedia Commons"
+ },
+ "doctor": {
+  "file": "File:Doctor talking with a patient.jpg",
+  "license": "Public domain",
+  "artist": "National Cancer Institute",
+  "src": "Wikimedia Commons"
+ },
+ "lantern": {
+  "file": "File:Paper lantern festival.jpg",
+  "license": "CC0",
+  "artist": "Zaheed Sarwer Khan",
+  "src": "Wikimedia Commons"
+ },
+ "hospicebed": {
+  "file": "File:A NURSE HELPS AN ELDERLY PATIENT LEAVE LOUISVILLE MEMORIAL HOSPITAL. A LIQUID CHLORINE BARGE ON THE OHIO RIVER HAD... - NARA - 543906.jpg",
+  "license": "Public domain",
+  "artist": "Bill Strode",
+  "src": "Wikimedia Commons"
+ },
+ "fogtree": {
+  "file": "File:A foggy winter morning.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Abdul Momin",
+  "src": "Wikimedia Commons"
+ },
+ "tunnel": {
+  "file": "File:Into the Light (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Chris B scorpkris",
+  "src": "Wikimedia Commons"
+ },
+ "alley": {
+  "file": "File:Night Fog (139118409).jpeg",
+  "license": "CC BY 3.0",
+  "artist": "Warfield",
+  "src": "Wikimedia Commons"
+ },
+ "pillow": {
+  "file": "File:HK SW Hollywood Road Police HQ Art Demo 12-2009 bed and pillows in white.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Lpinaye",
+  "src": "Wikimedia Commons"
+ },
+ "stars": {
+  "file": "File:Admiring the Galaxy.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/A. Fitzsimmons",
+  "src": "Wikimedia Commons"
+ },
+ "starry": {
+  "file": "File:Milky Way over Dunes (41586295991).jpg",
+  "license": "Public domain",
+  "artist": "Great Sand Dunes National Park and Preserve",
+  "src": "Wikimedia Commons"
+ },
+ "labmice": {
+  "file": "File:Knockout Mice5006-300.jpg",
+  "license": "Public domain",
+  "artist": "Maggie Bartlett, NHGRI.",
+  "src": "Wikimedia Commons"
+ },
+ "lions": {
+  "file": "File:Lions at night.jpg",
+  "license": "CC BY 2.5",
+  "artist": "Profberger at en.wikipedia",
+  "src": "Wikimedia Commons"
+ },
+ "album": {
+  "file": "File:Family-album.jpg",
+  "license": "Public domain",
+  "artist": "AnonymousUnknown authorderivative work: Photolis",
+  "src": "Wikimedia Commons"
+ },
+ "corridor": {
+  "file": "File:HK 屯門醫院 Tuen Mun Hospital ground floor corridor interior July 2016 DSC.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "YipshaiukOWL",
+  "src": "Wikimedia Commons"
+ },
+ "fire": {
+  "file": "File:Campfire flames at night.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Marc-Lautenbacher",
+  "src": "Wikimedia Commons"
+ },
+ "firepaint": {
+  "file": "File:Soldiers at a campfire at night - Phillippe-Jaques de Louthenbourg.jpg",
+  "license": "Public domain",
+  "artist": "Paradise Chronicle",
+  "src": "Wikimedia Commons"
+ },
+ "candles": {
+  "file": "File:All Souls' Day -church -cemetery -allsoulsday -candles -light -dark -dhaka -christ (30803846520).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "nasir khan from Dhaka, Bangladesh",
+  "src": "Wikimedia Commons"
+ },
+ "pistol": {
+  "file": "File:Philadelphia Deringer with close up.jpg",
+  "license": "Public domain",
+  "artist": "en:Carol M. Highsmith",
+  "src": "Wikimedia Commons"
+ },
+ "lfuneral": {
+  "file": "File:Lincoln funeral in New York City.jpg",
+  "license": "Public domain",
+  "artist": "Photographed by Brady",
+  "src": "Wikimedia Commons"
+ },
+ "stair": {
+  "file": "File:Vatican Museums Spiral Staircase Looking Up 2012.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Colin",
+  "src": "Wikimedia Commons"
+ },
+ "uchicago": {
+  "file": "File:Rockefeller Memorial Chapel, University of Chicago, 59th Street and Woodlawn Avenue, Hyde Park, Chicago, IL - 54213552646.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "w_lemay",
+  "src": "Wikimedia Commons"
+ },
+ "fist": {
+  "file": "File:Flickr - The U.S. Army - Fists of fury.jpg",
+  "license": "Public domain",
+  "artist": "The U.S. Army",
+  "src": "Wikimedia Commons"
+ },
+ "oldhands": {
+  "file": "File:(Man praying over meal) by Rudolf Eickemeyer.jpg",
+  "license": "Public domain",
+  "artist": "Rudolf Eickemeyer, Jr.",
+  "src": "Wikimedia Commons"
+ }
+}
