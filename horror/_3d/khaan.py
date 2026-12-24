@@ -111,8 +111,17 @@ def sarak(L=600,mat=None,side=None,trees=()):
         X=v.co.x*140;Y=v.co.y*(L+60);d=max(0,abs(X)-4.5);v.co.z=(d**1.25*.05+fbm((X*.03,Y*.03,0),5)*min(d,30)*.35+fbm((X*.4,Y*.4,1),3)*.15*min(d,3))/1
     t.data.materials.append(side);t.parent=w
     for p in me.polygons:p.use_smooth=True
+    base={}
     for i,(nm,x,y,s,f) in enumerate(trees):
-        o=mahol.prop(nm,(x,y,0),f,h=s,tag=f"darakht{i}");o.parent=w
+        if nm not in base:
+            b=mahol.prop(nm,(0,0,-200),0,h=1.,tag=f"asal_{nm}");b.hide_render=True;base[nm]=b
+            for c in b.children_recursive:c.hide_render=True
+        b=base[nm];e=bpy.data.objects.new(f"darakht{i}",None);bpy.context.collection.objects.link(e);e.instance_type="COLLECTION"
+        if nm+"_col" not in bpy.data.collections:
+            col=bpy.data.collections.new(nm+"_col")
+            for c in b.children_recursive:
+                cc=c.copy();cc.parent=None;cc.matrix_world=b.matrix_world.inverted()@c.matrix_world;cc.hide_render=False;col.objects.link(cc)
+        e.instance_collection=bpy.data.collections[nm+"_col"];e.location=(x,y,0);e.scale=(s,)*3;e.rotation_euler=(0,0,math.radians(f));e.parent=w
     return w
 def hdri(name,strength=1.,rot=0.):
     W=bpy.data.worlds.new("hdri");bpy.context.scene.world=W;W.use_nodes=True;N,K=W.node_tree.nodes,W.node_tree.links;e=N.new("ShaderNodeTexEnvironment");e.image=bpy.data.images.load(os.path.abspath(f"lib/{name}.hdr"))
