@@ -95,4 +95,7 @@ def b0(s,C):
 os.makedirs("fr",exist_ok=True)
 if test:F=[int(float(x)*FPS) for x in a[2:]]
 else:k,n=int(a[1]),int(a[2]);F=range(N*k//n,N*(k+1)//n)
-for i in F:frame(i,os.path.abspath(f"fr/{i:05d}.png"));print("FRAME",i,flush=True)
+ST=int(Q.get("step",1))
+for i in F:
+    if i%ST and not test:continue                    # "twos": har doosra frame, baqi post mein dohraya
+    frame(i,os.path.abspath(f"fr/{i:05d}.png"));print("FRAME",i,flush=True)

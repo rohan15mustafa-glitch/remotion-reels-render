@@ -6,7 +6,7 @@ except Exception:_L=None;DUR=72.
 def T(L=None):
     """waqt aawaz se: jhatka, title ka khatma"""
     L=L or _L;jh=L["n2"]["t1"]+.35;return dict(jh=jh,te=jh+4.6)
-QUALITY=dict(res=(1280,720),spp=24,exposure=0.)
+QUALITY=dict(res=(960,540),spp=16,exposure=0.,persistent=True,step=2)
 MODELS=[]
 TEXTURES=["rock_wall_08","dark_rock","worn_planks","rusty_metal_02","worn_asphalt","aerial_grass_rock","brown_leather"]
 HDRIS=["cloudy_cliffside_road"]

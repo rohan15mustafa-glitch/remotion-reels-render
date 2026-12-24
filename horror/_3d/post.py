@@ -15,8 +15,9 @@ def cap(f,t):
         s,m,c=C[l["id"]];h=len(s);y=min(int(H-h-20*k),int(900*k));q=min(1,(t-l["t0"])/.12+.2);r=f[y:y+h]*(1-.85*q*s);f[y:y+h]=r*(1-m*q)+c*m*q
     return f
 P=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r","24","-i","-",*(["-i","mix.flac","-c:a","aac","-b:a","256k","-shortest"] if os.path.exists("mix.flac") and "--mute" not in sys.argv else []),"-vf","scale=1920:1080:flags=lanczos","-c:v","libx264","-preset","medium","-crf","15","-pix_fmt","yuv420p","-movflags","+faststart",sys.argv[2]],stdin=subprocess.PIPE)
-for p in F:
-    i=int(os.path.basename(p)[:5]);t=i/24;f=cv2.imread(p).astype(np.float32)
+ST=int(getattr(film,"QUALITY",{}).get("step",1));NF=int(film.DUR*24)
+for i in range(NF):
+    p=f"fr/{i-i%ST:05d}.png";t=i/24;f=cv2.imread(p).astype(np.float32)
     b=cv2.GaussianBlur(cv2.resize(np.clip(f-150,0,255),(W//4,H//4)),(0,0),10*k);f=f+cv2.resize(b,(W,H))*.45
     m=np.zeros((H,W),np.float32)
     for x,y,z,a,q in R:                                    # hawa mein garda

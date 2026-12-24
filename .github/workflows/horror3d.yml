@@ -78,7 +78,7 @@ jobs:
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans >/dev/null; pip install -q opencv-python-headless numpy pillow
           export CAPFONT=$(fc-list | grep -i "OpenSans-Bold.ttf" | head -1 | cut -d: -f1); V=horror/${{ inputs.vid }}; O="${{ inputs.out }}"
           python -c "
-          import glob,sys;sys.path.insert(0,'$V');import film;n=len(glob.glob('$V/fr/*.png'));print(n,'frames');assert n==int(film.DUR*24)"
+          import glob,sys;sys.path.insert(0,'$V');import film;n=len(glob.glob('$V/fr/*.png'));st=int(getattr(film,'QUALITY',{}).get('step',1));N=int(film.DUR*24);print(n,'frames');assert n==len(range(0,N,st))"
           if [ -f $V/NO_INTRO ]; then python horror/_3d/post.py $V "$PWD/$O"; else
             python horror/_3d/post.py $V "$PWD/kahani.mp4" --mute; echo "file 'kahani.mp4'" > list.txt; bash horror/_intro/wrap.sh list.txt $V/mix.flac
             ffmpeg -v error -y -f concat -safe 0 -i list.txt -i full.flac -map 0:v -map 1:a -c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p -c:a aac -b:a 256k -movflags +faststart -shortest "$O"; fi
