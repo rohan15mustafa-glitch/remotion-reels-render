@@ -1,6 +1,6 @@
 {
- "dur": 569.0,
- "endAt": 569.0,
+ "dur": 568.416,
+ "endAt": 568.417,
  "chapters": [
   {
    "at": 0.0,
@@ -31,11 +31,11 @@
    "name": "06 · KAL KI KHABAR"
   },
   {
-   "at": 465.334,
+   "at": 465.084,
    "name": "07 · AAKHRI KHWAB"
   },
   {
-   "at": 507.225,
+   "at": 506.975,
    "name": "08 · AANKHON KA JAWAB"
   }
  ],
@@ -1076,397 +1076,392 @@
    "morph": 0
   },
   {
-   "at": 416.526,
+   "at": 416.375,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 416.776,
+   "at": 416.625,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 421.096,
+   "at": 420.846,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 423.095,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 423.345,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 423.595,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 425.89500000000004,
+   "at": 425.64500000000004,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 427.625,
+   "at": 427.375,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 431.1666666666667,
+   "at": 430.9166666666667,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 431.167,
+   "at": 430.917,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 435.58366666666666,
+   "at": 435.33366666666666,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 436.95,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 437.2,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 437.45,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 439.97999999999996,
+   "at": 439.72999999999996,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 442.0,
+   "at": 441.75,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 448.083,
+   "at": 447.833,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 450.8746666666667,
+   "at": 450.6246666666667,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 450.625,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 450.875,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 451.125,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 452.985,
+   "at": 452.735,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 453.025,
+   "at": 452.775,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 456.219,
+   "at": 455.969,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 459.20799999999997,
+   "at": 458.95799999999997,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 459.002,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 459.252,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 459.502,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 462.083,
+   "at": 461.833,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 465.334,
+   "at": 465.084,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 466.484,
+   "at": 466.234,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 467.215,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 467.465,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 467.715,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 471.31199999999995,
+   "at": 471.06199999999995,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 471.512,
+   "at": 471.262,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 473.96900000000005,
+   "at": 473.71900000000005,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 478.542,
+   "at": 478.292,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 481.08366666666666,
+   "at": 480.83366666666666,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 483.12,
+   "at": 482.87,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 487.21,
+   "at": 486.96,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 487.38,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 487.63,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 487.88,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 491.641,
+   "at": 491.391,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 492.151,
+   "at": 491.901,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 495.958,
+   "at": 495.708,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 496.541,
+   "at": 496.291,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 499.167,
+   "at": 498.917,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 507.225,
+   "at": 506.975,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 508.375,
+   "at": 508.125,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 508.792,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 509.042,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 509.292,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 511.306,
+   "at": 511.056,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 511.655,
+   "at": 511.405,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 513.415,
+   "at": 513.165,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 513.446,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 513.696,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 513.946,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 515.5160000000001,
+   "at": 515.2660000000001,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 517.666,
+   "at": 517.416,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 520.586,
+   "at": 520.336,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 524.853,
+   "at": 524.603,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 526.375,
+   "at": 526.125,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 528.543,
+   "at": 528.293,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 531.541,
+   "at": 531.291,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 536.908,
+   "at": 536.658,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 539.091,
+   "at": 538.841,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 541.038,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 541.288,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 541.538,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 542.948,
+   "at": 542.698,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 542.858,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 543.108,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 543.358,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 544.478,
+   "at": 544.228,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 544.291,
+   "box": "HIDE",
    "morph": 0
   },
   {
    "at": 544.541,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 544.791,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 545.9110000000001,
-   "box": "FULL",
-   "morph": 0
-  },
-  {
-   "at": 545.975,
+   "at": 545.667,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 546.225,
+   "at": 545.917,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 549.288,
+   "at": 548.705,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 551.086,
+   "at": 550.503,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 551.336,
+   "at": 550.753,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 553.616,
+   "at": 553.033,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 553.673,
+   "at": 553.09,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 553.923,
+   "at": 553.34,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 556.49,
+   "at": 555.9060000000001,
    "box": "FULL",
    "morph": 0
   }
@@ -2723,8 +2718,8 @@
    "side": "R"
   },
   {
-   "at": 416.526,
-   "dur": 4.57,
+   "at": 416.375,
+   "dur": 4.471,
    "kind": "full",
    "img": "lamon",
    "title": "Ward Hill Lamon",
@@ -2733,7 +2728,7 @@
    "side": "L"
   },
   {
-   "at": 421.25,
+   "at": 421.0,
    "dur": 2.08,
    "kind": "fact",
    "label": "SHAK",
@@ -2741,7 +2736,7 @@
    "hi": "AAPAS MEIN NAHI MILTIN"
   },
   {
-   "at": 423.345,
+   "at": 423.095,
    "dur": 2.55,
    "kind": "full",
    "img": "ford",
@@ -2751,7 +2746,7 @@
    "side": "R"
   },
   {
-   "at": 427.625,
+   "at": 427.375,
    "dur": 3.542,
    "nobub": true,
    "kind": "full",
@@ -2761,7 +2756,7 @@
    "tone": "amber"
   },
   {
-   "at": 431.167,
+   "at": 430.917,
    "dur": 4.417,
    "nobub": true,
    "kind": "full",
@@ -2771,7 +2766,7 @@
    "tone": "teal"
   },
   {
-   "at": 437.2,
+   "at": 436.95,
    "dur": 2.78,
    "kind": "full",
    "img": "crowd",
@@ -2781,13 +2776,13 @@
    "side": "R"
   },
   {
-   "at": 440.227,
+   "at": 439.977,
    "dur": 1.6,
    "kind": "quote",
    "by": "SAWAL"
   },
   {
-   "at": 442.0,
+   "at": 441.75,
    "dur": 3.042,
    "nobub": true,
    "kind": "full",
@@ -2797,7 +2792,7 @@
    "tone": "teal"
   },
   {
-   "at": 445.042,
+   "at": 444.792,
    "dur": 3.041,
    "nobub": true,
    "kind": "full",
@@ -2807,7 +2802,7 @@
    "tone": "amber"
   },
   {
-   "at": 448.083,
+   "at": 447.833,
    "dur": 2.792,
    "nobub": true,
    "kind": "full",
@@ -2817,7 +2812,7 @@
    "tone": "teal"
   },
   {
-   "at": 450.875,
+   "at": 450.625,
    "dur": 2.11,
    "kind": "full",
    "img": "alley",
@@ -2827,7 +2822,7 @@
    "side": "R"
   },
   {
-   "at": 453.025,
+   "at": 452.775,
    "dur": 3.194,
    "kind": "full",
    "img": "stars",
@@ -2838,7 +2833,7 @@
    "nobub": true
   },
   {
-   "at": 456.219,
+   "at": 455.969,
    "dur": 2.989,
    "kind": "full",
    "img": "psg",
@@ -2849,7 +2844,7 @@
    "nobub": true
   },
   {
-   "at": 459.252,
+   "at": 459.002,
    "dur": 2.831,
    "kind": "full",
    "img": "badshahi",
@@ -2859,14 +2854,14 @@
    "side": "R"
   },
   {
-   "at": 465.334,
+   "at": 465.084,
    "dur": 1.15,
    "kind": "chapter",
    "num": "07",
    "title": "Aakhri khwab"
   },
   {
-   "at": 466.744,
+   "at": 466.494,
    "dur": 0.721,
    "kind": "minimap",
    "lon": -78.88,
@@ -2875,7 +2870,7 @@
    "speed": 160
   },
   {
-   "at": 467.465,
+   "at": 467.215,
    "dur": 3.847,
    "kind": "full",
    "img": "hospicebed",
@@ -2885,7 +2880,7 @@
    "side": "L"
   },
   {
-   "at": 471.512,
+   "at": 471.262,
    "dur": 2.857,
    "kind": "side",
    "side": "R",
@@ -2899,7 +2894,7 @@
    "icon": "brain"
   },
   {
-   "at": 478.542,
+   "at": 478.292,
    "dur": 2.542,
    "nobub": true,
    "kind": "full",
@@ -2909,7 +2904,7 @@
    "tone": "amber"
   },
   {
-   "at": 483.12,
+   "at": 482.87,
    "dur": 4.09,
    "kind": "pct",
    "title": "AAKHRI DINON KE KHWAB",
@@ -2926,11 +2921,11 @@
    "sub": "Mukhtalif studies ko mila kar · taqreeban",
    "tone": "amber",
    "cellsAt": [
-    483.12
+    482.87
    ]
   },
   {
-   "at": 487.63,
+   "at": 487.38,
    "dur": 4.011,
    "kind": "full",
    "img": "album",
@@ -2940,7 +2935,7 @@
    "side": "L"
   },
   {
-   "at": 492.151,
+   "at": 491.901,
    "dur": 3.807,
    "kind": "paper",
    "title": "End-of-life dreams and visions: a longitudinal study of hospice patients' experiences",
@@ -2952,11 +2947,11 @@
    ],
    "tone": "teal",
    "cellsAt": [
-    494.258
+    494.008
    ]
   },
   {
-   "at": 496.541,
+   "at": 496.291,
    "dur": 2.626,
    "kind": "pct",
    "title": "KHWAB KA ASAR",
@@ -2975,25 +2970,25 @@
    "sub": "Ek study ke mutabiq · taqreeban",
    "tone": "teal",
    "cellsAt": [
-    496.541,
-    497.001
+    496.291,
+    496.751
    ]
   },
   {
-   "at": 501.533,
+   "at": 501.283,
    "dur": 2.695,
    "kind": "quote",
    "by": "KHAMOSH AAWAZ"
   },
   {
-   "at": 507.225,
+   "at": 506.975,
    "dur": 1.15,
    "kind": "chapter",
    "num": "08",
    "title": "Aankhon ka jawab"
   },
   {
-   "at": 509.042,
+   "at": 508.792,
    "dur": 2.264,
    "kind": "full",
    "img": "psg1",
@@ -3003,7 +2998,7 @@
    "side": "R"
   },
   {
-   "at": 511.655,
+   "at": 511.405,
    "dur": 1.76,
    "kind": "cnslam",
    "lines": [
@@ -3015,7 +3010,7 @@
    "label": "08"
   },
   {
-   "at": 513.696,
+   "at": 513.446,
    "dur": 1.82,
    "kind": "full",
    "img": "lock",
@@ -3025,7 +3020,7 @@
    "side": "L"
   },
   {
-   "at": 517.666,
+   "at": 517.416,
    "dur": 2.92,
    "kind": "full",
    "img": "psg2",
@@ -3036,21 +3031,21 @@
    "nobub": true
   },
   {
-   "at": 520.586,
+   "at": 520.336,
    "dur": 4.267,
    "kind": "eog",
    "title": "BAND PALKON KE PEECHE",
    "hi": "2",
    "nobub": true,
    "cellsAt": [
-    522.566,
-    523.006,
-    523.446,
-    523.886
+    522.316,
+    522.756,
+    523.196,
+    523.636
    ]
   },
   {
-   "at": 524.853,
+   "at": 524.603,
    "dur": 1.522,
    "kind": "cnslam",
    "lines": [
@@ -3063,7 +3058,7 @@
    "nobub": true
   },
   {
-   "at": 526.375,
+   "at": 526.125,
    "dur": 2.167,
    "kind": "dots",
    "title": "36 MEIN SE SIRF 6",
@@ -3071,11 +3066,11 @@
    "n1": 6,
    "sub": "Konkoly aur saathi, Current Biology 2021",
    "cellsAt": [
-    527.283
+    527.033
    ]
   },
   {
-   "at": 528.543,
+   "at": 528.293,
    "dur": 2.998,
    "kind": "pct",
    "title": "SAHI JAWAB",
@@ -3092,11 +3087,11 @@
    "sub": "Konkoly aur saathi, 2021 · taqreeban",
    "tone": "amber",
    "cellsAt": [
-    529.903
+    529.653
    ]
   },
   {
-   "at": 534.375,
+   "at": 534.125,
    "dur": 2.5,
    "kind": "fact",
    "label": "SABOOT",
@@ -3104,13 +3099,13 @@
    "hi": "EK HOSH ZINDA"
   },
   {
-   "at": 536.908,
+   "at": 536.658,
    "dur": 2.183,
    "kind": "freeze",
    "title": "SUNTA. SOCHTA. JAWAB DETA."
   },
   {
-   "at": 541.288,
+   "at": 541.038,
    "dur": 1.66,
    "kind": "full",
    "img": "lions",
@@ -3120,7 +3115,7 @@
    "side": "R"
   },
   {
-   "at": 543.108,
+   "at": 542.858,
    "dur": 1.37,
    "kind": "full",
    "img": "album",
@@ -3130,7 +3125,7 @@
    "side": "L"
   },
   {
-   "at": 544.541,
+   "at": 544.291,
    "dur": 1.37,
    "kind": "full",
    "img": "stars",
@@ -3140,8 +3135,8 @@
    "side": "R"
   },
   {
-   "at": 545.975,
-   "dur": 3.313,
+   "at": 545.667,
+   "dur": 3.038,
    "kind": "full",
    "img": "pillow",
    "title": "Aaj raat",
@@ -3150,7 +3145,7 @@
    "side": "L"
   },
   {
-   "at": 551.086,
+   "at": 550.503,
    "dur": 2.53,
    "kind": "full",
    "img": "starry",
@@ -3160,8 +3155,8 @@
    "side": "R"
   },
   {
-   "at": 553.673,
-   "dur": 2.817,
+   "at": 553.09,
+   "dur": 2.816,
    "kind": "full",
    "img": "fogtree",
    "title": "Bichhre hue milte hain",
@@ -3170,13 +3165,13 @@
    "side": "L"
   },
   {
-   "at": 559.385,
+   "at": 558.801,
    "dur": 1.915,
    "kind": "quote",
    "by": "AAKHRI BAAT"
   },
   {
-   "at": 563.405,
+   "at": 562.821,
    "dur": 3.0,
    "kind": "sub"
   }
@@ -3205,13 +3200,13 @@
   352.583,
   389.494,
   407.866,
-  463.532,
-  475.654,
-  500.093,
-  532.875,
-  539.708,
-  559.385,
-  568.273
+  463.282,
+  475.404,
+  499.843,
+  532.625,
+  539.458,
+  558.801,
+  567.69
  ],
  "leaks": [
   1.178,
@@ -3278,35 +3273,35 @@
   401.213,
   405.125,
   411.35,
-  416.526,
-  423.345,
-  427.625,
-  431.167,
-  437.2,
-  442.0,
-  445.042,
-  448.083,
-  450.875,
-  453.025,
-  456.219,
-  459.252,
-  467.465,
-  478.542,
-  487.63,
-  509.042,
-  513.696,
-  517.666,
-  541.288,
-  543.108,
-  544.541,
-  545.975,
-  551.086,
-  553.673
+  416.375,
+  423.095,
+  427.375,
+  430.917,
+  436.95,
+  441.75,
+  444.792,
+  447.833,
+  450.625,
+  452.775,
+  455.969,
+  459.002,
+  467.215,
+  478.292,
+  487.38,
+  508.792,
+  513.446,
+  517.416,
+  541.038,
+  542.858,
+  544.291,
+  545.667,
+  550.503,
+  553.09
  ],
  "flashes": [
   10.875,
   98.054,
-  511.655
+  511.405
  ],
  "dips": [],
  "sfx": [
@@ -4086,302 +4081,302 @@
    0.3
   ],
   [
-   416.276,
+   416.125,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   421.25,
+   421.0,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   421.33,
+   421.08,
    "click/select-click.mp3",
    0.4
   ],
   [
-   423.095,
+   422.845,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   427.375,
+   427.125,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   430.917,
+   430.667,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   436.95,
+   436.7,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   440.227,
+   439.977,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   441.75,
+   441.5,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   444.792,
+   444.542,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   447.833,
+   447.583,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   450.625,
+   450.375,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   452.775,
+   452.525,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   455.969,
+   455.719,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   459.002,
+   458.752,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   463.532,
+   463.282,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
   [
-   465.334,
+   465.084,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   467.215,
+   466.965,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   472.112,
+   471.862,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   478.292,
+   478.042,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   483.12,
+   482.87,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   483.12,
+   482.87,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   487.38,
+   487.13,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   492.151,
+   491.901,
    "whoosh/air-woosh.mp3",
    0.28
   ],
   [
-   494.258,
+   494.008,
    "slide/tech-transition-slide.mp3",
    0.22
   ],
   [
-   496.541,
+   496.291,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   496.541,
+   496.291,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   497.001,
+   496.751,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   501.533,
+   501.283,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   507.225,
+   506.975,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   508.792,
+   508.542,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   511.625,
+   511.375,
    "impact/hard-horror-hit.mp3",
    0.4
   ],
   [
-   511.655,
+   511.405,
    "camera/camera-shutter.mp3",
    0.3
   ],
   [
-   513.446,
+   513.196,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   517.416,
+   517.166,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   520.586,
+   520.336,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   522.566,
+   522.316,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   523.006,
+   522.756,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   523.446,
+   523.196,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   523.886,
+   523.636,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   524.823,
+   524.573,
    "impact/hard-horror-hit.mp3",
    0.4
   ],
   [
-   524.853,
+   524.603,
    "camera/camera-shutter.mp3",
    0.3
   ],
   [
-   526.375,
+   526.125,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   527.283,
+   527.033,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   528.543,
+   528.293,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   529.903,
+   529.653,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   532.875,
+   532.625,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
   [
-   534.375,
+   534.125,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   534.455,
+   534.205,
    "click/select-click.mp3",
    0.4
   ],
   [
-   536.878,
+   536.628,
    "impact/short-bass-hit.mp3",
    0.45
   ],
   [
-   536.908,
+   536.658,
    "camera/camera-shutter.mp3",
    0.3
   ],
   [
-   541.038,
+   540.788,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   542.858,
+   542.608,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   544.291,
+   544.041,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   545.725,
+   545.417,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   550.836,
+   550.253,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   553.423,
+   552.84,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   559.385,
+   558.801,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   563.9549999999999,
+   563.371,
    "click/classic-click.mp3",
    0.4
   ],
   [
-   568.273,
+   567.69,
    "impact/quick-zoom-impact.mp3",
    0.16
   ]
@@ -4498,19 +4493,19 @@
   },
   {
    "at": 399.793,
-   "dur": 65.541,
+   "dur": 65.291,
    "file": "mystery-fragments-of-bangkok.mp3",
    "vol": 0.07
   },
   {
-   "at": 465.334,
+   "at": 465.084,
    "dur": 41.891,
    "file": "sad-fallen.mp3",
    "vol": 0.08
   },
   {
-   "at": 507.225,
-   "dur": 61.775,
+   "at": 506.975,
+   "dur": 61.441,
    "file": "dreamy-feedback-dreams.mp3",
    "vol": 0.08
   }
@@ -4626,47 +4621,47 @@
    "zoom"
   ],
   [
-   458.459,
+   458.209,
    "fade"
   ],
   [
-   473.042,
+   472.792,
    "zoom"
   ],
   [
-   489.0,
+   488.75,
    "iris"
   ],
   [
-   503.458,
+   503.208,
    "flash"
   ],
   [
-   503.458,
+   503.208,
    "spin"
   ],
   [
-   510.666,
+   510.416,
    "fade"
   ],
   [
-   525.333,
+   525.083,
    "zoom"
   ],
   [
-   532.875,
+   532.625,
    "push"
   ],
   [
-   539.708,
+   539.458,
    "fade"
   ],
   [
-   547.125,
+   546.541,
    "whip"
   ],
   [
-   561.875,
+   561.291,
    "defocus"
   ]
  ]

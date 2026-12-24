@@ -593,6 +593,7 @@ const StageC: React.FC<{ ev: Ev }> = ({ ev }) => {
 const BigCutaway: React.FC<{ ev: Ev }> = ({ ev }) => {
   const f = useCurrentFrame();
   const low = /^(mx_|psg|eegcap|lincoln|lamon|jouvet|album|oldhands|lions|scared|fist|gypsy|falling|labmice|lab_|boy_|sleeper|paralysed|punch|reunion|hospice|doctor|phone|flying|running|caveman|shadow|cat|freud|nightmare|mouse|dream|wh_|newborn|nurse|two_cribs|spinyrat|whiptail|macaque|mouse|celegans|volvox|schizo|tetra|school|mother|en_|gd_|of_|ym_|dz_exam)/.test(ev.img ?? ""); // chehra na chhupe
+  const bub = (ev as { nobub?: boolean }).nobub ? null : ev.side ?? "R"; // gola title ko na chhupaye
   const col = toneC(ev.tone);
   const txt = interpolate(f, [3, 16], [0, 1], { ...clamp, easing: easeOut });
   return (
@@ -600,13 +601,13 @@ const BigCutaway: React.FC<{ ev: Ev }> = ({ ev }) => {
       {ev.img ? <ImgPlate img={ev.img} /> : ev.icon === "sun" ? <SunPlate /> : <GridBg tone={col} seed={ev.title ?? "d"} />}
       {ev.img ? <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 70%)", opacity: low ? 0.35 : 1 }} /> : null}
       {low && !ev.img?.startsWith("mx_") ? <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.6) 32%, rgba(0,0,0,0) 62%)" }} /> : null}
-      <AbsoluteFill style={{ alignItems: "center", justifyContent: low ? "flex-end" : "center", paddingBottom: low ? 178 : 0, textAlign: "center" }}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: low ? "flex-end" : "center", paddingBottom: low ? 178 : 0, paddingLeft: low && bub === "L" ? 290 : 0, paddingRight: low && bub === "R" ? 290 : 0, textAlign: "center" }}>
         {ev.icon && ev.icon !== "sun" && !ev.img ? (
           <div style={{ marginBottom: 20, transform: `scale(${spring({ frame: f, fps: V1219_FPS, config: { damping: 12 } })})` }}>
             <Icon name={ev.icon} color={col} size={150} />
           </div>
         ) : null}
-        <div style={{ ...cond, fontSize: low ? 78 : 120, lineHeight: 0.95, color: ev.icon === "sun" && !ev.img ? "#1b1206" : P.white, textShadow: ev.img ? "0 6px 24px #000" : undefined, letterSpacing: 6 * txt, opacity: txt, textTransform: "uppercase", maxWidth: 1100 }}>{ev.title}</div>
+        <div style={{ ...cond, fontSize: low ? 78 : 120, lineHeight: 0.95, color: ev.icon === "sun" && !ev.img ? "#1b1206" : P.white, textShadow: ev.img ? "0 6px 24px #000" : undefined, letterSpacing: 6 * txt, opacity: txt, textTransform: "uppercase", maxWidth: low && bub ? 940 : 1100 }}>{ev.title}</div>
         {ev.sub ? (
           <div style={{ marginTop: 22, background: col, color: "#000", ...cond, fontSize: 32, padding: "6px 20px", clipPath: `inset(0 ${(1 - interpolate(f, [12, 22], [0, 1], clamp)) * 100}% 0 0)` }}>{ev.sub}</div>
         ) : null}
