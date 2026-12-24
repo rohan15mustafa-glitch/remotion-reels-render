@@ -40,6 +40,8 @@ class Studio:
         for o in s.objs:
             o["k"]=name
             if any(f in o.name for f in d.get("hide",())):o.hide_render=True
+            cn=" ".join(c.name.lower() for c in o.users_collection)
+            if any(w in cn for w in("viewport","widget","helper","wgt")) or any(w in o.name.lower() for w in("viewport","nomask","wgt-")):o.hide_render=True;print("CHHUPA",o.name)
             if o.type=="ARMATURE" and o is not s.arm:o.hide_render=True
             if o.type=="MESH" and o.name.startswith(("WGT","VIS","GEO-") ) and "WGT" in o.name:o.hide_render=True
         s.arm["kirdar"]=name;s.arm["studio"]=name;s.arm.scale=(d.get("scale",1.),)*3
