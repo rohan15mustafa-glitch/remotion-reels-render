@@ -41,7 +41,15 @@ class Studio:
                 t.use_module=True
                 try:exec(compile(t.as_string(),t.name,"exec"),{"__name__":"__main__"});print("SCRIPT chali",t.name)
                 except Exception as e:print("SCRIPT masla",t.name,e)
-        s.objs=[o for o in bpy.data.objects if o not in old];s.arm=next(o for o in s.objs if o.type=="ARMATURE" and o.name.startswith("RIG"))
+        s.objs=[o for o in bpy.data.objects if o not in old];s.arm=max((o for o in s.objs if o.type=="ARMATURE"),key=lambda o:len(o.data.bones))
+        bd=os.path.dirname(os.path.abspath(blend))
+        for im in bpy.data.images:                               # library ke relative raaste theek
+            fp=im.filepath
+            if fp.startswith("//") and not im.packed_file:
+                q=os.path.normpath(os.path.join(bd,fp[2:]))
+                if os.path.exists(q):im.filepath=q
+        for o in s.objs:
+            if "dart" in o.name.lower():o.hide_render=True
         for o in s.objs:
             o["k"]=name
             if any(f in o.name for f in d.get("hide",())):o.hide_render=True

@@ -15,4 +15,7 @@ for n,k in film.CAST.items():
     if hasattr(film,"after_char"):film.after_char(n,c)
     for o in c.objs:o["k"]=n
 if hasattr(film,"after_build"):film.after_build(bpy)
-bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=os.path.join(d,"scene.blend"),compress=True);print("BUILD OK")
+for im in bpy.data.images:
+    if not im.packed_file and im.source=="FILE":
+        try:im.pack()
+        except Exception as e:print("PACK nahi",im.name);bpy.ops.wm.save_as_mainfile(filepath=os.path.join(d,"scene.blend"),compress=True);print("BUILD OK")
