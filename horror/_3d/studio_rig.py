@@ -34,8 +34,13 @@ class Studio:
         s.name,s.d=name,d;old=set(bpy.data.objects)
         with bpy.data.libraries.load(blend,link=False) as (src,dst):
             dst.collections=[c for c in src.collections if c==d.get("coll") or (not d.get("coll") and c.startswith("CH-"))]
-            dst.actions=list(src.actions)
+            dst.actions=list(src.actions);dst.texts=[t for t in src.texts if t.endswith(".py")]
         for c in dst.collections:bpy.context.scene.collection.children.link(c)
+        for t in dst.texts:                                     # kirdar ki apni scripts (aankh ke shader driver waghera)
+            if t and t.name.endswith(".py") and "cloudrig" not in t.name:
+                t.use_module=True
+                try:exec(compile(t.as_string(),t.name,"exec"),{"__name__":"__main__"});print("SCRIPT chali",t.name)
+                except Exception as e:print("SCRIPT masla",t.name,e)
         s.objs=[o for o in bpy.data.objects if o not in old];s.arm=next(o for o in s.objs if o.type=="ARMATURE" and o.name.startswith("RIG"))
         for o in s.objs:
             o["k"]=name

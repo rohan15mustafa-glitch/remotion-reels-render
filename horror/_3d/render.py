@@ -15,6 +15,10 @@ if GPU:                                              # Colab/Kaggle: NVIDIA GPU 
     c.device="GPU";print("GPU",[d_.name for d_ in pr.devices if d_.use])
 c=S.cycles;c.samples=Q["spp"];c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.denoiser="OPENIMAGEDENOISE";c.max_bounces=5;c.diffuse_bounces=3;c.glossy_bounces=2;c.transparent_max_bounces=12;c.sample_clamp_indirect=3;c.caustics_reflective=c.caustics_refractive=False
 S.render.use_persistent_data=True;S.render.resolution_x,S.render.resolution_y=Q["res"];S.render.resolution_percentage=50 if test else 100;S.render.image_settings.file_format="PNG";S.view_settings.view_transform="AgX";S.view_settings.look="AgX - Medium High Contrast";S.view_settings.exposure=Q.get("exposure",0)
+for t in bpy.data.texts:                             # kirdar scripts (driver functions) har job mein
+    if t.name.endswith(".py") and "cloudrig" not in t.name and t.use_module:
+        try:exec(compile(t.as_string(),t.name,"exec"),{"__name__":"__main__"})
+        except Exception as e:print("SCRIPT masla",t.name,e)
 tot=0
 for o in bpy.data.objects:                           # memory: subsurf/baal halke
     for m in o.modifiers:
