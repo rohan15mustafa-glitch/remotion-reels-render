@@ -20,6 +20,6 @@ jobs:
       - name: Kirdar
         run: |
           mkdir -p out
-          for c in ${{ inputs.chars }}; do n=${c%%/*}; python3 horror/_3d/studio.py $c rigs/$n; for f in $(find rigs/$n -name "*.blend" | head -3); do ~/b52/blender -b --python-exit-code 1 -P horror/_3d/probe_rigs.py -- "$f" "${n}_$(basename "$f" .blend)" out 2>&1 | grep -vE "^Fra:|Remaining" | tail -15; done; done
+          for c in ${{ inputs.chars }}; do n=${c%%/*}; python3 horror/_3d/studio.py $c rigs/$n; find rigs/$n -name "*.blend" | head -3 | while IFS= read -r f; do ~/b52/blender -b -P horror/_3d/probe_rigs.py -- "$f" "$n" out 2>&1 | grep -vE "^Fra:|Remaining" | tail -8; done; done
           du -sh rigs/*; find rigs -maxdepth 3 | head -60
       - { uses: actions/upload-artifact@v4, with: { name: probe, path: out/, retention-days: 3 } }
