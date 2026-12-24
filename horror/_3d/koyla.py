@@ -5,7 +5,7 @@ try:
 except ImportError:np=None
 SEAT=dict(d=(-.42,.05),a=(.42,.05),p=(0.,.95))
 CAST=dict(
- rida=dict(studio="rain",slug="rain/v4",coll="CH-rain",face=dict(jaw=("MSTR-Jaw","X",16))),
+ rida=dict(studio="rain",slug="rain/v4",coll="CH-rain",hide=["eye_dots"],face=dict(jaw=("MSTR-Jaw","X",16))),
  saad=dict(studio="snow",slug="snow/v5",face=dict(neutral="Mouth Default",poses={"aa":"Mouth Openfrown","sm":"Mouth Opensmile","E":"Mouth Teethsmile","O":"Mouth Oo","U":"Mouth Uu","F":"Mouth Ff","P":"Mouth Compressed","nar":"Mouth Narrow","blink":"Eyemask Closed","fear":"Eyemask Scared","eyedef":"Eyemask Default","fist":"Hand Fist","relax":"Hand Relaxed"})),
  raza=dict(studio="rex",slug="rex/v1",face=dict(neutral="mouth_default",poses={"aa":"phon_AA","E":"phon_EE","O":"phon_OO","U":"phon_UU","F":"phon_FF","P":"phon_MM","L":"phon_LL","sm":"mouth_smile2","blink":"fm_closed_eyes","fear":"fm_scared","fist":"hand_fist"})),
  baba=dict(studio="einar",slug="einar/v1",face=dict(neutral="Face_default",poses={"blink":"Face_eyes_closed","fear":"Face_scared","angry":"Face_angry","sad":"Face_sad1","squint":"Face_squint"},jaw=("Jaw","X",14))),
