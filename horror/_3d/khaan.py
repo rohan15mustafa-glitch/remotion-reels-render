@@ -113,6 +113,10 @@ def sarak(L=600,mat=None,side=None,trees=()):
     for p in me.polygons:p.use_smooth=True
     base={}
     for i,(nm,x,y,s,f) in enumerate(trees):
+        if nm.startswith("pine") and nm+"_col" not in bpy.data.collections:
+            col=bpy.data.collections.new(nm+"_col");col.objects.link(pine(nm,int(nm[-1]) if nm[-1].isdigit() else 1))
+        if nm+"_col" in bpy.data.collections:
+            e=bpy.data.objects.new(f"darakht{i}",None);bpy.context.collection.objects.link(e);e.instance_type="COLLECTION";e.instance_collection=bpy.data.collections[nm+"_col"];e.location=(x,y,0);e.scale=(s,)*3;e.rotation_euler=(0,0,math.radians(f));e.parent=w;continue
         if nm not in base:
             b=mahol.prop(nm,(0,0,-200),0,h=1.,tag=f"asal_{nm}");b.hide_render=True;base[nm]=b
             for c in b.children_recursive:c.hide_render=True
@@ -126,3 +130,22 @@ def sarak(L=600,mat=None,side=None,trees=()):
 def hdri(name,strength=1.,rot=0.):
     W=bpy.data.worlds.new("hdri");bpy.context.scene.world=W;W.use_nodes=True;N,K=W.node_tree.nodes,W.node_tree.links;e=N.new("ShaderNodeTexEnvironment");e.image=bpy.data.images.load(os.path.abspath(f"lib/{name}.hdr"))
     m=N.new("ShaderNodeMapping");m.inputs["Rotation"].default_value=(0,0,rot);tc=N.new("ShaderNodeTexCoord");K.new(tc.outputs["Generated"],m.inputs[0]);K.new(m.outputs[0],e.inputs[0]);K.new(e.outputs[0],N["Background"].inputs[0]);N["Background"].inputs[1].default_value=strength
+
+def pine(name,seed=1):
+    """Pixar jaisa halka cheel ka darakht (1m ooncha, scale se bara): tana + 5 tah wale kone"""
+    rng=np.random.default_rng(seed);bm=bmesh.new()
+    v=bmesh.ops.create_cone(bm,cap_ends=True,segments=8,radius1=.035,radius2=.02,depth=.35)["verts"]
+    for q in v:q.co.z+=.175
+    lv=[]
+    for k in range(5):
+        r=.30-.05*k+rng.uniform(-.02,.02);z=.22+.15*k;g=bmesh.ops.create_cone(bm,cap_ends=True,segments=14,radius1=r,radius2=.0,depth=.32-.02*k)["verts"]
+        for q in g:
+            a=math.atan2(q.co.y,q.co.x);w=1+.12*math.sin(a*7+k*2)+rng.uniform(-.04,.04);q.co.x*=w;q.co.y*=w;q.co.z+=z+.16
+        lv+=g
+    me=bpy.data.meshes.new(name);bm.to_mesh(me);bm.free();o=bpy.data.objects.new(name,me)
+    tr=plain(name+"_tana",(.18,.11,.07),.8);lf=plain(name+"_patte",(.06,.16,.08) if seed%2 else (.08,.19,.09),.75)
+    me.materials.append(tr);me.materials.append(lf)
+    for p in me.polygons:
+        p.use_smooth=True;p.material_index=1 if p.center.z>.2 else 0
+    m=o.modifiers.new("b","BEVEL");m.width=.01;m.segments=2
+    return o
