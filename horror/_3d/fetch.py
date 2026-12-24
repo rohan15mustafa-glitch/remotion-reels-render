@@ -12,7 +12,7 @@ def get(u,p=None):
         except Exception as e:
             err=e;time.sleep(2+3*k)
     raise SystemExit(f"{u}: {err}")
-src=open(os.path.join(d,"film.py"),encoding="utf-8").read()
+src=open(os.path.join(d,"film.py"),encoding="utf-8").read()+open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"koyla.py"),encoding="utf-8").read()
 for c in sorted(set(re.findall(r"['\"](\d{2,3}_\d{2})['\"]",src))):
     p=f"{L}/{c}.bvh"
     if not os.path.exists(p):get(f"https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/{int(c.split('_')[0]):03d}/{c}.bvh",p)
