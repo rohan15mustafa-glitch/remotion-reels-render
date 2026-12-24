@@ -1,6 +1,11 @@
 """KOYLA KHAAN - Part 1: Andar. Hissa 1 (0:00-1:04). Kirdar: Rida (RAIN), Saad (SNOW), Raza (REX) - Blender Studio CC-BY. Ghoul + Lamba Saya khud bane."""
-import math
-DUR=64.5
+import math,json,os
+try:
+    _L={l["id"]:l for l in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"data.json"),encoding="utf-8"))["lines"]};DUR=round(_L["r2"]["t1"]+1.3,2)
+except Exception:_L=None;DUR=72.
+def T(L=None):
+    """waqt aawaz se: jhatka, title ka khatma"""
+    L=L or _L;jh=L["n2"]["t1"]+.35;return dict(jh=jh,te=jh+4.6)
 QUALITY=dict(res=(1280,720),spp=24,exposure=0.)
 MODELS=["dead_tree_trunk","dead_tree_trunk_02","dead_quiver_trunk"]
 TEXTURES=["rock_wall_08","dark_rock","worn_planks","rusty_metal_02","worn_asphalt","rocky_terrain","brown_leather"]
@@ -12,17 +17,16 @@ CAST=dict(
  raza=dict(studio="rex",slug="rex/v1",face=dict(neutral="mouth_default",poses={"aa":"phon_AA","E":"phon_EE","O":"phon_OO","U":"phon_UU","F":"phon_FF","P":"phon_MM","L":"phon_LL","sm":"mouth_smile2","blink":"fm_closed_eyes","fear":"fm_scared","fist":"hand_fist"})),
  ghoul=dict(ghoul=True),
  saya=dict(saya=True,h=2.7))
-VOICES=dict(nar=("hi-IN-MadhurNeural","-6%","-6Hz"),rida=("ur-PK-UzmaNeural","+0%","+0Hz"),saad=("ur-PK-AsadNeural","+6%","+2Hz"),raza=("ur-IN-SalmanNeural","+8%","-2Hz"))
+VOICES=dict(nar=("hi-IN-MadhurNeural","+3%","-6Hz"),rida=("ur-PK-UzmaNeural","+0%","+0Hz"),saad=("ur-PK-AsadNeural","+6%","+2Hz"),raza=("ur-IN-SalmanNeural","+8%","-2Hz"))
 CAPCOL=dict(nar=(235,235,235),rida=(255,215,170),saad=(170,225,255),raza=(255,190,120))
 LINES=[
  dict(id="n1",who="nar",at=.4,tts="ज़मीन से तीन सौ फ़ुट नीचे, टॉर्च की रोशनी सिर्फ़ तीन क़दम तक जाती थी। और उस तीसरे क़दम पर... कोई खड़ा था।",ro="Zameen se teen sau foot neeche, torch ki roshni sirf teen qadam tak jaati thi. Aur us teesre qadam par... koi khara tha."),
- dict(id="r1",who="rida",at=7.3,tts="سعد... سانس مت لینا۔ وہ سانس سنتا ہے۔",ro="Saad... saans mat lena. Woh saans sunta hai.",fx="sargoshi",gain=1.15),
- dict(id="n2",who="nar",at=14.2,tts="फिर अँधेरे में एक आँख खुली। फटी हुई। नारंगी। और वो हमारे बिल्कुल क़रीब थी।",ro="Phir andhere mein ek aankh khuli. Phati hui. Narangi. Aur woh hamare bilkul qareeb thi."),
- dict(id="n3",who="nar",at=24.6,tts="तीन दिन पहले, सब कुछ एक मज़ाक़ था। साद का छोटा सा यूट्यूब चैनल था, नाम था, बंद जगह। और उस चैनल को एक बड़ी वीडियो चाहिए थी।",ro="Teen din pehle, sab kuch ek mazaaq tha. Saad ka chhota sa YouTube channel tha, naam tha 'Band Jagah'. Aur us channel ko ek bari video chahiye thi."),
- dict(id="s1",who="saad",at=36.3,tts="دوستو! آج ہم جا رہے ہیں کالی دھار کی اس کان میں، جو چالیس سال سے بند ہے۔ لوگ کہتے ہیں، اندر جو گیا، واپس نہیں آیا۔",ro="Doston! Aaj hum ja rahe hain Kalidhar ki us khaan mein jo chalees saal se band hai. Log kehte hain andar jo gaya, wapas nahi aaya."),
- dict(id="z1",who="raza",at=46.3,tts="واپس کیسے نہیں آیا؟ میں تو گیا بھی، اور بیٹ کے ساتھ واپس بھی آؤں گا۔ بھوت کا سکسر!",ro="Wapas kaise nahi aaya? Main to gaya bhi aur bat ke saath wapas bhi aaunga. Bhoot ka sixer!"),
- dict(id="r2",who="rida",at=54.3,tts="رضا، بیٹ نیچے کرو۔ اور سعد، یہ کان بھوت کی وجہ سے نہیں، گیس کی وجہ سے بند ہوئی تھی۔ میں نے پڑھا ہے۔",ro="Raza, bat neeche karo. Aur Saad, yeh khaan bhoot ki wajah se nahi, gaas ki wajah se band hui thi. Maine parha hai.")]
-JH=18.55
+ dict(id="r1",who="rida",at=None,gap=0.25,tts="سعد... سانس مت لینا۔ وہ سانس سنتا ہے۔",ro="Saad... saans mat lena. Woh saans sunta hai.",fx="sargoshi",gain=1.15),
+ dict(id="n2",who="nar",at=None,gap=1.9,tts="फिर अँधेरे में एक आँख खुली। फटी हुई। नारंगी। और वो हमारे बिल्कुल क़रीब थी।",ro="Phir andhere mein ek aankh khuli. Phati hui. Narangi. Aur woh hamare bilkul qareeb thi."),
+ dict(id="n3",who="nar",at=None,gap=5.2,tts="तीन दिन पहले, सब कुछ एक मज़ाक़ था। साद का छोटा सा यूट्यूब चैनल था, नाम था, बंद जगह। और उस चैनल को एक बड़ी वीडियो चाहिए थी।",ro="Teen din pehle, sab kuch ek mazaaq tha. Saad ka chhota sa YouTube channel tha, naam tha 'Band Jagah'. Aur us channel ko ek bari video chahiye thi."),
+ dict(id="s1",who="saad",at=None,gap=0.3,tts="دوستو! آج ہم جا رہے ہیں کالی دھار کی اس کان میں، جو چالیس سال سے بند ہے۔ لوگ کہتے ہیں، اندر جو گیا، واپس نہیں آیا۔",ro="Doston! Aaj hum ja rahe hain Kalidhar ki us khaan mein jo chalees saal se band hai. Log kehte hain andar jo gaya, wapas nahi aaya."),
+ dict(id="z1",who="raza",at=None,gap=0.35,tts="واپس کیسے نہیں آیا؟ میں تو گیا بھی، اور بیٹ کے ساتھ واپس بھی آؤں گا۔ بھوت کا سکسر!",ro="Wapas kaise nahi aaya? Main to gaya bhi aur bat ke saath wapas bhi aaunga. Bhoot ka sixer!"),
+ dict(id="r2",who="rida",at=None,gap=0.35,tts="رضا، بیٹ نیچے کرو۔ اور سعد، یہ کان بھوت کی وجہ سے نہیں، گیس کی وجہ سے بند ہوئی تھی۔ میں نے پڑھا ہے۔",ro="Raza, bat neeche karo. Aur Saad, yeh khaan bhoot ki wajah se nahi, gaas ki wajah se band hui thi. Maine parha hai.")]
 SITLEG=dict(Left=((0,-1,-.08),(0,-.3,-1)),Right=((0,-1,-.08),(0,-.3,-1)))
 WHEEL=dict(Right=((.05,-.62,-.78),(.35,-.93,.1)),Left=((-.05,-.62,-.78),(-.35,-.93,.1)))
 TORCH=((-.15,-.75,-.64),(-.05,-1,.05))
@@ -31,26 +35,26 @@ def sit(n,clip="137_28",t0=1.,**k):
 def shots(L):
     return [
  # --- jhalak: surang
- dict(t=(0,7.0),act=dict(rida=dict(clip="77_28",t0=1.,speed=.55,at=(0,6.),face=0,travel=.55,arms=dict(Right=TORCH),look=lambda t,p:(0,-2,1.3),expr=dict(fear=.6)),saad=dict(clip="77_28",t0=2.,speed=.55,at=(.55,7.),face=0,travel=.55,expr=dict(fear=.7))),
+ dict(t=(0,L["r1"]["t0"]-.2),act=dict(rida=dict(clip="77_28",t0=1.,speed=.55,at=(0,6.),face=0,travel=.55,arms=dict(Right=TORCH),look=lambda t,p:(0,-2,1.3),expr=dict(fear=.6)),saad=dict(clip="77_28",t0=2.,speed=.55,at=(.55,7.),face=0,travel=.55,expr=dict(fear=.7))),
    set="surang",cam=dict(on="rida",pos=((.32,.62,.12),(.3,.5,.1)),to=((-.05,-3,-.25),(-.05,-3,-.3)),lens=28,f=2.8)),
- dict(t=(7.0,12.0),act=dict(rida=dict(clip="137_28",t0=1.,at=(-.2,3.4),face=-8,travel=0,arms=dict(Right=((-.2,-.5,-.85),(-.1,-.95,-.3))),look=lambda t,p:(.6,2.2,1.55),lookw=.6,gaze=(.6,0),expr=dict(fear=.8)),
+ dict(t=(L["r1"]["t0"]-.2,L["r1"]["t1"]+.3),act=dict(rida=dict(clip="137_28",t0=1.,at=(-.2,3.4),face=-8,travel=0,arms=dict(Right=((-.2,-.5,-.85),(-.1,-.95,-.3))),look=lambda t,p:(.6,2.2,1.55),lookw=.6,gaze=(.6,0),expr=dict(fear=.8)),
    saad=dict(clip="137_28",t0=3.,at=(.38,3.55),face=10,travel=0,arms=dict(Right=((-.15,-.75,-.4),(.55,-.35,.75))),look=(-.4,2.,1.55),lookw=.5,expr=dict(fear=1.))),
    set="surang",cam=dict(pos=((.1,2.35,1.38),(.1,2.45,1.38)),to=((.08,3.45,1.42),(.08,3.45,1.42)),lens=40,f=2.)),
- dict(t=(12.0,14.0),act=dict(rida=dict(clip="137_28",t0=2.,at=(-.2,3.4),face=0,travel=0,arms=dict(Right=TORCH),noblink=True,expr=dict(fear=1.)),saad=dict(clip="137_28",t0=4.,at=(.38,3.6),face=0,travel=0,expr=dict(fear=1.)),
+ dict(t=(L["r1"]["t1"]+.3,L["n2"]["t0"]+.6),act=dict(rida=dict(clip="137_28",t0=2.,at=(-.2,3.4),face=0,travel=0,arms=dict(Right=TORCH),noblink=True,expr=dict(fear=1.)),saad=dict(clip="137_28",t0=4.,at=(.38,3.6),face=0,travel=0,expr=dict(fear=1.)),
    saya=dict(clip="137_41",t0=1.,at=(.1,-1.4),face=180,travel=0,noblink=True)),
    set="surang",cam=dict(pos=((.0,4.9,1.55),(.0,4.75,1.55)),to=((0,0,1.4),(0,0,1.4)),lens=30,f=4,focus=4.5)),
- dict(t=(14.0,20.0),act=dict(ghoul=dict(clip="104_41",t0=1.,speed=.25,at=(0,1.0),face=0,travel=0,lean=25,curl=(50,50),handscale=1.3,noblink=True,
-   expr=lambda t,p:dict(eyeBlinkLeft=1-min(1,max(0,(t-15.6)/.25)),eyeBlinkRight=1.,jawOpen=1.6*min(1,max(0,(t-17.2)/1.1))**1.5,mouthStretchLeft=.9*min(1,max(0,(t-17.2)/1.)),mouthStretchRight=.9*min(1,max(0,(t-17.2)/1.)),noseSneerLeft=.8,noseSneerRight=.8,browDownLeft=1,browDownRight=1))),
+ dict(t=(L["n2"]["t0"]+.6,T(L)["jh"]+.6),act=dict(ghoul=dict(clip="104_41",t0=1.,speed=.25,at=(0,1.0),face=0,travel=0,lean=25,curl=(50,50),handscale=1.3,noblink=True,
+   expr=lambda t,p:dict(eyeBlinkLeft=1-min(1,max(0,(t-T()["jh"]+4.2)/.25)),eyeBlinkRight=1.,jawOpen=1.6*min(1,max(0,(t-T()["jh"]+1.5)/1.1))**1.5,mouthStretchLeft=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),mouthStretchRight=.9*min(1,max(0,(t-T()["jh"]+1.5)/1.)),noseSneerLeft=.8,noseSneerRight=.8,browDownLeft=1,browDownRight=1))),
    set="surang",cam=dict(on="ghoul",pos=((.06,-.30,.06),(.03,-.22,.02)),to=((.035,0,.06),(.0,0,-.02)),lens=60,f=2.,ease=0)),
- dict(t=(20.0,24.0),act={},set="surang",cam=dict(pos=(0,-3,1.4),to=(0,-12,1.4),lens=35,f=8)),
+ dict(t=(T(L)["jh"]+.6,T(L)["te"]),act={},set="surang",cam=dict(pos=(0,-3,1.4),to=(0,-12,1.4),lens=35,f=8)),
  # --- jeep, din
- dict(t=(24.0,36.0),act=dict(saad=sit("d",arms=WHEEL,expr=dict(sm=.5),look=(-.42,-1.05,1.2),lookw=lambda t,p:.3+.4*(math.sin(t*.9)>0)),rida=sit("a",clip="137_28",t0=5.,look=(2,-3,1.3),lookw=.5),raza=sit("p",clip="137_28",t0=8.,look=(0,-3,1.3),lookw=.3)),
+ dict(t=(T(L)["te"],L["s1"]["t0"]-.1),act=dict(saad=sit("d",arms=WHEEL,expr=dict(sm=.5),look=(-.42,-1.05,1.2),lookw=lambda t,p:.3+.4*(math.sin(t*.9)>0)),rida=sit("a",clip="137_28",t0=5.,look=(2,-3,1.3),lookw=.5),raza=sit("p",clip="137_28",t0=8.,look=(0,-3,1.3),lookw=.3)),
    set="jeep",cam=dict(pos=((-.42,-1.02,1.22),(-.38,-1.0,1.22)),to=((-.42,.05,1.33),(-.3,.05,1.33)),lens=22,f=4,shake=1.5)),
- dict(t=(36.0,46.0),act=dict(saad=sit("d",clip="18_08",t0=2.,arms=dict(Right=WHEEL["Right"]),look=(-.42,-1.05,1.2),lookw=.85,expr=lambda t,p:dict(sm=.6,blink=1. if 41.3<t<41.55 else 0)),rida=sit("a",clip="137_28",t0=5.),raza=sit("p",clip="137_28",t0=8.)),
+ dict(t=(L["s1"]["t0"]-.1,L["z1"]["t0"]-.15),act=dict(saad=sit("d",clip="18_08",t0=2.,arms=dict(Right=WHEEL["Right"]),look=(-.42,-1.05,1.2),lookw=.85,expr=lambda t,p:dict(sm=.6,blink=1. if .45<p<.48 else 0)),rida=sit("a",clip="137_28",t0=5.),raza=sit("p",clip="137_28",t0=8.)),
    set="jeep",cam=dict(pos=((-.42,-1.0,1.22),(-.42,-.95,1.24)),to=((-.42,.05,1.35),(-.42,.05,1.35)),lens=26,f=2.8,shake=1.5)),
- dict(t=(46.0,54.0),act=dict(raza=sit("p",clip="18_10",t0=1.,arms=dict(Right=lambda t,p:((-.3,-.2+.25*math.sin(t*5),.95),(-.1,.1*math.cos(t*5),1.))) if t<49.6 else dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))),look=(0,-1,1.6),expr=dict(sm=1.)),saad=sit("d",arms=WHEEL),rida=sit("a",clip="137_28",t0=5.,look=(0,1,1.4),lookw=.6)),
+ dict(t=(L["z1"]["t0"]-.15,L["r2"]["t0"]-.15),act=dict(raza=sit("p",clip="18_10",t0=1.,arms=lambda t,p:dict(Right=((-.3,-.2+.25*math.sin(t*5),.95),(-.1,.1*math.cos(t*5),1.))) if p<.45 else dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))),look=(0,-1,1.6),expr=dict(sm=1.)),saad=sit("d",arms=WHEEL),rida=sit("a",clip="137_28",t0=5.,look=(0,1,1.4),lookw=.6)),
    set="jeep",cam=dict(pos=((.62,-.35,1.55),(.6,-.3,1.55)),to=((0,1.0,1.4),(0,1.0,1.45)),lens=24,f=2.8,shake=1.5)),
- dict(t=(54.0,DUR+1),act=dict(rida=sit("a",clip="137_28",t0=5.,arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.6,1.05) if p<.35 else (0,1,1.45),lookw=.7),saad=sit("d",arms=WHEEL),raza=sit("p",arms=dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))))),
+ dict(t=(L["r2"]["t0"]-.15,DUR+1),act=dict(rida=sit("a",clip="137_28",t0=5.,arms=dict(Right=((-.25,-.55,-.8),(.35,-.85,.35)),Left=((.25,-.55,-.8),(-.35,-.85,.35))),look=lambda t,p:(.42,-.6,1.05) if p<.35 else (0,1,1.45),lookw=.7),saad=sit("d",arms=WHEEL),raza=sit("p",arms=dict(Right=((-.35,-.4,.55),(-.2,-.6,.75))))),
    set="jeep",cam=dict(pos=((1.25,-.15,1.32),(1.2,-.1,1.32)),to=((.42,.05,1.35),(.42,.05,1.35)),lens=45,f=2.,shake=1.5))]
 def face_w(n,v,t):
     """mocap/lip v (viseme_* aur expr) -> kirdar ke pose wazan"""
@@ -100,7 +104,7 @@ def lights(bpy,R,t,p,s):
     if st=="jeep":
         import khaan
         if not W or W.name!="hdri":khaan.hdri("cloudy_cliffside_road",1.2,0.4)
-        O["duniya"].location.y=(t-24)*13.;[setattr(w,"rotation_euler",(w.rotation_euler[0]-.0,w.rotation_euler[1],w.rotation_euler[2])) for w in []]
+        O["duniya"].location.y=(t-T()["te"])*13.;[setattr(w,"rotation_euler",(w.rotation_euler[0]-.0,w.rotation_euler[1],w.rotation_euler[2])) for w in []]
         O["jeep"].location.z=.012*math.sin(t*9)+.008*math.sin(t*23);O["jeep"].rotation_euler=(.006*math.sin(t*7),.008*math.sin(t*5.3),0)
     else:
         if not W or W.name!="andhera":
@@ -109,11 +113,11 @@ def lights(bpy,R,t,p,s):
         if "rida" in s["act"]:
             X=R["rida"].X;h=Vector(X["RightHand"].tolist());fa=Vector(X["RightForeArm"].tolist());d=(h-fa).normalized()
             fl=1+.05*math.sin(t*31)
-            if 13.2<t<14:fl*=.5+.5*math.sin(t*60)
+            if s["t"][0]>=_L["r1"]["t1"]:fl*=.55+.45*math.sin(t*60)**2
             tl.location=h+d*.12;tl.rotation_euler=(d+Vector((0,0,-.08))).to_track_quat("-Z","Y").to_euler();tl.data.energy=320*fl;tb.location=h+d*.05;tb.rotation_euler=d.to_track_quat("Z","Y").to_euler()
         if "ghoul" in s["act"]:
-            hd=Vector(R["ghoul"].X["Head"].tolist());tl.location=hd+Vector((.15,-1.,-.35));tl.rotation_euler=(hd-tl.location).to_track_quat("-Z","Y").to_euler();tl.data.energy=60*(1 if t<JH else 0)
-        if s["t"][0]>=20:tl.data.energy=0;nl.data.energy=1.5
+            hd=Vector(R["ghoul"].X["Head"].tolist());tl.location=hd+Vector((.15,-1.,-.35));tl.rotation_euler=(hd-tl.location).to_track_quat("-Z","Y").to_euler();tl.data.energy=60*(1 if t<T()["jh"] else 0)
+        if s["t"][0]>=T()["jh"]+.5:tl.data.energy=0;nl.data.energy=1.5
     if st=="jeep":
         b,cp=O["bat"],O["camera_prop"]
         if "raza" in s["act"]:
@@ -121,18 +125,21 @@ def lights(bpy,R,t,p,s):
         if "rida" in s["act"]:
             X=R["rida"].X;cp.location=(Vector(X["RightHand"].tolist())+Vector(X["LeftHand"].tolist()))/2+Vector((0,-.04,.02))
 def titles(t):
-    if 20.3<t<24:
-        a=min(1,(t-20.3)/.4,(24-t)/.35);return [("KOYLA KHAAN",150,.45,a,(40,40,225)),("PART 1: ANDAR",60,.62,a*min(1,max(0,(t-21)/.4)),(220,220,220))]
+    q=T();a0=q["jh"]+.9
+    if a0<t<q["te"]:
+        a=min(1,(t-a0)/.4,(q["te"]-t)/.35);return [("KOYLA KHAAN",150,.45,a,(40,40,225)),("PART 1: ANDAR",60,.62,a*min(1,max(0,(t-a0-.7)/.4)),(220,220,220))]
     return []
 def comp(bpy,S):pass
 def sfx(L):
-    return [(0,"drone",.07),(0,"wind",.05,-.2),*[(x,"step",.16,.1) for x in(.6,1.4,2.2,3.0,3.8,4.6,5.4,6.2)],(7.0,"impact/single-heart-beat",.3),(8.0,"impact/single-heart-beat",.32),(9.0,"impact/single-heart-beat",.34),(10.0,"impact/single-heart-beat",.36),
-     (14.6,"breath",.12),(17.2,"suspense/metallic-sweep-suspense",.15,0,1.3),(JH,"scream",.24),(JH,"impact/hard-horror-hit",.65),(20.3,"impact/deep-heartbeat-impact",.55),(20.3,"impact/big-cinematic-impact",.35)]
-def music(L):return "dark-unforgiven.mp3",.16,((0,0),(.5,.55),(11.8,.55),(12,0),(24,0),(24.6,.5),(DUR-.5,.5),(DUR,0))
-def silence(L):return [(12.0,13.5),(JH-.35,JH-.01)]
-def scares(L):return [(JH,1.)]
+    q=T(L);r1=L["r1"];n2=L["n2"];a0=q["jh"]+.9
+    return [(0,"drone",.07),(0,"wind",.05,-.2),*[(.6+.95*i,"step",.16,.1) for i in range(int((r1["t0"]-1)/.95))],*[(r1["t0"]+i*1.,"impact/single-heart-beat",.3+.02*i) for i in range(5)],
+     (n2["t0"]+.3,"breath",.12),(q["jh"]-1.6,"suspense/metallic-sweep-suspense",.15,0,1.3),(q["jh"],"scream",.24),(q["jh"],"impact/hard-horror-hit",.65),(a0,"impact/deep-heartbeat-impact",.55),(a0,"impact/big-cinematic-impact",.35)]
+def music(L):
+    q=T(L);return "dark-unforgiven.mp3",.16,((0,0),(.5,.55),(L["r1"]["t1"],.55),(L["r1"]["t1"]+.2,0),(q["te"],0),(q["te"]+.5,.5),(71.5,.5),(72,0))
+def silence(L):q=T(L);return [(L["r1"]["t1"]+.3,L["n2"]["t0"]-.1),(q["jh"]-.35,q["jh"]-.01)]
+def scares(L):return [(T(L)["jh"],1.)]
 def fade(t,L):
-    k=min(1,t/.6)
-    if JH+.35<t<24.4:k*=0 if t<20.2 else .0
-    if 24.4<=t<24.9:k*=(t-24.4)/.5
+    q=T(L);k=min(1,t/.6)
+    if q["jh"]+.35<t<q["te"]:k=0.
+    if q["te"]<=t<q["te"]+.5:k*=(t-q["te"])/.5
     return k
