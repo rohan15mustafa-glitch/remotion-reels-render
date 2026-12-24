@@ -21,12 +21,13 @@ jobs:
         with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_3d\nhorror/_fx\npublic/sfx-library\npublic/music" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - { id: c, uses: actions/cache@v4, with: { path: ~/t3d, key: "t3d-full-${{ hashFiles('horror/_3d/install.sh') }}" } }
+      - { id: c, uses: actions/cache/restore@v4, with: { path: ~/t3d, key: "t3d-full-${{ hashFiles('horror/_3d/install.sh') }}" } }
       - name: Tools
         run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1 >/dev/null
           pip install -q numpy scipy edge-tts pillow opencv-python-headless
           bash horror/_3d/install.sh full
+      - { if: "steps.c.outputs.cache-hit != 'true'", uses: actions/cache/save@v4, with: { path: ~/t3d, key: "t3d-full-${{ hashFiles('horror/_3d/install.sh') }}" } }
       - name: Aawaz + harkat + props
         run: python horror/_3d/awaz.py horror/${{ inputs.vid }} && python horror/_3d/fetch.py horror/${{ inputs.vid }}
       - name: Kirdar + set
