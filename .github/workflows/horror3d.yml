@@ -44,7 +44,7 @@ jobs:
           cv2.imwrite("test.jpg",np.vstack([np.hstack(I[i:i+2]) for i in range(0,len(I),2)]),[1,88])
           P
       - { if: "inputs.stills != ''", uses: actions/upload-artifact@v4, with: { name: test, path: test.jpg, retention-days: 3 } }
-      - { if: "inputs.stills == ''", uses: actions/upload-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}/scene.blend\nhorror/${{ inputs.vid }}/data.json\nhorror/${{ inputs.vid }}/mix.flac\nhorror/${{ inputs.vid }}/lib/*.bvh", retention-days: 2, compression-level: 1 } }
+      - { if: "inputs.stills == ''", uses: actions/upload-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}/scene.blend\nhorror/${{ inputs.vid }}/data.json\nhorror/${{ inputs.vid }}/mix.flac\nhorror/${{ inputs.vid }}/lib/*.bvh\nhorror/${{ inputs.vid }}/lib/*.hdr", retention-days: 2, compression-level: 1 } }
       - { id: m, run: "echo idx=$(python -c 'print(list(range(${{ inputs.parts }})))') >> $GITHUB_OUTPUT" }
   render:
     if: inputs.stills == ''
