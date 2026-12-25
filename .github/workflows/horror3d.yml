@@ -7,6 +7,7 @@ on:
       out: { description: "Final file name", required: true }
       stills: { description: "sirf test frames, sec mein (0.5 3 6). Khali = poori video", required: false, default: "" }
       parts: { description: "kitne hisse (max 20)", required: false, default: "10" }
+      reuse: { description: "purane run ki id: sirf jod dobara", required: false, default: "" }
       preview: { description: "1 = jaldi wali halki preview (640x360)", required: false, default: "" }
 permissions:
   contents: write
@@ -15,6 +16,7 @@ env:
   PREVIEW: ${{ inputs.preview }}
 jobs:
   tayyari:
+    if: inputs.reuse == ''
     runs-on: ubuntu-latest
     timeout-minutes: 90
     outputs: { idx: "${{ steps.m.outputs.idx }}" }
@@ -47,7 +49,7 @@ jobs:
       - { if: "inputs.stills == ''", uses: actions/upload-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}/scene.blend\nhorror/${{ inputs.vid }}/data.json\nhorror/${{ inputs.vid }}/mix.flac\nhorror/${{ inputs.vid }}/lib/*.bvh\nhorror/${{ inputs.vid }}/lib/*.hdr", retention-days: 2, compression-level: 1 } }
       - { id: m, run: "echo idx=$(python -c 'print(list(range(${{ inputs.parts }})))') >> $GITHUB_OUTPUT" }
   render:
-    if: inputs.stills == ''
+    if: inputs.stills == '' && inputs.reuse == ''
     needs: tayyari
     runs-on: ubuntu-latest
     timeout-minutes: 340
@@ -57,7 +59,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_3d" }
-      - { uses: actions/download-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}" } }
+      - { uses: actions/download-artifact@v4, with: { run-id: "${{ inputs.reuse || github.run_id }}", github-token: "${{ github.token }}", name: scene, path: "horror/${{ inputs.vid }}" } }
       - { uses: actions/cache/restore@v4, with: { path: ~/t3d, key: "t3d-full-${{ hashFiles('horror/_3d/install.sh') }}", fail-on-cache-miss: true } }
       - name: Render hissa
         run: |
@@ -66,13 +68,14 @@ jobs:
       - { uses: actions/upload-artifact@v4, with: { name: "fr-${{ matrix.idx }}", path: "horror/${{ inputs.vid }}/fr/", retention-days: 2, compression-level: 0 } }
   jod:
     needs: render
+    if: always() && inputs.stills == '' && (inputs.reuse != '' || needs.render.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_3d\nhorror/_fx\nhorror/_intro" }
-      - { uses: actions/download-artifact@v4, with: { name: scene, path: "horror/${{ inputs.vid }}" } }
-      - { uses: actions/download-artifact@v4, with: { pattern: "fr-*", path: "horror/${{ inputs.vid }}/fr", merge-multiple: true } }
+      - { uses: actions/download-artifact@v4, with: { run-id: "${{ inputs.reuse || github.run_id }}", github-token: "${{ github.token }}", name: scene, path: "horror/${{ inputs.vid }}" } }
+      - { uses: actions/download-artifact@v4, with: { run-id: "${{ inputs.reuse || github.run_id }}", github-token: "${{ github.token }}", pattern: "fr-*", path: "horror/${{ inputs.vid }}/fr", merge-multiple: true } }
       - name: Rang, jhatke, aawaz, intro
         run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans >/dev/null; pip install -q opencv-python-headless numpy pillow

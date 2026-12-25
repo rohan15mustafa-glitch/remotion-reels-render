@@ -34,5 +34,9 @@ for i in range(NF):
             ft=ImageFont.truetype(os.environ.get("TITLEFONT",os.environ.get("CAPFONT","C:/Windows/Fonts/impact.ttf")),int(sz*k));im=Image.new("L",(W,int(sz*k*1.6)));ImageDraw.Draw(im).text((W/2,im.size[1]/2),tx,font=ft,fill=255,anchor="mm");C[key]=np.array(im).astype(np.float32)[...,None]/255
         m=C[key];y0=int(yy_*H-m.shape[0]/2);gl=cv2.GaussianBlur(m,(0,0),10*k)[...,None] if m.ndim==3 else m
         f[y0:y0+m.shape[0]]=f[y0:y0+m.shape[0]]*(1-m*al)+(m*al)*np.float32(col[::-1])+gl.reshape(m.shape)*al*np.float32(col[::-1])*.5
-    f=cap(f.clip(0,255),t);P.stdin.write(f.clip(0,255).astype(np.uint8).tobytes())
-P.stdin.close();sys.exit(P.wait())
+    f=cap(f.clip(0,255),t)
+    try:P.stdin.write(f.clip(0,255).astype(np.uint8).tobytes())
+    except BrokenPipeError:break
+try:P.stdin.close()
+except BrokenPipeError:pass
+sys.exit(P.wait())
