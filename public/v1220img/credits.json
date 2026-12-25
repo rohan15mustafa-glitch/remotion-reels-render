@@ -1,0 +1,303 @@
+{
+ "nerve": {
+  "file": "1319_Nerve_StructureN.jpg",
+  "license": "CC BY 3.0",
+  "artist": "OpenStax College"
+ },
+ "neuron": {
+  "file": "Blausen_0657_MultipolarNeuron.png",
+  "license": "CC BY 3.0",
+  "artist": "BruceBlaus"
+ },
+ "leprosy": {
+  "file": "Tropmed-91-216-g001.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Luis A. Marcos, Stephen Conerly, and Sue Walker"
+ },
+ "vellore": {
+  "file": "CMCH_Vellore.JPG",
+  "license": "CC BY 3.0",
+  "artist": "Lubap (talk)lubap"
+ },
+ "fda": {
+  "file": "Seal_of_the_U.S._Food_and_Drug_Administration.png",
+  "license": "Public domain",
+  "artist": "The Institute of Heraldry"
+ },
+ "suzetrigine": {
+  "file": "Suzetrigine.svg",
+  "license": "Public domain",
+  "artist": "User:Innerstream"
+ },
+ "sweat": {
+  "file": "Amanda_Françozo_At_The_Runner_Sports_Fragment.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Bibikoff"
+ },
+ "sweatgland": {
+  "file": "Human_skin_structure.svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tomáš Kebert &amp; umimeto.org"
+ },
+ "fever": {
+  "file": "Symptoms-fever.jpg",
+  "license": "Public domain",
+  "artist": "CDC"
+ },
+ "firewalk": {
+  "file": "Fire_Walking_(1234969885).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Aidan Jones from Oxford, U.K."
+ },
+ "knife": {
+  "file": "Damascus_Bowie.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Carter Cutlery"
+ },
+ "bazaar": {
+  "file": "Turkey_(68742801).jpeg",
+  "license": "CC BY 3.0",
+  "artist": "Antonio Cristofaro"
+ },
+ "gilgit": {
+  "file": "Gilgit_City_a_View_from_Gilgit_serena_hotel.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Fehd.raza @fehd.raza"
+ },
+ "northpak": {
+  "file": "Trekkers_along_with_porters_towards_Snow_Lake,_over_Biafo_Glacier_61Km.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Vasiq Eqbal"
+ },
+ "hunza": {
+  "file": "Hunza_Valley_HDR.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "FaizanAhmad"
+ },
+ "scotland": {
+  "file": "Flag_of_Scotland.svg",
+  "license": "Public domain",
+  "artist": "none known"
+ },
+ "inverness": {
+  "file": "Inverness_Castle,_Scotland_-_Diliff.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Diliff"
+ },
+ "cambridge": {
+  "file": "Coat_of_Arms_of_the_University_of_Cambridge.svg",
+  "license": "CC BY-SA 3.0",
+  "artist": ""
+ },
+ "dna": {
+  "file": "DNA_Structure+Key+Labelled.pn_NoBB.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "Zephyris"
+ },
+ "gene": {
+  "file": "Chromosome_DNA_Gene_unannotated.svg",
+  "license": "CC BY 4.0",
+  "artist": "Thomas Shafee"
+ },
+ "ionchannel": {
+  "file": "Ion_channel.png",
+  "license": "Public domain",
+  "artist": "Original uploader was Outslider (Paweł Tokarz) at "
+ },
+ "sodiumch": {
+  "file": "Membrane_Permeability_of_a_Neuron_During_an_Action_Potential.svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "CThompson02"
+ },
+ "olfaction": {
+  "file": "David_Ryckaert_(III)_-_Old_women_smelling_a_carnation_(Allegory_of_smell).jpg",
+  "license": "Public domain",
+  "artist": "David Ryckaert III"
+ },
+ "nose": {
+  "file": "Fort_Ross_Elena_wearing_Traditional_Russian_Costume_(cropped).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Franco Folini"
+ },
+ "fire": {
+  "file": "Large_bonfire.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Fir0002"
+ },
+ "smoke": {
+  "file": "Ognisko_ubt_0126.jpeg",
+  "license": "CC BY-SA 3.0",
+  "artist": "© 2005 by Tomasz Sienicki [user: tsca, mail: tomas"
+ },
+ "stove": {
+  "file": "Iron_stove.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Hardyplants at English Wikipedia"
+ },
+ "pan": {
+  "file": "Pfanne_(Edelstahl).jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "hand": {
+  "file": "Hand,_fingers_-_back.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Genusfotografen (Tomas Gunnarsson) / Wikimedia"
+ },
+ "burn": {
+  "file": "Hand2ndburn.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Kronoman (talk)"
+ },
+ "fracture": {
+  "file": "Broken_fixed_arm.jpg",
+  "license": "Public domain",
+  "artist": "Sjbrown at English Wikipedia"
+ },
+ "xray": {
+  "file": "Xraymachine.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Thomas Bjørkan"
+ },
+ "teeth": {
+  "file": "Teething.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Daniel Schwen"
+ },
+ "cornea": {
+  "file": "Cornea.png",
+  "license": "CC0",
+  "artist": "Mikael Häggström"
+ },
+ "eye": {
+  "file": "Human_eye_with_blood_vessels.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "ROTFLOLEB"
+ },
+ "surgery": {
+  "file": "Cardiac_surgery_operating_room.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Pfree2014"
+ },
+ "pill": {
+  "file": "FlattenedRoundPills.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "David Richfield"
+ },
+ "opioid": {
+  "file": "Fentanyl._2_milligrams._A_lethal_dose_in_most_people.jpg",
+  "license": "Public domain",
+  "artist": "United States Drug Enforcement Administration (DEA"
+ },
+ "hospital": {
+  "file": "Hospital-de-Bellvitge.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "H501zalc"
+ },
+ "rat": {
+  "file": "Brown_Rat_(Rattus_norvegicus).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dunpharlain"
+ },
+ "pain": {
+  "file": "Wrist_pain.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Injurymap"
+ },
+ "spinal": {
+  "file": "Blausen_0822_SpinalCord.png",
+  "license": "CC BY 3.0",
+  "artist": "BruceBlaus"
+ },
+ "brain": {
+  "file": "Brain_autopsy_lateral_view.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Jensflorian"
+ },
+ "alarm": {
+  "file": "Wheelock_mt2.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Edit: ZooFari Original: Ben Schumin"
+ },
+ "smokealarm": {
+  "file": "Smoke_detector.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tumi-1983"
+ },
+ "georgia": {
+  "file": "Flag_of_the_State_of_Georgia.svg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "anxiety": {
+  "file": "Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+  "license": "Public domain",
+  "artist": "Edvard Munch"
+ },
+ "wound": {
+  "file": "Wound_Healing_edit.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Raquel Baranow"
+ },
+ "rooftop": {
+  "file": "Tak_-_Ystad-2022.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Foto: Jonn Leffmann"
+ },
+ "india": {
+  "file": "Flag_of_India.svg",
+  "license": "PD-India",
+  "artist": ""
+ },
+ "junk": {
+  "file": "XBio_illustration_–_Coding_and_Non-Coding.png",
+  "license": "CC BY 4.0",
+  "artist": "explorebiology"
+ },
+ "headache": {
+  "file": "Symptoms-headache.jpg",
+  "license": "Public domain",
+  "artist": "CDC"
+ },
+ "nightwatch": {
+  "file": "La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg",
+  "license": "Public domain",
+  "artist": "Rembrandt"
+ },
+ "pakbazaar": {
+  "file": "File:Busy scene of bazaar with men in Dhaka, Bangladesh.jpg",
+  "license": "Public domain",
+  "artist": "Khaleq",
+  "src": "Wikimedia Commons"
+ },
+ "kidplay": {
+  "file": "File:Boys playing street football in Egypt.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Mohamed Hozyen Ahmed",
+  "src": "Wikimedia Commons"
+ },
+ "doorion": {
+  "file": "File:6P6W NavAb with coloring characterized residues.png",
+  "license": "CC0",
+  "artist": "Wisedchaisri, G.,Tonggu, L.,McCord, E.,Gamal El-Di",
+  "src": "Wikimedia Commons"
+ },
+ "cryingbaby": {
+  "file": "File:Crying infant (43101898172).jpg",
+  "license": "CC BY 2.0",
+  "artist": "KAI Productions™ from Hà Nội, Việt Nam",
+  "src": "Wikimedia Commons"
+ },
+ "roofs": {
+  "file": "File:Flat earthen rooftops, Machulu, Gilgit-Baltistan (2017).jpg",
+  "license": "CC BY 4.0",
+  "artist": "Husam Machlovi (Machlovi)",
+  "src": "Wikimedia Commons"
+ },
+ "ward": {
+  "file": "File:Feet from a case of partial hypertrophy of the foot Wellcome L0061374.jpg",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "src": "Wikimedia Commons"
+ }
+}
