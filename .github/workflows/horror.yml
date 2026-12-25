@@ -33,6 +33,7 @@ jobs:
           cp ../_fx/horror_fx.py .
           # user ka hukm: transitions + darr ke effects har video mein. Purani video: khali file NO_FX
           if [ ! -f NO_FX ] && [ "${{ inputs.vid }}" != ts_intro ]; then for k in lights_out ink scare dread; do ls *.py | grep -v horror_fx.py | xargs grep -q "$k(" || { echo "::error::$k use nahi hua (horror_fx.py)"; exit 1; }; done; fi
+          if [ -f ../_fx/sheet.py ] && ls src9/*_sheet.jpg >/dev/null 2>&1; then cp ../_fx/sheet.py . && python sheet.py; fi
           python cut.py && if [ -f hand.py ]; then python hand.py; fi && if [ -f walk.py ]; then python walk.py; fi
       - name: Render hissa
         working-directory: horror/${{ inputs.vid }}

@@ -1,0 +1,18 @@
+{
+ "mehak_peeth": {
+  "view": "back",
+  "n": 24,
+  "hip": 548,
+  "foot": 722,
+  "lift": 0.08,
+  "sway": 4
+ },
+ "simran_peeth": {
+  "view": "back",
+  "n": 24,
+  "hip": 455,
+  "foot": 725,
+  "lift": 0.08,
+  "sway": 4
+ }
+}
