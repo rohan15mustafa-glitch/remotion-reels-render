@@ -132,7 +132,7 @@ def backframe(k, r, i, n):
     up = leg * ramp * (lL * (1 - side) + lR * side)
     mx = X - r.get("sway", 4) * S_ * np.sin(u) * (1 - leg * ramp)          # koolha idhar udhar, zameen wala paon tika
     my = Y + up - 3 * S_ * abs(np.cos(u)) * (1 - leg)                       # jism: qadam ke beech oopar
-    out = cv2.remap(c, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+    out = cv2.remap(c, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
     return out.clip(0, 255).astype(np.uint8)
 
 def job(a):
