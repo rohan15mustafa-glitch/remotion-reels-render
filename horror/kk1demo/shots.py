@@ -208,7 +208,7 @@ def walkers(spec, gr=.95):
         o.append(C(k, x, y, h, light=TL, gr=gr, off=off))
     return o
 S_(w_("4.1", "zameen", 0, -.2), "rails", P_(1.0, 1344, 800), P_(1.32, 1352, 760),
-   walkers([("bback", 1330, 1180, 900, 0.), ("rback", 1180, 1330, 990, .3), ("sback", 1520, 1380, 1020, .55), ("rzback", 1340, 1490, 1080, .8)]),
+   walkers([("bback", 1380, 1150, 880, 0.), ("rback", 1660, 1300, 960, .3), ("sback", 1060, 1360, 1000, .55), ("rzback", 1420, 1500, 1060, .8)]),
    g=(.62, .6, .64), post=torch(.5, .6, .45, .2), fog=.35, fcol=(70, 62, 58), split=False, ease=False)
 # ---- DEMO: deewar ke saath side se chalna, camera side tracking (tangen alag: walk.py rig)
 S_(w_("4.1", "deewaron", 0, -.1), "wall", P_(1.3, 1040, 1060), P_(1.3, 1650, 1060),
@@ -230,12 +230,15 @@ F(a_("4.8", -.1), "baba", "tunnel", (1300, 1380), L=TL, g=(.35, .33, .36), post=
 F(a_("4.9", -.1), "rida", "tunnel", (1250, 1300), L=TL, g=(.35, .33, .36), post=T1, look=((.7, 0), (.7, 0)))
 # ---- DEMO: Baba aage chal pada; Rida rukti hai aur mud kar peeche dekhti hai
 S_(a_("4.10", -.1), "rails", P_(1.05, 1344, 820), P_(1.22, 1352, 790),
-   walkers([("bback", 1300, 1260, 960, 0.), ("rback", 1120, 1400, 1250, .3), ("sback", 1560, 1420, 1270, .55), ("rzback", 1700, 1470, 1300, .8)], gr=.9),
+   walkers([("bback", 1380, 1240, 940, 0.), ("rback", 1050, 1400, 1250, .3), ("sback", 1560, 1380, 1180, .55), ("rzback", 1760, 1470, 1240, .8)], gr=.9),
    g=(.55, .53, .56), post=T1, fog=.35, fcol=(70, 62, 58), split=False, ease=False)
-_rx, _ry = dep(1120, 1400, 1250)[0][1], 1250
-S_(w_("4.10", "aur", 0, -1.0), "rails", P_(1.22, 1352, 790), P_(1.38, 1250, 860),
-   [C("bback", dep(1300, 1260, 960)[0][1], 960, 960 - VPY, light=TL, gr=.9), C("rback", _rx, _ry, _ry - VPY, light=TL, al=(1., -2.)), C("rwalk", _rx, _ry, (_ry - VPY) * 1.02, light=TL, fl=True, al=(-1.5, 1.))],
-   g=(.55, .53, .56), post=T1, fog=.35, fcol=(70, 62, 58), split=False, ease=True, hard=True)
+_rx, _ry = dep(1050, 1400, 1250)[0][1], 1250
+S_(w_("4.10", "aur", 0, -1.0), "rails", P_(1.22, 1352, 790), P_(1.34, 1180, 850),
+   [C("bback", dep(1380, 1240, 940)[0][1], (940, 900), (940 - VPY, 900 - VPY), light=TL, gr=.9),
+    C("sback", dep(1560, 1380, 1180)[0][1], (1180, 1150), (1180 - VPY, 1150 - VPY), light=TL, gr=.9, off=.55),
+    C("rzback", dep(1760, 1470, 1240)[0][1], (1240, 1210), (1240 - VPY, 1210 - VPY), light=TL, gr=.9, off=.8),
+    C("rback", _rx, _ry, _ry - VPY, light=TL, al=(1., -14.)), C("rwalk", _rx, _ry, (_ry - VPY) * 1.02, light=TL, fl=True, al=(-.3, 14.))],
+   g=(.55, .53, .56), post=T1, fog=.35, fcol=(70, 62, 58), split=False, ease=False, hard=True)
 F(w_("4.10", "aur"), "rcount", "rails", (1200, 1260), L=TL, g=(.35, .33, .36), post=T1)
 # ================================================================= 5 khoon 1
 BG(a_("5.1", -.3), "rails", P_(1.3, 1100, 900), P_(1.5, 1000, 950), g=(.75, .72, .76), post=T1)
