@@ -7,7 +7,7 @@ import wave
 def _o2n(t):
     return t
 DROPS = [(_o2n(a), _o2n(b)) for a, b in DROPS]
-DROPS += [(402.75, 403.21), (534.66, 535.13)]  # saans ki halki awaaz = khamoshi
+# (v1219 ke purane drops hata diye)
 
 keep = []
 for a, b in json.loads(Path("analysis/v1220.silkeep.json").read_text()):
