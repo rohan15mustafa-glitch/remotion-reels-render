@@ -1117,7 +1117,7 @@ const musicVolAt = (tAbs: number, m: { at: number; dur: number; vol: number }) =
 // V1 Caption News: slam captions + freeze + bug + brackets + timecode
 const CNBug: React.FC<{ topic: string }> = ({ topic }) => (
   <div style={{ position: "absolute", left: 34, top: 30, display: "flex", alignItems: "stretch", boxShadow: "0 8px 24px rgba(0,0,0,0.5)" }}>
-    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>KHWAB FILES</div>
+    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>DARD FILES</div>
     <div style={{ background: "#0b0b0a", color: P.white, ...cond, fontSize: 20, padding: "6px 14px", textTransform: "uppercase" }}>{topic}</div>
   </div>
 );
