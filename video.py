@@ -5,7 +5,6 @@
   python video.py cut v1216                        plan + preflight -> cloud vcut
   python video.py stills v1216 30 900 4500         frames -> ek sheet: workspace/v1216/stills.jpg
   python video.py final v1216                      cut (zaroorat ho to) + render + check + download
-  python video.py clips v1216 [2,5]                clips/v1216.json -> outputs/clips_v1216/
   python video.py horror teesri Teesri.mp4         horror/<vid>/ -> outputs/
   python video.py check v1216                      sirf cloud check dobara
 Beech mein laptop/net band ho jaye to wahi command dobara: chalta hua ya poora cloud kaam dobara shuru nahi hota."""
@@ -164,7 +163,7 @@ def prep(vid, folder):
         stamp.write_text(key)
     release(tag)
     net.upload(tag, z)
-    push([f"cloudprep/{vid}.order.json", "cloudprep/prep.py"], f"{vid} prep")
+    push([f"cloudprep/{vid}.order.json", f"cloudprep/{vid}.asr", "cloudprep/prep.py"], f"{vid} prep")
     job(vid, "prep", "prep.yml", {"vid": vid}, digest(key, order if order.exists() else "-"))
     for n in ("joins", "sil"):
         net.download(tag, f"{vid}.{n}.json", W)
@@ -181,7 +180,9 @@ def prep(vid, folder):
 
 def tts(vid):
     tag, spec = f"render-{vid}", ROOT / f"cloudprep/{vid}_tts.json"
-    ref = PROJ / "tools/voice_ref.wav"
+    ref = work(vid) / "voice_ref.wav"  # isi video ki aawaz ho to woh, warna aam wali
+    if not ref.exists():
+        ref = PROJ / "tools/voice_ref.wav"
     release(tag)
     net.upload(tag, ref)
     push([spec.relative_to(ROOT).as_posix()], f"{vid} tts")
@@ -212,7 +213,7 @@ def walk(o):
 def preflight(vid):
     """Woh ghaltiyan jo cloud par 20 min baad fail hoti hain, yahan seconds mein."""
     plan, caps, bad = load(ROOT / f"src/{vid}Plan.json"), load(ROOT / f"src/{vid}Caps.json"), []
-    imgs = {i for i in walk(plan["events"]) if i}
+    imgs = {i for i in walk(plan["events"]) if i and not i.startswith("mx_")}  # mx_ = code se bana scene
     bad += [f"image nahi: {i}.jpg" for i in sorted(imgs) if not (ROOT / f"public/{vid}img/{i}.jpg").exists()]
     assets = [f"public/music/mixkit/{m['file']}" for m in plan.get("music", [])] + [f"public/sfx-library/{s[1]}" for s in plan.get("sfx", [])]
     bad += [f"aawaz file nahi: {a}" for a in sorted(set(assets)) if not (ROOT / a).exists()]
@@ -234,10 +235,10 @@ def cut(vid):
         shutil.copy(ROOT / f"analysis/{vid}.{n}.json", ROOT / "cloudprep")
     assets = preflight(vid)
     push([f"{vid}_*.py", f"src/V{vid[1:]}*.tsx", f"src/{vid}*.json", "src/Root.tsx", f"cloudprep/{vid}*",
-          f"public/{vid}img", *assets], f"{vid} edit")
+          f"public/{vid}img", "cloudprep/vcut.py", ".github/workflows/render.yml", *assets], f"{vid} edit")
     ins = load(ROOT / f"cloudprep/{vid}.inserts.json")
     wavs = [ROOT / f"public/{vid}vo/{Path(i['wav']).name}" for i in ins]
-    key = digest(ROOT / f"cloudprep/{vid}.keep.json", ROOT / f"cloudprep/{vid}.inserts.json", *wavs)
+    key = digest(ROOT / f"cloudprep/{vid}.keep.json", ROOT / f"cloudprep/{vid}.inserts.json", *wavs, ROOT / "cloudprep/vcut.py", ROOT / ".github/workflows/render.yml")
     job(vid, "vcut", "vcut.yml", {"vid": vid}, key)
     return key
 
@@ -297,23 +298,12 @@ def final(vid):
     say("FINAL:", OUT / out, "" if ok else "(check ke masle upar dekho)")
 
 
-def clips(vid, only=""):
-    spec = ROOT / f"clips/{vid}.json"
-    push([f"clips/{vid}.json", "clips/render_clip.py"], f"{vid} clips")
-    job(vid, "clips" + only, "clips.yml", {"vid": vid, **({"only": f"[{only}]"} if only else {})},
-        digest(spec, ROOT / "clips/render_clip.py", only))
-    d = OUT / f"clips_{vid}"
-    for n in (only.split(",") if only else ["*"]):
-        net.download(f"clips-{vid}", f"{vid}_{int(n):02d}_*.mp4" if only else "*.mp4", d)
-    say(f"CLIPS OK: {len(list(d.glob('*.mp4')))} files, {d}")
-
-
 def horror(vid, out):
     d = ROOT / "horror" / vid
     lack = [n for n in ("cut.py", "anim.py", "data.json", "fog.png", "mix.flac", "src9") if not (d / n).exists()]
     if lack:
         sys.exit(f"horror/{vid} mein nahi: {lack}")
-    push([f"horror/{vid}", ".github/workflows/horror.yml"], f"horror {vid}")
+    push([f"horror/{vid}", "horror/_intro", "horror/_fx", ".github/workflows/horror.yml"], f"horror {vid}")
     job("horror_" + vid, "horror", "horror.yml", {"vid": vid, "out": out}, digest(sh("git", "rev-parse", f"HEAD:horror/{vid}"), out))
     net.download(f"horror-{vid}", out, OUT)
     net.download(f"horror-{vid}", f"check_{vid}.jpg", work("horror_" + vid))
@@ -323,7 +313,7 @@ def horror(vid, out):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    need = {"new": 4, "prep": 3, "tts": 2, "cut": 2, "stills": 3, "final": 2, "clips": 2, "horror": 3, "check": 2}
+    need = {"new": 4, "prep": 3, "tts": 2, "cut": 2, "stills": 3, "final": 2, "horror": 3, "check": 2}
     if not a or a[0] not in need or len(a) < need[a[0]]:
         sys.exit(__doc__)
     if a[0] != "horror" and not all(re.fullmatch(r"v\d+\w*", x) for x in a[1:3 if a[0] == "new" else 2]):

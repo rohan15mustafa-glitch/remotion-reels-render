@@ -1,0 +1,162 @@
+# Scene 0: JHALAK
+Raavi|Raat ke do baje, andhere mein, kisi ne mera haath pakra.|Razai se latakta haath, doosra haath aahista us par aata hai; parda hilta hai|
+Raavi|Main samjha dadi hain. Main ne us ka angootha chhua.|Do angoothe qareeb se|
+Raavi|Us par koi lakeer nahi thi. Bilkul chikna. Jaise chheela hua kela.|Ungli chikni jild par phisalti hai, saya jhukta hai|
+PAUSE|1.5
+Raavi|Phir andhere mein woh boli. So ja, Hamza.|Saya kaan ki taraf jhukta hai, kaala|halka
+# Scene 1: Usool
+Raavi|Yeh sab teen raat pehle shuru hua. Hamare ghar mein ek hi usool tha. Sote waqt haath razai ke bahar mat rakhna.|Gaon subah, log chal rahe hain, dhuan uth raha hai|
+Raavi|Mera haath hamesha charpai se latakta tha. Aur dadi har raat use andar kar deti thin.|Charpai se latakta haath, laltain jhoolti hai|
+Raavi|Mera naam Hamza hai. Das mahine baad Lahore se ghar aaya, kyunke Ammi ka phone aaya tha.|Hamza bag liye kachchi sarak par chal raha hai, peeche gaon wale|
+Ammi|Dadi raat ko uth kar chalti hain, beta. Mujhe un se darr lagta hai.|Ammi phone par, peeche kele ke patte hilte hain|
+Raavi|Gaon Sadiqabad ke paas hai. Ghar ke peeche kele ka bagh, dada ki purani zameen par.|Ghar, peeche kaala bagh, patte hilte hain|
+Raavi|Dadi ne mujhe gale nahi lagaya. Pehle mera haath ulta kiya, aur mera angootha dekha.|Dadi Hamza ka haath palat kar roshni mein dekhti hain|
+Dadi|Haan. Yeh mera Hamza hai.|Dadi ki aankhein bheegi, Ammi darwaze par khari|
+Raavi|Peeche Ammi muskura rahi thin. Aur Abbu, jo kabhi chup nahi hote the, ek lafz nahi bole.|Ammi aur Abbu darwaze mein, bilkul seedhe khare; parda hilta hai|
+# Scene 2: Pehli raat
+Raavi|Us raat sehan se awaz aayi. Ghis. Ghis. Ghis.|Hamza aankh kholta hai, laltain ki roshni kaanpti hai|
+Raavi|Dadi zameen par baithi, apna angootha eent par ghis rahi thin.|Dadi ki peeth, baazu aage peeche|
+Raavi|Awaz ruk gayi.|Dadi ka haath ruk jata hai|
+PAUSE|2
+Dadi|Haath andar kar, Hamza.|Dadi bina mure bolti hain, phir ek dam gardan ghoomti hai|HAAN
+Raavi|Unhon ne mur kar dekha bhi nahi tha. Aur mera haath sach mein khirki se bahar tha.|Khirki ki salakhon se bahar haath, neeche saya sarakta hai|
+Hamza|Dadi, itni raat ko yeh kya kar rahi hain?|Hamza darwaze se sehan mein aata hai|
+Dadi|Jo mere paas hai, woh mita rahi hoon. Beta, is ghar mein ab sirf main bachi hoon.|Dadi eent chhupati hain, aankhein Ammi ke kamre ki taraf|
+Raavi|Main samjha akelapan bol raha hai.|Hamza dadi ko khes orhata hai|
+Hamza|Main hoon na dadi. Ammi hain, Abbu hain. Aap akeli kahan hain?|Hamza muskurata hai, dadi nahi|
+Dadi|Tu ne apni maa ka haath pakra, jab se aaya hai?|Dadi ki nazar Ammi ke band darwaze par|
+Hamza|Nahi. Kyun?|Hamza hairan, laltain kaanpti hai|
+Dadi|Achha kiya.|Dadi khamoshi se uthti hain|
+Raavi|Main unhein andar le gaya. Us waqt hawa band thi. Ek patta nahi hil raha tha.|Dono andar jate hain, peeche bagh bilkul saakit|
+Raavi|Phir bhi kele ka ek tana, qataar se nikal kar, ek qadam aage aa gaya.|Dono ki peeth ke peeche lamba wujood tanon se alag hota hai, chehra 1 sec saaf, phir ghayab|HAAN
+Raavi|Yeh mujhe baad mein pata chala. Us raat main ne sirf itna dekha ke dadi darwaze ki kundi teen dafa check kar rahi hain.|Dadi ka kaanpta haath kundi par, dhool urti hai|
+# Scene 3: Machine
+Raavi|Agle din dadi ki raqam nikalwani thi. Ammi bhi saath chalin. Yaseen ki dukaan par machine hai. Angootha rakho, hari batti, paise le lo.|Teeno gali mein chalte hain, kutta bhonkta hai|
+Raavi|Dadi ne angootha rakha. Laal batti.|Machine ki laal roshni dadi ke chehre par|
+Raavi|Dobara rakha. Laal. Paanch dafa rakha, aur paanchon dafa laal.|Laal roshni bar bar dheemi dheemi, log mur kar dekhte hain|
+Yaseen|Amma ji, haath saaf kar ke ek dafa aur rakhein.|Yaseen machine kapre se ponchta hai|
+Dadi|Rehne de beta. Is haath mein ab kisi ke lene ko kuch nahi bacha.|Dadi apna angootha muthi mein chhupa leti hain|
+Yaseen|Koi baat nahi. Boorhe logon ke angoothe ghis jate hain. Main shikayat ka form bhar deta hoon.|Yaseen daraz se siyahi ki dibiya nikalta hai|
+Raavi|Us ne kaghaz nikala, neeli siyahi nikali. Ek angootha dadi ka laga. Ek angootha gawah ka. Gawah Ammi ban gayin.|Kaghaz par do neele nishan, pankha ghoomta hai|
+Raavi|Dadi ne kaghaz dekha. Phir Ammi ko dekha. Aur mera haath itni zor se pakra ke mujhe dard hua.|Dadi ka haath Hamza ki kalai par kasta hai|
+Dadi|Aaj raat Lahore chala ja.|Dadi sargoshi mein, peeche Ammi ka dhundla chehra|
+Hamza|Kyun dadi? Abhi to aaya hoon.|Hamza jhuk kar|
+Dadi|Yahan nahi. Woh sun leti hai.|Dadi ki aankhein side mein jaati hain, Ammi ka saya deewar par barhta hai|
+Raavi|Shaam ko Yaseen ka phone aaya. Awaz ajeeb thi.|Phone ki roshni Hamza ke chehre par, bahar andhera hota hai|
+Yaseen|Hamza bhai, form par ek angootha bilkul khaali aaya hai. Ghisa hua nahi. Khaali. Lakeer hai hi nahi.|Yaseen dukaan mein akela, bulb jhilmilata hai|
+Yaseen|Meri nani kehti thin, jis ke angoothe par lakeer na ho, woh paida nahi hua hota. Woh banaya gaya hota hai.|Yaseen kaghaz roshni ke saamne uthata hai|
+PAUSE|1
+Raavi|Main hans diya. Phir main ne khirki se bahar dekha. Dadi sehan ke beech khari thin. Seedha mujhe dekh rahi thin.|Dadi door khari, hawa se dupatta hilta hai|halka
+# Scene 4: Khana
+Raavi|Raat ko khana laga. Ammi ne saag banaya tha. Dadi ne haath nahi lagaya. Unhon ne apni jholi se ek ubla hua anda nikala aur kone mein baith kar khaya.|Chulhe ka dhuan, dadi kone mein|
+Ammi|Dekha? Char mahine se mere haath ka nahi khatin. Kehti hain is mein mitti hai. Tum hi batao, yeh koi theek insaan ki baat hai?|Ammi nivala tor kar rakh deti hain|
+Raavi|Main bartan uthane laga. Steel ke chaar glass the. Teen aise chamak rahe the jaise kisi ne chhue hi na hon.|Chaar glass qataar mein, laltain ka aks hilta hai|
+Raavi|Chautha dadi ka tha. Us par ungliyon ke dhabbe the. Main ne socha, nazar kamzor hai, theek se dhoti nahi hongi.|Chauthe glass par dhabbe, Hamza use kapre se ponchta hai|
+Raavi|Us raat main dadi ke paas baitha. Poochna tha. Unhon ne pehle darwaza band kiya. Phir ek purani kahani shuru kar di.|Dadi laltain dheemi karti hain, saaye lambe hote hain|
+Dadi|Yahan ek mali tha. Karam Deen. Kele ka poda sab se pehle wahi laya tha. Parhna nahi jaanta tha. Us ki pehchan bas ek angootha thi.|Purana waqt: Karam Deen poda lagata hai, pagri hilti hai|
+Dadi|Jis zameen par woh paida hua, woh ek zameendar ko chahiye thi. Ek raat Karam Deen bukhar mein behosh tha. Zameendar us ke sirhane aaya.|Purani jhonpri, saya andar aata hai, diya kaanpta hai|
+Dadi|Us ne behosh aadmi ka angootha pakra, siyahi mein duboya, aur khaali kaghaz par laga diya.|Neeli siyahi, angootha kaghaz par dabta hai|
+Raavi|Subah Karam Deen ka kuch bhi us ka nahi tha. Ghar bhi nahi. Zameen bhi nahi.|Karam Deen kaghaz dekhta hai, hawa mein patte|
+Dadi|Woh har darwaze par apna angootha dikhata phira. Kehta tha, yeh main hoon. Yeh mera hai. Kisi ne nahi maana. Phir ek raat woh bagh mein gaya, aur wapas nahi aaya.|Karam Deen dhund mein chalta hua tanon ke beech ghayab|
+Hamza|Aur us zameendar ko kisi ne nahi roka?|Laltain ki lau kaanpti hai|
+Dadi|Ek aurat wahan khari thi. Us ne sab dekha. Aur woh chup rahi.|Dadi nazar jhuka leti hain, un ka saya deewar par kaanpta hai|
+Hamza|Phir?|Hamza aage jhukta hai|
+Dadi|Ab woh raat ko angoothe dhoondta hai. Haath razai ke bahar mile, to apna chehra us par rakh deta hai. Aur lakeerein le jata hai.|Latakte haath ke upar ek jhukta saya|
+Dadi|Phir woh kele ke tane se waisa hi banda tarashta hai. Wahi shakal. Wahi awaz. Wahi yaadein. Asli ko apne paas rakh leta hai, aur banaya hua ghar bhej deta hai.|Tane ki parat utarti hai, neeche ek chehra|
+Hamza|To ghar walon ko pata nahi chalta?|Hamza ka gala sookhta hai|
+Dadi|Ghar walon ko? Beta, us bechare ko khud pata nahi chalta. Din bhar woh wahi insaan hota hai. Bas raat ko, jab bagh se bulawa aaye, uth kar chal parta hai.|Dadi Hamza ki taraf dekhti hain, palak nahi jhapakti|
+PAUSE|1.5
+Raavi|Bahar se kisi ne darwaze par ungli pheri. Upar se neeche tak. Bohat aahista.|Darwaze ki darz mein saya neeche aata hai, dono saans rok lete hain|
+Raavi|Phir Ammi ki awaz aayi. Doodh rakh doon, beta?|Dadi Hamza ke munh par haath rakhti hain|halka
+# Scene 5: Doosri raat
+Raavi|Charpai par leta main hisaab laga raha tha. Raat ko kaun chalta hai? Dadi. Machine ne kis ka angootha nahi liya? Dadi ka. Aur jis ne mujhe yeh kahani sunayi, woh bhi dadi.|Hamza charpai par, saaye chhat par hilte hain|
+Raavi|Main ne phone taaq mein rakh diya. Camera chalu. Aur razai orh kar aankhein band kar leen.|Phone taaq mein, laal nuqta jalta bujhta|
+Raavi|Neend kab aayi, yaad nahi. Haath kab bahar nikla, yeh bhi yaad nahi.|Haath aahista razai se phisal kar latakta hai, khirki ka parda hilta hai|
+Raavi|Do baje kisi ne mera haath pakra. Main ne us ka angootha chhua.|Jhalak wala shot, naye angle se|
+Raavi|Chikna.|Angoothe ka close-up|
+PAUSE|1.5
+Raavi|So ja, Hamza. Kisi ne kaan mein kaha. Main ne jhatke se haath kheencha, aur laltain jala di.|Andhera, phir ek dam roshni|HAAN
+Raavi|Kamre mein sirf dadi thin. Nange paon. Saans phooli hui. Un ke peeche khirki khuli thi, aur parda hil raha tha.|Dadi ka haath aage, khuli khirki, hilta parda|
+Dadi|Us ne chhua? Batao, us ne chhua?|Dadi qareeb aati hain, Hamza peeche hatta hai|
+Raavi|Main un ko dhakka de kar bahar bhaga. Sehan. Phir pichhla darwaza. Phir bagh.|Hamza daurta hai, laltain jhoolti hai, dhund|
+Raavi|Aur wahan, tanon ke beech, koi baitha kaam kar raha tha.|Dhund ke peeche jhuki hui peeth, baazu hilte hain|
+Raavi|Pagri. Purani chadar. Baazu itne lambe ke kohniyan zameen par tiki thin. Woh ek tane ki parat utaar raha tha. Dheere. Pyaar se. Jaise koi sota hua bachcha ho, aur woh use kambal se nikal raha ho.|Lambi ungliyan parat utarti hain, patte kaanpte hain|
+Raavi|Parat ke neeche naak thi. Phir hont. Phir thori par woh chhota sa nishan, jo mujhe saat saal ki umar mein laga tha.|Tarasha hua chehra tukron mein|
+PAUSE|1.5
+Raavi|Woh mera chehra tha.|Adhoora Hamza tane mein, aankhein band|halka
+Raavi|Us ne sar uthaya. Chehra raakh jaisa safed tha. Aankhon ki jagah do kaale garhe, aur un mein do laal nuqte. Woh mujhe dekh kar muskuraya.|Dushman ka safed chehra dheere se laltain ki taraf, laal putliyan jalti hain|
+Raavi|Phir woh khara hua. Aur khara hota gaya. Chhat se bhi ooncha. Us ka jabra khula, aur khulte khulte seene tak aa gaya.|Bhoot ghar se ooncha uthta hai, jabra seene tak khulta hai, screen kaanpti hai|HAAN
+# Scene 6: Teesra din
+Raavi|Aankh khuli to main sehan mein tha. Dhoop thi. Chiriyan bol rahi thin. Ammi mere maathe par geeli patti rakh rahi thin.|Dhoop, patti, parinde|
+Ammi|Bukhar tha tujhe. Dadi tujhe bagh mein le ja rahi thin. Abbu ne waqt par dekh liya.|Ammi patti nichorti hain; haath kapre ke peeche|
+Raavi|Abbu ne sar hilaya. Bas itna.|Abbu chhaon mein khare|
+Raavi|Ammi ne meri pasand ka halwa banaya. Wahi lori gungunayi jo bachpan mein gaati thin. Mujhe laga, main phir se mehfooz hoon.|Ammi chamach chalati hain, bhaap uthti hai|
+Hamza|Ammi, bagh mein koi tha. Woh ghar se bhi ooncha tha.|Hamza sargoshi mein, Ammi ka chamach ruk jata hai|
+Ammi|Bagh mein sirf tane hain, beta. Dadi ne raat ko tujhe apni kahani sunayi hogi. Mujhe bhi sunati thin. Phir mujhe bhi woh nazar aane laga tha.|Ammi dheere se Hamza ka khes theek karti hain|
+Hamza|Phir?|Hamza un ki taraf dekhta hai|
+Ammi|Phir ek raat main so gayi. Subah uthi to sab theek tha. Ab mujhe kuch nazar nahi aata.|Ammi khaali nazron se bagh ko dekhti hain, parda hilta hai|halka
+Raavi|Phir mujhe phone yaad aaya. Main ne video chalayi.|Phone screen ka neela ujala|
+Raavi|Andhera kamra. Main so raha hoon. Haath bahar. Ek baj kar das minute par darwaza khula.|Night video, darwaza khulta hai|
+Raavi|Dadi andar aayin. Mere paas baithin. Mera haath uthaya. Apna chehra us ke bilkul qareeb le gayin. Kaafi der tak.|Dadi jhuki hui, kandhe kaanpte hain|
+Raavi|Phir haath razai ke andar kar diya, aur chali gayin.|Haath razai mein jata hai, dadi bahar|
+Raavi|Dadi ne kaha tha na? Woh apna chehra haath par rakhta hai. Mere haath thande par gaye.|Hamza apna haath dekhta hai|
+Raavi|Video abhi baqi thi. Main ne aage nahi dekhi.|Anguli video band karti hai, patti adhoori|
+PAUSE|1
+Raavi|Yeh meri zindagi ki sab se bari ghalti thi.|Phone ki kaali screen mein Ammi ka aks peeche|halka
+Raavi|Main seedha dadi ke paas gaya.|Hamza tez qadmon se sehan paar karta hai|
+Hamza|Raat ko aap ne mere haath ke saath kya kiya?|Hamza gusse mein, dadi charpai par baithi|
+Dadi|Wahi jo tere bachpan se karti aayi hoon.|Dadi ka haath aage barhta hai|
+Hamza|Mujhe mat chhuein.|Hamza haath peeche kheench leta hai|
+Raavi|Un ka haath hawa mein ruk gaya. Phir unhon ne use apne dupatte mein chhupa liya, jaise koi cheez toot gayi ho.|Dadi ka haath dheere se neeche aata hai, patte girte hain|
+# Scene 7: Kothri
+Raavi|Shaam tak faisla ho gaya. Bagh ke kinare ek purani kothri hai.|Kothri, suraj doobta hai, kawwe urte hain|
+Ammi|Bas ek raat, beta. Subah shehar ke doctor ko dikha denge. Tujhe chot pahunch jati to main kya karti?|Ammi chaabi aage barhati hain, haath dupatte mein lipta|
+Raavi|Dadi lari nahi. Cheekhi nahi. Bas chalte chalte mera haath pakar liya. Jaise pehle din school le kar gayi thin.|Dadi aur Hamza peeth se, haath mein haath, chalte hue|
+Dadi|Hamza, ek baat reh gayi. Woh zameendar tera dada tha.|Dadi ruk jati hain, dupatta hilta hai|
+Raavi|Main ruk gaya.|Hamza ka chehra|
+Dadi|Aur us raat chirag main ne pakra tha. Main ne sab dekha. Chaalees saal kisi ko nahi bataya. Woh mujhe saza dene nahi aata. Woh mujhe bas akela kar raha hai.|Purana scene: jawan haath mein kaanpta chirag|
+Hamza|Dadi, bas. Andar chalein.|Hamza nazar churata hai|
+Dadi|Tu darwaza band kar de. Bas mere liye ek kaam karna. Haath andar rakhna, beta.|Dadi kothri ke andhere mein peeche hatti hain|
+PAUSE|1
+Raavi|Main ne kundi laga di.|Kundi girti hai, dhool urti hai|
+Raavi|Us raat koi ghisne ki awaz nahi aayi. Koi qadam nahi. Itna sukoon tha ke main khud hairan tha.|Khaali sehan, eent akeli pari|
+Raavi|Ammi ne kaha, dekha, ab sab theek ho jayega. Aur jate jate unhon ne meri razai theek ki.|Ammi laltain bujhati hain, dhuan uthta hai|
+Raavi|Main gehri neend soya. Bohat dinon baad. Razai garam thi, aur haath, hamesha ki tarah, charpai se neeche.|Latakta haath; charpai ke neeche se lambi ungliyan nikalti hain, Hamza sota rehta hai|
+PAUSE|2
+# Scene 8: Palta
+Raavi|Subah Yaseen ke phone ne jagaya.|Phone baj raha hai, dhool dhoop mein|
+Yaseen|Hamza bhai, dadi ka kaam ho gaya. Un ka angootha ghisa hua hai, magar halki lakeerein mil gayin. Masla doosre angoothe ka hai.|Yaseen kaghaz haath mein|
+Hamza|Doosra kaun sa?|Hamza uth kar baithta hai|
+PAUSE|2
+Yaseen|Khaali angootha dadi ka nahi tha. Gawah ka tha.|Kaghaz par do nishan: ek ghisa, ek bilkul khaali|halka
+PAUSE|3
+Dadi|Is ghar mein ab sirf main bachi hoon.|SABOOT 1-1 sec: dadi ka jumla, teen chamakte glass, haath razai mein; rang thande|
+Ammi|Kis ka phone tha, beta?|Ammi darwaze mein, chehra muskurata, aadha andhere mein|HAAN
+Raavi|Ammi pyaaz kaat rahi thin. Chhuri un ki ungli par chal chuki thi. Unhein pata nahi tha. Khoon nahi tha. Bas jild ki ek parat khuli thi. Us ke neeche doosri parat. Us ke neeche teesri.|Ungli se kele ke tane jaisi parat latakti hai, andar khaali|
+Ammi|Aise kyun dekh raha hai? Main hoon. Teri maa.|Ammi ki aankhon mein aansu, sach mein dari hui|
+Raavi|Us ki aankhon mein sach mein aansu the. Use sach mein nahi pata tha.|Ammi apna haath dekhti hai, Abbu peeche chup|
+# Scene 9: Kothri khaali
+Raavi|Main kothri ki taraf bhaga. Kundi waise hi lagi thi. Andar koi nahi tha.|Hamza daurta hai, darwaza khulta hai, roshni andar|
+Raavi|Pichhli deewar ki khirki khuli thi. Neeche geeli mitti par nange paon ke chhote chhote nishan. Bagh ki taraf jate hue. Wapas koi nahi.|Nishan, dhund, patte|
+Raavi|Charpai par dadi ka khes tha, tah kiya hua. Us par woh eent rakhi thi. Ek kinara ghisa hua tha. Doosra bilkul naya. Jaise mere liye chhora ho.|Eent ka close-up: ek kinara ghisa, ek naya|
+Raavi|Tab main ne phone nikala. Baqi video dekhni thi. Angootha rakha. Phone nahi khula. Haath paseene se geela hoga. Main ne number daal diya.|Phone hilta hai, kaanpta haath|
+Raavi|Ek baj kar chaalees minute. Darwaza phir khula. Is dafa Ammi thin. Aankhein band. Neend mein chalti hui. Unhon ne mera haath razai se bahar nikala, aur chali gayin.|Night video: Ammi neend mein chalti hui|
+Raavi|Do minute baad dadi aayin. Haath andar kiya. Phir Ammi. Phir dadi. Phir Ammi. Phir dadi.|Tez jhalkiyan, ghari chalti hai|
+Raavi|Main ne gina. Us raat dadi gyarah dafa aayin. Assi saal ki umar mein. Nange paon.|Dadi ke nange paon, har dafa zyada jhuki hui|
+PAUSE|1.5
+Raavi|Aur jis raat dadi kothri mein thin, us raat haath andar karne wala koi nahi tha.|Latakta haath, khaali darwaza|
+Raavi|Main nishanon ke peeche bagh mein gaya. Jahan mera adhoora chehra para tha, wahan ab sirf khaali parat thi. Jaise kuch us mein se uth kar chala gaya ho.|Khuli hui khaali parat, insaan ke qad ki; dhund|halka
+Raavi|Us se aage do tane saath saath khare the. Ek ke upar Abbu ki ghari bandhi thi. Doosre ke andar se bohat halki si awaz aa rahi thi.|Do tane, ghari ki sui chalti hui|
+PAUSE|1.5
+Raavi|Koi andar lori gunguna raha tha.|Tane par kaan; parat saans ki tarah hilti hai|HAAN
+Raavi|Teesre tane par dadi ka dupatta tha. Main ne parat ko haath lagaya. Woh garam thi.|Safed dupatta hawa mein, Hamza ka haath tane par|
+Hamza|Dadi?|Hamza maatha tane se laga deta hai|
+Dadi|Haath andar kar, beta.|Awaz tane ke andar se; dupatta thehar jata hai|
+# Scene 10: Aakhri jhatka
+Raavi|Main Lahore wapas aa gaya hoon. Theek hoon. Naukri chal rahi hai. Bas neend zyada aati hai, aur subah paon mein mitti lagi hoti hai.|Lahore ka kamra, bistar ke neeche mitti wale paon|
+Raavi|Daftar ki haziri wali machine kharab hai shayad. Mera angootha nahi leti. Paanch dafa rakha. Har dafa laal.|Laal roshni Hamza ke chehre par, muskurahat waisi jaisi Ammi ki thi|halka
+Raavi|Dadi ne kaha tha, us bechare ko khud pata nahi chalta.|Hamza sheeshe ke saamne, angootha utha kar|
+PAUSE|1.5
+Raavi|Ab tum apna angootha dekho. Lakeerein hain? Achha hai.|Hamza seedha viewer ko dekhta hai|
+Raavi|Ab yeh batao. Saath wale kamre mein jo so raha hai, us ka angootha aakhri baar kab dekha tha?|Band darwaza, neeche se neeli roshni, ek saya rukta hai|
+Raavi|Comment mein likho, sab se pehle kis ka dekho ge. Aur aaj raat, haath andar.|Razai se latakta haath; ungliyan neeche se aati hain; kaala|HAAN
