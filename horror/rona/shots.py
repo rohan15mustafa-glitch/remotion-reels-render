@@ -69,7 +69,7 @@ def SOLO(t, bg, spk, side=1, emo=None, **o):
 
 def FACE(t, k, bg, x=1344, h=1300, fl=False, **o):
     """jazbe wala chehra (chehre ki sheet), peeche dhundla manzar"""
-    S_(t, bg, P_(1.0, 1344, 756), P_(1.06, 1344, 740), [C(k, x, 1560, h, light=l_(bg), fl=fl, breathe=1.)], g=o.pop("g", tuple(v * .75 for v in g_(bg))), blur=10,
+    S_(t, bg, P_(1.0, 1344, 756), P_(1.06, 1344, 740), [C(k, x, 1560, h, light=l_(bg), fl=fl)], g=o.pop("g", tuple(v * .75 for v in g_(bg))), blur=10,
        post=lamp_post(bg), **o)
 
 
@@ -79,7 +79,7 @@ def INS(t, bg, z=(1.0, 1.18), x=(1344, 1344), y=(756, 756), g=None, post=None, *
 
 def CUT(t, k, bg, x=1344, y=1500, h=1250, fl=False, **o):
     """pink cutout (bacha, haath, bhoot) manzar ke upar"""
-    S_(t, bg, P_(1.0, 1344, 756), P_(1.08, 1344, 740), [C(k, x, y, h, light=l_(bg), fl=fl, breathe=1.)], g=o.pop("g", tuple(v * .7 for v in g_(bg))), blur=7, post=lamp_post(bg),
+    S_(t, bg, P_(1.0, 1344, 756), P_(1.08, 1344, 740), [C(k, x, y, h, light=l_(bg), fl=fl)], g=o.pop("g", tuple(v * .7 for v in g_(bg))), blur=7, post=lamp_post(bg),
        **{**fxs(bg), **o})
 
 
@@ -108,7 +108,7 @@ tr("ink", a_("2.1"))
 INS(e_("1.4", .3), "bhatti_shaam", z=(1.0, 1.1))
 OTS(a_("2.1", -.1), "bhatti_shaam", "bashir", "bakht", 1, dict(smile=.7))
 OTS(a_("2.2", -.1), "bhatti_shaam", "bakht", "bashir", -1, dict(ang=.6, fear=.4, nerv=.7))
-FACE(w_("2.2", "chalees"), "bakht_f_darr", "bhatti_shaam")
+SOLO(w_("2.2", "chalees"), "bhatti_shaam", "bakht", -1, dict(fear=.9, ang=.3, nerv=.7))
 # ================================================================ 3 darwaza, khet, tahli, aangan
 tr("lights_out", a_("3.1"))
 INS(a_("3.1", -.3), "darwaza_raat", z=(1.0, 1.12), g=NT, post=lamp_post("darwaza_raat"))
@@ -128,7 +128,7 @@ INS(a_("3.8", -.05), "i_aankhein", z=(1.1, 1.3), g=(.6, .65, .8), post=torch(.5,
 WIDE(a_("3.9", -.1), "aangan", [("bashir_chalna", 900, 720, dict(cyc=("bashir_walk", 4, .15), x=(700, 1150)))], z=(1.05, 1.1), g=NT, post=torch(.5, .5, .6, .3))
 OTS(a_("3.10", -.1), "aangan", "ghazala", "bashir", 1, dict(smile=.6, sad=.3), g=NT)
 OTS(a_("3.11", -.1), "aangan", "bakht", "bashir", -1, dict(ang=.8, fear=.5), g=NT)
-FACE(w_("3.11", "wapas"), "bakht_f_gussa", "aangan", g=NT)
+SOLO(w_("3.11", "wapas"), "aangan", "bakht", -1, dict(ang=.9), g=NT)
 OTS(a_("3.12", -.1), "aangan", "ghazala", "bakht", 1, dict(ang=.6), g=NT)
 # ================================================================ 4 kamra raat
 tr("ink", a_("4.1"))
@@ -199,7 +199,7 @@ CUT(w_("8.4", "rengta"), "bacha_reng", "aangan", h=900, g=NT)
 WIDE(w_("8.4", "khet"), "mendh", [("gamoo_chalna", 1200, 700, dict(cyc=("gamoo_walk", 4, .18), x=(900, 1500)))], z=(1.05, 1.12))
 SOLO(a_("8.5", -.1), "ganna_andar", "gamoo", 1, dict(fear=.9, nerv=.9))
 INS(a_("8.6", -.1), "ganna_andar", z=(1.0, 1.3), g=NT, post=lamp_post("ganna_andar"))
-FACE(a_("8.7", -.1), "gamoo_f_rona", "ganna_andar")
+SOLO(a_("8.7", -.1), "ganna_andar", "gamoo", 1, dict(sad=1., fear=.6, nerv=.8))
 WIDE(w_("8.7", "maaf"), "ganna_andar", [("gamoo_ghutna", 1300, 620, {})], z=(1.15, 1.25))
 CUT(a_("8.8", -.05), "bacha_reng", "ganna_andar", h=900)
 CUT(w_("8.8", "phir"), "rona_phaar", "ganna_andar", h=1300, shake=(w_("8.8", "phir"),), amp=14)
@@ -223,10 +223,10 @@ CUT(w_("9.5", "aur", 0), "barkat_darr", "bhatti84", h=1300, g=SEP, shake=(w_("9.
 INS(a_("9.6", -.1), "k_barkat", z=(1.0, 1.15), g=SEP, post=redf(CUE["k9.6"], .5))
 INS(w_("9.6", "sab"), "bhatti84", z=(1.15, 1.3), g=SEP)
 OTS(a_("9.7", -.1), "aangan", "bakht", "bashir", -1, dict(sad=1.))
-FACE(w_("9.7", "isi"), "bakht_f_rona", "aangan")
+SOLO(w_("9.7", "isi"), "aangan", "bakht", -1, dict(sad=1.))
 OTS(a_("9.8", -.1), "aangan", "bashir", "bakht", 1, dict(ang=.8, sad=.4))
 OTS(a_("9.9", -.1), "aangan", "bakht", "bashir", -1, dict(sad=.9))
-FACE(w_("9.9", "sharm"), "bakht_f_sharm", "aangan")
+SOLO(w_("9.9", "sharm"), "aangan", "bakht", -1, dict(sad=.9))
 # ================================================================ 10 dhaage, aag
 tr("lights_out", a_("10.1"))
 INS(a_("10.1", -.3), "kamra_raat", z=(1.0, 1.1))
@@ -251,7 +251,7 @@ INS(w_("11.3", "us"), "i_dhaage6", z=(1.0, 1.25))
 INS(a_("11.4", -.1), "i_palna", z=(1.0, 1.25), shake=(CUE["s5"],), amp=18)
 INS(a_("11.5", -.1), "kamra_aakhir", z=(1.0, 1.2), g=(.6, .55, .6))
 INS(a_("11.6", -.1), "sc_bakht_soti", z=(1.0, 1.15), g=(.55, .55, .7))
-FACE(a_("11.7", -.1), "bakht_f_fikr", "kamra_raat")
+SOLO(a_("11.7", -.1), "kamra_raat", "bakht", 1, dict(fear=.6))
 INS(a_("11.8", -.1), "k_bakht", z=(1.0, 1.15), shake=(CUE["k11.8"],), amp=16, post=redf(CUE["k11.8"], .7))
 WIDE(a_("11.9", -.1), "kamra_raat", [("bashir_hamla", 1000, 760, {}), ("rona_jhuk", 1700, 1100, dict(fl=True))], z=(1.0, 1.05))
 INS(a_("11.10", -.1), "i_daranti", z=(1.1, 1.3), shake=(a_("11.10"),), amp=14)
@@ -262,7 +262,7 @@ INS(a_("11.13", -.1), "sc_lori", z=(1.0, 1.15), g=(.7, .6, .65))
 # ================================================================ 12 palta
 OTS(a_("12.1", -.2), "kamra_raat", "bashir", "ghazala", 1, dict(ang=.7, sad=.6))
 OTS(a_("12.2", -.1), "kamra_raat", "ghazala", "bashir", -1, dict(sad=1.))
-FACE(w_("12.2", "main", 2), "ghazala_f_rona", "kamra_raat")
+SOLO(w_("12.2", "main", 2), "kamra_raat", "ghazala", -1, dict(sad=1.))
 FACE(a_("12.3", -.1), "ghazala_f_sanjeeda", "kamra_raat")
 INS(end_ := e_("12.3", .5), "i_katora", z=(1.1, 1.2))
 INS(end_ + .65, "sc_lori", z=(1.2, 1.25))
