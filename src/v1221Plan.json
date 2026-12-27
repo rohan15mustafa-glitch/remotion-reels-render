@@ -967,8 +967,8 @@
    "at": 49.673,
    "dur": 2.952,
    "kind": "counter",
-   "value": "30 CRORE",
-   "label": "NAUKRIYAN",
+   "value": 30,
+   "label": "CRORE NAUKRIYAN",
    "sub": "AI automation ki zad mein",
    "tone": "amber",
    "side": "R"
@@ -1256,8 +1256,8 @@
    "at": 188.072,
    "dur": 2.72,
    "kind": "counter",
-   "value": "23 CRORE %",
-   "label": "MEHNGAI",
+   "value": 23,
+   "label": "CRORE % MEHNGAI",
    "sub": "Zimbabwe · 2008",
    "tone": "red",
    "side": "R"
