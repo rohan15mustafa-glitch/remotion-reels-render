@@ -1,0 +1,2796 @@
+{
+ "dur": 518.834,
+ "endAt": 518.833,
+ "chapters": [
+  {
+   "at": 0.0,
+   "name": "00 · BAZAAR KA LARKA"
+  },
+  {
+   "at": 40.95,
+   "name": "01 · HAWA MEIN NAHI"
+  },
+  {
+   "at": 94.107,
+   "name": "02 · PAISA HAI KYA?"
+  },
+  {
+   "at": 150.552,
+   "name": "03 · PAISE KI MAUT"
+  },
+  {
+   "at": 211.463,
+   "name": "04 · ULTA KHATRA"
+  },
+  {
+   "at": 278.135,
+   "name": "05 · UNIVERSAL HIGH INCOME"
+  },
+  {
+   "at": 340.315,
+   "name": "06 · 2040 KI SUBAH"
+  },
+  {
+   "at": 410.25,
+   "name": "07 · JO KAM RAHEGA"
+  },
+  {
+   "at": 462.28,
+   "name": "08 · PAISA MAREGA NAHI"
+  },
+  {
+   "at": 498.942,
+   "name": "09 · SABAQ"
+  }
+ ],
+ "keys": [
+  {
+   "at": 0,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 1.917,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 2.167,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 5.708,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 9.368,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 12.792,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 15.978,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 16.228,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 19.417,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 21.217,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 27.222,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 28.742,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 31.993000000000002,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 34.0,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 34.25,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 37.57,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 40.95,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 42.1,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 43.733,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 43.983,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 47.375,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 53.477,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 53.727,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 56.583,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 56.617,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 62.166999999999994,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 62.213,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 66.68299999999999,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 68.355,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 68.605,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 75.833,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 94.107,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 95.257,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 95.53,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 95.78,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 97.583,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 102.25,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 102.5,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 108.125,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 109.558,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 109.808,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 116.708,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 116.958,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 121.867,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 126.125,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 126.375,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 134.167,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 136.142,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 140.042,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 140.073,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 140.323,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 146.417,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 150.552,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 151.702,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 152.398,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 152.648,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 155.292,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 156.87,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 163.5,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 163.53,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 163.78,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 169.125,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 176.988,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 177.238,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 179.458,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 179.473,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 185.475,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 193.642,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 193.892,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 198.042,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 198.062,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 198.312,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 204.667,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 204.738,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 206.917,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 211.463,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 212.613,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 222.64,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 222.89,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 225.79199999999997,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 225.862,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 226.112,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 232.833,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 232.897,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 233.147,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 239.833,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 239.89,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 246.808,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 249.167,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 253.892,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 256.122,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 256.372,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 261.79200000000003,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 278.135,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 279.118,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 280.917,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 290.225,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 298.208,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 303.79200000000003,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 303.828,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 311.225,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 313.135,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 313.385,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 318.912,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 323.637,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 330.167,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 334.488,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 334.738,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 337.833,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 340.315,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 341.465,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 343.163,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 343.413,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 349.54200000000003,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 349.563,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 349.813,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 353.02299999999997,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 355.135,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 361.808,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 366.225,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 373.85,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 376.703,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 376.953,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 384.792,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 384.802,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 392.26300000000003,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 396.083,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 403.708,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 410.25,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 411.4,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 412.235,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 412.485,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 416.25800000000004,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 417.95,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 426.575,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 430.597,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 430.847,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 437.375,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 439.792,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 447.58366666666666,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 447.584,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 452.89200000000005,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 454.825,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 462.2,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 462.28,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 463.42999999999995,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 476.917,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 483.87,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 487.645,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 490.04499999999996,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 493.259,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 493.509,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 498.182,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 498.942,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 500.092,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 501.317,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 501.567,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 505.125,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 507.332,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 509.58299999999997,
+   "box": "FULL",
+   "morph": 0
+  }
+ ],
+ "events": [
+  {
+   "at": 0.017,
+   "dur": 1.6,
+   "kind": "date",
+   "text": "JULY 2026 · INTERVIEW"
+  },
+  {
+   "at": 1.917,
+   "dur": 3.791,
+   "kind": "full",
+   "img": "musk",
+   "title": "Elon Musk",
+   "sub": "Duniya ka sab se ameer aadmi",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 9.368,
+   "dur": 3.424,
+   "kind": "cnslam",
+   "lines": [
+    "2036 MEIN PAISA",
+    "MAAYNE NAHI RAKHEGA"
+   ],
+   "hi": "2036 maayne",
+   "sub": "ELON MUSK · 2026",
+   "label": "PREDICTION"
+  },
+  {
+   "at": 15.978,
+   "dur": 3.439,
+   "kind": "full",
+   "img": "migrant",
+   "title": "Paise ke liye pardes",
+   "sub": null,
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 19.417,
+   "dur": 1.75,
+   "kind": "fact",
+   "label": "SIRF 10 SAAL",
+   "text": "Woh paisa",
+   "hi": "BEKAAR?"
+  },
+  {
+   "at": 21.217,
+   "dur": 6.405,
+   "kind": "side",
+   "side": "R",
+   "title": "Aap ka kya hoga?",
+   "sub": "SAWAL",
+   "lines": [
+    "Tankhwah? Bank balance?",
+    "Abba ka plot?"
+   ],
+   "tone": "red",
+   "icon": "question"
+  },
+  {
+   "at": 28.742,
+   "dur": 3.251,
+   "kind": "cnsplit",
+   "imgs": [
+    "skyscraper",
+    "farmer"
+   ],
+   "vals": [
+    "?",
+    "?"
+   ],
+   "tags": [
+    "AMEER KAUN",
+    "GHAREEB KAUN"
+   ],
+   "lines": [
+    "paisa na raha to",
+    "paisa na raha to"
+   ],
+   "label": "BARA SAWAL"
+  },
+  {
+   "at": 34.0,
+   "dur": 3.57,
+   "kind": "full",
+   "img": "humanoid",
+   "title": "2040 tak sach?",
+   "sub": "AI ka daur",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 38.12,
+   "dur": 2.69,
+   "kind": "fact",
+   "label": "AAJ",
+   "text": "Is sawal ki",
+   "hi": "TEH TAK"
+  },
+  {
+   "at": 40.95,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "01",
+   "title": "Hawa mein nahi"
+  },
+  {
+   "at": 43.733,
+   "dur": 3.642,
+   "kind": "full",
+   "img": "goldman",
+   "title": "Goldman Sachs",
+   "sub": "Duniya ka bara bank",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 49.673,
+   "dur": 2.952,
+   "kind": "counter",
+   "value": "30 CRORE",
+   "label": "NAUKRIYAN",
+   "sub": "AI automation ki zad mein",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 53.477,
+   "dur": 3.106,
+   "kind": "full",
+   "img": "imfhq",
+   "title": "IMF",
+   "sub": "Pakistan bhi baar baar",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 56.617,
+   "dur": 5.55,
+   "kind": "pct",
+   "title": "AI SE MUTASIR NAUKRIYAN",
+   "vals": [
+    "40",
+    "60"
+   ],
+   "lines": [
+    "DUNIYA",
+    "AMEER MULK"
+   ],
+   "tags": [
+    "%"
+   ],
+   "value": 100,
+   "sub": "IMF Staff Discussion Note · Jan 2024",
+   "tone": "amber",
+   "cellsAt": [
+    58.337,
+    61.642
+   ]
+  },
+  {
+   "at": 62.213,
+   "dur": 4.87,
+   "kind": "side",
+   "img": "georgieva",
+   "side": "R",
+   "title": "Kristalina Georgieva",
+   "sub": "IMF KI SARBARAH",
+   "lines": [
+    "Mazdooron ke liye",
+    "AI = tsunami"
+   ],
+   "tone": "red",
+   "icon": "question"
+  },
+  {
+   "at": 68.355,
+   "dur": 7.478,
+   "kind": "full",
+   "img": "openai",
+   "title": "OpenAI",
+   "sub": "Investors ke agreement mein warning",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 76.75,
+   "dur": 2.4,
+   "kind": "glossary",
+   "title": "AGI",
+   "sub": "Insaan jitni zaheen AI",
+   "side": "R"
+  },
+  {
+   "at": 82.57,
+   "dur": 3.847,
+   "kind": "quote",
+   "by": "OPENAI KA AGREEMENT"
+  },
+  {
+   "at": 86.467,
+   "dur": 2.4,
+   "kind": "fact",
+   "label": "SAWAL",
+   "text": "Kya paisa",
+   "hi": "KHATAM HONE WALA HAI?"
+  },
+  {
+   "at": 94.107,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "02",
+   "title": "Paisa hai kya?"
+  },
+  {
+   "at": 95.53,
+   "dur": 2.053,
+   "kind": "full",
+   "img": "coins",
+   "title": "Note, sikka, bank balance",
+   "sub": null,
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 100.093,
+   "dur": 2.157,
+   "kind": "minimap",
+   "lon": 138.1,
+   "lat": 9.5,
+   "place": "YAP · PRASHANT MAHASAGAR",
+   "speed": 160
+  },
+  {
+   "at": 102.25,
+   "dur": 5.875,
+   "kind": "full",
+   "img": "outrigger",
+   "title": "400 km samandar",
+   "sub": "Yap se Palau tak",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 109.558,
+   "dur": 7.15,
+   "kind": "full",
+   "img": "raistone",
+   "title": "Rai: pathar ka paisa",
+   "sub": "12 feet tak bare",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 116.708,
+   "dur": 5.159,
+   "kind": "full",
+   "img": "pacific",
+   "title": "Mahinon ki mehnat",
+   "sub": "Jaan ka khatra",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 121.907,
+   "dur": 1.741,
+   "kind": "glossary",
+   "img": "raistone",
+   "title": "Rai",
+   "sub": "Yap ka pathar wala paisa",
+   "side": "R"
+  },
+  {
+   "at": 126.125,
+   "dur": 8.042,
+   "kind": "full",
+   "img": "yap",
+   "title": "Pathar wahin, maalik badla",
+   "sub": null,
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 136.142,
+   "dur": 3.9,
+   "kind": "cnslam",
+   "lines": [
+    "PAISA CHEEZ NAHI",
+    "PAISA BHAROSA HAI"
+   ],
+   "hi": "bharosa",
+   "sub": "YAP KA SABAQ",
+   "label": "SACH"
+  },
+  {
+   "at": 140.073,
+   "dur": 6.344,
+   "kind": "full",
+   "img": "money",
+   "title": "Sirf kaaghaz ka tukra",
+   "sub": "Qeemat = sab ka maan'na",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 150.552,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "03",
+   "title": "Paise ki maut"
+  },
+  {
+   "at": 152.398,
+   "dur": 2.894,
+   "kind": "full",
+   "img": "reichsbank",
+   "title": "Bhaari qarz",
+   "sub": "Germany · 1923",
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 155.307,
+   "dur": 1.526,
+   "kind": "fact",
+   "label": "HAL",
+   "text": "Aur note chhaapo.",
+   "hi": "AUR CHHAAPO"
+  },
+  {
+   "at": 156.87,
+   "dur": 6.63,
+   "kind": "cnsplit",
+   "imgs": [
+    "papiermark",
+    "weimar"
+   ],
+   "vals": [
+    "4",
+    "1 TRILLION+"
+   ],
+   "tags": [
+    "JANG SE PEHLE",
+    "NOVEMBER 1923"
+   ],
+   "lines": [
+    "mark = 1 dollar",
+    "mark = 1 dollar"
+   ],
+   "label": "GERMANY"
+  },
+  {
+   "at": 163.53,
+   "dur": 5.595,
+   "kind": "full",
+   "img": "weimar",
+   "title": "Suitcase mein tankhwah",
+   "sub": "Rehri bhar notes",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 169.173,
+   "dur": 7.785,
+   "kind": "ledger",
+   "label": "EK CUP COFFEE",
+   "value": 7000,
+   "hi": "7000",
+   "sub": "Pehla cup 5000 mark · doosra 7000",
+   "from": 0,
+   "tone": "red"
+  },
+  {
+   "at": 176.988,
+   "dur": 2.47,
+   "kind": "full",
+   "img": "papiermark",
+   "title": "Bachat raakh",
+   "sub": null,
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 179.473,
+   "dur": 6.402,
+   "kind": "side",
+   "img": "hitler",
+   "side": "L",
+   "title": "Adolf Hitler",
+   "sub": "GHUSSA + GHURBAT",
+   "lines": [
+    "Is se taqat mili"
+   ],
+   "tone": "red",
+   "icon": "question"
+  },
+  {
+   "at": 185.892,
+   "dur": 2.15,
+   "kind": "minimap",
+   "lon": 29.15,
+   "lat": -19.0,
+   "place": "ZIMBABWE · 2008",
+   "speed": 160
+  },
+  {
+   "at": 188.072,
+   "dur": 2.72,
+   "kind": "counter",
+   "value": "23 CRORE %",
+   "label": "MEHNGAI",
+   "sub": "Zimbabwe · 2008",
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 190.892,
+   "dur": 2.39,
+   "kind": "fact",
+   "label": "HAR 25 GHANTE",
+   "text": "Qeematein",
+   "hi": "DOUBLE"
+  },
+  {
+   "at": 193.642,
+   "dur": 4.4,
+   "kind": "full",
+   "img": "zimdollar",
+   "title": "100 trillion dollar note",
+   "sub": "Duniya ka sab se bara",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 198.062,
+   "dur": 6.605,
+   "kind": "full",
+   "img": "bread",
+   "title": "Ek double roti",
+   "sub": "= 10 saal pehle ki 12 gaariyan",
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 204.738,
+   "dur": 2.179,
+   "kind": "cnslam",
+   "lines": [
+    "ARAB-PATI",
+    "AUR BHOOKE"
+   ],
+   "hi": "bhooke",
+   "sub": "ZIMBABWE 2008",
+   "label": "PAISE KI MAUT"
+  },
+  {
+   "at": 208.237,
+   "dur": 2.43,
+   "kind": "quote",
+   "by": "SABAQ"
+  },
+  {
+   "at": 211.463,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "04",
+   "title": "Ulta khatra"
+  },
+  {
+   "at": 213.352,
+   "dur": 7.19,
+   "kind": "fact",
+   "label": "ULTA",
+   "text": "Mehnga nahi,",
+   "hi": "ITNA SASTA"
+  },
+  {
+   "at": 222.64,
+   "dur": 3.152,
+   "kind": "full",
+   "img": "cotton",
+   "title": "Kapas, bijli, transport",
+   "sub": null,
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 225.862,
+   "dur": 6.971,
+   "kind": "full",
+   "img": "tailor",
+   "title": "Sab se bara hissa",
+   "sub": "Insaan ki mehnat",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 232.897,
+   "dur": 6.936,
+   "kind": "full",
+   "img": "robotarm",
+   "title": "Na thakan, na chutti",
+   "sub": "Na tankhwah",
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 239.89,
+   "dur": 7.318,
+   "kind": "side",
+   "img": "altman",
+   "side": "R",
+   "title": "Sam Altman",
+   "sub": "OPENAI CEO · 2021",
+   "lines": [
+    "Mazdoori ki qeemat",
+    "Zero ki taraf"
+   ],
+   "tone": "amber",
+   "icon": "brain"
+  },
+  {
+   "at": 249.167,
+   "dur": 5.125,
+   "kind": "side",
+   "side": "L",
+   "title": "Har 2 saal: aadha",
+   "sub": "ALTMAN KI TASVEER",
+   "lines": [
+    "Ghar, taaleem",
+    "Khana, kapre"
+   ],
+   "tone": "teal",
+   "icon": "brain"
+  },
+  {
+   "at": 256.122,
+   "dur": 5.67,
+   "kind": "full",
+   "img": "factory",
+   "title": "Itna maal, itni services",
+   "sub": null,
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 266.032,
+   "dur": 2.66,
+   "kind": "quote",
+   "by": "MUSK"
+  },
+  {
+   "at": 271.77,
+   "dur": 2.833,
+   "kind": "fact",
+   "label": "MUSHKIL SAWAL",
+   "text": "Insaan kamaye ga",
+   "hi": "KAISE?"
+  },
+  {
+   "at": 278.135,
+   "dur": 0.983,
+   "kind": "chapter",
+   "num": "05",
+   "title": "Universal High Income"
+  },
+  {
+   "at": 280.917,
+   "dur": 9.708,
+   "kind": "side",
+   "img": "musk",
+   "side": "R",
+   "title": "Universal HIGH Income",
+   "sub": "ELON MUSK · APRIL 2026",
+   "lines": [
+    "X par post",
+    "Sab ko checks"
+   ],
+   "tone": "amber",
+   "icon": "question"
+  },
+  {
+   "at": 290.708,
+   "dur": 1.79,
+   "kind": "fact",
+   "label": "X",
+   "text": "Yeh post",
+   "hi": "KARORON NE DEKHI"
+  },
+  {
+   "at": 298.208,
+   "dur": 5.584,
+   "kind": "cnsplit",
+   "imgs": [
+    "bank",
+    "beachhouse"
+   ],
+   "vals": [
+    "BASIC",
+    "HIGH"
+   ],
+   "tags": [
+    "SIRF GUZAARA",
+    "ACHHI ZINDAGI"
+   ],
+   "lines": [
+    "nahi",
+    "haan"
+   ],
+   "label": "MUSK KA FARQ"
+  },
+  {
+   "at": 303.828,
+   "dur": 7.797,
+   "kind": "side",
+   "img": "altman",
+   "side": "L",
+   "title": "Sam Altman",
+   "sub": "2024",
+   "lines": [
+    "Universal Basic",
+    "COMPUTE"
+   ],
+   "tone": "teal",
+   "icon": "brain"
+  },
+  {
+   "at": 313.135,
+   "dur": 5.777,
+   "kind": "full",
+   "img": "datacenter",
+   "title": "AI ki taqat ka hissa",
+   "sub": "Istemaal, becho, ya do",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 323.637,
+   "dur": 6.53,
+   "kind": "paper",
+   "title": "Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya",
+   "sub": "Working paper · 2023",
+   "by": "A. Banerjee, M. Faye, A. Krueger, P. Niehaus, T. Suri",
+   "hi": "GiveDirectly · 12 saal UBI",
+   "lines": [
+    "Log kahil nahi hue: karobaar aur bachat barhi"
+   ],
+   "tone": "amber",
+   "cellsAt": [
+    331.972
+   ]
+  },
+  {
+   "at": 334.488,
+   "dur": 3.345,
+   "kind": "full",
+   "img": "farmer",
+   "title": "Karobaar, bachat, kamaai",
+   "sub": null,
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 337.875,
+   "dur": 2.417,
+   "kind": "quote",
+   "by": "LEKIN"
+  },
+  {
+   "at": 340.315,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "06",
+   "title": "2040 ki subah"
+  },
+  {
+   "at": 343.163,
+   "dur": 6.379,
+   "kind": "full",
+   "img": "robotarm",
+   "title": "Naukri robot ke paas",
+   "sub": null,
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 349.563,
+   "dur": 3.46,
+   "kind": "full",
+   "img": "smartphone",
+   "title": "Is mahine ke AI credits",
+   "sub": null,
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 355.135,
+   "dur": 7.073,
+   "kind": "side",
+   "side": "R",
+   "title": "Rasta 1: Jannat",
+   "sub": "2040",
+   "lines": [
+    "Robot khana, ghar, ilaaj",
+    "Credits sab ko barabar"
+   ],
+   "tone": "teal",
+   "icon": "brain"
+  },
+  {
+   "at": 366.225,
+   "dur": 8.025,
+   "kind": "side",
+   "side": "L",
+   "title": "Rasta 2: Digital qaid",
+   "sub": "130 MULK",
+   "lines": [
+    "Apni digital currency",
+    "Note khatam"
+   ],
+   "tone": "red",
+   "icon": "question"
+  },
+  {
+   "at": 376.703,
+   "dur": 8.089,
+   "kind": "full",
+   "img": "cbdc",
+   "title": "Ek button par rozi",
+   "sub": "Credits band",
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 384.802,
+   "dur": 7.861,
+   "kind": "side",
+   "side": "R",
+   "title": "Rasta 3: Deewar",
+   "sub": "KUCH COMPANIYAN",
+   "lines": [
+    "Robot unke paas",
+    "Baaqi duniya tukron par"
+   ],
+   "tone": "red",
+   "icon": "question"
+  },
+  {
+   "at": 392.732,
+   "dur": 2.233,
+   "kind": "face",
+   "img": "musk",
+   "title": "Elon Musk",
+   "sub": "Checks kis ke tax se?",
+   "side": "R"
+  },
+  {
+   "at": 396.083,
+   "dur": 7.625,
+   "nobub": true,
+   "kind": "full",
+   "img": "imfhq",
+   "title": "Ghareeb mulk",
+   "sub": "AI ka asar der se",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 407.177,
+   "dur": 1.66,
+   "kind": "fact",
+   "label": "PAKISTAN JAISE MULK",
+   "text": "Faasla",
+   "hi": "AUR BARH SAKTA HAI"
+  },
+  {
+   "at": 410.25,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "07",
+   "title": "Jo kam rahega"
+  },
+  {
+   "at": 412.235,
+   "dur": 4.023,
+   "kind": "full",
+   "img": "humanoid",
+   "title": "Robot sab bana dein",
+   "sub": null,
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 417.95,
+   "dur": 5.348,
+   "nobub": true,
+   "kind": "full",
+   "img": "beachhouse",
+   "title": "Zameen",
+   "sub": "Samandar ka kinara mehdood",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 423.298,
+   "dur": 3.277,
+   "nobub": true,
+   "kind": "full",
+   "img": "islamabad",
+   "title": "Margalla ke saamne",
+   "sub": "Islamabad",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 428.253,
+   "dur": 1.747,
+   "kind": "fact",
+   "label": "ZAMEEN",
+   "text": "Robot nayi zameen",
+   "hi": "NAHI BANA SAKTA"
+  },
+  {
+   "at": 430.597,
+   "dur": 6.778,
+   "kind": "full",
+   "img": "hourglass",
+   "title": "Waqt: sirf 24 ghante",
+   "sub": null,
+   "tone": "teal",
+   "side": "L"
+  },
+  {
+   "at": 437.433,
+   "dur": 2.345,
+   "kind": "fact",
+   "label": "KAMI",
+   "text": "Jab sab ke paas sab kuch,",
+   "hi": "TAWAJJO"
+  },
+  {
+   "at": 439.792,
+   "dur": 7.792,
+   "nobub": true,
+   "kind": "full",
+   "img": "skyscraper",
+   "title": "Izzat, shohrat, pehchan",
+   "sub": "Jo sirf kuch ke paas ho",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 447.584,
+   "dur": 5.708,
+   "kind": "side",
+   "img": "musk",
+   "side": "R",
+   "title": "Elon Musk",
+   "sub": "DEC 2023 · X",
+   "lines": [
+    "Koi kami nahi",
+    "Siwaye jo hum kam maanein"
+   ],
+   "tone": "amber",
+   "icon": "question"
+  },
+  {
+   "at": 454.825,
+   "dur": 7.375,
+   "nobub": true,
+   "kind": "full",
+   "img": "gold",
+   "title": "Kami = hisaab",
+   "sub": "Yahi asal raaz",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 462.28,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "08",
+   "title": "Paisa marega nahi"
+  },
+  {
+   "at": 465.402,
+   "dur": 4.07,
+   "kind": "date",
+   "text": "ELON MUSK · 2036"
+  },
+  {
+   "at": 476.917,
+   "dur": 7.353,
+   "kind": "side",
+   "side": "R",
+   "title": "Paisa ki shaklein",
+   "sub": "SAFAR",
+   "lines": [
+    "Pathar → sikka → kaaghaz",
+    "Screen → credit / compute"
+   ],
+   "tone": "amber",
+   "icon": "brain"
+  },
+  {
+   "at": 487.645,
+   "dur": 2.4,
+   "kind": "cnslam",
+   "lines": [
+    "ROBOTS KA MAALIK",
+    "KAUN HOGA?"
+   ],
+   "hi": "maalik",
+   "sub": "ASAL SAWAL",
+   "label": "2040"
+  },
+  {
+   "at": 493.259,
+   "dur": 4.923,
+   "kind": "full",
+   "img": "wealth",
+   "title": "Jitna diya jaye",
+   "sub": null,
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 498.942,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "09",
+   "title": "Sabaq"
+  },
+  {
+   "at": 501.317,
+   "dur": 3.808,
+   "kind": "full",
+   "img": "zimbabwe",
+   "title": "Bharosa toota, kaaghaz raakh",
+   "sub": null,
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 507.332,
+   "dur": 2.251,
+   "kind": "cnslam",
+   "lines": [
+    "PAISA KHATAM NAHI HOTA",
+    "SIRF HAATH BADALTA HAI"
+   ],
+   "hi": "haath",
+   "sub": "2040 KA SABAQ",
+   "label": "SABAQ"
+  },
+  {
+   "at": 509.619,
+   "dur": 3.881,
+   "kind": "fact",
+   "label": "KAL KI DAULAT",
+   "text": "Note nahi,",
+   "hi": "HUNAR"
+  },
+  {
+   "at": 516.994,
+   "dur": 1.839,
+   "kind": "sub"
+  }
+ ],
+ "punch": [
+  0.017,
+  7.463,
+  13.417,
+  38.12,
+  52.695,
+  76.75,
+  81.998,
+  88.94,
+  98.273,
+  123.628,
+  134.827,
+  148.303,
+  156.167,
+  170.42,
+  175.045,
+  187.39,
+  208.237,
+  213.352,
+  218.82,
+  263.555,
+  268.833,
+  274.69,
+  292.568,
+  320.047,
+  331.722,
+  375.042,
+  394.935,
+  407.177,
+  428.253,
+  438.218,
+  464.2,
+  469.542,
+  475.429,
+  491.964,
+  512.239,
+  516.804
+ ],
+ "leaks": [
+  1.917,
+  15.978,
+  34.0,
+  43.733,
+  53.477,
+  68.355,
+  95.53,
+  102.25,
+  109.558,
+  116.708,
+  126.125,
+  140.073,
+  152.398,
+  163.53,
+  176.988,
+  193.642,
+  198.062,
+  222.64,
+  225.862,
+  232.897,
+  256.122,
+  313.135,
+  334.488,
+  343.163,
+  349.563,
+  376.703,
+  396.083,
+  412.235,
+  417.95,
+  423.298,
+  430.597,
+  439.792,
+  454.825,
+  493.259,
+  501.317
+ ],
+ "flashes": [],
+ "dips": [],
+ "sfx": [
+  [
+   0.137,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   1.667,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   9.268,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   9.518,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   13.417,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   15.728,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   19.417,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   19.497,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   21.217,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   21.817,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   28.742,
+   "impact/whoosh-deep-impact.mp3",
+   0.3
+  ],
+  [
+   29.242,
+   "glitch/small-electric-glitch.mp3",
+   0.25
+  ],
+  [
+   33.75,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   38.12,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   38.199999999999996,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   40.95,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   43.483,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   49.773,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   53.227,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   56.617,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   58.337,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   61.642,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   62.813,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   68.105,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   76.75,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   76.85,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   82.57,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   86.467,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   86.547,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   94.107,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   95.28,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   98.273,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   102.0,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   109.308,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   116.458,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   122.00699999999999,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   125.875,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   136.042,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   136.292,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   139.823,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   148.303,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   150.552,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   152.148,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   155.307,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   155.387,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   156.87,
+   "impact/whoosh-deep-impact.mp3",
+   0.3
+  ],
+  [
+   157.37,
+   "glitch/small-electric-glitch.mp3",
+   0.25
+  ],
+  [
+   163.28,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   169.173,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   170.273,
+   "click/select-click.mp3",
+   0.35
+  ],
+  [
+   175.045,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   176.738,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   179.473,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   180.073,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   188.172,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   190.892,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   190.972,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   193.392,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   197.812,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   204.638,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   204.888,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   208.237,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   211.463,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   213.352,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   213.352,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   213.43200000000002,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   222.39,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   225.612,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   232.647,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   240.48999999999998,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   249.167,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   249.767,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   255.872,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   266.032,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   268.833,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   271.77,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   271.84999999999997,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   278.135,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   281.517,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   290.708,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   290.788,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   298.208,
+   "impact/whoosh-deep-impact.mp3",
+   0.3
+  ],
+  [
+   298.708,
+   "glitch/small-electric-glitch.mp3",
+   0.25
+  ],
+  [
+   303.828,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   304.428,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   312.885,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   320.047,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   323.637,
+   "whoosh/air-woosh.mp3",
+   0.28
+  ],
+  [
+   331.972,
+   "slide/tech-transition-slide.mp3",
+   0.22
+  ],
+  [
+   334.238,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   337.875,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   340.315,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   342.913,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   349.313,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   355.735,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   366.225,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   366.82500000000005,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   376.453,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   385.40200000000004,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   392.83200000000005,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   394.935,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   395.833,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   407.177,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   407.257,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   410.25,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   411.985,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   417.7,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   423.048,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   428.253,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   428.33299999999997,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   430.347,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   437.433,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   437.513,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   438.218,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   439.542,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   447.584,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   448.184,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   454.575,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   462.28,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   465.522,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   475.429,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   477.517,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   487.54499999999996,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   487.79499999999996,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   493.009,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   498.942,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   501.067,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   507.23199999999997,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   507.48199999999997,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   509.619,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   509.699,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   516.804,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   517.544,
+   "click/classic-click.mp3",
+   0.4
+  ]
+ ],
+ "amber": [
+  "2026",
+  "2036",
+  "2040",
+  "2008",
+  "2021",
+  "2024",
+  "2023",
+  "1923",
+  "musk",
+  "elon",
+  "altman",
+  "openai",
+  "chatgpt",
+  "agi",
+  "imf",
+  "goldman",
+  "sachs",
+  "pakistan",
+  "yap",
+  "palau",
+  "rai",
+  "germany",
+  "zimbabwe",
+  "kenya",
+  "givedirectly",
+  "trillion",
+  "crore",
+  "feesad",
+  "bharosa",
+  "robot",
+  "robots",
+  "ai",
+  "credits",
+  "compute",
+  "universal",
+  "high",
+  "basic",
+  "income",
+  "x",
+  "hunar",
+  "zameen",
+  "waqt",
+  "tawajjo",
+  "izzat",
+  "shohrat",
+  "pehchan"
+ ],
+ "red": [
+  "hitler",
+  "maut",
+  "bhooke",
+  "raakh",
+  "khatra",
+  "qaid",
+  "deewar",
+  "tsunami",
+  "berozgari",
+  "bekaar",
+  "ghurbat",
+  "ghusse",
+  "qarz",
+  "mehngai",
+  "daraar",
+  "band"
+ ],
+ "music": [
+  {
+   "at": 0.0,
+   "dur": 40.95,
+   "file": "mystery-echoes.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 40.95,
+   "dur": 109.602,
+   "file": "documentary-discover.mp3",
+   "vol": 0.075
+  },
+  {
+   "at": 150.552,
+   "dur": 60.911,
+   "file": "dark-unforgiven.mp3",
+   "vol": 0.07
+  },
+  {
+   "at": 211.463,
+   "dur": 128.852,
+   "file": "tech-cyberpunk-city-2.mp3",
+   "vol": 0.065
+  },
+  {
+   "at": 340.315,
+   "dur": 69.935,
+   "file": "mystery-fragments-of-bangkok.mp3",
+   "vol": 0.07
+  },
+  {
+   "at": 410.25,
+   "dur": 88.692,
+   "file": "curiosity-staring-at-night-sky.mp3",
+   "vol": 0.07
+  },
+  {
+   "at": 498.942,
+   "dur": 19.892,
+   "file": "documentary-discover.mp3",
+   "vol": 0.08
+  }
+ ],
+ "silenceHits": [],
+ "joins": [
+  [
+   7.417,
+   "defocus"
+  ],
+  [
+   14.583,
+   "spin"
+  ],
+  [
+   54.917,
+   "push"
+  ],
+  [
+   69.375,
+   "fade"
+  ],
+  [
+   76.75,
+   "flash"
+  ],
+  [
+   83.75,
+   "strips"
+  ],
+  [
+   89.625,
+   "fade"
+  ],
+  [
+   123.583,
+   "whip"
+  ],
+  [
+   129.542,
+   "leak"
+  ],
+  [
+   142.792,
+   "iris"
+  ],
+  [
+   149.0,
+   "zoom"
+  ],
+  [
+   156.167,
+   "strips"
+  ],
+  [
+   170.375,
+   "iris"
+  ],
+  [
+   183.917,
+   "whip"
+  ],
+  [
+   190.792,
+   "zoom"
+  ],
+  [
+   218.792,
+   "spin"
+  ],
+  [
+   268.833,
+   "leak"
+  ],
+  [
+   276.0,
+   "defocus"
+  ],
+  [
+   283.125,
+   "flash"
+  ],
+  [
+   305.375,
+   "fade"
+  ],
+  [
+   319.917,
+   "strips"
+  ],
+  [
+   327.583,
+   "push"
+  ],
+  [
+   348.333,
+   "leak"
+  ],
+  [
+   369.833,
+   "zoom"
+  ],
+  [
+   382.542,
+   "fade"
+  ],
+  [
+   389.5,
+   "zoom"
+  ],
+  [
+   433.5,
+   "whip"
+  ],
+  [
+   469.542,
+   "spin"
+  ],
+  [
+   491.834,
+   "defocus"
+  ],
+  [
+   512.209,
+   "flash"
+  ]
+ ]
+}
