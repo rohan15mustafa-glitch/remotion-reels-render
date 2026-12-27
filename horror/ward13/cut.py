@@ -4,7 +4,7 @@ from concurrent.futures import ProcessPoolExecutor
 F=(0,0,1344,756)
 
 import glob as _g,os as _o
-BG="rona_cu1 rona_cu2 khet_din aangan aangan_subah bhatti_shaam bhatti_raat darwaza_raat mendh ganna_andar tahli tahli_jali kamra_raat kamra_din khaat_din sehan gali_raat shaadi84 bhatti84 hosp kamra_aakhir saya".split()
+BG="gate nurse_din ward_din ward_raat ward_bistar ward_subah lift lift_andar corridor canteen record basement nurse_raat busstop gate_police".split()
 BG+=[_o.path.basename(p)[:-4] for p in _g.glob("src9/*.jpg") if _o.path.basename(p).startswith(("sc_","i_","k_"))]
 P={k:(k,*F) for k in sorted(_o.path.basename(p)[:-4] for p in _g.glob("src9/*.jpg")) if k not in BG}
 HB={}
