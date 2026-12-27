@@ -36,7 +36,7 @@ def X(a, b, kind, cells=None, mx=None, **k):
             j = q[0]; cs.append(round(WORDS[j][1], 2))
         k["cellsAt"] = cs
     EVENTS.append({"at": round(s, 2), "dur": round(e - s, 3), "kind": kind, **k})
-CHAPTERS = [{"at": 0, "name": "00 · BAZAAR KA LARKA"}]
+CHAPTERS = [{"at": 0, "name": "00 · 2036 KA DAAWA"}]
 def ch(a, n, t):
     k = len(EVENTS); X(a, 1.15, "chapter", num=n, title=t)
     if len(EVENTS) > k: CHAPTERS.append({"at": EVENTS[-1]["at"], "name": f"{n} · {t.upper()}"})
@@ -60,7 +60,7 @@ def dots(a, b, title, n, on, c, src): X(a, b, "dots", cells=[c], title=title, va
 def led(a, b, label, v, hi, sub, **k): X(a, b, "ledger", label=label, value=v, hi=hi, sub=sub, **{"from": 0}, **k)
 
 # ---------- HOOK ----------
-date("July 2026", 1.6, "JULY 2026 · INTERVIEW")
+date("July 2026", 1.6, "JULY 2026")
 full("ameer tareen tech founder", "interview de rahe hain", "musk", "Elon Musk", "Duniya ka sab se ameer aadmi", tone="amber")
 slam("Meri prediction hai", "maayne nahi rakhega", ["2036 MEIN PAISA", "MAAYNE NAHI RAKHEGA"], "2036 maayne", "ELON MUSK · 2026", "PREDICTION")
 full("Jis ke liye log pardes", "rishte todte hain", "migrant", "Paise ke liye pardes", tone="teal", s="L")
