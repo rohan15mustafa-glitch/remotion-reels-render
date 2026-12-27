@@ -265,5 +265,24 @@ CUT(w_("13.5", "aur", 0), "ullu_d", "rehat_aakhir", h=800, g=(.6, .6, .75))
 S_(a_("13.6", -.1), None, ch=(), post=txt(["Aap kya kehte hain?", "Comment mein batayein"], (230, 230, 230), 110), split=False)
 
 
+SKY = {"khet_raasta", "rehat_din", "aangan_shaam", "malba_subah", "ret_lakeer"}
+BR = np.random.default_rng(7).uniform(0, 1, (6, 4))
+
+
+def birds(f, t):
+    """parinde: chhote V, par phadphadate, aasmaan mein ek taraf ud'te (asli chaal, koi warp nahi)"""
+    u = f.clip(0, 255).astype(np.uint8).copy()
+    for x0, y0, sp, ph in BR:
+        X = ((x0 * 1.4 + t * (.035 + .03 * sp)) % 1.4 - .2) * W
+        Y = (.06 + .2 * y0) * H + 6 * np.sin(t * 1.3 + ph * 6)
+        s = 7 + 5 * sp; fl = np.sin(t * (9 + 4 * sp) + ph * 6)
+        p = np.int32([[X - s, Y - s * .55 * fl], [X, Y + s * .15], [X + s, Y - s * .55 * fl]])
+        cv2.polylines(u, [p], False, (28, 26, 30), 2, cv2.LINE_AA)
+    return u.astype(np.float32)
+
+
 def post_all(f, t):
+    j = max(0, bisect.bisect_right(TS, t) - 1)
+    if SH[j]["bg"] in SKY:
+        f = birds(f, t)
     return f
