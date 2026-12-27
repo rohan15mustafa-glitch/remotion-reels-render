@@ -239,7 +239,7 @@ def blinkv(t, off):
     return 0 if p > .25 else (.35 if p < .04 else .75 if p < .08 else 1. if p < .13 else .65 if p < .19 else .3)
 
 
-def char(f, k, cx, by, h, t, light=(1, 1, 1), fl=False, tilt=0., rot=0., al=1., mouth=None, br=False, world=False, dark=0, gal=None, free=False, sad=0., hair=1., clip=None, off=0., shadow=True, red=0., gr=0., look=None, nerv=.4, mp=None, rub=0, blank=0, breathe=0., smile=0., fear=0., ang=0., nod=0., sway=0., turn=0.):
+def char(f, k, cx, by, h, t, light=(1, 1, 1), fl=False, tilt=0., rot=0., al=1., mouth=None, br=False, world=False, dark=0, gal=None, free=False, sad=0., hair=1., clip=None, off=0., shadow=True, red=0., gr=0., look=None, nerv=.4, mp=None, rub=0, blank=0, breathe=0., smile=0., fear=0., ang=0., nod=0., sway=0., turn=0., live=1.):
     """cx,by = neeche ka darmiyan; h = poori cutout ki unchai (screen px, ya world)"""
     k0 = k
     if sway:
@@ -332,6 +332,34 @@ def char(f, k, cx, by, h, t, light=(1, 1, 1), fl=False, tilt=0., rot=0., al=1., 
             mx = mx + 5 * ss(.45 * hh, .9 * hh, my) * (1 - ss(.9 * hh, hh, my)) * np.sin(t * 2.2 + my / 90)
         if k == "gcoat":
             pass
+    if live and not k.startswith(("w_", "sil_")):      # zinda jism: haath, sar, saans, taangein (har kirdar, har scene)
+        base = k0.split("_")[0]
+        spk = 1. if cur_spk is not None and SPK.get(base) == cur_spk else 0.
+        en = live * (1 + 1.4 * spk + .8 * ang)
+        u_, v_ = mx / ww, my / hh
+        ph = t * 2 * np.pi
+        if r:          # kamar tak: kandhe aur haath neeche ke hisse mein
+            sh = ss(.62, .78, v_)
+            for sd, p0 in ((-1, 0.), (1, 1.7)):
+                reg = sh * ss(.18, .02, (u_ - .5) * sd * -1 + .32 - .32) if 0 else sh * (ss(.55, .85, u_) if sd > 0 else ss(.45, .15, u_))
+                mx = mx + reg * hh * (.006 + .016 * spk) * en * np.sin(ph * (.55 + .5 * spk) + p0 + off)
+                my = my + reg * hh * (.004 + .012 * spk) * en * np.sin(ph * (.55 + .5 * spk) * 1.3 + p0 + off + .6)
+            my = my - ss(.55, .75, v_) * hh * .004 * np.sin(ph * .38 + off)          # saans: seena upar neeche
+        else:          # poora jism
+            hd = 1 - ss(.08, .24, v_)
+            mx = mx + hd * hh * .005 * en * np.sin(ph * .21 + off)                     # sar halka jhoolta
+            my = my - ss(.22, .3, v_) * (1 - ss(.45, .55, v_)) * hh * .005 * np.sin(ph * .4 + off)   # saans
+            arm = ss(.24, .34, v_) * (1 - ss(.62, .72, v_))
+            for sd, p0 in ((-1, 0.), (1, 1.9)):
+                side = ss(.62, .8, u_) if sd > 0 else ss(.38, .2, u_)
+                q = arm * side * ss(.24, .6, v_)                                         # kohni se haath tak zyada
+                mx = mx + q * hh * (.005 + .014 * spk) * en * np.sin(ph * (.45 + .55 * spk) + p0 + off)
+                my = my + q * hh * (.003 + .009 * spk) * en * np.sin(ph * (.45 + .55 * spk) * 1.4 + p0 + off)
+            hip = ss(.45, .6, v_) * (1 - ss(.86, .97, v_))                              # wazan badalna, pair farsh par
+            mx = mx + hip * hh * .006 * live * np.sin(ph * .17 + off + 1.)
+        if fear:          # darr: kaanpna, pair saakit
+            q = (1 - ss(.85, .97, v_)) * fear * hh * .0018
+            mx = mx + q * np.sin(t * 61 + off); my = my + q * .6 * np.sin(t * 53 + off)
     if turn and r and "ey" in r:      # sar ka halka murna (3/4): chehre ke nuqoosh nazar ki taraf khiskein, kinara wahi
         fcx = (r["ey"][0][0] + r["ey"][1][0]) / 2; fcy = (r["ey"][0][1] + r["chin"]) / 2
         rx_, ry_ = r["jaw"] * 1.35, (r["chin"] - r["ey"][0][1]) * 1.25 + 40

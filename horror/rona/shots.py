@@ -84,7 +84,7 @@ def CUT(t, k, bg, x=1344, y=1500, h=1250, fl=False, **o):
 
 
 # ================================================================ 0 JHALAK
-WIDE(a_("0.1", -.4), "kamra_raat", [("ghazala_jhukna", 1230, 900, {})], z=(1.2, 1.35), x=(1380, 1400), y=(820, 820))
+WIDE(a_("0.1", -.4), "kamra_raat", [("ghazala_jhukna", 1800, 860, dict(fl=True, y=1370))], z=(1.2, 1.32), x=(1580, 1560), y=(820, 820))
 INS(w_("0.1", "bacha"), "i_palna", z=(1.0, 1.25), g=(.75, .7, .7), post=torch(.5, .5, .5, .3))
 CUT(w_("0.1", "woh", 0), "bacha_ghoor", "kamra_raat", h=1100)
 FACE(w_("0.1", "aur", 0), "ghazala_f_darr", "kamra_raat")
@@ -105,8 +105,8 @@ INS(a_("1.4", -.1), "i_dhaage7", z=(1.0, 1.2))
 FACE(w_("1.4", "ghazala", 1), "ghazala_f_fikr", "aangan")
 # ================================================================ 2 bhatti
 tr("ink", a_("2.1"))
-INS(a_("2.1", -.3), "bhatti_shaam", z=(1.0, 1.1))
-OTS(w_("2.1", "main"), "bhatti_shaam", "bashir", "bakht", 1, dict(smile=.7))
+INS(e_("1.4", .3), "bhatti_shaam", z=(1.0, 1.1))
+OTS(a_("2.1", -.1), "bhatti_shaam", "bashir", "bakht", 1, dict(smile=.7))
 OTS(a_("2.2", -.1), "bhatti_shaam", "bakht", "bashir", -1, dict(ang=.6, fear=.4, nerv=.7))
 FACE(w_("2.2", "chalees"), "bakht_f_darr", "bhatti_shaam")
 # ================================================================ 3 darwaza, khet, tahli, aangan
