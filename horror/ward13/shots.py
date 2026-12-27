@@ -83,6 +83,15 @@ def CUT(t, k, bg, x=1344, y=1500, h=1250, fl=False, **o):
        **{**fxs(bg), **o})
 
 
+def CHAL(t, bg, who, x0, x1, h, fl=False, run=False, per=None, cyc=None, also=(), z=(1.05, 1.1)):
+    """asli chaal: walk/run cycle (har pose 0.15s / 0.1s), pair farsh par, saath aage khiske"""
+    c = cyc or ((f"{who}_run", 4, per or .1) if run else (f"{who}_walk", 4, per or .15))
+    chs = [(f"{who}_chalna", 0, h, dict(cyc=c, x=(x0, x1), fl=fl))]
+    for w2, a2, b2, h2, p2 in also:
+        chs.append((f"{w2}_chalna", 0, h2, dict(cyc=(f"{w2}_walk", 4, p2), x=(a2, b2), fl=fl, off=.07)))
+    WIDE(t, bg, chs, z=z, x=(1344 + (x0 - 1344) * .15, 1344 + (x1 - 1344) * .15))
+
+
 R_ = lambda: torch(.5, .5, .5, .25)
 # ================================================================ 0 JHALAK
 INS(a_("0.1", -.4), "i_ghari", z=(1.0, 1.15), g=(.7, .75, .85))
@@ -118,8 +127,9 @@ OTS(a_("2.7", -.1), "ward_din", "nas", "tara", 1, dict(sad=.9, fear=.5))
 OTS(a_("2.8", -.1), "ward_din", "tara", "nas", -1, dict(ang=.8))
 # ================================================================ 3 Tulsi aati hai
 tr("lights_out", a_("3.1"))
-WIDE(a_("3.1", -.3), "ward_din", [("tulsi_chalna", 900, 820, {}), ("nargis_baat", 1500, 840, dict(fl=True))], z=(1.0, 1.06))
-INS(w_("3.1", "ward"), "sc_tulsi_din", z=(1.0, 1.1))
+INS(a_("3.1", -.3), "sc_tulsi_din", z=(1.0, 1.08))
+CHAL(w_("3.1", "teis"), "ward_din", "nargis", 500, 1300, 860)
+INS(w_("3.1", "ward"), "sc_tulsi_din", z=(1.1, 1.18))
 OTS(a_("3.2", -.1), "ward_din", "tara", "nargis", 1, dict(ang=.6))
 INS(w_("3.2", "terah"), "i_qainchi", z=(1.0, 1.15))
 # ================================================================ 4 pehli raat
@@ -136,11 +146,13 @@ WIDE(a_("4.6", -.1), "ward_raat", [("nargis_mudna", 1350, 900, {})], z=(1.15, 1.
 INS(a_("4.7", -.05), "k_noori_tulsi", z=(1.0, 1.1), shake=(CUE["s2"],), amp=20)
 CUT(w_("4.7", "chehre"), "noori_munh", "ward_raat", h=1350)
 FACE(a_("4.8", -.1), "nargis_f_scream", "ward_raat", h=1350)
-WIDE(a_("4.9", -.1), "ward_raat", [("noori_god", 1650, 1150, dict(fl=True)), ("nargis_dara", 900, 860, {})], z=(1.0, 1.05))
+WIDE(a_("4.9", -.1), "ward_raat", [("noori_tairna", (2300, 1700), 1150, dict(fl=True, y=(1330, 1310))), ("nargis_dara", 900, 860, {})], z=(1.0, 1.05))
+WIDE(w_("4.9", "baalisht"), "ward_raat", [("noori_god", 1550, 1150, dict(fl=True, y=1330)), ("nargis_dara", 900, 860, {})], z=(1.05, 1.1))
 INS(w_("4.9", "phir"), "noori_god", z=(1.0, 1.15), g=(.75, .75, .85))
 INS(a_("4.10", -.1), "ward_raat", z=(1.0, 1.1), g=NT, post=flick(.5, .15))
 INS(w_("4.10", "sirf"), "i_nishan", z=(1.0, 1.2))
-OTS(a_("4.11", -.1), "ward_raat", "tara", "nargis", 1, dict(ang=.9))
+CHAL(a_("4.11", -.1), "ward_raat", "tara", 2300, 1500, 860, fl=True, run=True)
+OTS(w_("4.11", "batti"), "ward_raat", "tara", "nargis", 1, dict(ang=.9))
 OTS(a_("4.12", -.1), "ward_raat", "nargis", "tara", -1, dict(fear=.8, sad=.4, nerv=.8))
 OTS(a_("4.13", -.1), "ward_raat", "tara", "nargis", 1, dict(sad=.7))
 INS(w_("4.13", "tab"), "ward_bistar", z=(1.0, 1.1), g=NT)
@@ -148,7 +160,7 @@ OTS(a_("4.14", -.1), "ward_raat", "nargis", "tara", -1, dict(ang=.8))
 OTS(a_("4.15", -.1), "ward_raat", "tara", "nargis", 1, dict(ang=.7))
 # ================================================================ 5 lift, Tejpal
 tr("lights_out", a_("5.1"))
-WIDE(a_("5.1", -.3), "lift", [("tej_khara", 1100, 820, {})], z=(1.0, 1.08))
+CHAL(a_("5.1", -.3), "lift", "tej", 300, 1100, 820, cyc=("tej_thak", 4, .2))
 SOLO(w_("5.1", "band"), "lift", "tej", 1, dict(fear=.6, nerv=.6))
 INS(a_("5.2", -.05), "k_tejpal", z=(1.0, 1.12), shake=(CUE["s3"], CUE["k5.2"]), amp=18, post=redf(CUE["k5.2"], .6))
 INS(w_("5.2", "aur", 0), "lift_andar", z=(1.1, 1.3), g=NT)
@@ -195,7 +207,8 @@ INS(a_("9.6", -.05), "k_tara_ungli", z=(1.0, 1.12), shake=(CUE["s4"], CUE["k9.6"
 INS(w_("9.6", "khoon"), "i_namak", z=(1.1, 1.25))
 INS(a_("9.7", -.1), "sc_tara_ghutne", z=(1.0, 1.08))
 INS(a_("9.8", -.1), "sc_tara_ghutne", z=(1.12, 1.25), x=(1344, 1500))
-WIDE(a_("9.9", -.1), "ward_raat", [("nargis_khara", 1200, 880, {}), ("noori_pakar", 1750, 1150, dict(fl=True))], z=(1.0, 1.05))
+WIDE(a_("9.9", -.1), "ward_raat", [("nargis_khara", 1200, 880, {}), ("noori_tairna", (2200, 1700), 1150, dict(fl=True, y=(1320, 1300)))], z=(1.0, 1.05))
+WIDE(w_("9.9", "phir"), "ward_raat", [("nargis_khara", 1200, 880, {}), ("noori_peeth", (1750, 2300), 1150, dict(y=1320))], z=(1.05, 1.1))
 OTS(a_("9.10", -.1), "ward_raat", "nas", "nargis", 1, dict(fear=.7))
 INS(w_("9.10", "kade"), "i_kada", z=(1.0, 1.2))
 # ================================================================ 10 sach
@@ -209,6 +222,7 @@ OTS(a_("10.5", -.1), "ward_raat", "nargis", "nas", -1, dict(fear=.6))
 OTS(a_("10.6", -.1), "ward_raat", "nas", "nargis", 1, dict(sad=.8))
 INS(w_("10.6", "main"), "ward_bistar", z=(1.0, 1.1), g=NT)
 OTS(a_("10.7", -.1), "ward_raat", "nargis", "nas", -1, dict(smile=.3))
+CHAL(w_("10.7", "khala"), "corridor", "nargis", 700, 1600, 860, also=[("nas", 300, 1150, 800, .17)])
 # ================================================================ 11 basement
 tr("lights_out", a_("11.1"))
 INS(a_("11.1", -.3), "basement", z=(1.0, 1.15), post=torch(.5, .55, .45, .25))
@@ -216,17 +230,20 @@ INS(w_("11.1", "har"), "sc_basement", z=(1.0, 1.1))
 OTS(a_("11.2", -.1), "basement", "nas", "nargis", 1, dict(fear=.5))
 INS(a_("11.3", -.1), "k_naseeban", z=(1.0, 1.12), shake=(a_("11.3") + 1.5,), amp=14)
 FACE(a_("11.4", -.1), "nargis_f_scream", "basement", h=1350)
-WIDE(a_("11.5", -.1), "basement", [("nargis_khara", 1100, 880, {}), ("noori_jhuk", 1500, 1150, dict(fl=True))], z=(1.0, 1.06))
+WIDE(a_("11.5", -.1), "basement", [("nargis_khara", 1100, 880, {}), ("noori_tairna", (2200, 1550), 1150, dict(fl=True, y=(1330, 1310)))], z=(1.0, 1.06))
+WIDE(w_("11.5", "pattiyan", 1), "basement", [("nargis_khara", 1100, 880, {}), ("noori_jhuk", 1450, 1150, dict(fl=True))], z=(1.06, 1.1))
 INS(w_("11.5", "phir"), "basement", z=(1.1, 1.2))
 OTS(a_("11.6", -.1), "basement", "nas", "nargis", 1, dict(fear=.6))
 # ================================================================ 12 dibba, palta
 tr("ink", a_("12.1"))
-INS(a_("12.1", -.3), "sc_dibba", z=(1.0, 1.1))
+CHAL(a_("12.1", -.3), "ward_raat", "nargis", 500, 1300, 860, also=[("nas", 150, 900, 800, .17)])
+INS(w_("12.1", "nargis"), "sc_dibba", z=(1.0, 1.1))
 WIDE(a_("12.2", -.1), "ward_bistar", [("nargis_ghutna", 1200, 700, {})], z=(1.1, 1.15))
 INS(a_("12.3", -.1), "i_ghari", z=(1.0, 1.15))
 INS(w_("12.3", "pankha"), "i_drip", z=(1.0, 1.15))
 OTS(a_("12.4", -.1), "ward_raat", "nas", "nargis", 1, dict(smile=.7))
-INS(a_("12.5", -.2), "ward_subah", z=(1.0, 1.12))
+CHAL(a_("12.5", -.2), "ward_subah", "nargis", 800, 1500, 860)
+INS(w_("12.5", "barf"), "ward_subah", z=(1.05, 1.15))
 FACE(w_("12.5", "usne"), "nargis_f_smile", "ward_subah")
 WIDE(a_("12.6", -.1), "ward_raat", [("nargis_mudna", 1350, 900, {})], z=(1.15, 1.2))
 INS(a_("12.7", -.1), "i_dibba", z=(1.0, 1.2))
@@ -236,7 +253,7 @@ CUT(w_("12.9", "pet"), "noori_badtar", "ward_raat", h=1300)
 INS(a_("12.10", -.1), "sc_tulsi_dard", z=(1.0, 1.12))
 INS(w_("12.10", "noori"), "k_chhat", z=(1.12, 1.3))
 WIDE(a_("12.11", -.1), "ward_raat", [("nas_daurna", 1000, 760, dict(cyc=("nas_run", 4, .1), x=(1200, 400)))], z=(1.0, 1.05))
-WIDE(a_("12.12", -.2), "ward_raat", [("tara_khara", 1400, 860, {})], z=(1.1, 1.15))
+CHAL(a_("12.12", -.2), "ward_raat", "tara", 2300, 1500, 860, fl=True)
 OTS(a_("12.13", -.1), "ward_raat", "tara", "nargis", 1, dict(sad=.8))
 OTS(a_("12.14", -.1), "ward_raat", "nargis", "tara", -1, dict(ang=.7))
 INS(a_("12.15", -.1), "k_tara_chehra", z=(1.0, 1.12), shake=(CUE["k12.15"],), amp=16, post=redf(CUE["k12.15"], .6))
@@ -256,7 +273,7 @@ tr("lights_out", a_("13.1"))
 INS(a_("13.1", -.3), "k_chhat", z=(1.0, 1.1))
 SOLO(a_("13.2", -.1), "ward_raat", "nargis", 1, dict(fear=.6))
 OTS(a_("13.3", -.1), "ward_raat", "nargis", "tulsi", 1, dict(ang=.8))
-WIDE(a_("13.4", -.1), "ward_raat", [("nargis_ishara", 1000, 880, {}), ("noori_sunna", 1750, 1150, dict(fl=True))], z=(1.0, 1.05))
+WIDE(a_("13.4", -.1), "ward_raat", [("nargis_ishara", 1000, 880, {}), ("noori_tairna", (2300, 1800), 1150, dict(fl=True, y=(1320, 1300)))], z=(1.0, 1.05))
 INS(w_("13.4", "nargis", 1), "i_kada", z=(1.0, 1.2))
 SOLO(a_("13.5", -.1), "ward_raat", "nargis", 1, dict(sad=.8))
 INS(a_("13.6", -.1), "sc_god_patti", z=(1.0, 1.1))
@@ -274,6 +291,7 @@ INS(a_("13.14", -.1), "sc_tulsi_bacha", z=(1.0, 1.1))
 tr("ink", a_("14.1"))
 INS(a_("14.1", -.3), "ward_subah", z=(1.0, 1.12), post=dust)
 INS(a_("14.2", -.1), "gate_police", z=(1.0, 1.1))
+CHAL(w_("14.2", "naseeban"), "gate", "nas", 900, 1700, 620, per=.17)
 INS(a_("14.3", -.1), "busstop", z=(1.0, 1.1))
 INS(w_("14.3", "wahan"), "i_kalaai", z=(1.0, 1.2))
 INS(a_("14.4", -.1), "sc_busstop", z=(1.0, 1.12))
@@ -282,5 +300,44 @@ INS(w_("14.5", "murda"), "i_register_patti", z=(1.0, 1.2))
 S_(a_("14.6", -.1), None, ch=(), post=txt(["Aap kya karte?", "Comment mein batayein"], (230, 230, 230), 110), split=False)
 
 
+SNOW = {"gate", "gate_police", "busstop"}
+SKY = {"gate", "busstop", "ward_subah"}
+DUST = {"basement", "record", "ward_din", "nurse_din", "sc_record", "sc_basement"}
+TUBE = {"ward_raat", "corridor", "lift", "ward_bistar"}
+BR = np.random.default_rng(7).uniform(0, 1, (6, 4))
+
+
+def birds(f, t):
+    u = f.clip(0, 255).astype(np.uint8).copy()
+    for x0, y0, sp, ph in BR:
+        X = ((x0 * 1.4 + t * (.035 + .03 * sp)) % 1.4 - .2) * W
+        Y = (.06 + .2 * y0) * H + 6 * np.sin(t * 1.3 + ph * 6)
+        s = 7 + 5 * sp; fl = np.sin(t * (9 + 4 * sp) + ph * 6)
+        p = np.int32([[X - s, Y - s * .55 * fl], [X, Y + s * .15], [X + s, Y - s * .55 * fl]])
+        cv2.polylines(u, [p], False, (28, 26, 30), 2, cv2.LINE_AA)
+    return u.astype(np.float32)
+
+
+def drops(f, t, x=.5, y0=.45, y1=.85, per=.42):
+    """drip ki boond: upar se neeche girti"""
+    u = f.clip(0, 255).astype(np.uint8).copy()
+    for k in range(3):
+        q = ((t + k * per / 3) % per) / per
+        cv2.ellipse(u, (int(x * W), int((y0 + (y1 - y0) * q * q) * H)), (5, 8), 0, 0, 360, (60, 40, 170) if t > 0 else (200, 200, 220), -1, cv2.LINE_AA)
+    return u.astype(np.float32)
+
+
 def post_all(f, t):
+    j = max(0, bisect.bisect_right(TS, t) - 1)
+    bg = SH[j]["bg"]
+    if bg in SNOW:
+        f = snow(f, t, .7, .8, 60)
+    if bg in SKY:
+        f = birds(f, t)
+    if bg in DUST:
+        f = mo.motes(f, t, 30, a=.22)
+    if bg in TUBE and (t * 1.7) % 9 < .12:      # tube light ki jhapak
+        f = f * .55
+    if bg == "basement":
+        f = drops(f, t + 1.3, .72, .1, .9, .9)
     return f
