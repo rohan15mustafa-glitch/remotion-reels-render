@@ -1,45 +1,45 @@
 {
- "dur": 518.834,
- "endAt": 518.833,
+ "dur": 517.125,
+ "endAt": 517.125,
  "chapters": [
   {
    "at": 0.0,
    "name": "00 · 2036 KA DAAWA"
   },
   {
-   "at": 40.95,
+   "at": 40.45,
    "name": "01 · HAWA MEIN NAHI"
   },
   {
-   "at": 94.107,
+   "at": 93.607,
    "name": "02 · PAISA HAI KYA?"
   },
   {
-   "at": 150.552,
+   "at": 150.052,
    "name": "03 · PAISE KI MAUT"
   },
   {
-   "at": 211.463,
+   "at": 210.672,
    "name": "04 · ULTA KHATRA"
   },
   {
-   "at": 278.135,
+   "at": 277.343,
    "name": "05 · UNIVERSAL HIGH INCOME"
   },
   {
-   "at": 340.315,
+   "at": 339.523,
    "name": "06 · 2040 KI SUBAH"
   },
   {
-   "at": 410.25,
+   "at": 409.167,
    "name": "07 · JO KAM RAHEGA"
   },
   {
-   "at": 462.28,
+   "at": 461.197,
    "name": "08 · PAISA MAREGA NAHI"
   },
   {
-   "at": 498.942,
+   "at": 497.234,
    "name": "09 · SABAQ"
   }
  ],
@@ -125,722 +125,717 @@
    "morph": 0
   },
   {
-   "at": 40.95,
+   "at": 40.45,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 42.1,
+   "at": 41.6,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 43.733,
+   "at": 43.233,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 43.983,
+   "at": 43.483,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 47.375,
+   "at": 46.875,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 53.477,
+   "at": 52.977,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 53.727,
+   "at": 53.227,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 56.583,
+   "at": 56.083,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 56.617,
+   "at": 56.117,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 62.166999999999994,
+   "at": 61.666999999999994,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 62.213,
+   "at": 61.713,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 66.68299999999999,
+   "at": 66.18299999999999,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 68.355,
+   "at": 67.855,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 68.605,
+   "at": 68.105,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 75.833,
+   "at": 75.333,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 94.107,
+   "at": 93.607,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 95.257,
+   "at": 94.757,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 95.53,
+   "at": 95.03,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 95.78,
+   "at": 95.28,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 97.583,
+   "at": 97.083,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 102.25,
+   "at": 101.75,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 102.5,
+   "at": 102.0,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 108.125,
+   "at": 107.625,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 109.558,
+   "at": 109.058,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 109.808,
+   "at": 109.308,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 116.708,
+   "at": 116.208,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 116.958,
+   "at": 116.458,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 121.867,
+   "at": 121.367,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 126.125,
+   "at": 125.625,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 126.375,
+   "at": 125.875,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 134.167,
+   "at": 133.667,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 136.142,
+   "at": 135.642,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 140.042,
+   "at": 139.542,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 140.073,
+   "at": 139.573,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 140.323,
+   "at": 139.823,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 146.417,
+   "at": 145.917,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 150.552,
+   "at": 150.052,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 151.702,
+   "at": 151.202,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 152.398,
+   "at": 151.898,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 152.648,
+   "at": 152.148,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 155.292,
+   "at": 154.792,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 156.87,
+   "at": 156.37,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 163.5,
+   "at": 163.0,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 163.53,
+   "at": 163.03,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 163.78,
+   "at": 163.28,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 169.125,
+   "at": 168.625,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 176.988,
+   "at": 176.488,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 177.238,
+   "at": 176.738,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 179.458,
+   "at": 178.958,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 179.473,
+   "at": 178.973,
    "box": "RIGHT",
    "morph": 0.45
   },
   {
-   "at": 185.475,
+   "at": 184.975,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 193.642,
+   "at": 192.85,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 193.892,
+   "at": 193.1,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 198.042,
+   "at": 197.25,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 198.062,
+   "at": 197.27,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 198.312,
+   "at": 197.52,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 204.667,
+   "at": 203.875,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 204.738,
+   "at": 203.947,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 206.917,
+   "at": 206.125,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 211.463,
+   "at": 210.672,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 212.613,
+   "at": 211.822,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 222.64,
+   "at": 221.848,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 222.89,
+   "at": 222.098,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 225.79199999999997,
+   "at": 225.0,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 225.862,
+   "at": 225.07,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 226.112,
+   "at": 225.32,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 232.833,
+   "at": 232.042,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 232.897,
+   "at": 232.105,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 233.147,
+   "at": 232.355,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 239.833,
+   "at": 239.042,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 239.89,
+   "at": 239.098,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 246.808,
+   "at": 246.017,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 249.167,
+   "at": 248.375,
    "box": "RIGHT",
    "morph": 0.45
   },
   {
-   "at": 253.892,
+   "at": 253.1,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 256.122,
+   "at": 255.33,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 256.372,
+   "at": 255.58,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 261.79200000000003,
+   "at": 261.0,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 278.135,
+   "at": 277.343,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 279.118,
+   "at": 278.327,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 280.917,
+   "at": 280.125,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 290.225,
+   "at": 289.43300000000005,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 298.208,
+   "at": 297.417,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 303.79200000000003,
+   "at": 303.0,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 303.828,
+   "at": 303.037,
    "box": "RIGHT",
    "morph": 0.45
   },
   {
-   "at": 311.225,
+   "at": 310.433,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 313.135,
+   "at": 312.343,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 313.385,
+   "at": 312.593,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 318.912,
+   "at": 318.12,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 323.637,
+   "at": 322.845,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 330.167,
+   "at": 329.375,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 334.488,
+   "at": 333.697,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 334.738,
+   "at": 333.947,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 337.833,
+   "at": 337.04200000000003,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 340.315,
+   "at": 339.523,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 341.465,
+   "at": 340.673,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 343.163,
+   "at": 342.372,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 343.413,
+   "at": 342.622,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 349.54200000000003,
+   "at": 348.458,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 349.563,
+   "at": 348.48,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 349.813,
+   "at": 348.73,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 353.02299999999997,
+   "at": 351.94,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 355.135,
+   "at": 354.052,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 361.808,
+   "at": 360.725,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 366.225,
+   "at": 365.142,
    "box": "RIGHT",
    "morph": 0.45
   },
   {
-   "at": 373.85,
+   "at": 372.767,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 376.703,
+   "at": 375.62,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 376.953,
+   "at": 375.87,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 384.792,
-   "box": "FULL",
-   "morph": 0
-  },
-  {
-   "at": 384.802,
+   "at": 383.718,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 392.26300000000003,
+   "at": 391.18000000000006,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 396.083,
+   "at": 395.0,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 403.708,
+   "at": 402.625,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 410.25,
+   "at": 409.167,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 411.4,
+   "at": 410.31699999999995,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 412.235,
+   "at": 411.152,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 412.485,
+   "at": 411.402,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 416.25800000000004,
+   "at": 415.175,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 417.95,
+   "at": 416.867,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 426.575,
+   "at": 425.492,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 430.597,
+   "at": 429.513,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 430.847,
+   "at": 429.763,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 437.375,
+   "at": 436.292,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 439.792,
+   "at": 438.708,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 447.58366666666666,
+   "at": 446.4996666666667,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 447.584,
+   "at": 446.5,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 452.89200000000005,
+   "at": 451.80800000000005,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 454.825,
+   "at": 453.742,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 462.2,
+   "at": 461.117,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 462.28,
+   "at": 461.197,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 463.42999999999995,
+   "at": 462.347,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 476.917,
+   "at": 475.834,
    "box": "LEFT",
    "morph": 0.45
   },
   {
-   "at": 483.87,
+   "at": 482.78700000000003,
    "box": "FULL",
    "morph": 0.4
   },
   {
-   "at": 487.645,
+   "at": 486.562,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 490.04499999999996,
+   "at": 488.962,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 493.259,
+   "at": 492.175,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 493.509,
+   "at": 492.425,
    "box": "BUBBLE_L",
    "morph": 0
   },
   {
-   "at": 498.182,
+   "at": 497.099,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 498.942,
+   "at": 497.234,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 500.092,
+   "at": 498.38399999999996,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 501.317,
+   "at": 499.609,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 501.567,
+   "at": 499.859,
    "box": "BUBBLE",
    "morph": 0
   },
   {
-   "at": 505.125,
+   "at": 503.417,
    "box": "FULL",
    "morph": 0
   },
   {
-   "at": 507.332,
+   "at": 505.624,
    "box": "HIDE",
    "morph": 0
   },
   {
-   "at": 509.58299999999997,
+   "at": 507.875,
    "box": "FULL",
    "morph": 0
   }
@@ -939,7 +934,7 @@
    "side": "R"
   },
   {
-   "at": 38.12,
+   "at": 37.62,
    "dur": 2.69,
    "kind": "fact",
    "label": "AAJ",
@@ -947,14 +942,14 @@
    "hi": "TEH TAK"
   },
   {
-   "at": 40.95,
+   "at": 40.45,
    "dur": 1.15,
    "kind": "chapter",
    "num": "01",
    "title": "Hawa mein nahi"
   },
   {
-   "at": 43.733,
+   "at": 43.233,
    "dur": 3.642,
    "kind": "full",
    "img": "goldman",
@@ -964,7 +959,7 @@
    "side": "L"
   },
   {
-   "at": 49.673,
+   "at": 49.173,
    "dur": 2.952,
    "kind": "counter",
    "value": 30,
@@ -974,7 +969,7 @@
    "side": "R"
   },
   {
-   "at": 53.477,
+   "at": 52.977,
    "dur": 3.106,
    "kind": "full",
    "img": "imfhq",
@@ -984,7 +979,7 @@
    "side": "R"
   },
   {
-   "at": 56.617,
+   "at": 56.117,
    "dur": 5.55,
    "kind": "pct",
    "title": "AI SE MUTASIR NAUKRIYAN",
@@ -1003,12 +998,12 @@
    "sub": "IMF Staff Discussion Note · Jan 2024",
    "tone": "amber",
    "cellsAt": [
-    58.337,
-    61.642
+    57.837,
+    61.142
    ]
   },
   {
-   "at": 62.213,
+   "at": 61.713,
    "dur": 4.87,
    "kind": "side",
    "img": "georgieva",
@@ -1023,7 +1018,7 @@
    "icon": "question"
   },
   {
-   "at": 68.355,
+   "at": 67.855,
    "dur": 7.478,
    "kind": "full",
    "img": "openai",
@@ -1033,7 +1028,7 @@
    "side": "L"
   },
   {
-   "at": 76.75,
+   "at": 76.25,
    "dur": 2.4,
    "kind": "glossary",
    "title": "AGI",
@@ -1041,13 +1036,13 @@
    "side": "R"
   },
   {
-   "at": 82.57,
+   "at": 82.07,
    "dur": 3.847,
    "kind": "quote",
    "by": "OPENAI KA AGREEMENT"
   },
   {
-   "at": 86.467,
+   "at": 85.967,
    "dur": 2.4,
    "kind": "fact",
    "label": "SAWAL",
@@ -1055,14 +1050,14 @@
    "hi": "KHATAM HONE WALA HAI?"
   },
   {
-   "at": 94.107,
+   "at": 93.607,
    "dur": 1.15,
    "kind": "chapter",
    "num": "02",
    "title": "Paisa hai kya?"
   },
   {
-   "at": 95.53,
+   "at": 95.03,
    "dur": 2.053,
    "kind": "full",
    "img": "coins",
@@ -1072,7 +1067,7 @@
    "side": "R"
   },
   {
-   "at": 100.093,
+   "at": 99.593,
    "dur": 2.157,
    "kind": "minimap",
    "lon": 138.1,
@@ -1081,7 +1076,7 @@
    "speed": 160
   },
   {
-   "at": 102.25,
+   "at": 101.75,
    "dur": 5.875,
    "kind": "full",
    "img": "outrigger",
@@ -1091,7 +1086,7 @@
    "side": "L"
   },
   {
-   "at": 109.558,
+   "at": 109.058,
    "dur": 7.15,
    "kind": "full",
    "img": "raistone",
@@ -1101,7 +1096,7 @@
    "side": "R"
   },
   {
-   "at": 116.708,
+   "at": 116.208,
    "dur": 5.159,
    "kind": "full",
    "img": "pacific",
@@ -1111,7 +1106,7 @@
    "side": "L"
   },
   {
-   "at": 121.907,
+   "at": 121.407,
    "dur": 1.741,
    "kind": "glossary",
    "img": "raistone",
@@ -1120,7 +1115,7 @@
    "side": "R"
   },
   {
-   "at": 126.125,
+   "at": 125.625,
    "dur": 8.042,
    "kind": "full",
    "img": "yap",
@@ -1130,7 +1125,7 @@
    "side": "R"
   },
   {
-   "at": 136.142,
+   "at": 135.642,
    "dur": 3.9,
    "kind": "cnslam",
    "lines": [
@@ -1142,7 +1137,7 @@
    "label": "SACH"
   },
   {
-   "at": 140.073,
+   "at": 139.573,
    "dur": 6.344,
    "kind": "full",
    "img": "money",
@@ -1152,14 +1147,14 @@
    "side": "L"
   },
   {
-   "at": 150.552,
+   "at": 150.052,
    "dur": 1.15,
    "kind": "chapter",
    "num": "03",
    "title": "Paise ki maut"
   },
   {
-   "at": 152.398,
+   "at": 151.898,
    "dur": 2.894,
    "kind": "full",
    "img": "reichsbank",
@@ -1169,7 +1164,7 @@
    "side": "R"
   },
   {
-   "at": 155.307,
+   "at": 154.807,
    "dur": 1.526,
    "kind": "fact",
    "label": "HAL",
@@ -1177,7 +1172,7 @@
    "hi": "AUR CHHAAPO"
   },
   {
-   "at": 156.87,
+   "at": 156.37,
    "dur": 6.63,
    "kind": "cnsplit",
    "imgs": [
@@ -1199,7 +1194,7 @@
    "label": "GERMANY"
   },
   {
-   "at": 163.53,
+   "at": 163.03,
    "dur": 5.595,
    "kind": "full",
    "img": "weimar",
@@ -1209,7 +1204,7 @@
    "side": "L"
   },
   {
-   "at": 169.173,
+   "at": 168.673,
    "dur": 7.785,
    "kind": "ledger",
    "label": "EK CUP COFFEE",
@@ -1220,7 +1215,7 @@
    "tone": "red"
   },
   {
-   "at": 176.988,
+   "at": 176.488,
    "dur": 2.47,
    "kind": "full",
    "img": "papiermark",
@@ -1230,7 +1225,7 @@
    "side": "R"
   },
   {
-   "at": 179.473,
+   "at": 178.973,
    "dur": 6.402,
    "kind": "side",
    "img": "hitler",
@@ -1244,7 +1239,7 @@
    "icon": "question"
   },
   {
-   "at": 185.892,
+   "at": 185.392,
    "dur": 2.15,
    "kind": "minimap",
    "lon": 29.15,
@@ -1253,7 +1248,7 @@
    "speed": 160
   },
   {
-   "at": 188.072,
+   "at": 187.572,
    "dur": 2.72,
    "kind": "counter",
    "value": 23,
@@ -1263,7 +1258,7 @@
    "side": "R"
   },
   {
-   "at": 190.892,
+   "at": 190.392,
    "dur": 2.39,
    "kind": "fact",
    "label": "HAR 25 GHANTE",
@@ -1271,7 +1266,7 @@
    "hi": "DOUBLE"
   },
   {
-   "at": 193.642,
+   "at": 192.85,
    "dur": 4.4,
    "kind": "full",
    "img": "zimdollar",
@@ -1281,7 +1276,7 @@
    "side": "L"
   },
   {
-   "at": 198.062,
+   "at": 197.27,
    "dur": 6.605,
    "kind": "full",
    "img": "bread",
@@ -1291,8 +1286,8 @@
    "side": "R"
   },
   {
-   "at": 204.738,
-   "dur": 2.179,
+   "at": 203.947,
+   "dur": 2.178,
    "kind": "cnslam",
    "lines": [
     "ARAB-PATI",
@@ -1303,20 +1298,20 @@
    "label": "PAISE KI MAUT"
   },
   {
-   "at": 208.237,
+   "at": 207.445,
    "dur": 2.43,
    "kind": "quote",
    "by": "SABAQ"
   },
   {
-   "at": 211.463,
+   "at": 210.672,
    "dur": 1.15,
    "kind": "chapter",
    "num": "04",
    "title": "Ulta khatra"
   },
   {
-   "at": 213.352,
+   "at": 212.56,
    "dur": 7.19,
    "kind": "fact",
    "label": "ULTA",
@@ -1324,7 +1319,7 @@
    "hi": "ITNA SASTA"
   },
   {
-   "at": 222.64,
+   "at": 221.848,
    "dur": 3.152,
    "kind": "full",
    "img": "cotton",
@@ -1334,8 +1329,8 @@
    "side": "L"
   },
   {
-   "at": 225.862,
-   "dur": 6.971,
+   "at": 225.07,
+   "dur": 6.972,
    "kind": "full",
    "img": "tailor",
    "title": "Sab se bara hissa",
@@ -1344,8 +1339,8 @@
    "side": "R"
   },
   {
-   "at": 232.897,
-   "dur": 6.936,
+   "at": 232.105,
+   "dur": 6.937,
    "kind": "full",
    "img": "robotarm",
    "title": "Na thakan, na chutti",
@@ -1354,8 +1349,8 @@
    "side": "L"
   },
   {
-   "at": 239.89,
-   "dur": 7.318,
+   "at": 239.098,
+   "dur": 7.319,
    "kind": "side",
    "img": "altman",
    "side": "R",
@@ -1369,7 +1364,7 @@
    "icon": "brain"
   },
   {
-   "at": 249.167,
+   "at": 248.375,
    "dur": 5.125,
    "kind": "side",
    "side": "L",
@@ -1383,7 +1378,7 @@
    "icon": "brain"
   },
   {
-   "at": 256.122,
+   "at": 255.33,
    "dur": 5.67,
    "kind": "full",
    "img": "factory",
@@ -1393,28 +1388,28 @@
    "side": "R"
   },
   {
-   "at": 266.032,
+   "at": 265.24,
    "dur": 2.66,
    "kind": "quote",
    "by": "MUSK"
   },
   {
-   "at": 271.77,
-   "dur": 2.833,
+   "at": 270.978,
+   "dur": 2.834,
    "kind": "fact",
    "label": "MUSHKIL SAWAL",
    "text": "Insaan kamaye ga",
    "hi": "KAISE?"
   },
   {
-   "at": 278.135,
-   "dur": 0.983,
+   "at": 277.343,
+   "dur": 0.984,
    "kind": "chapter",
    "num": "05",
    "title": "Universal High Income"
   },
   {
-   "at": 280.917,
+   "at": 280.125,
    "dur": 9.708,
    "kind": "side",
    "img": "musk",
@@ -1429,7 +1424,7 @@
    "icon": "question"
   },
   {
-   "at": 290.708,
+   "at": 289.917,
    "dur": 1.79,
    "kind": "fact",
    "label": "X",
@@ -1437,8 +1432,8 @@
    "hi": "KARORON NE DEKHI"
   },
   {
-   "at": 298.208,
-   "dur": 5.584,
+   "at": 297.417,
+   "dur": 5.583,
    "kind": "cnsplit",
    "imgs": [
     "bank",
@@ -1459,8 +1454,8 @@
    "label": "MUSK KA FARQ"
   },
   {
-   "at": 303.828,
-   "dur": 7.797,
+   "at": 303.037,
+   "dur": 7.796,
    "kind": "side",
    "img": "altman",
    "side": "L",
@@ -1474,7 +1469,7 @@
    "icon": "brain"
   },
   {
-   "at": 313.135,
+   "at": 312.343,
    "dur": 5.777,
    "kind": "full",
    "img": "datacenter",
@@ -1484,7 +1479,7 @@
    "side": "R"
   },
   {
-   "at": 323.637,
+   "at": 322.845,
    "dur": 6.53,
    "kind": "paper",
    "title": "Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya",
@@ -1496,11 +1491,11 @@
    ],
    "tone": "amber",
    "cellsAt": [
-    331.972
+    331.18
    ]
   },
   {
-   "at": 334.488,
+   "at": 333.697,
    "dur": 3.345,
    "kind": "full",
    "img": "farmer",
@@ -1510,21 +1505,21 @@
    "side": "L"
   },
   {
-   "at": 337.875,
+   "at": 337.083,
    "dur": 2.417,
    "kind": "quote",
    "by": "LEKIN"
   },
   {
-   "at": 340.315,
+   "at": 339.523,
    "dur": 1.15,
    "kind": "chapter",
    "num": "06",
    "title": "2040 ki subah"
   },
   {
-   "at": 343.163,
-   "dur": 6.379,
+   "at": 342.372,
+   "dur": 6.086,
    "kind": "full",
    "img": "robotarm",
    "title": "Naukri robot ke paas",
@@ -1533,7 +1528,7 @@
    "side": "L"
   },
   {
-   "at": 349.563,
+   "at": 348.48,
    "dur": 3.46,
    "kind": "full",
    "img": "smartphone",
@@ -1543,7 +1538,7 @@
    "side": "R"
   },
   {
-   "at": 355.135,
+   "at": 354.052,
    "dur": 7.073,
    "kind": "side",
    "side": "R",
@@ -1557,7 +1552,7 @@
    "icon": "brain"
   },
   {
-   "at": 366.225,
+   "at": 365.142,
    "dur": 8.025,
    "kind": "side",
    "side": "L",
@@ -1571,8 +1566,8 @@
    "icon": "question"
   },
   {
-   "at": 376.703,
-   "dur": 8.089,
+   "at": 375.62,
+   "dur": 8.088,
    "kind": "full",
    "img": "cbdc",
    "title": "Ek button par rozi",
@@ -1581,8 +1576,8 @@
    "side": "R"
   },
   {
-   "at": 384.802,
-   "dur": 7.861,
+   "at": 383.718,
+   "dur": 7.862,
    "kind": "side",
    "side": "R",
    "title": "Rasta 3: Deewar",
@@ -1595,8 +1590,8 @@
    "icon": "question"
   },
   {
-   "at": 392.732,
-   "dur": 2.233,
+   "at": 391.648,
+   "dur": 2.234,
    "kind": "face",
    "img": "musk",
    "title": "Elon Musk",
@@ -1604,7 +1599,7 @@
    "side": "R"
   },
   {
-   "at": 396.083,
+   "at": 395.0,
    "dur": 7.625,
    "nobub": true,
    "kind": "full",
@@ -1615,7 +1610,7 @@
    "side": "R"
   },
   {
-   "at": 407.177,
+   "at": 406.093,
    "dur": 1.66,
    "kind": "fact",
    "label": "PAKISTAN JAISE MULK",
@@ -1623,14 +1618,14 @@
    "hi": "AUR BARH SAKTA HAI"
   },
   {
-   "at": 410.25,
+   "at": 409.167,
    "dur": 1.15,
    "kind": "chapter",
    "num": "07",
    "title": "Jo kam rahega"
   },
   {
-   "at": 412.235,
+   "at": 411.152,
    "dur": 4.023,
    "kind": "full",
    "img": "humanoid",
@@ -1640,7 +1635,7 @@
    "side": "L"
   },
   {
-   "at": 417.95,
+   "at": 416.867,
    "dur": 5.348,
    "nobub": true,
    "kind": "full",
@@ -1651,7 +1646,7 @@
    "side": "L"
   },
   {
-   "at": 423.298,
+   "at": 422.215,
    "dur": 3.277,
    "nobub": true,
    "kind": "full",
@@ -1662,7 +1657,7 @@
    "side": "R"
   },
   {
-   "at": 428.253,
+   "at": 427.17,
    "dur": 1.747,
    "kind": "fact",
    "label": "ZAMEEN",
@@ -1670,8 +1665,8 @@
    "hi": "NAHI BANA SAKTA"
   },
   {
-   "at": 430.597,
-   "dur": 6.778,
+   "at": 429.513,
+   "dur": 6.779,
    "kind": "full",
    "img": "hourglass",
    "title": "Waqt: sirf 24 ghante",
@@ -1680,7 +1675,7 @@
    "side": "L"
   },
   {
-   "at": 437.433,
+   "at": 436.35,
    "dur": 2.345,
    "kind": "fact",
    "label": "KAMI",
@@ -1688,7 +1683,7 @@
    "hi": "TAWAJJO"
   },
   {
-   "at": 439.792,
+   "at": 438.708,
    "dur": 7.792,
    "nobub": true,
    "kind": "full",
@@ -1699,7 +1694,7 @@
    "side": "L"
   },
   {
-   "at": 447.584,
+   "at": 446.5,
    "dur": 5.708,
    "kind": "side",
    "img": "musk",
@@ -1714,7 +1709,7 @@
    "icon": "question"
   },
   {
-   "at": 454.825,
+   "at": 453.742,
    "dur": 7.375,
    "nobub": true,
    "kind": "full",
@@ -1725,20 +1720,20 @@
    "side": "L"
   },
   {
-   "at": 462.28,
+   "at": 461.197,
    "dur": 1.15,
    "kind": "chapter",
    "num": "08",
    "title": "Paisa marega nahi"
   },
   {
-   "at": 465.402,
+   "at": 464.319,
    "dur": 4.07,
    "kind": "date",
    "text": "ELON MUSK · 2036"
   },
   {
-   "at": 476.917,
+   "at": 475.834,
    "dur": 7.353,
    "kind": "side",
    "side": "R",
@@ -1752,7 +1747,7 @@
    "icon": "brain"
   },
   {
-   "at": 487.645,
+   "at": 486.562,
    "dur": 2.4,
    "kind": "cnslam",
    "lines": [
@@ -1764,8 +1759,8 @@
    "label": "2040"
   },
   {
-   "at": 493.259,
-   "dur": 4.923,
+   "at": 492.175,
+   "dur": 4.924,
    "kind": "full",
    "img": "wealth",
    "title": "Jitna diya jaye",
@@ -1774,14 +1769,14 @@
    "side": "L"
   },
   {
-   "at": 498.942,
+   "at": 497.234,
    "dur": 1.15,
    "kind": "chapter",
    "num": "09",
    "title": "Sabaq"
   },
   {
-   "at": 501.317,
+   "at": 499.609,
    "dur": 3.808,
    "kind": "full",
    "img": "zimbabwe",
@@ -1791,7 +1786,7 @@
    "side": "R"
   },
   {
-   "at": 507.332,
+   "at": 505.624,
    "dur": 2.251,
    "kind": "cnslam",
    "lines": [
@@ -1803,16 +1798,16 @@
    "label": "SABAQ"
   },
   {
-   "at": 509.619,
-   "dur": 3.881,
+   "at": 507.91,
+   "dur": 3.882,
    "kind": "fact",
    "label": "KAL KI DAULAT",
    "text": "Note nahi,",
    "hi": "HUNAR"
   },
   {
-   "at": 516.994,
-   "dur": 1.839,
+   "at": 515.285,
+   "dur": 1.84,
    "kind": "sub"
   }
  ],
@@ -1820,76 +1815,75 @@
   0.017,
   7.463,
   13.417,
-  38.12,
-  52.695,
-  76.75,
-  81.998,
-  88.94,
-  98.273,
-  123.628,
-  134.827,
-  148.303,
-  156.167,
-  170.42,
-  175.045,
-  187.39,
-  208.237,
-  213.352,
-  218.82,
-  263.555,
-  268.833,
-  274.69,
-  292.568,
-  320.047,
-  331.722,
-  375.042,
-  394.935,
-  407.177,
-  428.253,
-  438.218,
-  464.2,
-  469.542,
-  475.429,
-  491.964,
-  512.239,
-  516.804
+  52.195,
+  76.25,
+  81.498,
+  88.44,
+  97.773,
+  123.128,
+  134.327,
+  147.803,
+  155.667,
+  169.92,
+  174.545,
+  186.89,
+  207.445,
+  212.56,
+  218.028,
+  262.763,
+  268.042,
+  273.898,
+  291.777,
+  319.255,
+  330.93,
+  373.958,
+  393.852,
+  406.093,
+  427.17,
+  437.135,
+  463.117,
+  468.459,
+  474.345,
+  490.88,
+  510.53,
+  515.095
  ],
  "leaks": [
   1.917,
   15.978,
   34.0,
-  43.733,
-  53.477,
-  68.355,
-  95.53,
-  102.25,
-  109.558,
-  116.708,
-  126.125,
-  140.073,
-  152.398,
-  163.53,
-  176.988,
-  193.642,
-  198.062,
-  222.64,
-  225.862,
-  232.897,
-  256.122,
-  313.135,
-  334.488,
-  343.163,
-  349.563,
-  376.703,
-  396.083,
-  412.235,
-  417.95,
-  423.298,
-  430.597,
-  439.792,
-  454.825,
-  493.259,
-  501.317
+  43.233,
+  52.977,
+  67.855,
+  95.03,
+  101.75,
+  109.058,
+  116.208,
+  125.625,
+  139.573,
+  151.898,
+  163.03,
+  176.488,
+  192.85,
+  197.27,
+  221.848,
+  225.07,
+  232.105,
+  255.33,
+  312.343,
+  333.697,
+  342.372,
+  348.48,
+  375.62,
+  395.0,
+  411.152,
+  416.867,
+  422.215,
+  429.513,
+  438.708,
+  453.742,
+  492.175,
+  499.609
  ],
  "flashes": [],
  "dips": [],
@@ -1960,602 +1954,597 @@
    0.3
   ],
   [
-   38.12,
+   37.62,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   38.199999999999996,
+   37.699999999999996,
    "click/select-click.mp3",
    0.4
   ],
   [
-   40.95,
+   40.45,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   43.483,
+   42.983,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   49.773,
+   49.273,
    "pop/dry-pop-up.mp3",
    0.25
   ],
   [
-   53.227,
+   52.727,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   56.617,
+   56.117,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   58.337,
+   57.837,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   61.642,
+   61.142,
    "click/interface-device-click.mp3",
    0.3
   ],
   [
-   62.813,
+   62.313,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   68.105,
+   67.605,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   76.75,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   76.85,
+   76.35,
    "pop/dry-pop-up.mp3",
    0.25
   ],
   [
-   82.57,
+   81.498,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   82.07,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   86.467,
+   85.967,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   86.547,
+   86.047,
    "click/select-click.mp3",
    0.4
   ],
   [
-   94.107,
+   93.607,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   95.28,
+   94.78,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   98.273,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   102.0,
+   101.5,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   109.308,
+   108.808,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   116.458,
+   115.958,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   122.00699999999999,
+   121.50699999999999,
    "pop/dry-pop-up.mp3",
    0.25
   ],
   [
-   125.875,
+   123.128,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   125.375,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   136.042,
+   135.542,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   136.292,
+   135.792,
    "impact/whoosh-deep-impact.mp3",
    0.26
   ],
   [
-   139.823,
+   139.323,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   148.303,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   150.552,
+   150.052,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   152.148,
+   151.648,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   155.307,
+   154.807,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   155.387,
+   154.887,
    "click/select-click.mp3",
    0.4
   ],
   [
-   156.87,
+   155.667,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   156.37,
    "impact/whoosh-deep-impact.mp3",
    0.3
   ],
   [
-   157.37,
+   156.87,
    "glitch/small-electric-glitch.mp3",
    0.25
   ],
   [
-   163.28,
+   162.78,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   169.173,
+   168.673,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   170.273,
+   169.773,
    "click/select-click.mp3",
    0.35
   ],
   [
-   175.045,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   176.738,
+   176.238,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   179.473,
+   178.973,
    "slide/tech-transition-slide.mp3",
    0.15
   ],
   [
-   180.073,
+   179.573,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   188.172,
+   186.89,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   187.672,
    "pop/dry-pop-up.mp3",
    0.25
   ],
   [
-   190.892,
+   190.392,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   190.972,
+   190.472,
    "click/select-click.mp3",
    0.4
   ],
   [
-   193.392,
+   192.6,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   197.812,
+   197.02,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   204.638,
+   203.847,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   204.888,
+   204.097,
    "impact/whoosh-deep-impact.mp3",
    0.26
   ],
   [
-   208.237,
+   207.445,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   211.463,
+   210.672,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   213.352,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   213.352,
+   212.56,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   213.43200000000002,
+   212.64000000000001,
    "click/select-click.mp3",
    0.4
   ],
   [
-   222.39,
+   218.028,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   221.598,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   225.612,
+   224.82,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   232.647,
+   231.855,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   240.48999999999998,
+   239.698,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   249.167,
+   248.375,
    "slide/tech-transition-slide.mp3",
    0.15
   ],
   [
-   249.767,
+   248.975,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   255.872,
+   255.08,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   266.032,
+   265.24,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   268.833,
+   270.978,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   271.058,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   273.898,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
   [
-   271.77,
-   "whoosh/fast-small-sweep.mp3",
-   0.3
-  ],
-  [
-   271.84999999999997,
-   "click/select-click.mp3",
-   0.4
-  ],
-  [
-   278.135,
+   277.343,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   281.517,
+   280.725,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   290.708,
+   289.917,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   290.788,
+   289.99699999999996,
    "click/select-click.mp3",
    0.4
   ],
   [
-   298.208,
+   297.417,
    "impact/whoosh-deep-impact.mp3",
    0.3
   ],
   [
-   298.708,
+   297.917,
    "glitch/small-electric-glitch.mp3",
    0.25
   ],
   [
-   303.828,
+   303.037,
    "slide/tech-transition-slide.mp3",
    0.15
   ],
   [
-   304.428,
+   303.637,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   312.885,
+   312.093,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   320.047,
+   322.845,
+   "whoosh/air-woosh.mp3",
+   0.28
+  ],
+  [
+   330.93,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
   [
-   323.637,
-   "whoosh/air-woosh.mp3",
-   0.28
-  ],
-  [
-   331.972,
+   331.18,
    "slide/tech-transition-slide.mp3",
    0.22
   ],
   [
-   334.238,
+   333.447,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   337.875,
+   337.083,
    "impact/whoosh-deep-impact.mp3",
    0.28
   ],
   [
-   340.315,
+   339.523,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   342.913,
+   342.122,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   349.313,
+   348.23,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   355.735,
+   354.65200000000004,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   366.225,
+   365.142,
    "slide/tech-transition-slide.mp3",
    0.15
   ],
   [
-   366.82500000000005,
+   365.742,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   376.453,
+   375.37,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   385.40200000000004,
+   384.31800000000004,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   392.83200000000005,
+   391.74800000000005,
    "pop/dry-pop-up.mp3",
    0.25
   ],
   [
-   394.935,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   395.833,
+   394.75,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   407.177,
+   406.093,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   406.093,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   407.257,
+   406.173,
    "click/select-click.mp3",
    0.4
   ],
   [
-   410.25,
+   409.167,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   411.985,
+   410.902,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   417.7,
+   416.617,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   423.048,
+   421.965,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   428.253,
+   427.17,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   428.33299999999997,
+   427.25,
    "click/select-click.mp3",
    0.4
   ],
   [
-   430.347,
+   429.263,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   437.433,
+   436.35,
    "whoosh/fast-small-sweep.mp3",
    0.3
   ],
   [
-   437.513,
+   436.43,
    "click/select-click.mp3",
    0.4
   ],
   [
-   438.218,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   439.542,
+   438.458,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   447.584,
+   446.5,
    "slide/tech-transition-slide.mp3",
    0.15
   ],
   [
-   448.184,
+   447.1,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   454.575,
+   453.492,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   462.28,
+   461.197,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   465.522,
+   463.117,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   464.439,
    "typing/soft-digital-typing.mp3",
    0.22
   ],
   [
-   475.429,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   477.517,
+   476.434,
    "pop/dry-pop-up.mp3",
    0.22
   ],
   [
-   487.54499999999996,
+   486.462,
    "whoosh/fast-small-sweep.mp3",
    0.28
   ],
   [
-   487.79499999999996,
+   486.712,
    "impact/whoosh-deep-impact.mp3",
    0.26
   ],
   [
-   493.009,
-   "whoosh/air-woosh.mp3",
-   0.3
-  ],
-  [
-   498.942,
-   "impact/whoosh-deep-impact.mp3",
-   0.32
-  ],
-  [
-   501.067,
-   "whoosh/air-woosh.mp3",
-   0.3
-  ],
-  [
-   507.23199999999997,
-   "whoosh/fast-small-sweep.mp3",
-   0.28
-  ],
-  [
-   507.48199999999997,
-   "impact/whoosh-deep-impact.mp3",
-   0.26
-  ],
-  [
-   509.619,
-   "whoosh/fast-small-sweep.mp3",
-   0.3
-  ],
-  [
-   509.699,
-   "click/select-click.mp3",
-   0.4
-  ],
-  [
-   516.804,
+   490.88,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
   [
-   517.544,
+   491.925,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   497.234,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   499.359,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   505.524,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   505.774,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   507.91,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   507.99,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   515.8349999999999,
    "click/classic-click.mp3",
    0.4
   ]
@@ -2629,43 +2618,43 @@
  "music": [
   {
    "at": 0.0,
-   "dur": 40.95,
+   "dur": 40.45,
    "file": "mystery-echoes.mp3",
    "vol": 0.08
   },
   {
-   "at": 40.95,
+   "at": 40.45,
    "dur": 109.602,
    "file": "documentary-discover.mp3",
    "vol": 0.075
   },
   {
-   "at": 150.552,
-   "dur": 60.911,
+   "at": 150.052,
+   "dur": 60.62,
    "file": "dark-unforgiven.mp3",
    "vol": 0.07
   },
   {
-   "at": 211.463,
-   "dur": 128.852,
+   "at": 210.672,
+   "dur": 128.851,
    "file": "tech-cyberpunk-city-2.mp3",
    "vol": 0.065
   },
   {
-   "at": 340.315,
-   "dur": 69.935,
+   "at": 339.523,
+   "dur": 69.644,
    "file": "mystery-fragments-of-bangkok.mp3",
    "vol": 0.07
   },
   {
-   "at": 410.25,
-   "dur": 88.692,
+   "at": 409.167,
+   "dur": 88.067,
    "file": "curiosity-staring-at-night-sky.mp3",
    "vol": 0.07
   },
   {
-   "at": 498.942,
-   "dur": 19.892,
+   "at": 497.234,
+   "dur": 19.891,
    "file": "documentary-discover.mp3",
    "vol": 0.08
   }
@@ -2681,115 +2670,115 @@
    "spin"
   ],
   [
-   54.917,
+   54.417,
    "push"
   ],
   [
-   69.375,
+   68.875,
    "fade"
   ],
   [
-   76.75,
+   76.25,
    "flash"
   ],
   [
-   83.75,
+   83.25,
    "strips"
   ],
   [
-   89.625,
+   89.125,
    "fade"
   ],
   [
-   123.583,
+   123.083,
    "whip"
   ],
   [
-   129.542,
+   129.042,
    "leak"
   ],
   [
-   142.792,
+   142.292,
    "iris"
   ],
   [
-   149.0,
+   148.5,
    "zoom"
   ],
   [
-   156.167,
+   155.667,
    "strips"
   ],
   [
-   170.375,
+   169.875,
    "iris"
   ],
   [
-   183.917,
+   183.417,
    "whip"
   ],
   [
-   190.792,
+   190.292,
    "zoom"
   ],
   [
-   218.792,
+   218.0,
    "spin"
   ],
   [
-   268.833,
+   268.042,
    "leak"
   ],
   [
-   276.0,
+   275.208,
    "defocus"
   ],
   [
-   283.125,
+   282.333,
    "flash"
   ],
   [
-   305.375,
+   304.583,
    "fade"
   ],
   [
-   319.917,
+   319.125,
    "strips"
   ],
   [
-   327.583,
+   326.792,
    "push"
   ],
   [
-   348.333,
+   347.25,
    "leak"
   ],
   [
-   369.833,
+   368.75,
    "zoom"
   ],
   [
-   382.542,
+   381.458,
    "fade"
   ],
   [
-   389.5,
+   388.417,
    "zoom"
   ],
   [
-   433.5,
+   432.417,
    "whip"
   ],
   [
-   469.542,
+   468.459,
    "spin"
   ],
   [
-   491.834,
+   490.75,
    "defocus"
   ],
   [
-   512.209,
+   510.5,
    "flash"
   ]
  ]

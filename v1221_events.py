@@ -162,7 +162,7 @@ SILENCE_HITS = []
 import json as _j
 _N = [f.split("_")[0] for f in _j.load(open("cloudprep/v1221.order.json"))]
 def pos(n): return _N.index(str(n)) * 8.0
-DROPS = list(_D)
+DROPS = list(_D) + [(44.58, 45.09), (226.49, 226.79), (395.26, 395.48), (535.49, 535.78)]  # check ki khamoshi
 _at = {c["name"][:2]: c["at"] for c in CHAPTERS}
 _M = [("00", "mystery-echoes.mp3", .08), ("01", "documentary-discover.mp3", .075), ("03", "dark-unforgiven.mp3", .07), ("04", "tech-cyberpunk-city-2.mp3", .065), ("06", "mystery-fragments-of-bangkok.mp3", .07), ("07", "curiosity-staring-at-night-sky.mp3", .07), ("09", "documentary-discover.mp3", .08)]
 MUSIC = [{"at": _at[n], "dur": (_at[_M[i + 1][0]] - _at[n] if i + 1 < len(_M) else 1e5), "file": f, "vol": v} for i, (n, f, v) in enumerate(_M)]
