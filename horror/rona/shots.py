@@ -303,6 +303,8 @@ INS(w_("14.3", "aur", 0), "khet_din", z=(1.1, 1.0), g=(.5, .52, .65))
 S_(a_("14.4", -.1), None, ch=(), post=txt(["Aap kya karte?", "Comment mein batayein"], (230, 230, 230), 110), split=False)
 
 
+SMOKE = {"bhatti_raat", "bhatti84", "i_karhai", "sc_bhatti", "sehan", "bhatti_shaam"}
+DUST = {"kamra_din", "aangan_subah", "sc_hosp"}
 SKY = {"khet_din", "aangan_subah", "tahli_jali", "bhatti_shaam", "khaat_din", "aangan", "sehan"}
 BR = np.random.default_rng(7).uniform(0, 1, (6, 4))
 
@@ -321,6 +323,12 @@ def birds(f, t):
 
 def post_all(f, t):
     j = max(0, bisect.bisect_right(TS, t) - 1)
-    if SH[j]["bg"] in SKY:
+    bg = SH[j]["bg"]
+    if bg in SKY:
         f = birds(f, t)
+    if bg in SMOKE:      # bhatti/karhai/chulha: asli uthta dhuan
+        m = smoke(t, 40)[..., None] * .45
+        f = f * (1 - m) + np.float32((200, 205, 215)) * m
+    if bg in DUST:       # kamre mein dhoop ke zarre
+        f = mo.motes(f, t, 30, a=.22)
     return f
