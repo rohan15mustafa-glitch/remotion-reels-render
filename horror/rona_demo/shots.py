@@ -2,7 +2,7 @@
 exec(open('shots_common.py', encoding='utf-8').read())
 SPLIT = []
 SCARE = [(CUE[f"s{j}"], 1.) for j in range(7)]
-BLK = [(CUE["s0"] + 1.3, CUE["title"])]
+BLK = [(e_("0.3", .2), CUE["title"])]
 NT, DY, LAMP, SEP = (.55, .58, .72), (1., .97, .92), (1., .84, .64), (1., .9, .7)
 NL, DL, LL = (.72, .74, .9), (1., 1., 1.), (1., .86, .7)
 LGT = dict(kamra_raat=(LAMP, LL), kamra_din=(DY, DL), aangan=(DY, DL), aangan_subah=(DY, DL), khet_din=(DY, DL), bhatti_shaam=((.95, .8, .7), (1, .88, .78)),
@@ -307,7 +307,7 @@ INS(w_("14.3", "aur", 0), "khet_din", z=(1.1, 1.0), g=(.5, .52, .65))
 S_(a_("14.4", -.1), None, ch=(), post=txt(["Aap kya karte?", "Comment mein batayein"], (230, 230, 230), 110), split=False)
 
 
-SMOKE = {"bhatti_raat", "bhatti84", "i_karhai", "sc_bhatti", "sehan", "bhatti_shaam"}
+SMOKE = {"bhatti_raat", "bhatti84", "i_karhai", "sc_bhatti"}
 DUST = {"kamra_din", "aangan_subah", "sc_hosp"}
 for (t0, bg, spk, side, emo, gg) in list(SPLIT):
     nx = min([q["t"] for q in SH if q["t"] > t0 + .1] + [D["dur"]])
@@ -356,7 +356,7 @@ def post_all(f, t):
     if bg in SKY:
         f = birds(f, t)
     if bg in SMOKE:      # bhatti/karhai/chulha: asli uthta dhuan
-        m = smoke(t, 40)[..., None] * .45
+        m = smoke(t, 25)[..., None] * .16 * (1 - ss(.15, .7, yy / H))[..., None]      # sirf upar halka dhuan
         f = f * (1 - m) + np.float32((200, 205, 215)) * m
     if bg in DUST:       # kamre mein dhoop ke zarre
         f = mo.motes(f, t, 30, a=.22)
