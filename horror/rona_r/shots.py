@@ -91,7 +91,7 @@ def TITLE(text, t0):
     def a(f, M, t):
         f = f * 0.05; u = Image.fromarray(np.clip(f, 0, 255).astype(np.uint8)[..., ::-1]); d = ImageDraw.Draw(u)
         F = ImageFont.truetype(FONT, 170); k = min(1, (t - t0) / .4)
-        d.text((W / 2, H / 2), text, font=F, fill=(int(60 * k), int(60 * k), int(210 * k)), anchor="mm")
+        d.text((W / 2, H / 2), text, font=F, fill=(int(215 * k), int(35 * k), int(35 * k)), anchor="mm")
         return np.array(u)[..., ::-1].astype(np.float32)
     return a
 
@@ -287,9 +287,9 @@ INS(a_("11.5", -.1), "kamra_aakhir", 1.0, 1.1, g="night", dim=.6)
 INS(a_("11.6", -.1), "sc_bakht_soti", 1.0, 1.08, g="night", dim=.65)
 SOLO(a_("11.7", -.1), "kamra_raat", "bakht", look=(.7, -.2), z=2.3, nerv=.6, dim=.55, mood="neutral")
 INS(KK("s6") - .05, "k_bakht", 1.0, 1.15, cam=shk(push(1.0, 1.15), [KK("s6")], 1.3), fx=[FXspeed(KK("s6")), FXblood(w_("11.8", "khoon"), 672, 260)], g="night")
-WIDE(a_("11.9", -.1), "kamra_raat", [K_("rona_jhuk", 500, 745, 600), K_("bashir_hamla", 950, 745, 440, fl=True)], 1.0, 1.06, dim=.55)
+WIDE(a_("11.9", -.1), "kamra_raat", [K_("rona_jhuk", 500, 745, 600), K_("bashir_hamla", 950, 745, 440, flip=True)], 1.0, 1.06, dim=.55)
 INS(a_("11.10", -.1), "i_daranti", 1.0, 1.15, g="night")
-WIDE(KK("s7") - .1, "kamra_raat", [K_("rona_hamla", 520, 745, 620), K_("bashir_zakhmi", 950, 745, 400, fl=True)], 1.0, 1.08, cam=shk(push(1.0, 1.08), [KK("s7")], 1.2), dim=.55)
+WIDE(KK("s7") - .1, "kamra_raat", [K_("rona_hamla", 520, 745, 620), K_("bashir_zakhmi", 950, 745, 400, flip=True)], 1.0, 1.08, cam=shk(push(1.0, 1.08), [KK("s7")], 1.2), dim=.55)
 INS(a_("11.11", -.1), "k_dupatta", 1.0, 1.15, g="night")
 FACECUT(a_("11.12", -.1), "bakht_f_blink", "kamra_raat", dim=.45)
 INS(a_("11.13", -.1), "sc_lori", 1.0, 1.1, g="night", dim=.7)
