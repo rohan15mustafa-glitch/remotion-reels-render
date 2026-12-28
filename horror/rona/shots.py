@@ -1,7 +1,8 @@
 # RONA: har line ke shots. Baat = kandhe ke peeche se (OTS), bhoot side se, chehra jazbe se.
 exec(open('shots_common.py', encoding='utf-8').read())
+SPLIT = []
 SCARE = [(CUE[f"s{j}"], 1.) for j in range(7)]
-BLK = [(CUE["s0"] + 1.3, CUE["title"])]
+BLK = [(e_("0.3", .2), CUE["title"])]
 NT, DY, LAMP, SEP = (.55, .58, .72), (1., .97, .92), (1., .84, .64), (1., .9, .7)
 NL, DL, LL = (.72, .74, .9), (1., 1., 1.), (1., .86, .7)
 LGT = dict(kamra_raat=(LAMP, LL), kamra_din=(DY, DL), aangan=(DY, DL), aangan_subah=(DY, DL), khet_din=(DY, DL), bhatti_shaam=((.95, .8, .7), (1, .88, .78)),
@@ -42,7 +43,7 @@ def l_(bg): return LGT.get(bg, (DY, DL))[1]
 def WIDE(t, bg, chs=(), z=(1.0, 1.1), x=(1344, 1344), y=(756, 756), post=None, **o):
     """chs: (k, x, h, dict) paon farsh (FLOOR) par"""
     fl = FLOOR.get(bg, 1400)
-    cs = [C(k, q.pop("x", cx), fl if "y" not in q else q.pop("y"), h, light=q.pop("light", l_(bg)), **q) for k, cx, h, q in [(a, b, c, dict(d)) for a, b, c, d in chs]]
+    cs = [C(k, q.pop("x", cx), fl if "y" not in q else q.pop("y"), h * 1.2, light=q.pop("light", l_(bg)), **q) for k, cx, h, q in [(a, b, c, dict(d)) for a, b, c, d in chs]]
     S_(t, bg, P_(z[0], x[0], y[0]), P_(z[1], x[1], y[1]), cs, g=o.pop("g", g_(bg)), post=post or lamp_post(bg), **{**fxs(bg), **o})
 
 
@@ -55,21 +56,24 @@ def OTS(t, bg, spk, lis, side=1, emo=None, z=1.0, **o):
     if lis in PEETH:
         cs.append(C(PEETH[lis], xl, 3750, 3550, light=tuple(v * .55 for v in l_(bg)), fl=side < 0))
     cs.append(C(spk, xs, 1720, 1480, light=l_(bg), look=(lk, lk), turn=-.8 * side, nerv=emo.pop("nerv", .2), **emo))
-    S_(t, bg, P_(z, 1344, 756), P_(z * 1.04, 1344, 756), cs[::-1] if lis in PEETH else cs, g=o.pop("g", tuple(v * .9 for v in g_(bg))), blur=6, post=lamp_post(bg), **o)
+    gg = o.pop("g", tuple(v * .9 for v in g_(bg)))
+    S_(t, bg, P_(z, 1344, 756), P_(z * 1.09, 1344, 740), cs[::-1] if lis in PEETH else cs, g=gg, blur=3, post=lamp_post(bg), **o)
+    SPLIT.append((t, bg, spk, side, dict(emo or {}), gg))
 
 
 def SOLO(t, bg, spk, side=1, emo=None, **o):
+    o.pop("_nosplit", None)
     """akela bolta/sunta, chehra 3/4, camera ko nahi"""
     emo = dict(emo or {})
     xs = 1500 if side > 0 else 1180
     lk = (-1.0, .05) if side > 0 else (1.0, .05)
     S_(t, bg, P_(1.0, 1344, 756), P_(1.05, 1344, 740), [C(spk, xs, 1760, 1560, light=l_(bg), look=(lk, lk), turn=-.8 * side, nerv=emo.pop("nerv", .3), **emo)],
-       g=o.pop("g", tuple(v * .85 for v in g_(bg))), blur=8, post=lamp_post(bg), **o)
+       g=o.pop("g", tuple(v * .85 for v in g_(bg))), blur=4, post=lamp_post(bg), **o)
 
 
 def FACE(t, k, bg, x=1344, h=1300, fl=False, **o):
     """jazbe wala chehra (chehre ki sheet), peeche dhundla manzar"""
-    S_(t, bg, P_(1.0, 1344, 756), P_(1.06, 1344, 740), [C(k, x, 1560, h, light=l_(bg), fl=fl)], g=o.pop("g", tuple(v * .75 for v in g_(bg))), blur=10,
+    S_(t, bg, P_(1.0, 1344, 756), P_(1.06, 1344, 740), [C(k, x, 1560, h, light=l_(bg), fl=fl)], g=o.pop("g", tuple(v * .75 for v in g_(bg))), blur=5,
        post=lamp_post(bg), **o)
 
 
@@ -79,7 +83,7 @@ def INS(t, bg, z=(1.0, 1.18), x=(1344, 1344), y=(756, 756), g=None, post=None, *
 
 def CUT(t, k, bg, x=1344, y=1500, h=1250, fl=False, **o):
     """pink cutout (bacha, haath, bhoot) manzar ke upar"""
-    S_(t, bg, P_(1.0, 1344, 756), P_(1.08, 1344, 740), [C(k, x, y, h, light=l_(bg), fl=fl)], g=o.pop("g", tuple(v * .7 for v in g_(bg))), blur=7, post=lamp_post(bg),
+    S_(t, bg, P_(1.0, 1344, 756), P_(1.08, 1344, 740), [C(k, x, y, h, light=l_(bg), fl=fl)], g=o.pop("g", tuple(v * .7 for v in g_(bg))), blur=4, post=lamp_post(bg),
        **{**fxs(bg), **o})
 
 
@@ -303,8 +307,19 @@ INS(w_("14.3", "aur", 0), "khet_din", z=(1.1, 1.0), g=(.5, .52, .65))
 S_(a_("14.4", -.1), None, ch=(), post=txt(["Aap kya karte?", "Comment mein batayein"], (230, 230, 230), 110), split=False)
 
 
-SMOKE = {"bhatti_raat", "bhatti84", "i_karhai", "sc_bhatti", "sehan", "bhatti_shaam"}
+SMOKE = {"bhatti_raat", "bhatti84", "i_karhai", "sc_bhatti"}
 DUST = {"kamra_din", "aangan_subah", "sc_hosp"}
+for (t0, bg, spk, side, emo, gg) in list(SPLIT):
+    nx = min([q["t"] for q in SH if q["t"] > t0 + .1] + [D["dur"]])
+    k = 1
+    while t0 + 2.6 * k < nx - 1.2:
+        tt = t0 + 2.6 * k
+        if k % 2:
+            lk = (-1.0, .05) if side > 0 else (1.0, .05)
+            S_(tt, bg, P_(1.0, 1344, 756), P_(1.08, 1344, 730), [C(spk, 1500 if side > 0 else 1180, 1760, 1560, light=l_(bg), look=(lk, lk), turn=-.8 * side, **emo)], g=gg, blur=4, post=lamp_post(bg), hard=True)
+        else:
+            OTS(tt, bg, spk, None, side, emo, z=1.06, g=gg, hard=True)
+        k += 1
 SKY = {"khet_din", "aangan_subah", "tahli_jali", "bhatti_shaam", "khaat_din", "aangan", "sehan"}
 BR = np.random.default_rng(7).uniform(0, 1, (6, 4))
 
@@ -321,13 +336,27 @@ def birds(f, t):
     return u.astype(np.float32)
 
 
+def _speed(f, t, t0):
+    """jhatka: peeche se radial speed lines (manga), 1.2 sec"""
+    d = t - t0
+    if not 0 <= d < 1.2: return f
+    u = f.clip(0, 255).astype(np.uint8).copy(); r = np.random.default_rng(int(t * 24))
+    for _ in range(90):
+        a = r.uniform(0, 2 * np.pi); r0 = r.uniform(260, 420)
+        cv2.line(u, (int(W / 2 + np.cos(a) * r0), int(H / 2 + np.sin(a) * r0 * .6)), (int(W / 2 + np.cos(a) * 1400), int(H / 2 + np.sin(a) * 900)), (235, 235, 240), r.integers(1, 4), cv2.LINE_AA)
+    k = .55 * (1 - d / 1.2)
+    return f * (1 - k) + u.astype(np.float32) * k
+
+
 def post_all(f, t):
+    for q, v in SCARE:
+        f = _speed(f, t, q + .05)
     j = max(0, bisect.bisect_right(TS, t) - 1)
     bg = SH[j]["bg"]
     if bg in SKY:
         f = birds(f, t)
     if bg in SMOKE:      # bhatti/karhai/chulha: asli uthta dhuan
-        m = smoke(t, 40)[..., None] * .45
+        m = smoke(t, 25)[..., None] * .16 * (1 - ss(.15, .7, yy / H))[..., None]      # sirf upar halka dhuan
         f = f * (1 - m) + np.float32((200, 205, 215)) * m
     if bg in DUST:       # kamre mein dhoop ke zarre
         f = mo.motes(f, t, 30, a=.22)
