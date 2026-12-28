@@ -1,0 +1,31 @@
+# horror aawaz (edge-tts, lehja audio_lib se) cloud par: horror/<vo>/lines.txt -> mp3 + json zip -> release horror-vo-<vo>
+name: horror_vo
+on:
+  workflow_dispatch:
+    inputs:
+      vo: { description: "horror/ ke andar vo folder (jaise ward13r_vo)", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  vo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vo }}\nhorror/audio_lib" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Tools
+        run: pip install -q edge-tts numpy scipy
+      - name: Aawaz
+        working-directory: horror/${{ inputs.vo }}
+        run: |
+          for k in 1 2 3 4 5 6 7 8; do python vo.py && break; sleep 10; done
+          ls *.mp3 | wc -l
+          zip -q ../../${{ inputs.vo }}.zip *.mp3 *.json
+      - name: Release
+        run: |
+          T=horror-vo-${{ inputs.vo }}; gh release view $T >/dev/null 2>&1 || gh release create $T --title $T --notes "horror vo"
+          gh release upload $T "${{ inputs.vo }}.zip" --clobber
