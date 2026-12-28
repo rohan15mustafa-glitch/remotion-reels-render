@@ -189,7 +189,7 @@ WIDE(a_("5.4", -.1), "aangan", [WALKL("bakht_walk", 300, 650, 740, 440, a_("5.4"
 WIDE(w_("5.4", "ghazala", 1), "aangan", [WALKL("ghazala_run", 1250, 950, 740, 430, w_("5.4", "ghazala", 1), 1.5, flip=True), K_("bakht", 650, 740, 440)], 1.0, 1.05)
 OTS(a_("5.5", -.1), "aangan", "ghazala", "bakht", 1, items=[("reach", a_("5.5"), None, {"side": "l"})], nerv=.6, mood="angry")
 OTS(a_("5.6", -.1), "aangan", "bakht", "ghazala", -1, items=[("point", w_("5.6", "haath"), None, {"side": "r", "ang": 70})], nerv=.3)
-INS(a_("5.7", -.1), "rona_haath", 1.0, 1.2, g=None)
+INS(a_("5.7", -.1), "rona_haath", 1.0, 1.2, g="night")
 SCUT(w_("5.7", "saaton"), "bacha_taali", "aangan", 672, 760, 380, z=(1.2, 1.3))
 OTS(a_("5.8", -.1), "aangan", "ghazala", "bakht", 1, nerv=.2, mood="sad")
 
