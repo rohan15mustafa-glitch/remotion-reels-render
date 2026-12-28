@@ -1,0 +1,40 @@
+# rig_lib — har horror video mein LAZMI (user ka hukm 2026-12-28)
+
+Kirdar = **kathputli**: hisse (sar, dhar, bazu, kohni, haath, taang, pair) + jor. Har hissa **RIGID** ghoomta hai.
+**Koi warp / laher / khinchaav nahi.** Khara banda 1% bhi nahi hilta; sirf woh harkat jo code mein likhi (palak, nazar, baat, ishara, girna...).
+Pehli misaal: `horror/rigdemo/` (anim.py + shots.py), aawaz `horror/rigdemo_vo/` (vo.py + mix.py, audio_lib se).
+
+## Folder
+| Hissa | Kya |
+|---|---|
+| `core/puppet.py` | Kathputli: ek poori tasveer + `rig.json` se hisse kaat'ta hai, bazu ke peeche ki jagah SIRF dhar ki kinara line ke andar bharta hai (jism kabhi nahi phailta), palak / putli / munh / jazba (mood) upar ki layer |
+| `core/ease.py` | easing, anticipation, overshoot, Spring (follow-through), noise |
+| `core/pose.py` | pose jodna (mix/add/mirror) |
+| `core/ik.py` | 2-haddi IK (pair farsh par, haath kisi cheez par) |
+| `core/timeline.py` | shot ke andar harkaton ki list |
+| `motions/` | **52 harkat files** (`motions.catalog()` sab ka kaam batata hai) |
+| `camera/` | push_in, pull_back, drift, pan_reveal, zoom_face, dutch, handheld, shake, whip, vertigo, apply/to_screen |
+| `light/` | tube_flicker, candle, lightning, pool, torch, under_light, rim, window_light, grade(night/sepia/blood/sick/cold) |
+| `fx/` | grain(static), vignette, chroma, motes, rain, fog_layer, breath_vapor, blood_drip, vhs, cctv_stamp, glitch, speed_lines, iris, dip_black, flash, finish |
+| `bg/` | Plate (layers + parallax + manzar ki zindagi: sway/pankha/darwaza/roshni), floor_y, scale_at, contact_shadow, match_light, depth_fade, auto_floor |
+| `edit/` | scare_seq (build→release→khamoshi→hit→nikal jao), shot_lengths (median 2.5s), vary |
+| `qa.py` | LAZMI jaanch: `py -3.12 -m rig_lib.qa sheets video.mp4 out/` (3 frame/sec) + still check (bila wajah harkat) |
+| `chars/<naam>/rig.json` | kirdaron ki kathputli (nargis, tara, tej) |
+
+## Nayi kathputli (5 minute)
+1. Kirdar ki **saamne wali khari** tasveer (pink background) `chars/<naam>/` mein.
+2. `rig.json`: jor (neck, pelvis, sh/el/wr/tip, hip/kn/an/toe, `_l` = screen ka baayan), motai `r`, `hem` (kurta ka kinara), `eyes`, `mouth`, `lid` (khaal ka rang).
+3. Test sheet: 3 pose (seedha, bazu upar, kohni mod) → khud zoom kar ke dekho: kinara, rang, naap, jism phaila to nahi.
+4. Saari/chaadar mein bazu chhupe hon to `"lock_arms": true` (sirf chehra hilega).
+
+## Pakke usool (user ne pakde)
+- Saamne wale rukh mein **ghutna nahi murta** (bura lagta hai). Chalna/daurna = side wali **4 tasveeron ka cycle** (walk 0.15s, run 0.1s). Ek tasveer ko sarkana MANA.
+- Bazu uthane par kamar/koolha bahar phaile = ghalti (theek ho chuki). Har nayi kathputli ka sheet check.
+- Muskurahat wali tasveer darr ki line par: `mood` = fear / neutral / sad / angry (munh ki nayi layer, khaal warp nahi).
+- Har manzar mein koi banda ho aur kuch hil raha ho. Khaali manzar sirf tab jab cheez khud harkat kare (chadar, nishan).
+- Hawa mein bhoot: saya farsh par, pairon se door (`lift`).
+- Haath darwaze ki daraar se: `clip` mask, jism darwaze ke peeche.
+- Har video ke baad: nayi harkat yahan nayi file, `motions/__init__.py` ki LIST mein naam. Kabhi delete nahi.
+
+## Jaanch (MOST IMPORTANT)
+Render ke baad **2 pass**, har second ke **2-3 frame**. Ghalti = theek karo + dobara render + dobara 2 pass. Phir hi final.

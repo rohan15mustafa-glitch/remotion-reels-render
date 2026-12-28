@@ -19,7 +19,7 @@ jobs:
         idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_fx\nfonts" }
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_fx\nhorror/rig_lib\nfonts" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Tools
