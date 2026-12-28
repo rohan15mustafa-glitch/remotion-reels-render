@@ -42,3 +42,8 @@ Corridor/surang = gehrai wala raasta. Wahan side cycle ko baayen-daayen chalana 
 
 ## Jaanch (MOST IMPORTANT)
 Render ke baad **2 pass**, har second ke **2-3 frame**. Ghalti = theek karo + dobara render + dobara 2 pass. Phir hi final.
+
+## Aakhri Order (2026-12-29) se naya
+- `fx/smoke_seep.py` → `smoke(x, y, w, hgt, t0, a, up)`: jhiri/chhat/munh se rengta kaala dhuan (acts mein). `fx/phone_text.py` → `phone(lines, t0, head=..)`: khaali phone screen par order/missed call likhai.
+- `tools/pinkfix.py`: bazu-kamar ke beech band pink tukda saaf (render mein pink dhabba). `tools/sheet_split_grid.py`: chehre ki sheet ko grid se kaatna. `tools/rigtest.py`: kathputli test sheet (vid folder se chalao).
+- Moti jacket/shawl wale kirdar (bazu dhar se chipke): `lock_arms: true` rakho, warna bazu uthane par jacket phati lagti hai. Sar ka jhukao 3-4 degree se zyada nahi (collar sar ke saath ghoomta hai).
