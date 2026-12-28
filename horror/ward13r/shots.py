@@ -93,7 +93,7 @@ def TITLE(text, t0):
     def a(f, M, t):
         f = f * 0.05; u = Image.fromarray(np.clip(f, 0, 255).astype(np.uint8)[..., ::-1]); d = ImageDraw.Draw(u)
         F = ImageFont.truetype(FONT, 170); k = min(1, (t - t0) / .4)
-        d.text((W / 2, H / 2), text, font=F, fill=(int(60 * k), int(60 * k), int(210 * k)), anchor="mm")
+        d.text((W / 2, H / 2), text, font=F, fill=(int(215 * k), int(35 * k), int(35 * k)), anchor="mm")
         return np.array(u)[..., ::-1].astype(np.float32)
     return a
 
@@ -302,7 +302,7 @@ WIDE(a_("12.12", -.1), "ward_raat", [WALKL("tara_walk", 1250, 860, 742, 440, a_(
 OTS(a_("12.13", -.1), "ward_raat", "tara", "nargis", 1, nerv=.2, dim=.65, mood="sad")
 OTS(a_("12.14", -.1), "ward_raat", "nargis", "tara", -1, nerv=.8, dim=.65, mood="fear")
 INS(KK("s8") - .05, "k_tara_chehra", 1.0, 1.15, cam=shk(push(1.0, 1.15), [KK("s8")], 1.3), fx=[FXspeed(KK("s8")), FXblood(w_("12.15", "khoon"), 672, 300)], g="night")
-WIDE(w_("12.15", "farsh"), "ward_raat", [lambda f, M, t: cutout(f, M, "tara_zameen" if os.path.exists("c_tara_zameen.npy") else "tara_zakhmi", 640, 745, 260, rot=2 * np.sin(t * 11), shadow=.5)], 1.1, 1.2, (.48, .75), dim=.55)
+WIDE(w_("12.15", "farsh"), "ward_raat", [lambda f, M, t: cutout(f, M, "tara_karwat", 640, 750, 200, rot=3 * np.sin(t * 11), shadow=.5)], 1.1, 1.2, (.48, .75), dim=.55)
 SOLO(a_("12.16", -.1), "ward_raat", "nargis", items=[("hands_up", a_("12.16"), None)], nerv=1, z=2.0, dim=.6)
 INS(a_("12.17", -.1), "k_tara_chehra", 1.15, 1.2, g="night", dim=.7)
 SOLO(a_("12.18", -.1), "ward_raat", "tara", look=(.5, .2), z=2.6, nerv=0, dim=.5, mood="sad")

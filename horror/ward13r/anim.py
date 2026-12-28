@@ -27,7 +27,11 @@ def bgimg(n):
     return _BG[n]
 def cut(n):
     if n not in _CUT:
-        c = np.load(f"c_{n}.npy").astype(np.float32); _CUT[n] = (c, np.float32([c.shape[1] / 2, c.shape[0]]))
+        if not os.path.exists(f"c_{n}.npy") and n.endswith("_sil"):          # kaala saya kisi bhi pose se (deewar par saya)
+            c = np.load(f"c_{n[:-4]}.npy").astype(np.float32); a = c[..., 3:] / 255; c = np.concatenate([np.float32((9, 6, 5)) * a, c[..., 3:]], 2)
+        else:
+            c = np.load(f"c_{n}.npy").astype(np.float32)
+        _CUT[n] = (c, np.float32([c.shape[1] / 2, c.shape[0]]))
     return _CUT[n]
 PUP = {k: Puppet.load(f"../rig_lib/chars/{k}/rig.json") for k in ("nargis", "tara", "tej", "nas", "tulsi")}
 SPK = dict(N="nargis", T="tara", J="tej", S="nas", O="noori", W="noori")
