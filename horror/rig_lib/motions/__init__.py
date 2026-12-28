@@ -52,7 +52,9 @@ from . import lunge
 from . import ceiling
 from . import dragged
 from . import hair_spring
-LIST = ['blink', 'gaze', 'breathe', 'idle', 'talk', 'nod', 'shake_head', 'head_tilt', 'look_at', 'look_back', 'hand_raise', 'point', 'wave', 'gesture_talk', 'hands_up', 'cover_mouth', 'cover_face', 'hug_self', 'reach', 'knock', 'phone_ear', 'grab', 'tremble', 'flinch', 'recoil', 'freeze', 'scream', 'cry', 'shock', 'anger', 'faint', 'fall_back', 'walk', 'run', 'sneak', 'approach', 'walk_away', 'sit_down', 'kneel', 'crawl', 'quadruped', 'turn_around', 'enter', 'ghost_float', 'ghost_glide', 'ghost_twitch', 'ghost_head_wrong', 'peek', 'lunge', 'ceiling', 'dragged', 'hair_spring']
+from . import run_front
+from . import walk_front
+LIST = ['blink', 'gaze', 'breathe', 'idle', 'talk', 'nod', 'shake_head', 'head_tilt', 'look_at', 'look_back', 'hand_raise', 'point', 'wave', 'gesture_talk', 'hands_up', 'cover_mouth', 'cover_face', 'hug_self', 'reach', 'knock', 'phone_ear', 'grab', 'tremble', 'flinch', 'recoil', 'freeze', 'scream', 'cry', 'shock', 'anger', 'faint', 'fall_back', 'walk', 'run', 'sneak', 'approach', 'walk_away', 'sit_down', 'kneel', 'crawl', 'quadruped', 'turn_around', 'enter', 'ghost_float', 'ghost_glide', 'ghost_twitch', 'ghost_head_wrong', 'peek', 'lunge', 'ceiling', 'dragged', 'hair_spring', 'run_front', 'walk_front']
 
 def catalog():
     """har harkat aur us ka kaam"""

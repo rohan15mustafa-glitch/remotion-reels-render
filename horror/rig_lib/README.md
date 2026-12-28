@@ -12,11 +12,11 @@ Pehli misaal: `horror/rigdemo/` (anim.py + shots.py), aawaz `horror/rigdemo_vo/`
 | `core/pose.py` | pose jodna (mix/add/mirror) |
 | `core/ik.py` | 2-haddi IK (pair farsh par, haath kisi cheez par) |
 | `core/timeline.py` | shot ke andar harkaton ki list |
-| `motions/` | **52 harkat files** (`motions.catalog()` sab ka kaam batata hai) |
+| `motions/` | **54 harkat files** (`motions.catalog()` sab ka kaam batata hai; naya: run_front, walk_front) |
 | `camera/` | push_in, pull_back, drift, pan_reveal, zoom_face, dutch, handheld, shake, whip, vertigo, apply/to_screen |
 | `light/` | tube_flicker, candle, lightning, pool, torch, under_light, rim, window_light, grade(night/sepia/blood/sick/cold) |
 | `fx/` | grain(static), vignette, chroma, motes, rain, fog_layer, breath_vapor, blood_drip, vhs, cctv_stamp, glitch, speed_lines, iris, dip_black, flash, finish |
-| `bg/` | Plate (layers + parallax + manzar ki zindagi: sway/pankha/darwaza/roshni), floor_y, scale_at, contact_shadow, match_light, depth_fade, auto_floor |
+| `bg/` | Plate (layers + parallax + manzar ki zindagi: sway/pankha/darwaza/roshni), floor_y, scale_at, contact_shadow, match_light, depth_fade, auto_floor, **depth_point + travel_check (raasta usool)** |
 | `edit/` | scare_seq (build→release→khamoshi→hit→nikal jao), shot_lengths (median 2.5s), vary |
 | `qa.py` | LAZMI jaanch: `py -3.12 -m rig_lib.qa sheets video.mp4 out/` (3 frame/sec) + still check (bila wajah harkat) |
 | `chars/<naam>/rig.json` | kirdaron ki kathputli (nargis, tara, tej) |
@@ -35,6 +35,10 @@ Pehli misaal: `horror/rigdemo/` (anim.py + shots.py), aawaz `horror/rigdemo_vo/`
 - Hawa mein bhoot: saya farsh par, pairon se door (`lift`).
 - Haath darwaze ki daraar se: `clip` mask, jism darwaze ke peeche.
 - Har video ke baad: nayi harkat yahan nayi file, `motions/__init__.py` ki LIST mein naam. Kabhi delete nahi.
+
+## Raasta usool (user ki pakdi ghalti 2026-12-28)
+Corridor/surang = gehrai wala raasta. Wahan side cycle ko baayen-daayen chalana = kirdar deewar ki taraf. Wahi cycle raaste ki farsh line par chalao:
+`x, y, k = bg.depth_point(VP, NEAR, s, spread)` (s .95 paas → .55 door), size `640*k`, mooh raaste ki taraf. Har shot se pehle `bg.travel_check(...)`.
 
 ## Jaanch (MOST IMPORTANT)
 Render ke baad **2 pass**, har second ke **2-3 frame**. Ghalti = theek karo + dobara render + dobara 2 pass. Phir hi final.

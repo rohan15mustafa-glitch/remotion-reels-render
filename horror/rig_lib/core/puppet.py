@@ -24,11 +24,20 @@ ZDEF = dict(thigh_l=1, shin_l=1.1, foot_l=1.2, thigh_r=1, shin_r=1.1, foot_r=1.2
 
 
 def key_alpha(im, key="pink"):
+    """pink background hatao. Kinare se jura pink = background (dheela); andar ka pink sirf jab rang bilkul background jaisa ho
+    (kirdar ke PINK kapre bach jayen: Tulsi wali ghalti 2026-12-28)"""
     if im.shape[2] == 4: return im[..., 3].astype(np.float32) / 255
     h = cv2.cvtColor(im, cv2.COLOR_BGR2HSV).astype(np.float32)
     if key == "pink":
         d = np.minimum(abs(h[..., 0] - 167), 180 - abs(h[..., 0] - 167))
-        bg = np.clip((14 - d) / 5, 0, 1) * np.clip((h[..., 1] - 55) / 25, 0, 1) * np.clip((h[..., 2] - 130) / 30, 0, 1)
+        loose = np.clip((14 - d) / 5, 0, 1) * np.clip((h[..., 1] - 55) / 25, 0, 1) * np.clip((h[..., 2] - 130) / 30, 0, 1)
+        corner = np.concatenate([h[:12, :12].reshape(-1, 3), h[:12, -12:].reshape(-1, 3), h[-12:, :12].reshape(-1, 3), h[-12:, -12:].reshape(-1, 3)])
+        bs, bv = np.median(corner[:, 1]), np.median(corner[:, 2])
+        strict = (d < 7) & (abs(h[..., 1] - bs) < 28) & (abs(h[..., 2] - bv) < 28)
+        n, lb = cv2.connectedComponents((loose > .5).astype(np.uint8))
+        edge = np.unique(np.r_[lb[0], lb[-1], lb[:, 0], lb[:, -1]]); edge = edge[edge > 0]
+        border = np.isin(lb, edge)
+        bg = np.where(border, loose, loose * strict)
     else:
         g = np.float32(key); bg = np.clip(1 - np.linalg.norm(im.astype(np.float32) - g, axis=2) / 60, 0, 1)
     a = 1 - bg

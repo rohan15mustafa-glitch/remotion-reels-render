@@ -128,3 +128,30 @@ def auto_floor(img):
     for x in range(0, w, max(1, w // 24)):
         col = e[int(h * .5):, x]; y = int(h * .5) + int(np.argmax(col)); pts.append([x, y])
     return pts
+
+
+# ---------------- RAASTA (path): kirdar sirf raaste ke rukh mein chale/bhaage (user ki pakdi ghalti, 2026-12-28)
+# Corridor/surang/camera ki taraf sadak = "depth" raasta: raasta screen ke beech (vanishing point) se camera ki taraf aata hai.
+#   Yahan SIDE wali chaal/daur (baayen-daayen) MANA: kirdar deewar mein ghusta lagta hai.
+#   Sahi: (a) front kathputli camera ki taraf (walk_front / run_front), (b) peeth wala cycle door jaata (run_back_1..4 images),
+#         (c) POV: camera khud raaste par aage (handheld push), (d) bhoot = ghost_glide raaste par.
+# Khula maidan/gate ke saamne sadak/kamre ka farsh = "lateral": side cycle theek (screen par baayen-daayen).
+# bg.json: "path": {"type": "depth", "vp": [x, y], "near": [x, y]}  ya  {"type": "lateral", "y": farsh_y}
+
+def depth_point(vp, near, s, spread=0.):
+    """raaste par jagah: s 0 = bilkul door (vp), 1 = camera ke paas (near). (x, y, scale 0..1). spread = beech se side (-1..1)"""
+    x = vp[0] + (near[0] - vp[0]) * s; y = vp[1] + (near[1] - vp[1]) * s
+    k = max(.02, (y - vp[1]) / max(1, near[1] - vp[1]))
+    return x + spread * 260 * k, y, k
+
+def travel_check(path_type, dx_screen, dscale, cycle="side"):
+    """chalne ka rukh raaste se milta hai? Na mile to wajah wapas (render se pehle shots mein lazmi check).
+    dx_screen = shot mein kirdar ki x harkat (px), dscale = size ka farq (+ = paas aaya), cycle = side|front|back|glide|none"""
+    if path_type == "depth":
+        if cycle == "side" and abs(dx_screen) > 40:
+            return "GHALTI: gehrai wale raaste par side cycle baayen-daayen = deewar ki taraf. front/back/POV/glide use karo"
+        if cycle == "side" and abs(dscale) > .15:
+            return "GHALTI: side cycle gehrai mein chhota/bara ho raha hai (rukh ghalat). front/back cycle chahiye"
+    if path_type == "lateral" and cycle in ("front", "back") and abs(dx_screen) > 120:
+        return "GHALTI: front/peeth wala kirdar side mein sarak raha hai. lateral raaste par side cycle use karo"
+    return None
