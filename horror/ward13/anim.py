@@ -275,7 +275,7 @@ def char(f, k, cx, by, h, t, light=(1, 1, 1), fl=False, tilt=0., rot=0., al=1., 
     if world and shadow and not k.startswith("h"):
         X, Y = vt(cx, by - 4)
         a = ww * s0 * .42 * V[0]
-        f *= (1 - .5 * al * np.exp(-(((xx - X) / max(a, 1)) ** 2 + ((yy - Y) / max(a * .16, 1)) ** 2) * 1.4))[..., None]
+        f *= (1 - .72 * al * np.exp(-(((xx - X) / max(a * 1.15, 1)) ** 2 + ((yy - Y) / max(a * .13, 1)) ** 2) * 1.2))[..., None]
     s = s0 * V[0]
     X, Y = vt(cx, by)
     lv = 0
@@ -398,7 +398,23 @@ def char(f, k, cx, by, h, t, light=(1, 1, 1), fl=False, tilt=0., rot=0., al=1., 
     if clip is not None:
         yc = vt(0, clip)[1]
         o *= (1 - ss(yc - 6, yc + 2, yy[sl]))[..., None]
-    f[sl] = o[..., :3] * np.float32(light) * al + f[sl] * (1 - o[..., 3:] / 255 * al)
+    # ---- manzar mein baithana: rang/roshni milao, kinara saaf, rim roshni (layer wise, shakal nahi badalti)
+    A_ = o[..., 3] / 255
+    col = o[..., :3] * np.float32(light)
+    if A_.max() > 0 and not k.startswith("sil_"):
+        bgm = f[sl].reshape(-1, 3).mean(0) + 1
+        lum = float(bgm @ np.float32([.11, .59, .3]))
+        fac = float(np.clip(lum / 105, .5, 1.08))
+        tint = bgm / bgm.mean()
+        col = col * (.55 + .45 * fac) * (.8 + .2 * tint)
+        edge = (A_ > .02) & (A_ < .97)
+        g_ = col[..., 1]
+        col[..., 2] = np.where(edge, np.minimum(col[..., 2], g_ * 1.12 + 4), col[..., 2])
+        col[..., 0] = np.where(edge, np.minimum(col[..., 0], g_ * 1.1 + 4), col[..., 0])
+        sh_ = max(2, int(4 * s))
+        rim = np.clip(A_ - np.roll(A_, sh_, 1), 0, 1) * (A_ > .5)
+        col = col + rim[..., None] * np.float32((70, 150, 255)) * .28 * (1.2 - fac * .6)
+    f[sl] = col * al * A_[..., None] + f[sl] * (1 - A_[..., None] * al)
     if red and k in RED:
         ey = RED[k]
         gp = .11 * (abs(ey[0][0] - ey[-1][0]) or 90)
@@ -570,6 +586,8 @@ def scene(i):
     if t > SEG[1] - 1.2:
         f = f * max(0, (SEG[1] - t) / 1.2)
     f = post_all(f, t)
+    l_ = (f.mean(2, keepdims=True) / 255).clip(0, 1)
+    f = f * .96 + np.float32((14, 4, -4)) * (1 - l_) + np.float32((-6, 2, 10)) * l_
     g = np.random.default_rng(1).integers(0, 200, 2)
     f = 255 * (np.clip(f * VG, 0, 255) / 255) ** .84
     return f + GR[g[0]:g[0] + H, g[1]:g[1] + W]
