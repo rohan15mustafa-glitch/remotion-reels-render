@@ -39,7 +39,7 @@ shot(a_("1.4"), "gate", push(1.6, 1.66, (.5, .55)), [
     P_("nargis", 610, 770, 470, items=[("head_tilt", a_("1.4"), e_("1.4"), {"ang": 4})], look=(.8, 0), seed=1),
     K_("tej_peeth", 900, 990, 760, flip=True)], [FXsnow], "cold", .82)
 # 1.5 Tejpal ka chehra, dheere qareeb (dread)
-shot(a_("1.5"), "gate", lambda t, p: C.zoom_face(p, 0, 1, (.52, .4), 3.2), [
+shot(a_("1.5"), "gate", lambda t, p: C.zoom_face(p, 0, 1, (.52, .47), 3.0), [
     P_("tej", 700, 760, 470, items=[("freeze", a_("1.5", 1.4), None)], look=(-.5, .2), nerv=.1, seed=2)], [FXsnow], "cold", lambda t: .8 - .25 * ss(a_("1.5"), e_("1.5"), t))
 BLK = [(e_("1.5", .3), e_("1.5", .9))]
 
@@ -82,14 +82,14 @@ shot(a_("3.2"), "ward_raat", push(1.45, 1.5, (.5, .5)), [
 shot(a_("3.3"), "ward_raat", push(1.45, 1.52, (.5, .5)), [
     P_("tara", 590, 770, 480, items=[], look=(.8, 0), nerv=.1, seed=3), K_("nargis_peeth", 880, 1000, 760)], [FXmotes], "night", .85)
 shot(w_("3.3", "bistar"), "ward_bistar", push(1.0, 1.12, (.32, .62)), [], [FXmotes], "night", .7)
-shot(a_("3.4"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.45, .38), 2.4), [P_("tara", 590, 770, 480, items=[("head_tilt", a_("3.4", 2), None, {"ang": -3})], look=(.6, .05), nerv=.1, seed=3)], [], "night", .85)
+shot(a_("3.4"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.44, .5), 2.4), [P_("tara", 590, 770, 480, items=[("head_tilt", a_("3.4", 2), None, {"ang": -3})], look=(.6, .05), nerv=.1, seed=3)], [], "night", .85)
 shot(w_("3.4", "baj"), "i_ghari", push(1.0, 1.15), [], [], "night", .9)
-shot(w_("3.4", "teen"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.45, .32), 3.0), [P_("tara", 590, 770, 480, items=[], look=(.3, .1), nerv=0, seed=3)], [], "night", .82)
+shot(w_("3.4", "teen"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.44, .5), 2.8), [P_("tara", 590, 770, 480, items=[], look=(.3, .1), nerv=0, seed=3)], [], "night", .82)
 # 3.5 Nargis ghabrahat wali muskurahat
 shot(a_("3.5"), "ward_raat", push(1.55, 1.6, (.52, .48)), [
     P_("nargis", 760, 760, 480, items=[("head_tilt", a_("3.5"), None, {"ang": 3})], look=(-.7, 0), nerv=.6, seed=1), K_("tara_peeth", 470, 1000, 780)], [FXmotes], "night", .85)
 # 3.6 Tara ki nazar tiki: Nargis ke peeche khaali bistar (pan reveal)
-shot(a_("3.6"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.45, .33), 2.8), [P_("tara", 590, 770, 480, items=[("freeze", a_("3.6"), None)], look=(.95, -.05), nerv=0, seed=3)], [], "night", .8)
+shot(a_("3.6"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.44, .5), 2.6), [P_("tara", 590, 770, 480, items=[("freeze", a_("3.6"), None)], look=(.95, -.05), nerv=0, seed=3)], [], "night", .8)
 shot(w_("3.6", "khaali"), "ward_bistar", lambda t, p: C.pan_reveal(p, 0, 1, 1.25, (.7, .55), (.35, .58)), [], [FXmotes], "night", .62)
 
 # ====== 4. 2:13 (andhera, Noori)
@@ -117,7 +117,7 @@ shot(a_("4.6"), "ward_raat", push(1.75, 1.95, (.5, .38)), [
     lambda f, M, t: cutout(f, M, "noori_f_still", 900 - 70 * ss(a_("4.6"), e_("4.6"), t), 560, 300, flip=True, alpha=.92 * ss(a_("4.6", .5), e_("4.6"), t), shadow=0),
     P_("nargis", 672, 790, 600, items=[("freeze", a_("4.6"), None)], look=(.15, 0), nerv=0, seed=1)],
     [lambda f, t, M: LT.under_light(f, *C.to_screen(M, 672, 420), 330, .6)], "night", .42)
-shot(a_("4.7"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.5, .27), 4.4), [
+shot(a_("4.7"), "ward_raat", lambda t, p: C.zoom_face(p, 0, 1, (.5, .39), 3.6), [
     lambda f, M, t: cutout(f, M, "noori_f_still", 830, 560, 300, flip=True, alpha=.92, shadow=0),
     P_("nargis", 672, 790, 600, items=[], look=(.9, 0), nerv=0, seed=1)], [], "night", .42)
 # 4.8 jism khud mudta (look_back dheere), phir khamoshi, phir JHATKA
@@ -179,7 +179,7 @@ shot(w_("5.6", "deewar"), "lift_andar", push(2.0, 2.15, (.5, .32)), [
     lambda f, M, t: cutout(f, M, "noori_khara", 860, 730, 620, alpha=(.42 + .3 * (LT.tube_flicker(t, 11, 1.) < .8)) * ss(w_("5.6", "koi"), w_("5.6", "koi", 0, .4), t), shadow=0, light=(.7, .8, .75)),
     P_("nargis", 672, 760, 640, items=[("freeze", a_("5.6"), None)], look=(.6, 0), nerv=.2, seed=1, extra=lambda t: {"eyes": 1 - ss(w_("5.6", "aankhen"), w_("5.6", "aankhen", 0, .3), t)})],
     [], "sick", lambda t: .78 * LT.tube_flicker(t, 11, 1.))
-again(w_("5.6", "aankhen", 0, -.4), lambda t, p: C.zoom_face(p, 0, 1, (.5, .26), 3.4))
+again(w_("5.6", "aankhen", 0, -.4), lambda t, p: C.zoom_face(p, 0, 1, (.5, .38), 3.0))
 # ====== 6. RECORD ROOM / BASEMENT
 TR += [(a_("6.1", -.7), "ink")]
 shot(a_("6.1"), "sc_record", push(1.0, 1.1, (.4, .5)), [], [FXmotes], "night", .9)
@@ -188,11 +188,11 @@ again(w_("6.1", "noori"), push(1.25, 1.35, (.5, .45)))
 shot(a_("6.2"), "sc_record", push(1.35, 1.5, (.55, .45)), [], [FXmotes], "night", .85)
 shot(w_("6.2", "tara", 0, -.6), "i_register", push(1.3, 1.45, (.58, .6)), [lambda f, M, t: register_text(f, M, t, w_("6.1", "likha"), w_("6.2", "tara"))], [], "night", .95)
 shot(a_("6.3"), "basement", push(1.45, 1.52, (.5, .45)), [
-    P_("nargis", 672, 760, 620, items=[("shock", a_("6.3", .3), None)], look=(.9, 0), nerv=1, seed=1)], [FXfog], "sick", .7)
+    P_("nargis", 672, 760, 620, items=[("look_back", a_("6.3", .3), None, {"side": "r"}), ("tremble", a_("6.3", .3), None, {"amp": .4})], look=(.9, 0), nerv=1, seed=1)], [FXfog], "sick", .7)
 shot(a_("6.4"), "basement", push(1.0, 1.08, (.45, .6)), [
     P_("tara", 600, 735, 430, items=[("ghost_float", a_("6.4"), None, {"amp": 6})], look=(.6, 0), nerv=0, seed=3, alpha=.95, lift=120),
     lambda f, M, t: cutout(f, M, "nargis", 1000, 745, 440, flip=True)], [FXfog], "sick", .7)
-shot(w_("6.4", "pair"), "basement", push(2.2, 2.35, (.44, .9)), [
+shot(w_("6.4", "pair"), "basement", push(1.45, 1.52, (.45, .8)), [
     P_("tara", 600, 735, 430, items=[("ghost_float", a_("6.4"), None, {"amp": 6})], look=(.6, 0), seed=3, lift=120)], [FXfog], "sick", .6)
 shot(a_("6.5"), "basement", lambda t, p: C.zoom_face(p, 0, 1, (.45, .33), 2.6), [
     P_("tara", 600, 735, 430, items=[("ghost_float", a_("6.4"), None, {"amp": 6})], look=(.4, 0), nerv=0, seed=3, lift=120)],
@@ -213,10 +213,10 @@ BLK += [(e_("6.7", .5), a_("7.1", -.1))]
 TR += [(a_("7.1", -.6), "ink")]
 shot(a_("7.1"), "gate", push(1.0, 1.05, (.5, .55)), [P_("tej", 330, 720, 330, items=[("reach", a_("7.1", .5), a_("7.1", 3), {"side": "r", "amt": .6})], look=(1, -.3), seed=2)], [FXsnow], "cold", 1.)
 shot(w_("7.1", "khidki"), "gate", push(3.6, 3.9, (.52, .42)), [
-    lambda f, M, t: cutout(f, M, "nargis_khara", 660, 398, 58, shadow=0, alpha=.75, light=(.5, .55, .6)),
-    lambda f, M, t: cutout(f, M, "tara_khara", 728, 398, 56, shadow=0, alpha=.75, light=(.5, .55, .6)),
-    lambda f, M, t: cutout(f, M, "noori_ulta2", 694, 352, 52, light=(.6, .6, .6), rot=12 * np.sin(t * 1.6), shadow=0, alpha=ss(w_("7.1", "aurat", 0, -.5), w_("7.1", "aurat"), t))],
+    lambda f, M, t: cutout(f, M, "nargis_khara", 635, 352, 52, shadow=0, alpha=.8, light=(.5, .55, .6)),
+    lambda f, M, t: cutout(f, M, "tara_khara", 728, 352, 50, shadow=0, alpha=.8, light=(.5, .55, .6)),
+    lambda f, M, t: cutout(f, M, "noori_ulta2", 681, 348, 58, light=(.6, .6, .6), rot=12 * np.sin(t * 1.6), shadow=0, alpha=ss(w_("7.1", "aurat", 0, -.5), w_("7.1", "aurat"), t))],
     [FXsnow], "cold", .95)
-shot(a_("7.2"), "gate", lambda t, p: C.zoom_face(p, 0, 1, (.5, .35), 2.4), [
+shot(a_("7.2"), "gate", lambda t, p: C.zoom_face(p, 0, 1, (.52, .47), 2.4), [
     P_("tej", 700, 760, 470, items=[("cry", a_("7.2", .4), None)], look=(.3, .5), nerv=.2, seed=2)], [FXsnow], "cold", .9)
-shot(a_("7.3"), "gate", lambda t, p: C.pull_back(p, 0, 1, 1.35, 1.0, (.5, .55)), [], [FXsnow, FXfog], "cold", lambda t: .9 - .5 * ss(e_("7.3"), D["dur"], t))
+shot(a_("7.3"), "gate", lambda t, p: C.pull_back(p, 0, 1, 1.35, 1.0, (.5, .55)), [lambda f, M, t: cutout(f, M, cyc("nargis_walk", 4, .15, t), 120 + (t - a_("7.3")) * 45, 700, 260, light=(.3, .3, .38), alpha=.9)], [FXsnow, FXfog], "cold", lambda t: .9 - .5 * ss(e_("7.3"), D["dur"], t))
