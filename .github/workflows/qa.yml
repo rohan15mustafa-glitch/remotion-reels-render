@@ -1,0 +1,23 @@
+# Jaanch cloud par: release ki video se har second 3 frame ki sheets (laptop par sirf chhoti jpg zip aati hai)
+name: qa
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "release tag", required: true }
+      file: { description: "video file", required: true }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sheets
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg zip >/dev/null
+          gh release download "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" -p "${{ inputs.file }}" -O v.mp4
+          ffprobe -v error -show_entries format=duration,size -of csv=p=0 v.mp4
+          mkdir s; ffmpeg -v error -i v.mp4 -vf "fps=3,scale=192:-1,tile=12x10" -q:v 6 s/s%03d.jpg
+          N="qa_$(basename "${{ inputs.file }}" .mp4 | tr ' ' '_').zip"; zip -qj "$N" s/*.jpg; ls -la "$N"
+          gh release upload "${{ inputs.tag }}" "$N" -R "$GITHUB_REPOSITORY" --clobber
