@@ -1,0 +1,119 @@
+# id|bolne wala|roman|tts|style.  R narrator, L Laajo, J Janki, K Lakhpat, M Jamna (Janki jaisi), N Jamna. PAUSE|sec
+0.1|R|Aadhi raat ko, bina bail ke, khet ka rehat apne aap chalne laga. Charr. Charr. Aur har chakkar par ek matka ulta. Chhapak.|आधी रात को, बिना बैल के, खेत का रहट अपने आप चलने लगा। चर्र। चर्र। और हर चक्कर पर एक मटका उलटा। छपाक।|dread
+0.2|J|Ginti karti reh, bahu. Aur kuan ki taraf mat dekhna.|گنتی کرتی رہ، بہو۔ اور کنویں کی طرف مت دیکھنا۔|normal
+0.3|L|Paanch. Chhe. Saat... Amma ji, ruk kyun gaya?|پانچ۔ چھ۔ سات... اماں جی، رک کیوں گیا؟|normal
+PAUSE|1.5
+0.4|R|Rehat ruk gaya tha. Kyunke jo upar aana tha, woh upar aa chuka tha.|रहट रुक गया था। क्योंकि जो ऊपर आना था, वो ऊपर आ चुका था।|dread
+PAUSE|2.6
+1.1|R|Yeh ek mahina pehle shuru hua. Unnees saal ki Laajo ka Jogiwas mein doosra hafta tha. Pati Jagga shaadi ke teesre din Surat laut gaya tha.|ये एक महीना पहले शुरू हुआ। उन्नीस साल की लाजो का जोगीवास में दूसरा हफ़्ता था। पति जग्गा शादी के तीसरे दिन सूरत लौट गया था।|normal
+1.2|R|Jahez ke liye Laajo ke baap ne aadha khet bech diya tha. Sasur Lakhpat ne phir bhi motor cycle maangi. Laajo yeh kisi ko nahi batati thi. Sharm aati thi.|जहेज़ के लिए लाजो के बाप ने आधा खेत बेच दिया था। ससुर लखपत ने फिर भी मोटर साइकिल माँगी। लाजो ये किसी को नहीं बताती थी। शर्म आती थी।|normal
+1.3|R|Khet ke kinare purana rehat tha. Lakri ka bara pahiya, matkon ki lambi maala. Din mein bail use ghumate. Raat ko us taraf koi nahi jaata tha.|खेत के किनारे पुराना रहट था। लकड़ी का बड़ा पहिया, मटकों की लंबी माला। दिन में बैल उसे घुमाते। रात को उस तरफ़ कोई नहीं जाता था।|normal
+1.4|L|Amma ji, is kuan ke paas koi kapde kyun nahi dhota? Paani to meetha hai.|اماں جی، اس کنویں کے پاس کوئی کپڑے کیوں نہیں دھوتا؟ پانی تو میٹھا ہے۔|normal
+1.5|J|Ikattees saal pehle is ghar ki ek bahu isi kuan mein doob gayi thi. Jamna. Tab se jab rehat raat ko khud chalta hai, subah koi na koi andar milta hai.|اکتیس سال پہلے اس گھر کی ایک بہو اسی کنویں میں ڈوب گئی تھی۔ جمنا۔ تب سے جب رہٹ رات کو خود چلتا ہے، صبح کوئی نہ کوئی اندر ملتا ہے۔|normal
+1.6|R|Laajo ne neeche jhaank kar dekha. Andhere paani mein us ki apni parchhai thi. Aur us ke peeche, ek aur parchhai. Ghoonghat wali.|लाजो ने नीचे झाँक कर देखा। अँधेरे पानी में उसकी अपनी परछाईं थी। और उसके पीछे, एक और परछाईं। घूँघट वाली।|normal
+PAUSE|1.5
+1.7|R|Laajo mudi. Peeche koi nahi tha. Magar us ke kandhe par ek geeli, kaai lagi rassi ka tukra para tha.|लाजो मुड़ी। पीछे कोई नहीं था। मगर उसके कंधे पर एक गीली, काई लगी रस्सी का टुकड़ा पड़ा था।|normal
+2.1|K|Kya tamasha hai? Ek rassi se darr gayi? Shehar ki ladkiyan! Teri maa ne yeh bhi nahi sikhaya, jahez ke saath akal bhi bhejti.|کیا تماشا ہے؟ ایک رسّی سے ڈر گئی؟ شہر کی لڑکیاں! تیری ماں نے یہ بھی نہیں سکھایا، جہیز کے ساتھ عقل بھی بھیجتی۔|normal
+2.2|J|Chal bahu, roti dekh. Aur sun, raat ko rehat ki aawaz aaye to kotha se bahar mat nikalna. Kundi laga kar ginti karna. Saat chhapak ho jayein, to aankh band, saans dheemi.|چل بہو، روٹی دیکھ۔ اور سن، رات کو رہٹ کی آواز آئے تو کوٹھے سے باہر مت نکلنا۔ کنڈی لگا کر گنتی کرنا۔ سات چھپاک ہو جائیں، تو آنکھ بند، سانس دھیمی۔|normal
+2.3|L|Aur Bapu ji? Aap bahar kyun sote hain? Kuan to idhar hi hai.|اور باپو جی؟ آپ باہر کیوں سوتے ہیں؟ کنواں تو ادھر ہی ہے۔|normal
+2.4|K|Mard hoon. Mard bhoot se nahi darta. Andar ja.|مرد ہوں۔ مرد بھوت سے نہیں ڈرتا۔ اندر جا۔|normal
+3.1|L|Amma ji, is thambe par gol gol nishan kyun hain? Jaise kisi ne barson ise ghumaya ho.|اماں جی، اس تھمبے پر گول گول نشان کیوں ہیں؟ جیسے کسی نے برسوں اسے گھمایا ہو۔|suspense
+3.2|J|Lakhpat ke dada ke zamane ka hai. Purane rehat ki dhuri thi. Ghar bana to thamba bana diya. Bekaar lakri koi phenkta hai?|لکھپت کے دادا کے زمانے کا ہے۔ پرانے رہٹ کی دھری تھی۔ گھر بنا تو تھمبا بنا دیا۔ بیکار لکڑی کوئی پھینکتا ہے؟|suspense
+3.3|R|Us raat do baje rehat chala. Charr. Charr. Chhapak. Laajo ne ginti shuru ki. Ek. Do. Teen. Chaar.|उस रात दो बजे रहट चला। चर्र। चर्र। छपाक। लाजो ने गिनती शुरू की। एक। दो। तीन। चार।|suspense
+PAUSE|1.5
+3.4|R|Chaar par ruk gaya. Kuch nahi hua. Sirf ek ajeeb baat. Rehat ki aawaz khirki se kam, aur Laajo ke takiye ke neeche se zyada saaf aa rahi thi.|चार पर रुक गया। कुछ नहीं हुआ। सिर्फ़ एक अजीब बात। रहट की आवाज़ खिड़की से कम, और लाजो के तकिए के नीचे से ज़्यादा साफ़ आ रही थी।|suspense
+3.5|R|Subah kotha ke kachche farsh par geeli mitti ke gol nishan the. Saat gol nishan. Jaise raat bhar kisi ne yahan bhare hue matke rakhe hon.|सुबह कोठे के कच्चे फ़र्श पर गीली मिट्टी के गोल निशान थे। सात गोल निशान। जैसे रात भर किसी ने यहाँ भरे हुए मटके रखे हों।|suspense
+3.6|J|Main ne rakhe the. Raat ko paani ke matke. Pyaas lagti hai.|میں نے رکھے تھے۔ رات کو پانی کے مٹکے۔ پیاس لگتی ہے۔|suspense
+4.1|R|Tabhi khet se cheekh aayi. Munshi Jodha rehat ke paas khara tha. Aur rehat ke matke, bina bail ke, dheere dheere upar aa rahe the.|तभी खेत से चीख़ आई। मुंशी जोधा रहट के पास खड़ा था। और रहट के मटके, बिना बैल के, धीरे धीरे ऊपर आ रहे थे।|dread
+PAUSE|1.5
+4.2|R|Pehle matke mein laal kaai aur hari chooriyan thin. Doosre mein ek ungli. Teesre mein ek kaan. Har matka Jodha ka koi hissa ulatta raha.|पहले मटके में लाल काई और हरी चूड़ियाँ थीं। दूसरे में एक उँगली। तीसरे में एक कान। हर मटका जोधा का कोई हिस्सा उलटता रहा।|suspense
+4.3|R|Jodha khud pahiye se bandha tha, rassi gardan par. Har chakkar par woh paani mein jaata, aur thora kam ho kar wapas aata.|जोधा ख़ुद पहिए से बँधा था, रस्सी गर्दन पर। हर चक्कर पर वो पानी में जाता, और थोड़ा कम हो कर वापस आता।|suspense
+4.4|R|Aur pahiye ke upar, rassi pakde, woh baithi thi.|और पहिए के ऊपर, रस्सी पकड़े, वो बैठी थी।|suspense
+4.5|R|Us ki gardan itni lambi thi ke teen dafa apne aap par lipti thi, rassi ki tarah. Chehre par rassi ke neele nishan. Jild par hari kaai, aur kaai mein dhanse matkon ke tukre.|उसकी गर्दन इतनी लंबी थी कि तीन दफ़ा अपने आप पर लिपटी थी, रस्सी की तरह। चेहरे पर रस्सी के नीले निशान। जिल्द पर हरी काई, और काई में धँसे मटकों के टुकड़े।|dread
+4.6|K|Ullu hai! Ullu bethe hain pahiye par! Bhaago sab!|الو ہے! الو بیٹھے ہیں پہیے پر! بھاگو سب!|panic
+4.7|R|Sab ne dekha. Pahiye par sach mein do bare ullu baithe the. Aur pahiya ruk gaya tha. Jodha ka jism neeche, kuan mein, ek aakhri dafa dooba.|सबने देखा। पहिए पर सच में दो बड़े उल्लू बैठे थे। और पहिया रुक गया था। जोधा का जिस्म नीचे, कुएँ में, एक आख़िरी दफ़ा डूबा।|suspense
+4.8|L|Amma ji, ullu kisi ka gala nahi baandhte. Main ne us ki gardan dekhi. Woh ek aurat thi.|اماں جی، الو کسی کا گلا نہیں باندھتے۔ میں نے اس کی گردن دیکھی۔ وہ ایک عورت تھی۔|suspense
+4.9|J|Chup! Chaudhri ne kaha ullu, to ullu. Is ghar mein aankhein kam, zubaan us se bhi kam rakhte hain.|چپ! چودھری نے کہا الو، تو الو۔ اس گھر میں آنکھیں کم، زبان اس سے بھی کم رکھتے ہیں۔|suspense
+4.10|K|Purane rehat ki rassi toot ke lipat gayi hogi. Jodha sharab peeta tha. Police ko yahi bolna. Samjhi?|پرانے رہٹ کی رسّی ٹوٹ کے لپٹ گئی ہوگی۔ جودھا شراب پیتا تھا۔ پولیس کو یہی بولنا۔ سمجھی؟|suspense
+4.11|R|Laajo ne dekha, Lakhpat ke haath kaanp rahe the. Aur woh baar baar kuan ki nahi, kotha ki taraf dekh raha tha.|लाजो ने देखा, लखपत के हाथ काँप रहे थे। और वो बार बार कुएँ की नहीं, कोठे की तरफ़ देख रहा था।|suspense
+5.1|R|Doosri raat. Laajo ne kundi lagayi. Do baje. Charr. Chhapak. Ek. Do. Teen. Chaar. Paanch.|दूसरी रात। लाजो ने कुंडी लगाई। दो बजे। चर्र। छपाक। एक। दो। तीन। चार। पाँच।|suspense
+5.2|R|Aawaz ab sirf takiye ke neeche nahi thi. Farsh halka halka kaanp raha tha. Thambe ke gol nishanon se mitti jhar rahi thi, jaise thamba khud ghoomna chahta ho.|आवाज़ अब सिर्फ़ तकिए के नीचे नहीं थी। फ़र्श हल्का हल्का काँप रहा था। थंबे के गोल निशानों से मिट्टी झड़ रही थी, जैसे थंबा ख़ुद घूमना चाहता हो।|suspense
+5.3|L|Amma ji... thamba hil raha hai.|اماں جی... تھمبا ہل رہا ہے۔|suspense
+5.4|J|Aankh band kar! Kuan ki taraf mat dekh! Bas kotha mein reh, yahan woh nahi aati!|آنکھ بند کر! کنویں کی طرف مت دیکھ! بس کوٹھے میں رہ، یہاں وہ نہیں آتی!|panic
+5.5|R|Chhe.|छह।|suspense
+5.6|R|Phir khirki par dastak hui. Teen dafa. Aur ek aurat ki aawaz aayi, bilkul Jagga ki maa jaisi.|फिर खिड़की पर दस्तक हुई। तीन दफ़ा। और एक औरत की आवाज़ आई, बिल्कुल जग्गा की माँ जैसी।|suspense
+5.7|M|Bahu... bahar aa ja. Bahar aa ja, bahu.|بہو... باہر آ جا۔ باہر آ جا، بہو۔|ghost
+5.8|L|Amma ji, yeh to aap ki aawaz hai! Aap to yahan meri bagal mein hain!|اماں جی، یہ تو آپ کی آواز ہے! آپ تو یہاں میری بغل میں ہیں!|panic
+6.1|R|Subah khirki ke neeche ret par paon nahi, rassi ke ghisatne ki lakeer thi. Aur woh kotha ki deewar ke neeche se nikal rahi thi.|सुबह खिड़की के नीचे रेत पर पाँव नहीं, रस्सी के घिसटने की लकीर थी। और वो कोठे की दीवार के नीचे से निकल रही थी।|suspense
+6.2|L|Amma ji, lakeer ulti hai. Woh kuan se aayi nahi, kuan ki taraf gayi hai.|اماں جی، لکیر الٹی ہے۔ وہ کنویں سے آئی نہیں، کنویں کی طرف گئی ہے۔|suspense
+6.3|J|Hawa ne ulat di hogi. Chup kar. Lakhpat ko pata chala to...|ہوا نے الٹ دی ہوگی۔ چپ کر۔ لکھپت کو پتا چلا تو...|suspense
+6.4|R|Dopahar ko Laajo ne Janki Bai ki purani sandookchi mein ek tasveer dekhi. Ek dulhan. Laal odhni, hari chooriyan. Peeche likha tha, Jamna, unnees saal.|दोपहर को लाजो ने जानकी बाई की पुरानी संदूकची में एक तस्वीर देखी। एक दुल्हन। लाल ओढ़नी, हरी चूड़ियाँ। पीछे लिखा था, जमना, उन्नीस साल।|suspense
+6.5|R|Laajo bhi unnees saal ki thi. Aur us ki kalai mein bhi wahi hari kaanch ki chooriyan thin, jo Lakhpat ne shaadi par khud pehnayi thin.|लाजो भी उन्नीस साल की थी। और उसकी कलाई में भी वही हरी काँच की चूड़ियाँ थीं, जो लखपत ने शादी पर ख़ुद पहनाई थीं।|suspense
+6.6|J|Rakh de! Woh chooriyan... Jamna ki thin. Lakhpat ne kaha tha, ghar ki cheez ghar mein rahe.|رکھ دے! وہ چوڑیاں... جمنا کی تھیں۔ لکھپت نے کہا تھا، گھر کی چیز گھر میں رہے۔|suspense
+6.7|L|Amma ji, Jamna ko maarne ke baad kuan se nikala gaya tha? Us ki laash mili thi?|اماں جی، جمنا کو مارنے کے بعد کنویں سے نکالا گیا تھا؟ اس کی لاش ملی تھی؟|suspense
+6.8|J|Nahi. Kabhi nahi mili. Lakhpat ne kaha, kuan bohat gehra hai. Main tab is ghar mein nahi thi. Main to Jamna ke jaane ke chhe mahine baad aayi.|نہیں۔ کبھی نہیں ملی۔ لکھپت نے کہا، کنواں بہت گہرا ہے۔ میں تب اس گھر میں نہیں تھی۔ میں تو جمنا کے جانے کے چھ مہینے بعد آئی۔|suspense
+7.1|R|Shaam ko Laajo ne dekha, Lakhpat chupke se kotha ke darwaze par ek kaala dhaaga baandh raha tha. Aur dehleez par namak nahi, sarson ka tel daal raha tha.|शाम को लाजो ने देखा, लखपत चुपके से कोठे के दरवाज़े पर एक काला धागा बाँध रहा था। और दहलीज़ पर नमक नहीं, सरसों का तेल डाल रहा था।|suspense
+7.2|K|Kya dekh rahi hai? Deemak ka ilaj hai. Ja, Bapu ka hukka bhar.|کیا دیکھ رہی ہے؟ دیمک کا علاج ہے۔ جا، باپو کا حقہ بھر۔|suspense
+7.3|R|Teesri raat. Charr. Chhapak. Is dafa Laajo ne ginti nahi ki. Takiya hata kar kaan seedha farsh par rakh diya.|तीसरी रात। चर्र। छपाक। इस दफ़ा लाजो ने गिनती नहीं की। तकिया हटा कर कान सीधा फ़र्श पर रख दिया।|suspense
+7.4|L|Jamna... tum kahan ho? Agar sun rahi ho, to batao.|جمنا... تم کہاں ہو؟ اگر سن رہی ہو، تو بتاؤ۔|suspense
+PAUSE|1.5
+7.5|R|Farsh ke neeche se kisi ne jawab mein teen dafa thapki di. Thak. Thak. Thak. Aur phir farsh ki daraar se, Laajo ke kaan ke paas, paani ubalne laga.|फ़र्श के नीचे से किसी ने जवाब में तीन दफ़ा थपकी दी। ठक। ठक। ठक। और फिर फ़र्श की दरार से, लाजो के कान के पास, पानी उबलने लगा।|suspense
+7.6|R|Usi waqt Janki Bai ka bistar khaali tha. Woh kahan gayin? Laajo ne dekha, kundi andar se khuli thi.|उसी वक़्त जानकी बाई का बिस्तर ख़ाली था। वो कहाँ गईं? लाजो ने देखा, कुंडी अंदर से खुली थी।|suspense
+8.1|R|Laajo bhaagi. Janki Bai rehat ke paas khari thin. Neend mein. Aur rehat ki maala ke saath ek ek matka pakar kar kuan mein utar rahi thin, jaise seerhi ho.|लाजो भागी। जानकी बाई रहट के पास खड़ी थीं। नींद में। और रहट की माला के साथ एक एक मटका पकड़ कर कुएँ में उतर रही थीं, जैसे सीढ़ी हो।|suspense
+8.2|L|Amma ji! Ruk jao! Wapas aao!|اماں جی! رک جاؤ! واپس آؤ!|panic
+8.3|R|Kuan se ek lamba haath nikla. Kohni ki jagah ek chhota matka, phir doosra, phir teesra, jaise rehat ki maala. Us ne Janki Bai ki kalai pakar kar kheencha.|कुएँ से एक लंबा हाथ निकला। कोहनी की जगह एक छोटा मटका, फिर दूसरा, फिर तीसरा, जैसे रहट की माला। उसने जानकी बाई की कलाई पकड़ कर खींचा।|dread
+8.4|R|Laajo ne poora zor lagaya. Janki Bai ki kalai ki haddi tooti. Chooriyan us ki khaal mein ghus gayin, aur khoon ki dhaar kuan ki deewar par behne lagi.|लाजो ने पूरा ज़ोर लगाया। जानकी बाई की कलाई की हड्डी टूटी। चूड़ियाँ उसकी खाल में घुस गईं, और ख़ून की धार कुएँ की दीवार पर बहने लगी।|dread
+8.5|R|Tabhi Lakhpat laathi le kar aaya aur rehat ke pahiye mein phansa di. Pahiya ruka. Haath dheela hua. Janki Bai upar aa gayin.|तभी लखपत लाठी ले कर आया और रहट के पहिए में फँसा दी। पहिया रुका। हाथ ढीला हुआ। जानकी बाई ऊपर आ गईं।|suspense
+8.6|K|Kitni dafa kaha hai, kotha se bahar mat aao! Woh kuan mein hai, samjhi! Kuan mein!|کتنی دفعہ کہا ہے، کوٹھے سے باہر مت آؤ! وہ کنویں میں ہے، سمجھی! کنویں میں!|panic
+9.1|R|Gaon mein baat phail gayi. Kisi ne kaha ullu ka saya hai, kisi ne kaha Jamna ki rooh. Magar Laajo ko ek sawal kha raha tha.|गाँव में बात फैल गई। किसी ने कहा उल्लू का साया है, किसी ने कहा जमना की रूह। मगर लाजो को एक सवाल खा रहा था।|suspense
+9.2|L|Amma ji, kundi andar se lagi thi, aur aap neend mein bahar chali gayin. Sach bataiye, raat ko aap ko kisi ne bulaya tha?|اماں جی، کنڈی اندر سے لگی تھی، اور آپ نیند میں باہر چلی گئیں۔ سچ بتائیے، رات کو آپ کو کسی نے بلایا تھا؟|suspense
+9.3|J|Haan. Ek aurat ne. Bistar ke neeche se. Keh rahi thi, Janki, tu meri jagah so rahi hai. Uth ja.|ہاں۔ ایک عورت نے۔ بستر کے نیچے سے۔ کہہ رہی تھی، جانکی، تو میری جگہ سو رہی ہے۔ اٹھ جا۔|suspense
+9.4|R|Laajo kotha mein gayi. Farsh par jhuki. Thambe ke paas, jahan Lakhpat kabhi nahi baithta tha, mitti nichli thi. Jaise neeche kuch dhans raha ho.|लाजो कोठे में गई। फ़र्श पर झुकी। थंबे के पास, जहाँ लखपत कभी नहीं बैठता था, मिट्टी निचली थी। जैसे नीचे कुछ धँस रहा हो।|suspense
+9.5|K|Haath hata wahan se!|ہاتھ ہٹا وہاں سے!|panic
+9.6|K|Tere baap ne motor cycle nahi di. Teri chooriyan bhi Jamna ki hain. Zyada sawal karegi to tujhe bhi wapas bhej doonga. Kuan bohat gehra hai.|تیرے باپ نے موٹر سائیکل نہیں دی۔ تیری چوڑیاں بھی جمنا کی ہیں۔ زیادہ سوال کرے گی تو تجھے بھی واپس بھیج دوں گا۔ کنواں بہت گہرا ہے۔|suspense
+9.7|R|Usi waqt chhat par do ullu aa baithe. Woh kuan ki taraf nahi dekh rahe the. Chhat ki darar se neeche, kotha ke farsh ko dekh rahe the.|उसी वक़्त छत पर दो उल्लू आ बैठे। वो कुएँ की तरफ़ नहीं देख रहे थे। छत की दरार से नीचे, कोठे के फ़र्श को देख रहे थे।|suspense
+10.1|L|Amma ji, agar Jamna kuan mein hai, to main kuan hi band kar doongi. Na rassi rahegi, na matka, na rehat. Aaj raat sab khatam.|اماں جی، اگر جمنا کنویں میں ہے، تو میں کنواں ہی بند کر دوں گی۔ نہ رسّی رہے گی، نہ مٹکا، نہ رہٹ۔ آج رات سب ختم۔|suspense
+10.2|R|Aadhi raat Laajo ne rehat ki rassi hasiye se kaat di. Matkon ki maala kuan mein gir gayi. Phir us ne kuan par takhte aur patthar rakh diye.|आधी रात लाजो ने रहट की रस्सी हँसिए से काट दी। मटकों की माला कुएँ में गिर गई। फिर उसने कुएँ पर तख़्ते और पत्थर रख दिए।|suspense
+PAUSE|2
+10.3|L|Ab ghooma ke dikha. Na rassi hai, na matka. Ab tu upar nahi aa sakti, Jamna.|اب گھما کے دکھا۔ نہ رسّی ہے، نہ مٹکا۔ اب تو اوپر نہیں آ سکتی، جمنا۔|suspense
+10.4|R|Jheengur wapas bolne lage. Laajo ne pehli dafa us gaon mein lambi saans li.|झींगुर वापस बोलने लगे। लाजो ने पहली दफ़ा उस गाँव में लंबी साँस ली।|suspense
+10.5|R|Kotha laut kar teen raat ki neend ek saath aayi. Aur do baje, bina kisi rehat ke, aawaz aayi. Charr.|कोठे लौट कर तीन रात की नींद एक साथ आई। और दो बजे, बिना किसी रहट के, आवाज़ आई। चर्र।|suspense
+PAUSE|1.5
+10.6|R|Charr. Charr. Aawaz kuan se nahi aa rahi thi. Aawaz kamre ke beech se aa rahi thi. Beech ka mota thamba, apni jagah par, ghoom raha tha.|चर्र। चर्र। आवाज़ कुएँ से नहीं आ रही थी। आवाज़ कमरे के बीच से आ रही थी। बीच का मोटा थंबा, अपनी जगह पर, घूम रहा था।|suspense
+10.7|R|Aur thambe ke neeche ka farsh kisi kuan ke munh ki tarah gol gol toot raha tha.|और थंबे के नीचे का फ़र्श किसी कुएँ के मुँह की तरह गोल गोल टूट रहा था।|dread
+10.8|R|Laajo ne Janki Bai ki taraf dekha. Bistar par woh nahi thin. Bistar par sirf rassi ka ek geela, lamba sira tha, jo farsh ki daraar mein ja raha tha.|लाजो ने जानकी बाई की तरफ़ देखा। बिस्तर पर वो नहीं थीं। बिस्तर पर सिर्फ़ रस्सी का एक गीला, लंबा सिरा था, जो फ़र्श की दरार में जा रहा था।|suspense
+10.9|R|Farsh par matkon ke geele nishan. Takiye ke neeche se rehat ki aawaz. Aur Lakhpat, jo kabhi kotha mein nahi sota tha.|फ़र्श पर मटकों के गीले निशान। तकिए के नीचे से रहट की आवाज़। और लखपत, जो कभी कोठे में नहीं सोता था।|suspense
+10.10|L|Kuan khet mein nahi hai.|کنواں کھیت میں نہیں ہے۔|suspense
+PAUSE|2
+10.11|L|Kuan to is kotha ke neeche hai. Hum har raat kuan ke andar so rahe the.|کنواں تو اس کوٹھے کے نیچے ہے۔ ہم ہر رات کنویں کے اندر سو رہے تھے۔|suspense
+11.1|R|Ikattees saal pehle yahan Lakhpat ke dada ka rehat kuan tha. Jamna jahez nahi layi thi. Ek raat Lakhpat ne rehat ki rassi se us ka gala ghonta, aur use isi kuan mein phenk diya.|इकत्तीस साल पहले यहाँ लखपत के दादा का रहट कुआँ था। जमना जहेज़ नहीं लाई थी। एक रात लखपत ने रहट की रस्सी से उसका गला घोंटा, और उसे इसी कुएँ में फेंक दिया।|dread
+11.2|R|Upar matke tod kar mitti bhari, dhuri ko beech mein gaad kar thamba banaya, aur kotha khara kar diya. Gaon ko kaha, bahu khet ke kuan mein doob gayi.|ऊपर मटके तोड़ कर मिट्टी भरी, धुरी को बीच में गाड़ कर थंबा बनाया, और कोठा खड़ा कर दिया। गाँव को कहा, बहू खेत के कुएँ में डूब गई।|suspense
+11.3|R|Jamna rehat chala kar pukarti thi, kotha se bahar aao. Aur Lakhpat har raat sab ko andar band karwata raha.|जमना रहट चला कर पुकारती थी, कोठे से बाहर आओ। और लखपत हर रात सबको अंदर बंद करवाता रहा।|suspense
+11.4|R|Daraar se rassi kheenchi gayi. Aur neeche se Janki Bai ki cheekh aayi.|दरार से रस्सी खींची गई। और नीचे से जानकी बाई की चीख़ आई।|dread
+11.5|J|Laajo! Bahu, yahan neeche paani hai! Yahan saat matke hain, mere chaaron taraf!|لاجو! بہو، یہاں نیچے پانی ہے! یہاں سات مٹکے ہیں، میرے چاروں طرف!|panic
+11.6|L|Amma ji!|اماں جی!|panic
+11.7|R|Daraar se Jamna ka sar nikla. Gardan lipti hui khulne lagi. Ek lapet. Doosri. Teesri. Aur us ka chehra chhat tak utha, jhuk kar Laajo ke upar ruka. Thikriyon wale chehre mein se paani tapak raha tha.|दरार से जमना का सिर निकला। गर्दन लिपटी हुई खुलने लगी। एक लपेट। दूसरी। तीसरी। और उसका चेहरा छत तक उठा, झुक कर लाजो के ऊपर रुका। ठीकरियों वाले चेहरे में से पानी टपक रहा था।|suspense
+11.8|N|Meri chooriyan. Meri jagah. Mera ghar. Ab tu bhi neeche aa ja, bahu.|میری چوڑیاں۔ میری جگہ۔ میرا گھر۔ اب تو بھی نیچے آ جا، بہو۔|ghost
+11.9|R|Darwaza khula. Lakhpat andar aaya, laathi aur mashaal le kar. Us ne Jamna ko dekha. Aur pehli dafa, ikattees saal mein, woh peeche hata.|दरवाज़ा खुला। लखपत अंदर आया, लाठी और मशाल ले कर। उसने जमना को देखा। और पहली दफ़ा, इकत्तीस साल में, वो पीछे हटा।|suspense
+11.10|K|Main ne nahi... rassi khud... tu khud kood gayi thi!|میں نے نہیں... رسّی خود... تو خود کود گئی تھی!|panic
+11.11|R|Rassi zameen se saanp ki tarah nikli aur Lakhpat ke gale mein teen dafa lipti. Kasti gayi, jab tak gardan ki khaal phat kar khoon rassi mein na bhar gaya.|रस्सी ज़मीन से साँप की तरह निकली और लखपत के गले में तीन दफ़ा लिपटी। कसती गई, जब तक गर्दन की खाल फट कर ख़ून रस्सी में न भर गया।|dread
+11.12|R|Rassi use daraar mein le gayi. Pehle paon. Phir seena. Aakhir mein dehleez pakarta haath. Phir woh bhi gaya.|रस्सी उसे दरार में ले गई। पहले पाँव। फिर सीना। आख़िर में दहलीज़ पकड़ता हाथ। फिर वो भी गया।|suspense
+PAUSE|1.5
+12.1|R|Magar Jamna ruki nahi. Ikattees saal ke andhere ne us ka insaan khatam kar diya tha. Woh Laajo ki taraf mudi.|मगर जमना रुकी नहीं। इकत्तीस साल के अँधेरे ने उसका इंसान ख़त्म कर दिया था। वो लाजो की तरफ़ मुड़ी।|warm
+12.2|L|Purane rehat ki dhuri. Yeh thamba hi us ka rehat hai. Neeche kuan, aur upar poori chhat.|پرانے رہٹ کی دھری۔ یہ تھمبا ہی اس کا رہٹ ہے۔ نیچے کنواں، اور اوپر پوری چھت۔|suspense
+12.3|R|Laajo Jamna ke baazuon ke neeche se bhaagi. Aangan se bail ki moti rassi kholi, aur wapas aa kar thambe ke gird teen dafa lapeti.|लाजो जमना के बाज़ुओं के नीचे से भागी। आँगन से बैल की मोटी रस्सी खोली, और वापस आ कर थंबे के गिर्द तीन दफ़ा लपेटी।|warm
+12.4|N|Ruk ja! Woh meri dhuri hai!|رک جا! وہ میری دھری ہے!|ghost
+12.5|R|Jamna ne Laajo ka takhna pakra. Ungliyan rassi ki tarah do dafa lipat gayin. Laajo ghisatne lagi daraar ki taraf. Magar us ke haath mein bail ki rassi thi.|जमना ने लाजो का टख़ना पकड़ा। उँगलियाँ रस्सी की तरह दो दफ़ा लिपट गईं। लाजो घिसटने लगी दरार की तरफ़। मगर उसके हाथ में बैल की रस्सी थी।|warm
+12.6|L|Chal! Chal, Heera! Kheench!|چل! چل، ہیرا! کھینچ!|panic
+12.7|R|Bail aage bhaage. Rassi tani. Aur ikattees saal se gada hua thamba, rehat ki purani dhuri, zameen se ukhar gaya.|बैल आगे भागे। रस्सी तनी। और इकत्तीस साल से गड़ा हुआ थंबा, रहट की पुरानी धुरी, ज़मीन से उखड़ गया।|warm
+12.8|R|Chhat ka shehteer tuta. Phir doosra. Poori chhat, mitti, eentein aur lakri, seedhi us gol daraar par giri. Jamna ke upar. Kuan ke andar.|छत का शहतीर टूटा। फिर दूसरा। पूरी छत, मिट्टी, ईंटें और लकड़ी, सीधी उस गोल दरार पर गिरी। जमना के ऊपर। कुएँ के अंदर।|warm
+12.9|R|Laajo ne takhna jhatka. Jamna ki ungliyan tootin. Laajo dehleez se bahar ludhki. Aur malbe se Jamna ka haath aakhri dafa bahar nikla. Hari chooriyan, kaanpti ungliyan.|लाजो ने टख़ना झटका। जमना की उँगलियाँ टूटीं। लाजो दहलीज़ से बाहर लुढ़की। और मलबे से जमना का हाथ आख़िरी दफ़ा बाहर निकला। हरी चूड़ियाँ, काँपती उँगलियाँ।|dread
+PAUSE|2
+12.10|R|Phir haath ki chooriyan ek ek kar ke tootin. Kaai sookh kar jhar gayi. Matkon ki thikriyan girin. Rassi raakh ban kar bikhri. Aur sab se aakhir mein, malbe ki daraar mein chamakti do aankhein, bujh gayin.|फिर हाथ की चूड़ियाँ एक एक कर के टूटीं। काई सूख कर झड़ गई। मटकों की ठीकरियाँ गिरीं। रस्सी राख बन कर बिखरी। और सबसे आख़िर में, मलबे की दरार में चमकती दो आँखें, बुझ गईं।|dread
+12.11|R|Malbe ke neeche purana kuan hamesha ke liye bhar gaya. Kotha ab sirf mitti ka dher tha.|मलबे के नीचे पुराना कुआँ हमेशा के लिए भर गया। कोठा अब सिर्फ़ मिट्टी का ढेर था।|warm
+13.1|R|Subah parinde wapas aaye. Gaon walon ne malbe se Janki Bai ko zinda nikala, ek takhte par fansi hui. Ek kalai hamesha ke liye toot gayi. Lakhpat kabhi nahi mila.|सुबह परिंदे वापस आए। गाँव वालों ने मलबे से जानकी बाई को ज़िंदा निकाला, एक तख़्ते पर फँसी हुई। एक कलाई हमेशा के लिए टूट गई। लखपत कभी नहीं मिला।|dread
+13.2|J|Teri chooriyan, bahu...|تیری چوڑیاں، بہو...|suspense
+13.3|L|Malbe mein hain, Amma ji. Wahin rehne do. Woh Jamna ki thin. Mujhe sirf apna khet chahiye. Bapu wala.|ملبے میں ہیں، اماں جی۔ وہیں رہنے دو۔ وہ جمنا کی تھیں۔ مجھے صرف اپنا کھیت چاہیے۔ باپو والا۔|suspense
+13.4|R|Laajo ke takhne par rassi ke nishan kabhi nahi gaye. Us saal us ne haveli bech kar baap ka khet wapas kharida.|लाजो के टख़ने पर रस्सी के निशान कभी नहीं गए। उस साल उसने हवेली बेच कर बाप का खेत वापस ख़रीदा।|warm
+13.5|R|Bas ek baat ajeeb hai. Har saawan ki amavas ko do ullu khet ke rehat par aa baithte hain. Aur woh kuan ko nahi, haveli ke malbe ko dekhte hain.|बस एक बात अजीब है। हर सावन की अमावस को दो उल्लू खेत के रहट पर आ बैठते हैं। और वो कुएँ को नहीं, हवेली के मलबे को देखते हैं।|warm
+13.6|R|Comment mein batayein: Janki Bai ko bistar ke neeche se pukarne wali aurat ne meri jagah kyun kaha?|कमेंट में बताइए: जानकी बाई को बिस्तर के नीचे से पुकारने वाली औरत ने मेरी जगह क्यों कहा?|normal
