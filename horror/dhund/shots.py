@@ -270,8 +270,7 @@ IMG(a_("7.4"), "sc_ulta", hh(push(1.3, 1.45, (.5, .35)), 1.5), [], [], "blood", 
 CU(a_("7.5"), "dh_bilal", items=[("tremble", a_("7.5"), None, {"amp": .6})], look=(0, 0), mood="fear", nerv=1., seed=1, z=2.0, cam=shk(push(2.0, 2.1, (.5, (FY + 70) / 756)), [a_("7.5", .5), a_("7.5", 2)], .5))
 IMG(a_("7.6"), "sc_steering", shk(push(1.0, 1.1, (.5, .5)), [a_("7.6", .3)], .6), [], [], "night", .85)
 IMG(a_("7.7"), "nahar_sadak", shk(push(1.6, 1.7, (.4, .58)), [a_("7.7", .3)], .5), [lambda f, M, t: LT.pool(f, *C.to_screen(M, 540, 410), 220, (90, 200, 255), .6, .85)], [FXfog], "night", .8)
-again(w_("7.7", "chehra"), push(1.0, 1.06, (.5, .3)))
-SH[-1]["bg"] = "chhat"; SH[-1]["acts"] = []
+
 CU(a_("7.8"), "dh_gulnaz", x=560, z=2.2, items=[("cry", a_("7.8"), None)], look=(.4, .3), mood="sad", seed=3, dim=.7)
 CU(a_("7.9"), "dh_bilal", items=[("recoil", CUE["f1"], None, {"dist": 16})], look=(.1, 0), mood="fear", nerv=.8, seed=1, z=2.0, cam=shk(push(2.0, 2.05, (.5, (FY + 70) / 756)), [CUE["f1"]], .7))
 IMG(w_("7.9", "gulnaz"), "bus_andar", push(1.3, 1.36, (.42, .5)), [K_("gulnaz_botal", 520, 760, 600)], [FXmotes], "night", .78)
@@ -284,7 +283,7 @@ IMG(a_("8.1"), "bus_andar", push(1.05, 1.1, (.5, .5)), [
     lambda f, M, t: (lambda q: cutout(f, M, cyc("fazal_walk", 4, .17, t), q[0], q[1], 620 * q[2], flip=True))(BG.depth_point(AVP, ANEAR, lerp(.62, .9, np.clip((t - a_("8.1")) / 5, 0, 1)), .1))],
     [FXmotes], "night", .78)
 CU(a_("8.2"), "dh_bilal", items=[("look_back", a_("8.2"), None, {"side": "r"})], mood="fear", nerv=1., seed=1, z=2.0)
-IMG(a_("8.3"), "darwaza", push(1.05, 1.2, (.65, .4)), [], [FXfog2, lambda f, t, M: fog(f, t, .4, .5, 40, (190, 190, 185), 5)], "night", .82)
+IMG(a_("8.3"), "darwaza", push(1.05, 1.2, (.65, .4)), [K_("fazal_darwaza", 930, 560, 380)], [FXfog2, lambda f, t, M: fog(f, t, .4, .5, 40, (190, 190, 185), 5)], "night", .82)
 IMG(a_("8.4"), "darwaza", push(1.15, 1.25, (.65, .45)), [K_("fazal_darwaza", 930, 560, 380, flip=False)],
     [lambda f, t, M: fog(f, t, .55 * ss(w_("8.4", "dhund"), w_("8.4", "dhund", 0, 1.5), t), .3, 60, (200, 200, 195), 7), FXbreath(980, 300)] if False else
     [lambda f, t, M: fog(f, t, .55 * ss(w_("8.4", "dhund"), w_("8.4", "dhund", 0, 1.5), t), .3, 60, (200, 200, 195), 7)], "night", .82)
@@ -313,7 +312,7 @@ MIR(a_("9.7"), [mir_lights(.9, lambda t: 1.2),
 again(w_("9.7", "zanjeer"), hh(push(2.6, 2.8, (.525, .54)), .6))
 CU(a_("9.8"), "dh_gulnaz", x=560, z=2.2, items=[("cry", a_("9.8"), None)], look=(.8, 0), mood="angry", seed=3, dim=.72)
 CU(a_("9.9"), "dh_rehmat", items=[("freeze", a_("9.9"), None)], look=(.9, -.1), mood="fear", nerv=0, seed=2, z=2.4, z1=2.9)
-MIR(a_("9.10"), [in_mirror("shamsher_f_cheekh", 706, 590, 330), mir_lights(.0)], 1.9, 2.2, fx=[lambda f, t, M: f * (.9 + .1 * np.sin(t * 40))])
+MIR(a_("9.10"), [in_mirror("shamsher_f_cheekh", 706, 540, 260), mir_lights(.0)], 1.9, 2.2, fx=[lambda f, t, M: f * (.9 + .1 * np.sin(t * 40))])
 OTS(a_("9.11"), "dh_bilal", "dh_rehmat", "r", [], "fear", .9, seed=1)
 CU(a_("9.12"), "dh_rehmat", look=(.1, 0), mood="fear", seed=2, z=2.1)
 OTS(a_("9.13"), "dh_gulnaz", "dh_rehmat", "l", [], "neutral", .2, seed=3)
@@ -332,7 +331,7 @@ IMG(a_("9.17"), "bus_andar", shk(push(1.15, 1.25, (.5, .45)), [w_("9.17", "jhatk
     long_arm(a_("9.17"), w_("9.17", "jhatka"), 1250, 940, 330, 300, 1.)], [FXmotes], "night", .75)
 def arm917(f, M, t):
     x = lerp(1400, 990, ss(a_("9.17"), w_("9.17", "jhatka"), t)) + 700 * ss(w_("9.17", "jhatka"), w_("9.17", "jhatka", 0, .4), t)
-    return cutout(f, M, "shamsher_lamba", x, 590, 300, flip=True, shadow=0, light=(.7, .75, .8), clip=clipbox(M, -400, 0, x - 20, 756, 8))
+    return cutout(f, M, "shamsher_lamba", x, 560, 380, flip=True, shadow=0, light=(.7, .75, .8), clip=clipbox(M, -400, 0, x - 20, 756, 8))
 SH[-1]["acts"][1] = arm917
 
 # ================= 10. AAGE NIKALNA, "RUKO!", PUL
@@ -353,7 +352,7 @@ CU(w_("10.10", "kam"), "dh_gulnaz", x=560, z=2.5, items=[("freeze", w_("10.10", 
 POV(a_("10.11"), "pul_saamne", [], 1.0, 1.25, 1.)
 CU(a_("10.12"), "dh_bilal", items=[("tremble", a_("10.12"), None, {"amp": .5})], look=(0, -.1), mood="fear", nerv=1., seed=1, z=2.1)
 CU(a_("10.13"), "dh_rehmat", items=[("scream", a_("10.13"), e_("10.13"))], look=(.5, 0), mood="fear", nerv=1., seed=2, z=2.0)
-IMG(a_("10.14"), "bus_latki", shk(push(1.0, 1.1, (.6, .45)), [CUE["s7"]], 1.4), [lambda f, M, t: lights(f, M, 1095, 420, 60, 8, YEL, .5)], [FXfog, FXspeed(CUE["s7"], 1.)], "night", .85)
+IMG(a_("10.14"), "bus_latki", shk(push(1.0, 1.1, (.6, .45)), [CUE["s7"]], 1.4), [], [FXfog, FXspeed(CUE["s7"], 1.)], "night", .85)
 again(w_("10.14", "aadhi"), push(1.3, 1.4, (.62, .52)))
 
 # ================= 11. REHMAT, PALTA, 1996
@@ -367,8 +366,7 @@ IMG(w_("11.5", "jeep"), "pul_side", push(1.25, 1.3, (.75, .55)), [lambda f, M, t
 BLK += [(e_("11.5", .5), a_("11.6", -.05))]
 IMG(a_("11.6"), "nahar_sadak", push(1.2, 1.3), [lambda f, M, t: lights(f, M, lerp(400, 900, np.clip((t - a_("11.6")) / 2, 0, 1)), 395, 36, 6, YEL, .8)], [FXfog], "sepia", .85)
 IMG(w_("11.6", "dheemi"), "pul_saamne", push(1.2, 1.3), [], [FXfog], "sepia", .85)
-IMG(w_("11.6", "botal"), "shamsher_B" if False else "jeep_dhancha", push(1.3, 1.4, (.3, .7)), [], [], "sepia", .85)
-SH[-1]["bg"] = "b96_jeep"
+shot(w_("11.6", "botal"), "mirror", push(2.0, 2.1, (.525, .48)), [mir_lights(.8), lambda f, M, t: cutout(f, M, cyc("shamsher_run", 4, .1, t), 706, 480, 190, shadow=0, clip=clipbox(M, *MIRX), light=(.85, .9, .95))], [], "sepia", .85)
 IMG(a_("11.7"), "pul_side", hh(push(1.05, 1.15, (.6, .5)), .8), [lambda f, M, t: cutout(f, M, "rehmat_kheencha", lerp(1150, 1340, ss(a_("11.7"), a_("11.7", 3), t)), 525, 230, alpha=1 - ss(a_("11.7", 2.4), a_("11.7", 3.2), t))], [FXfog, FXfog2], "night", .75)
 IMG(w_("11.7", "chaabiyon"), "cu_guchha_sadak", push(1.0, 1.12, (.55, .6)), [], [], "night", .85)
 TR += [(a_("11.8", -.4), "ink")]
@@ -387,7 +385,7 @@ IMG(w_("11.13", "haath"), "laalpari_khirki", push(1.5, 1.6, (.37, .33)), [maqboo
 
 # ================= 12. PUL PAR MUQABLA, CHAABI, KHATMA
 TR += [(a_("12.1", -.3), "ink")]
-IMG(a_("12.1"), "bus_latki", shk(push(1.1, 1.25, (.55, .55)), [a_("12.1", .4)], .7), [lambda f, M, t: lights(f, M, 1095, 420, 60, 8, YEL, .5)], [FXfog], "night", .8)
+IMG(a_("12.1"), "bus_latki", shk(push(1.1, 1.25, (.55, .55)), [a_("12.1", .4)], .7), [], [FXfog], "night", .8)
 IMG(a_("12.2"), "sc_dhakka", shk(push(1.0, 1.12, (.6, .45)), [CUE["s9"]], 1.4), [], [FXspeed(CUE["s9"], 1.)], "night", .85)
 IMG(a_("12.3"), "pul_side", hh(push(1.3, 1.4, (.5, .45)), 1.), [lambda f, M, t: cutout(f, M, "shamsher_B", 640, 760, 520, shadow=0, light=(.75, .8, .85))], [FXfog], "blood", .75)
 CU(a_("12.4"), "dh_gulnaz", x=560, z=2.0, items=[("tremble", a_("12.4"), None, {"amp": .5})], look=(.6, 0), mood="fear", nerv=1., seed=3, dim=.72)
@@ -439,3 +437,13 @@ IMG(a_("13.7"), "sc_cabin", push(1.0, 1.06, (.65, .5)), [], [], "cold", 1.05)
 IMG(w_("13.7", "overtake"), "cu_kalai", push(1.1, 1.2, (.45, .45)), [], [], "cold", .85)
 IMG(a_("13.8"), "cabin_side", push(1.0, 1.15, (.25, .55)), [], [FXmotes], "cold", .85)
 IMG(a_("13.9"), "windscreen_laal", push(1.0, 1.15, (.5, .5)), [red(671, 354, 110, 7, lambda t: .8 * (1 - ss(e_("13.9", -1), e_("13.9", 1.5), t)))], [FXfog], "night", .8)
+
+# ====== jaanch pass 1 ke baad: lambe khaali manzar mein kirdar ka reaction (har manzar mein banda)
+CU(w_("5.9", "jild"), "dh_bilal", items=[("tremble", w_("5.9", "jild"), None, {"amp": .4})], look=(.9, -.1), mood="fear", nerv=1., seed=1, z=2.3)
+CU(w_("6.16", "aadhi"), "dh_bilal", look=(0, .1), mood="fear", nerv=.6, seed=1, z=2.2)
+CU(w_("7.1", "bhaari"), "dh_bilal", items=[("recoil", w_("7.1", "bhaari"), None, {"dist": 10})], look=(0, -1), mood="fear", nerv=.3, seed=1, z=2.1)
+CU(w_("7.2", "qadmon"), "dh_gulnaz", x=560, z=2.2, look=(.2, -1), mood="fear", nerv=.2, seed=3, dim=.7)
+CU(w_("7.7", "chehra"), "dh_bilal", items=[("tremble", w_("7.7", "chehra"), None, {"amp": .5})], look=(0, -.9), mood="fear", nerv=.4, seed=1, z=2.2)
+CU(w_("8.6", "ghisatne"), "dh_gulnaz", x=560, z=2.3, items=[("tremble", w_("8.6", "ghisatne"), None, {"amp": .5})], look=(.9, 0), mood="fear", nerv=1., seed=3, dim=.7)
+CU(w_("10.11", "wahi"), "dh_bilal", look=(0, -.1), mood="fear", nerv=.5, seed=1, z=2.1, z1=2.5)
+CU(w_("12.19", "ghuti"), "dh_bilal", bg="pul_side", look=(-.5, .4), mood="fear", nerv=.2, seed=1, z=2.0, dim=.7, fx=[FXfog])
