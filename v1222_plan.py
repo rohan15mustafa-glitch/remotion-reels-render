@@ -142,7 +142,7 @@ evs.sort(key=lambda e: e["at"])
 
 # ---- punch-ins: har line ke shuru par jo speaker FULL ho (min 4s gap) ----
 def busy(t):
-    return any(e["kind"] in ("side", "full", "stageC", "chapter", "end", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars", "brain") and e["at"] - 0.5 <= t <= e["at"] + e["dur"] + 0.5 for e in evs)
+    return any(e["kind"] in ("route", "side", "full", "stageC", "chapter", "end", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars", "brain") and e["at"] - 0.5 <= t <= e["at"] + e["dur"] + 0.5 for e in evs)
 
 punch, last = [], -10
 for a, b, *_ in LINES:

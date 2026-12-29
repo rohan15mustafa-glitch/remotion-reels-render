@@ -1598,11 +1598,6 @@
   122.342,
   137.637,
   144.957,
-  159.299,
-  167.089,
-  171.81,
-  176.834,
-  182.354,
   192.204,
   198.709,
   208.819,
@@ -1862,16 +1857,6 @@
    0.3
   ],
   [
-   159.299,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
-   176.834,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    188.897,
    "whoosh/air-woosh.mp3",
    0.3
@@ -1882,14 +1867,14 @@
    0.25
   ],
   [
+   192.204,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    192.935,
    "whoosh/air-woosh.mp3",
    0.3
-  ],
-  [
-   198.709,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    200.012,
@@ -1912,6 +1897,11 @@
    0.3
   ],
   [
+   214.88,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    218.683,
    "pop/dry-pop-up.mp3",
    0.25
@@ -1920,11 +1910,6 @@
    220.375,
    "whoosh/air-woosh.mp3",
    0.3
-  ],
-  [
-   224.625,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    227.625,
@@ -1977,19 +1962,24 @@
    0.3
   ],
   [
+   276.167,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    276.75,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
-   282.4,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    293.31,
    "whoosh/air-woosh.mp3",
    0.3
+  ],
+  [
+   302.808,
+   "impact/quick-zoom-impact.mp3",
+   0.16
   ],
   [
    303.868,
@@ -2000,11 +1990,6 @@
    306.328,
    "whoosh/air-woosh.mp3",
    0.3
-  ],
-  [
-   315.417,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    315.417,
@@ -2062,6 +2047,11 @@
    0.4
   ],
   [
+   366.652,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    371.208,
    "whoosh/air-woosh.mp3",
    0.3
@@ -2075,11 +2065,6 @@
    386.25,
    "impact/whoosh-deep-impact.mp3",
    0.28
-  ],
-  [
-   388.233,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    392.227,
@@ -2107,14 +2092,14 @@
    0.25
   ],
   [
+   410.657,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    413.667,
    "whoosh/air-woosh.mp3",
    0.3
-  ],
-  [
-   419.418,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    419.418,
@@ -2137,7 +2122,7 @@
    0.26
   ],
   [
-   439.158,
+   433.502,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
@@ -2182,6 +2167,11 @@
    0.25
   ],
   [
+   471.208,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    471.823,
    "whoosh/fast-small-sweep.mp3",
    0.3
@@ -2190,11 +2180,6 @@
    471.90299999999996,
    "click/select-click.mp3",
    0.4
-  ],
-  [
-   476.45,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    477.953,
@@ -2240,6 +2225,11 @@
    508.364,
    "impact/whoosh-deep-impact.mp3",
    0.26
+  ],
+  [
+   519.127,
+   "impact/quick-zoom-impact.mp3",
+   0.16
   ],
   [
    520.375,
