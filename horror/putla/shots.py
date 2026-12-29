@@ -163,7 +163,7 @@ solo(a_("3.4"), "bg_neeche_raat", "gulzar", 780, items=[("look_at", a_("3.4", .5
 shot(a_("3.5"), "bg_upar_raat", cam(1.4, 1.5, .25, .72), [K_("faraz_sheet_3", 330, 615, 120, shadow=0, light=(.7, .75, .85))], [FXmotes], "night", .5)
 solo(w_("3.5", "srr"), "bg_upar_raat", "faraz", 640, items=[], look=(.9, -.1), z=2.8, nerv=.6, seed=1, extra=OPENEYE(w_("3.5", "srr")), dim=.5)
 ins(w_("3.5", "jaise"), "bg_almari", push(1.05, 1.2, (.45, .5)), dim=lamp(4, .6))
-shot(a_("3.6"), "bg_upar_raat", hh(cam(1.5, 1.6, .5, .78), .5), [K_("cu_sui", 0, 0, 1, alpha=0)], [FXpool(640, 700, 230)], "night", .45)
+shot(a_("3.6"), "bg_upar_raat", hh(cam(1.4, 1.5, .5, .72), .5), [K_("faraz_peeth", 880, 1060, 780, shadow=0, light=(.55, .6, .7))], [FXpool(640, 700, 230)], "night", .45)
 ins(w_("3.6", "sui"), "cu_sui", push(1.05, 1.2), dim=.85)
 ins(w_("3.6", "almari"), "bg_almari", hh(push(1.15, 1.4, (.5, .5)), .5), dim=lamp(4, .55))
 solo(a_("3.7"), "bg_upar_raat", "faraz", 640, items=[("look_back", a_("3.7"), None, {"side": "l"})], z=2.6, nerv=.8, seed=1, dim=.5)
@@ -265,9 +265,9 @@ SH[-1].update(bg="bg_ammi_raat", acts=[P_("ammi", 560, FY, FH, items=[("shake_he
 # ====== 7. SUI NIKAALI
 TR += [(a_("7.1", -.5), "ink")]
 ins(a_("7.1"), "cu_sandooq", push(1.0, 1.08), grade=None, dim=.9)
-shot(w_("7.1", "putla"), "bg_upar_raat", cam(1.8, 1.95, .35, .78), [K_("putla_chhota", 480, 640, 120, shadow=.3)], [], None, .9)
+shot(w_("7.1", "putla"), "bg_upar_raat", cam(1.6, 1.7, .4, .72), [K_("putla_chhota", 480, 640, 120, shadow=.3), K_("faraz_peeth", 820, 1000, 760, shadow=0)], [], None, .9)
 solo(a_("7.2"), "bg_upar_raat", "faraz", 640, items=[("nod", w_("7.2", "todna"), None, {"n": 1})], look=(.5, 0), grade=None, dim=.9, seed=1)
-ins(a_("7.3"), "bg_chaukhat", lambda t, p: C.pan_reveal(p, 0, 1, 1.35, (.5, .35), (.5, .7)), grade=None, dim=.9)
+ins(a_("7.3"), "bg_chaukhat", lambda t, p: C.pan_reveal(p, 0, 1, 1.35, (.5, .35), (.5, .7)), acts=[K_("faraz_peeth", 1150, 1120, 860, shadow=0)], grade=None, dim=.9)
 again(w_("7.3", "parchi"), push(1.8, 1.95, (.36, .5)))
 solo(a_("7.4"), "bg_inaam_darwaza", "faraz", 1000, items=[("head_tilt", a_("7.4"), None, {"ang": 5})], look=(-.7, 0), grade=None, seed=1)
 shot(a_("7.5"), "bg_gali", cam(1.1, 1.15, .55, .62, -.1), [walk_lat("faraz_walk", 820, 420, 752, 300, a_("7.5"), 2.6, stop="faraz_walk_1")], [], None, 1.)
@@ -303,9 +303,8 @@ again(w_("7.15", "raakh"), push(1.5, 1.6, (.5, .6)))
 
 # ====== 8. JHOOTI JEET
 BLK += [(e_("7.15", .3), a_("8.1", -.1))]
-shot(a_("8.1"), "bg_ammi_din", cam(1.5, 1.56, .66, .72), [K_("ammi_sheet_3", 900, 580, 170)], [], None, 1.)
-again(w_("8.1", "gali"), cam(1.05, 1.1, .55, .6))
-SH[-1].update(bg="bg_gali", acts=[walk_lat("gulzar_walk", 1100, 900, 700, 220, w_("8.1", "gali"), 3, .18)])
+solo(a_("8.1"), "bg_ammi_din", "ammi", 560, items=[], look=(0, 0), grade=None, dim=.95, nerv=0, seed=2, z=2.3, extra=lambda t: {"eyes": 0.})          # neend: aankhen band (sheet wali tasveer mein aankhen khuli thin)
+again(w_("8.1", "gali"), fc(560, FY, FH, 2.7))
 solo(a_("8.2"), "bg_sehan", "faraz", 760, items=[("look_back", a_("8.2", .3), None, {"side": "l"})], look=(-.7, 0), grade=None, nerv=.8, seed=1, c=shk(fc(760, FY, FH, 2.4), [a_("8.2", .2)], .4))
 shot(a_("8.3"), "bg_sehan", cam(1.45, 1.52, .4, .5), [K_("hina_sheet_5", 520, 780, 540), K_("faraz_peeth", 1120, 1060, 800, shadow=0)], [], None, 1.)
 solo(a_("8.4"), "bg_sehan", "faraz", 760, items=[("nod", a_("8.4"), None, {"n": 1})], look=(-.6, 0), grade=None, seed=1)
