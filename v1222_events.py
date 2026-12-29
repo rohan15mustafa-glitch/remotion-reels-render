@@ -141,7 +141,7 @@ full("Woh matli woh ghabrahat", "alarm baja raha tha", "areapostrema", "Chowkida
 slam("Woh countdown tha", "Woh countdown tha", ["WOH KAMZORI NAHI THI.", "COUNTDOWN THA."], "countdown", "2 MINUTE KI DERI", "SACH")
 END_AT = 1e5
 SILENCE_HITS = []
-DROPS = list(_D) + [(35.83, 36.22), (231.75, 231.99), (484.33, 484.56), (503.86, 503.99)]  # check ki khamoshi
+DROPS = list(_D) + [(35.83, 36.22), (231.75, 231.99), (484.33, 484.56), (503.86, 503.99), (39.62, 39.98)]  # check ki khamoshi
 _at = {c["name"][:2]: c["at"] for c in CHAPTERS}
 _M = [("00", "mystery-echoes.mp3", .08), ("02", "documentary-discover.mp3", .075), ("05", "tech-cyberpunk-city-2.mp3", .065), ("07", "mystery-fragments-of-bangkok.mp3", .07), ("08", "dark-unforgiven.mp3", .07), ("09", "documentary-discover.mp3", .08)]
 MUSIC = [{"at": _at[n], "dur": (_at[_M[i + 1][0]] - _at[n] if i + 1 < len(_M) else 1e5), "file": f, "vol": v} for i, (n, f, v) in enumerate(_M)]
