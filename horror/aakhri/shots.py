@@ -127,7 +127,7 @@ KK = lambda k: CUE[k]
 KNOCK0 = [w_("0.2", "khatkhata") + k * .3 for k in range(14)]
 KNOCK9 = [w_("9.3", "chaudah") + k * .34 for k in range(14)]
 JHIRI = lambda t0, a=.85, t1=None: SMOKE(672, 470, 900, 260, t0, a, 1., 2., t1=t1)
-DOORSM = lambda t0, a=.6: SMOKE(800, 640, 700, 520, t0, a, 1., 2.5)
+DOORSM = lambda t0, a=.6: SMOKE(800, 660, 900, 620, t0, min(1., a * 1.2), 1., 1.6, col=(135, 135, 142))
 
 # ================================================================ 0 JHALAK (corridor, raat)
 WIDE(a_("0.1"), "corridor", [], 1.0, 1.25, (.49, .58))
@@ -257,8 +257,10 @@ INS(a_("6.2", -.1), "kamra", acts=[P_("ao_kabir", 300, 745, 470, items=[("flinch
 INS(a_("6.3", -.1), "cu_missed", 1.0, 1.15, (.6, .5), g="night", dim=lambda t: .35 if t < KK("k8") else .95)
 INS(a_("6.4", -.1), "cu_phone", 1.05, 1.18, (.4, .5), acts=[PHONE(["Flat 4-C", "Paani + Maggi", "Note: Jaldi aana.", "Andar bohat", "garmi hai."], a_("6.4", .3), .9, head="NAYA ORDER")], g="night")
 SOLO(a_("6.5", -.1), "kamra", "ao_kabir", items=[("tremble", a_("6.5"), None, {"amp": .5}), ("shake_head", a_("6.5", .2), a_("6.5", 1.8), {})], look=(0, .3), z=2.3, x=760, mood="fear", nerv=1, dimf=tube(5, .5, .6))
-INS(e_("6.5", -.3), "cu_sonu_phone", 1.0, 1.1, g="night")
-INS(a_("6.6", -.1), "cu_sonu_phone", 1.1, 1.15, g="night")
+INS(e_("6.5", -.3), "cu_missed", 1.15, 1.25, (.6, .5), cam=shk(push(1.15, 1.25, (.6, .5)), [w_("6.6", "toot")], .8), g="night",
+    fx=[lambda f, t, M: FX.glitch(f, t, 1.2 * window(t, w_("6.6", "toot"), w_("6.6", "toot", 0, 1.2), .05, .5), 6)])
+INS(a_("6.6", -.1), "cu_missed", 1.25, 1.3, (.6, .5), g="night", dim=lambda t: .9 if t < w_("6.6", "toot", 0, .3) else .35,
+    fx=[lambda f, t, M: FX.glitch(f, t, 1.2 * window(t, w_("6.6", "toot"), w_("6.6", "toot", 0, 1.2), .05, .5), 6)])
 INS(w_("6.6", "rasoi"), "chulha", 1.0, 1.15, (.55, .45), cam=shk(push(1.0, 1.15, (.55, .45)), [KK("k9")], .6), dim=lambda t: .4 if t < KK("k9") else .9)
 SOLO(w_("6.6", "patila"), "kamra", "ao_kabir", look=(.9, .1), z=2.2, x=640, mood="fear", nerv=.9)
 INS(a_("6.7", -.1), "chulha", 1.15, 1.25, (.55, .45))
@@ -289,8 +291,9 @@ tr("lights_out", a_("8.1", -.7), (W * .5, H * .3))
 WIDE(a_("8.1"), "khokha_subah", [K_("bunty_s6", 760, 680, 340), WALKL("kabir_walk", 100, 420, 745, 470, a_("8.1"), 3.5)], 1.0, 1.06)
 SOLO(w_("8.1", "aankhon"), "khokha_subah", "ao_bunty", look=(-.3, .3), z=2.4, x=780, mood="sad", nerv=.5)
 OTS(a_("8.2", -.1), "khokha_subah", "ao_kabir", "ao_bunty", -1, mood="angry")
-INS(a_("8.3", -.1), "khokha_close", 1.4, 1.55, (.68, .45), acts=[K_("imranB_f6", 940, 470, 260, alpha=.0, shadow=0),
-    lambda f, M, t: cutout(f, M, "imranB_f6", 945, 450, 230, shadow=0, alpha=.28 * window(t, KK("k13") - .2, KK("k13") + 1.4, .3, .5), light=(1.1, 1.1, 1.1))], g="cold", dim=.95)
+INS(a_("8.3", -.1), "khokha_subah", 1.55, 1.7, (.46, .5), acts=[
+    lambda f, M, t: cutout(f, M, "imranB_f6", 613, 375, 170, shadow=0, alpha=.3 * window(t, KK("k13") - .2, KK("k13") + 1.4, .3, .5), light=(1.1, 1.1, 1.1)),
+    SMOKE(613, 385, 120, 160, a_("8.3", -1), .35, 1., 1., col=(205, 205, 210))], g="cold", dim=.95)
 OTS(a_("8.4", -.1), "khokha_subah", "ao_bunty", "ao_kabir", 1, look=(-.3, .3), mood="sad")
 INS(w_("8.4", "pehla"), "sc_bunty_pehle", 1.0, 1.1)
 INS(a_("8.5", -.1), "sc_bunty_pehle", 1.1, 1.2, (.45, .5))
@@ -376,7 +379,7 @@ INS(w_("11.9", "terah"), "cu_ghari", 1.0, 1.12, g="sick")
 INS(a_("11.10", -.1), "cu_taala", 1.2, 1.3, cam=shk(push(1.2, 1.3), [w_("11.10", "ghoomi")], .4), g="sick")
 INS(w_("11.10", "nange"), "kh_haath", 1.0, 1.1, (.6, .5), g="sick")
 INS(a_("11.11", -.1), "kh_haath", 1.15, 1.3, (.7, .5), cam=shk(push(1.15, 1.3, (.7, .5)), [KK("s9"), w_("11.11", "khatak")], 1.2), fx=[FXspeed(KK("s9")), FXflash(w_("11.11", "khatak"), .35)], g="sick")
-INS(a_("11.12", -.1), "darwaza", 1.0, 1.15, acts=[DOORSM(a_("11.12", 1.0), .9)], fx=[FXflash(w_("11.12", "khula"), .45)], cam=shk(push(1.0, 1.15), [w_("11.12", "khula")], .8), g="sick")
+INS(a_("11.12", -.1), "darwaza", 1.0, 1.15, acts=[DOORSM(a_("11.12", .5), 1.)], fx=[FXflash(w_("11.12", "khula"), .45)], cam=shk(push(1.0, 1.15), [w_("11.12", "khula")], .8), g="sick")
 INS(a_("11.13", -.1), "sc_gala", 1.05, 1.2, (.6, .4), cam=shk(push(1.05, 1.2, (.6, .4)), [KK("s10")], 1.6), fx=[FXspeed(KK("s10"))], g="sick")
 INS(w_("11.13", "haddiyon"), "sc_gala", 1.35, 1.55, (.72, .35), g="sick")
 FACECUT(w_("11.13", "hatheli"), "imran_phone", "darwaza", 700, 860, 760, dim=.45)
