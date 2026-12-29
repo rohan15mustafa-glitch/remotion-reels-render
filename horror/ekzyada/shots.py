@@ -185,7 +185,7 @@ shot(a_("3.11"), "sc_barkat_khirki", zf((.56, .36), 2.0), [], [], None, .95)
 shot(a_("3.12"), "bg_kinara_din", zf((.31, .36), 2.0), [P_("ez_zoya", 430, 770, 520, items=[("recoil", a_("3.12"), None, {"dist": .3})], look=(-.8, -.1), nerv=.8, seed=1, mood="fear")], [], None, 1.)
 shot(a_("3.13"), "sc_barkat_khirki", hh(zf((.56, .36), 2.3), .8), [], [], None, .95)
 # 3.14 geele qadam paani se bus tak (viewer ko pata)
-shot(a_("3.14"), "bg_kinara_din", push(1.0, 1.08, (.6, .62)), [lambda f, M, t: footprints(f, M, t, a_("3.14", 1.5), [(1150 - 75 * (k // 2 * 2) - 30 * (k % 2), 590 + 19 * k, 26 + 3 * k) for k in range(10)], .5)], [water_shimmer(.5)], None, .95)
+shot(a_("3.14"), "bg_kinara_din", push(1.0, 1.08, (.6, .62)), [lambda f, M, t: footprints(footprints(f, M, t, a_("3.14", 1.5), [(x + 3, y + 3, r) for x, y, r in [(1150 - 75 * (k // 2 * 2) - 30 * (k % 2), 590 + 19 * k, 26 + 3 * k) for k in range(10)]], .5), M, t, a_("3.14", 1.5), [(1150 - 75 * (k // 2 * 2) - 30 * (k % 2), 590 + 19 * k, 26 + 3 * k) for k in range(10)], .5)], [water_shimmer(.5)], None, .95)
 shot(w_("3.14", "ret"), "cu_qadam", push(1.05, 1.2, (.45, .65)), [ripple(250, 700, 90)], [], None, .95)
 TR += [(e_("3.14", .2), "ink")]
 

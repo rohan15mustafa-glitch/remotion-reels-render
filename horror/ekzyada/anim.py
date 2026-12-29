@@ -165,6 +165,8 @@ def draw_shot(S, t):
     cam = S["cam"](t, p) if callable(S["cam"]) else S["cam"]
     b = bgimg(S["bg"])
     if S["pre"]: b = S["pre"](b, t)
+    z = max(1., cam[0]); hx = .5 / z; hy = .5 / z * (b.shape[1] / b.shape[0]) / (W / H)          # camera tasveer ke bahar na jaye (kinare par ulti seam MANA)
+    cam = (z, float(np.clip(cam[1], hx, 1 - hx)), float(np.clip(cam[2], min(hy, .5), max(1 - hy, .5))), cam[3])
     plate = BG.Plate(b, {"sway": S["sway"] or []})
     f, M = plate.render(cam, t, (W, H))
     f = f * S["dim"](t) if callable(S["dim"]) else f * S["dim"]
