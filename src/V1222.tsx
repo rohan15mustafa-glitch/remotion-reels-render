@@ -1544,14 +1544,14 @@ const RouteMap: React.FC<{ ev: Ev }> = ({ ev }) => {
   const shape = vi % 4; // 0 circle 1 square 2 diamond 3 pill
   const curvy = vi >= 4;
   const hubR = vi % 2 ? 0.5 : 0.56;
-  const cx = W * hubR, cy = H * 0.52;
+  const cx = W * hubR, cy = H * 0.45;
   const lines = ev.lines ?? [], at = ev.cellsAt ?? [], imgs = ev.imgs ?? [];
   const n = lines.length;
   const inn = spring({ frame: f, fps: V1222_FPS, config: { damping: 15 } });
   const out = interpolate(f, [ev.dur * V1222_FPS - 8, ev.dur * V1222_FPS], [1, 0], clamp);
   const ang = (i: number) => ((vi % 3) * 20 - 135 + (i * 270) / Math.max(1, n - 1)) * (Math.PI / 180);
   const R = 285;
-  const pos = (i: number) => [cx + Math.cos(ang(i)) * R * 1.25, cy + Math.sin(ang(i)) * R * 0.78] as const;
+  const pos = (i: number) => [cx + Math.cos(ang(i)) * R * 1.25, cy + Math.sin(ang(i)) * R * 0.6] as const;
   const rad = shape === 0 ? "50%" : shape === 3 ? 60 : 6;
   const cols = [P.amber, P.teal, P.amber, P.teal, P.red];
   return (
