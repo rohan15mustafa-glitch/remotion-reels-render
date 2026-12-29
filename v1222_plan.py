@@ -115,12 +115,12 @@ for ev in evs:
         if not ev.get("nobub"):
             keys.append({"at": ev["at"] + 0.25, "box": "BUBBLE_L" if ev.get("side") == "L" else "BUBBLE", "morph": 0})
         keys.append({"at": ev["at"] + ev["dur"], "box": "FULL", "morph": 0})
-    elif k in ("stageC", "chapter", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars"):
+    elif k in ("stageC", "chapter", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "route", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars"):
         keys.append({"at": ev["at"], "box": "HIDE", "morph": 0})
         keys.append({"at": ev["at"] + ev["dur"], "box": "FULL", "morph": 0})
     elif k == "end":
         keys.append({"at": ev["at"], "box": "LEFT", "morph": 0.5})
-_BG = ("brain", "side", "full", "stageC", "chapter", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars", "brain")
+_BG = ("brain", "side", "full", "stageC", "chapter", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "route", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars", "brain")
 # pichle scene ka "FULL wapas" agle scene ke andar na gire (warna speaker us ke upar aa jata hai)
 keys = [k for k in keys if not (k["box"] == "FULL" and any(e["kind"] in _BG and e["at"] - 0.01 <= k["at"] < e["at"] + e["dur"] - 0.45 for e in evs))]
 keys.sort(key=lambda k: k["at"])
@@ -179,7 +179,7 @@ for ev in evs:
         sfx += [[a, "whoosh/air-woosh.mp3", 0.28], [ev["cellsAt"][0], "slide/tech-transition-slide.mp3", 0.2], [ev["cellsAt"][1] + 0.2, "impact/short-bass-hit.mp3", 0.4]]
     elif k == "satiate":
         sfx.append([a, "typing/soft-digital-typing.mp3", 0.3])
-    elif k in ("agecurve", "loop"):
+    elif k in ("agecurve", "loop", "route"):
         sfx.append([a - 0.1, "whoosh/fast-small-sweep.mp3", 0.28])
     elif k == "fork":
         sfx += [[a, "whoosh/air-woosh.mp3", 0.28], [ev["cellsAt"][0], "camera/camera-shutter.mp3", 0.3], [ev["cellsAt"][1], "impact/short-bass-hit.mp3", 0.4]]
@@ -239,7 +239,7 @@ import random
 rng = random.Random(1221)
 TYPES = ["zoom", "whip", "strips", "fade", "leak", "push", "iris", "spin", "strips", "flash", "defocus"]  # v1222: echo (dohra chehra) hata diya
 raw_joins = json.loads(Path("analysis/v1222.joins.json").read_text())["joins"]
-BGK = ("side", "full", "stageC", "chapter", "end", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars", "brain")
+BGK = ("side", "full", "stageC", "chapter", "end", "cnslam", "cnsplit", "cd", "blueprint", "satiate", "agecurve", "loop", "route", "fork", "depth", "sizewar", "eggscale", "paper", "pct", "dots", "eog", "bars", "brain")
 starts = [e["at"] for e in evs if e["kind"] in BGK] + [e["at"] + e["dur"] for e in evs if e["kind"] in BGK]
 joins, seq, last = [], [], None
 for rj in raw_joins:

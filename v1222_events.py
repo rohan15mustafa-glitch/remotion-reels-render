@@ -59,7 +59,7 @@ def pct(a, b, title, vals, names, c, src, full_=100, unit="%", tone="amber"): X(
 def dots(a, b, title, n, on, c, src): X(a, b, "dots", cells=[c], title=title, value=n, n1=on, sub=src)
 def led(a, b, label, v, hi, sub, **k): X(a, b, "ledger", label=label, value=v, hi=hi, sub=sub, **{"from": 0}, **k)
 
-def route(a, b, title, sub, labels, imgs, c): X(a, b, "route", cells=c, title=title, sub=sub, lines=labels, imgs=imgs)
+def route(a, b, title, sub, labels, imgs, c, **k): X(a, b, "route", cells=c, title=title, sub=sub, lines=labels, imgs=imgs, **k)
 def cd(a, b, imgs, c): X(a, b, "cd", cells=c, imgs=imgs, speed=1, **{"from": 0})
 def endof(n): return max(b for a, b, t, c in LINES if c == str(n))
 
@@ -90,9 +90,9 @@ split("Koi kharab khaana", "bacteria ka zeher", ["alcohol", "bacteria"], ["SHARA
 fact("Jaise hi yeh kuch", "alarm baj jata hai", "ALARM", "Kuch ghalat?", "ALARM!")
 # ---------- 03 ----------
 ch("Lekin alarm bajna sirf", "03", "Char raaste")
-route("Yeh nerves ka ek poora", "zeher ki nishani samajh leta hai", "VOMITING CENTER", "4 RAASTE · 1 MARKAZ", ["PET + AANT", "KHOON", "KAAN", "DIMAGH"], ["intestine", "bbb", "ear", "brain"], ["Pehla raasta", "Doosra raasta", "Teesra raasta", "Aur ek nazariya"])
+route("Yeh nerves ka ek poora", "balance ka system hota hai", "VOMITING CENTER", "4 RAASTE · 1 MARKAZ", ["PET + AANT", "KHOON", "KAAN", "DIMAGH"], ["intestine", "bbb", "ear", "brain"], ["Pehla raasta", "Doosra raasta", "Teesra raasta"])
 full("Isi liye safar mein", 2.2, "carsick", "Safar mein matli", tone="teal", s="L")
-X("Aur chautha raasta", 2.2, "glossary", img="brain", title="Chautha raasta", sub="Dimagh khud", side="R")
+route("Aur chautha raasta", 3.2, "VOMITING CENTER", "RAASTA 4", ["PET + AANT", "KHOON", "KAAN", "DIMAGH"], ["intestine", "bbb", "ear", "brain"], ["Aur chautha raasta", "Aur chautha raasta", "Aur chautha raasta", "aapka dimagh khud"], mx=3.2)
 full("Koi gandi badbu", "ghoomne lagta hai", "smell", "Badbu, manzar, tension", tone="red")
 slam("Matli asal mein ek warning", "Lait jao", ["RUK JAO.", "MUJHE KAAM KARNE DO."], "ruk", "JISM KI WARNING", "MATLI")
 # ---------- 04 ----------

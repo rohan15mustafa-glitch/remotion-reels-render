@@ -1128,7 +1128,7 @@ const musicVolAt = (tAbs: number, m: { at: number; dur: number; vol: number }) =
 // V1 Caption News: slam captions + freeze + bug + brackets + timecode
 const CNBug: React.FC<{ topic: string }> = ({ topic }) => (
   <div style={{ position: "absolute", left: 34, top: 30, display: "flex", alignItems: "stretch", boxShadow: "0 8px 24px rgba(0,0,0,0.5)" }}>
-    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>PAISA FILES</div>
+    <div style={{ background: P.amber, color: "#000", fontFamily: "Impact, 'Arial Black', Arial", fontSize: 20, padding: "6px 12px" }}>{VSEED === 1222 ? "BODY FILES" : "PAISA FILES"}</div>
     <div style={{ background: "#0b0b0a", color: P.white, ...cond, fontSize: 20, padding: "6px 14px", textTransform: "uppercase" }}>{topic}</div>
   </div>
 );
@@ -1330,7 +1330,7 @@ const CDGrid: React.FC<{ ev: Ev; words: Word[] }> = ({ ev, words }) => {
       {nImg === 0 ? cell(rightX, M, rightW, topH, ev.at - 1, <div style={{ width: rightW, height: topH, display: "flex", alignItems: "center", justifyContent: "center", ...cond, fontSize: 60, color: "rgba(255,255,255,0.25)" }}>{ev.title}</div>, "STANDBY", false, "sb") : null}
       {cell(M, M + topH + G, 560, H - topH - G - 2 * M, ev.at - 1, (
         <div style={{ padding: "42px 24px 0" }}>
-          <div style={{ fontFamily: "Consolas, monospace", fontSize: 14, color: OR, letterSpacing: 2 }}>{ev.label ?? "DIL RUKNE KE BAAD"}</div>
+          <div style={{ fontFamily: "Consolas, monospace", fontSize: 14, color: OR, letterSpacing: 2 }}>{ev.label ?? "ULTI SE PEHLE"}</div>
           <CDClock secs={secs} />
         </div>
       ), "T+ LIVE", true, "clk")}

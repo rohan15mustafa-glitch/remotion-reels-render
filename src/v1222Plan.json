@@ -255,6 +255,16 @@
    "morph": 0
   },
   {
+   "at": 154.667,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 175.554,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
    "at": 189.147,
    "box": "HIDE",
    "morph": 0
@@ -267,6 +277,11 @@
   {
    "at": 191.01399999999998,
    "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 191.084,
+   "box": "HIDE",
    "morph": 0
   },
   {
@@ -978,7 +993,7 @@
   },
   {
    "at": 154.667,
-   "dur": 34.448,
+   "dur": 20.887,
    "kind": "route",
    "title": "VOMITING CENTER",
    "sub": "4 RAASTE · 1 MARKAZ",
@@ -997,8 +1012,7 @@
    "cellsAt": [
     159.299,
     167.089,
-    171.044,
-    184.225
+    171.044
    ]
   },
   {
@@ -1013,12 +1027,28 @@
   },
   {
    "at": 191.084,
-   "dur": 2.041,
-   "kind": "glossary",
-   "img": "brain",
-   "title": "Chautha raasta",
-   "sub": "Dimagh khud",
-   "side": "R"
+   "dur": 2.101,
+   "kind": "route",
+   "title": "VOMITING CENTER",
+   "sub": "RAASTA 4",
+   "lines": [
+    "PET + AANT",
+    "KHOON",
+    "KAAN",
+    "DIMAGH"
+   ],
+   "imgs": [
+    "intestine",
+    "bbb",
+    "ear",
+    "brain"
+   ],
+   "cellsAt": [
+    191.084,
+    191.084,
+    191.084,
+    192.204
+   ]
   },
   {
    "at": 193.185,
@@ -1598,7 +1628,8 @@
   122.342,
   137.637,
   144.957,
-  192.204,
+  176.834,
+  182.354,
   198.709,
   208.819,
   214.88,
@@ -1857,19 +1888,24 @@
    0.3
   ],
   [
+   154.567,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   176.834,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    188.897,
    "whoosh/air-woosh.mp3",
    0.3
   ],
   [
-   191.184,
-   "pop/dry-pop-up.mp3",
-   0.25
-  ],
-  [
-   192.204,
-   "impact/quick-zoom-impact.mp3",
-   0.16
+   190.984,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
   ],
   [
    192.935,
@@ -1892,14 +1928,14 @@
    0.32
   ],
   [
+   208.819,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    209.794,
    "whoosh/air-woosh.mp3",
    0.3
-  ],
-  [
-   214.88,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    218.683,
@@ -1952,6 +1988,11 @@
    0.4
   ],
   [
+   258.703,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    264.125,
    "whoosh/air-woosh.mp3",
    0.3
@@ -1962,24 +2003,19 @@
    0.3
   ],
   [
-   276.167,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    276.75,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
+   287.316,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    293.31,
    "whoosh/air-woosh.mp3",
    0.3
-  ],
-  [
-   302.808,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    303.868,
@@ -2032,6 +2068,11 @@
    0.32
   ],
   [
+   353.583,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    354.797,
    "whoosh/air-woosh.mp3",
    0.3
@@ -2045,11 +2086,6 @@
    364.955,
    "click/select-click.mp3",
    0.4
-  ],
-  [
-   366.652,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    371.208,
@@ -2082,6 +2118,11 @@
    0.22
   ],
   [
+   400.875,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    402.557,
    "impact/whoosh-deep-impact.mp3",
    0.3
@@ -2090,11 +2131,6 @@
    403.057,
    "glitch/small-electric-glitch.mp3",
    0.25
-  ],
-  [
-   410.657,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    413.667,
@@ -2112,6 +2148,11 @@
    0.4
   ],
   [
+   425.958,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    426.43699999999995,
    "whoosh/fast-small-sweep.mp3",
    0.28
@@ -2120,11 +2161,6 @@
    426.68699999999995,
    "impact/whoosh-deep-impact.mp3",
    0.26
-  ],
-  [
-   433.502,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    439.708,
@@ -2140,6 +2176,11 @@
    449.105,
    "impact/whoosh-deep-impact.mp3",
    0.32
+  ],
+  [
+   453.12,
+   "impact/quick-zoom-impact.mp3",
+   0.16
   ],
   [
    455.25,
@@ -2165,11 +2206,6 @@
    463.48,
    "glitch/small-electric-glitch.mp3",
    0.25
-  ],
-  [
-   471.208,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ],
   [
    471.823,
@@ -2227,7 +2263,7 @@
    0.26
   ],
   [
-   519.127,
+   513.989,
    "impact/quick-zoom-impact.mp3",
    0.16
   ],
@@ -2360,7 +2396,7 @@
   ],
   [
    161.75,
-   "fade"
+   "zoom"
   ],
   [
    169.334,
