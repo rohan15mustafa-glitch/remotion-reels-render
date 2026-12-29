@@ -69,7 +69,8 @@ jobs:
           mkdir -p qa && ffmpeg -v error -y -i "${{ inputs.out }}" -vf "fps=3,scale=384:-1,tile=6x5" qa/s%03d.jpg && (cd qa && zip -q "../qa_${{ inputs.vid }}.zip" *.jpg) && gh release upload $T "qa_${{ inputs.vid }}.zip" --clobber || echo "qa sheets nahi bani"
           # release ki had 2 GB: bari video (crf 16, 16+ min) tukdon mein (.part00, .part01 ...), ghar par `cat` se jodo; quality kam nahi
           if [ $(stat -c %s "${{ inputs.out }}") -gt 2000000000 ]; then
-            split -b 1900m -d "${{ inputs.out }}" "${{ inputs.out }}.part"; gh release upload $T "${{ inputs.out }}".part* "check_${{ inputs.vid }}.jpg" --clobber
+            split -b 1900m -d "${{ inputs.out }}" "vid_${{ inputs.vid }}.mp4.part"; gh release upload $T "check_${{ inputs.vid }}.jpg" --clobber
+            for q in vid_${{ inputs.vid }}.mp4.part*; do gh release delete-asset $T "$q" -y >/dev/null 2>&1 || true; gh release upload $T "$q" --clobber || gh release upload $T "$q" --clobber; done
           else
             gh release upload $T "${{ inputs.out }}" "check_${{ inputs.vid }}.jpg" --clobber
           fi
