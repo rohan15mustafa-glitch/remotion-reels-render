@@ -5,7 +5,7 @@ K_ = lambda n, *a, **k: (lambda f, M, t: cutout(f, M, _v(n, t), *[_v(q, t) for q
 def push(z0, z1, c=(.5, .45)): return lambda t, p: C.push_in(p, 0, 1, z0, z1, c)
 def pull(z0, z1, c=(.5, .45)): return lambda t, p: C.pull_back(p, 0, 1, z0, z1, c)
 def drift(z, c0, c1): return lambda t, p: C.drift(p, 0, 1, z, c0, c1)
-def zf(face, z): return lambda t, p: C.zoom_face(p, 0, 1, face, z)
+def zf(face, z): return lambda t, p: C.push_in(p, 0, 1, max(1., z * .86), z, face)      # chehre par dheema push (1 se shuru nahi: zoom pump MANA)
 def pan(z, c0, c1): return lambda t, p: C.pan_reveal(p, 0, 1, z, c0, c1)
 def hh(cam, amt=1.): return lambda t, p: C.handheld(cam(t, p), t, amt)
 def shk(cam, hits, amp=1.): return lambda t, p: C.shake(cam(t, p), t, hits, amp)
@@ -87,7 +87,8 @@ def reg(rows, circ=None, sig=None):
             if t < t0: continue
             X_, Y_ = C.to_screen(M, x, y); d.text((X_, Y_), s, font=F, fill=(30, 22, 20))
         if sig and t >= sig[0]:
-            X_, Y_ = C.to_screen(M, sig[2], sig[3]); d.text((X_, Y_), sig[1], font=F, fill=(90, 40, 30))
+            X_, Y_ = C.to_screen(M, sig[2], sig[3]); F2 = F.font_variant(size=int(F.size * 1.25)); bb = d.textbbox((X_, Y_), sig[1], font=F2)
+            d.rectangle((bb[0] - 12, bb[1] - 8, bb[2] + 12, bb[3] + 8), fill=(214, 200, 168)); d.text((X_, Y_), sig[1], font=F2, fill=(30, 25, 110))      # dastakhat saaf parhe jaayen (palta)
         o = np.array(u)[..., ::-1].astype(np.float32)
         if circ and t >= circ[0]:
             X_, Y_ = C.to_screen(M, circ[1], circ[2]); r = int(circ[3] * _scale(M)); p = min(1, (t - circ[0]) / .5)
@@ -139,7 +140,7 @@ shot(a_("1.9"), "sc_hansi", push(1.05, 1.15, (.55, .5)), [drops(1200, 40, 99)], 
 shot(a_("1.10"), BUSD, push(1.0, 1.05, (.5, .45)), [SUNNY(items=[("hand_raise", a_("1.10"), w_("1.10", "waise"), {"side": "r", "ang": 115}), ("look_at", w_("1.10", "zoya"), None, {"x": -1})], look=(-.4, 0), mood="smile")], [FXmotes], None, 1.)
 again(w_("1.10", "kal"), zf(FACE, 1.6))
 shot(a_("1.11"), "sc_driver", push(1.15, 1.3, (.62, .4)), [], [FXmotes], None, 1.)
-shot(w_("1.11", "sheeshe"), "cu_mirror", push(1.05, 1.15, (.5, .5)), [card_swing(688, 380)], [], None, .9)
+shot(w_("1.11", "sheeshe"), "sc_driver", zf((.66, .3), 2.2), [], [FXmotes], None, .9)
 shot(w_("1.11", "aur"), "bg_ghat_din", drift(1.05, (.4, .5), (.6, .5)), [], [FXfogw], None, 1.)
 BLK += [(e_("1.11", .15), e_("1.11", .6))]
 
@@ -154,11 +155,11 @@ shot(a_("2.4"), "bg_khaai_pov", pan(1.25, (.5, .35), (.5, .65)), [], [FXfogw], N
 again(w_("2.4", "zoya"), push(1.2, 1.35, (.48, .62)))
 shot(w_("2.4", "paani"), BUSD, zf(FACE, 1.9), [ZOYA(items=[("tremble", w_("2.4", "paani"), None, {"amp": .3})], look=(-.7, .3), nerv=.8, mood="fear")], [FXmotes], None, .95)
 shot(a_("2.5"), "cu_card", push(1.05, 1.15, (.6, .45)), [card_swing(1200, 600)], [], None, 1.)
-again(w_("2.5", "saal"), push(1.3, 1.5, (.72, .5)))
-again(w_("2.5", "tasveer"), zf((.73, .45), 2.4))
+shot(w_("2.5", "saal"), BUSD, zf(FACE, 1.6), [SUNNY(look=(.4, -.4), nerv=.4, mood="neutral")], [FXmotes], None, 1.)
+shot(w_("2.5", "tasveer"), "cu_card", zf((.73, .45), 2.2), [card_swing(1200, 600)], [], None, 1.)
 shot(a_("2.6"), BUSD, push(1.0, 1.05, (.5, .45)), [SUNNY(items=[("point", a_("2.6"), e_("2.6"), {"side": "r", "ang": 85})], look=(.6, -.1), mood="neutral")], [], None, 1.)
 shot(a_("2.7"), "sc_driver", zf((.66, .32), 1.6), [], [FXmotes], None, .95)
-BLK += [(e_("2.7", .2), e_("2.7", .7))]
+BLK += [(e_("2.7", .2), a_("3.1"))]
 
 # ====== 3. NEELKUND, DIN
 JS = [{"poly": [[0, 0], [1376, 0], [1376, 260], [0, 260]], "amp": 2.5, "rate": .5}]
@@ -182,27 +183,28 @@ again(w_("3.9", "wahan"), push(1.5, 1.6, (.74, .6)))
 shot(a_("3.10"), "sc_barkat_khirki", push(1.1, 1.25, (.55, .4)), [], [FXmotes], None, .95)
 shot(a_("3.11"), "sc_barkat_khirki", zf((.56, .36), 2.0), [], [], None, .95)
 shot(a_("3.12"), "bg_kinara_din", zf((.31, .36), 2.0), [P_("ez_zoya", 430, 770, 520, items=[("recoil", a_("3.12"), None, {"dist": .3})], look=(-.8, -.1), nerv=.8, seed=1, mood="fear")], [], None, 1.)
-shot(a_("3.13"), "bg_gate", zf((.47, .3), 2.2), [P_("ez_barkat", 640, 860, 650, items=[("gesture_talk", a_("3.13"), e_("3.13"), {"side": "r", "beats": [w_("3.13", "abhi")]})], look=(.4, 0), nerv=.6, seed=3, mood="angry")], [], None, .95)
+shot(a_("3.13"), "sc_barkat_khirki", hh(zf((.56, .36), 2.3), .8), [], [], None, .95)
 # 3.14 geele qadam paani se bus tak (viewer ko pata)
-shot(a_("3.14"), "bg_kinara_din", push(1.0, 1.08, (.6, .62)), [lambda f, M, t: footprints(f, M, t, a_("3.14", 1.5), [(1100 - 70 * k, 600 + 20 * k, 14 + 1.5 * k) for k in range(10)], .5)], [water_shimmer(.5)], None, .95)
+shot(a_("3.14"), "bg_kinara_din", push(1.0, 1.08, (.6, .62)), [lambda f, M, t: footprints(f, M, t, a_("3.14", 1.5), [(1150 - 75 * (k // 2 * 2) - 30 * (k % 2), 590 + 19 * k, 26 + 3 * k) for k in range(10)], .5)], [water_shimmer(.5)], None, .95)
 shot(w_("3.14", "ret"), "cu_qadam", push(1.05, 1.2, (.45, .65)), [ripple(250, 700, 90)], [], None, .95)
 TR += [(e_("3.14", .2), "ink")]
 
 # ====== 4. VIEW POINT, SHAAM (ginti 41)
 shot(a_("4.1"), "bg_viewpoint", pull(1.25, 1.0, (.5, .5)), [], [FXmotes], None, .9)
-shot(a_("4.1", 2.0), "bg_khirki_raat", push(1.1, 1.2), [lambda f, M, t: cutout(f, M, "gulnaz_ungli", 700 + 30 * np.sin(t * 9), 470, 260, flip=True, alpha=0, shadow=0)], [], None, .7)   # jhoota: shaakh ki thap (sirf aawaz + jhatka)
+shot(a_("4.1", 2.0), "bg_khirki_raat", push(1.1, 1.2), [drops(400, 300, 1.4, 2)], [FXmotes], None, .7)   # jhoota: shaakh ki thap (sirf aawaz + jhatka)
 shot(a_("4.2"), "sc_driver", zf((.62, .33), 1.5), [], [FXmotes], None, .9)
 shot(a_("4.3"), "sc_ginti", push(1.05, 1.2, (.5, .45)), [], [FXmotes], None, .95)
-shot(a_("4.4"), "bg_aakhri_seat", push(1.0, 1.15, (.5, .55)), [drops(520, 380, 1.2)], [FXmotes], None, .85)
+shot(a_("4.4"), "bg_aakhri_seat", push(1.0, 1.15, (.5, .55)), [drops(520, 380, 1.0, 3)], [FXmotes], None, .85)
 again(w_("4.4", "khaali"), push(1.25, 1.4, (.5, .55)))
 shot(a_("4.5"), BUSD, zf(FACE, 2.0), [ZOYA(items=[("flinch", a_("4.5") - .4, a_("4.5", .2))], look=(0, .3), nerv=.9, mood="fear")], [], None, .8)
 shot(a_("4.6"), BUSD, push(1.0, 1.05), [SUNNY(items=[("gesture_talk", a_("4.6"), e_("4.6"), {"side": "r", "beats": [w_("4.6", "phir"), w_("4.6", "dost")]})], look=(-.5, 0), mood="smile")], [], None, .85)
 shot(a_("4.7"), BUSD, push(1.5, 1.56, (.5, .5)), [ZOYA(x=560, items=[("tremble", w_("4.7", "magar"), None, {"amp": .3})], look=(.7, 0), nerv=.7, mood="fear"), K_("sunny_peeth", 1180, 1300, 1180)], [], None, .85)
 again(w_("4.7", "magar"), zf((.4, .34), 1.8))
 shot(a_("4.8"), "bg_aakhri_seat", push(1.1, 1.25, (.5, .6)), [drops(520, 380, 1.2), lambda f, M, t: f * (1 - .06 * max(0, np.sin(t * 2.4)) ** 8)], [FXmotes], None, .8)
-again(w_("4.8", "tap"), push(1.35, 1.5, (.5, .62)))
+shot(w_("4.8", "tap"), BUSD, zf(FACE, 1.9), [ZOYA(items=[("flinch", w_("4.8", "tap"), w_("4.8", "tap", 0, .4)), ("tremble", w_("4.8", "tap", 0, .4), None, {"amp": .4})], look=(.7, 0), nerv=.9, mood="fear")], [], None, .8)
+shot(w_("4.8", "jaise", 0, .9), "bg_aakhri_seat", push(1.35, 1.5, (.5, .62)), [drops(520, 380, .9, 3)], [FXmotes], None, .75)
 shot(a_("4.9"), "sc_driver", zf((.62, .33), 1.8), [], [], None, .85)
-shot(a_("4.10"), BUSD, push(1.5, 1.56, (.5, .5)), [ZOYA(x=560, items=[("hands_up", a_("4.10"), e_("4.10"))], look=(.7, -.1), nerv=.7, mood="fear"), K_("barkat_peeth", 1190, 1320, 1180)], [], None, .85)
+shot(a_("4.10"), BUSD, push(1.5, 1.56, (.5, .5)), [ZOYA(x=560, items=[("gesture_talk", a_("4.10"), e_("4.10"), {"side": "r", "beats": [w_("4.10", "sab"), w_("4.10", "kise")]})], look=(.7, -.1), nerv=.7, mood="fear"), K_("barkat_peeth", 1190, 1320, 1180)], [], None, .85)
 shot(a_("4.11"), "sc_driver", push(1.2, 1.3, (.6, .4)), [], [], None, .8)
 shot(w_("4.11", "sheeshe", 1), "cu_mirror", push(1.1, 1.3, (.55, .45)), [], [FXmotes], None, .85)
 again(w_("4.11", "sar"), zf((.6, .4), 2.2))
@@ -225,7 +227,7 @@ shot(a_("5.6"), BUS, push(1.0, 1.06), [ZOYA(items=[("tremble", a_("5.6"), None, 
 shot(a_("5.7"), "sc_aks", zf((.54, .36), 2.6), [drops(760, 350, .7)], [], "night", .75)
 shot(a_("5.8"), BUS, zf(FACE, 2.2), [ZOYA(items=[("tremble", a_("5.8") - .5, None, {"amp": .6})], look=(-.6, 0), nerv=1., mood="fear")], [FXunder(688, 330)], "night", .55)
 shot(a_("5.9"), "bg_khirki_raat", push(1.25, 1.4, (.5, .48)), [K_("gulnaz_ch_3", 690, 640, 380, alpha=.6, shadow=0)], [FXmotes], "night", .7)
-shot(w_("5.9", "chehra") - .6, "bg_khirki_raat", push(1.4, 1.5, (.5, .48)), [jump("gulnaz_ch_6", w_("5.9", "chipka"), 690, 1060, 420, 1000)], [FXspeed(w_("5.9", "chipka"))], "night", .7)
+shot(w_("5.9", "chehra") - .6, "bg_khirki_raat", push(1.4, 1.5, (.5, .48)), [K_("gulnaz_ch_3", 690, lambda t: lerp(640, 900, ss(w_("5.9", "chehra") - .6, w_("5.9", "chipka"), t)), lambda t: lerp(380, 720, ss(w_("5.9", "chehra") - .6, w_("5.9", "chipka"), t)), alpha=lambda t: .7 if t < w_("5.9", "chipka") else 0, shadow=0), jump("gulnaz_ch_6", w_("5.9", "chipka"), 690, 1060, 420, 1000)], [FXspeed(w_("5.9", "chipka"))], "night", .7)
 shot(a_("5.10"), "sc_gira", push(1.05, 1.15, (.4, .6)), [], [FXmotes], "night", .8)
 shot(w_("5.10", "seat"), "cu_gaddi", push(1.05, 1.2, (.5, .5)), [drops(700, 420, .8, 2)], [FXmotes], "night", .8)
 again(w_("5.10", "bas"), push(1.25, 1.4, (.52, .45)))
@@ -250,11 +252,13 @@ shot(a_("6.6"), "sc_hansi", push(1.2, 1.3, (.62, .55)), [], [], "night", .55)
 shot(w_("6.6", "sunny", 1), BUS, zf(FACE, 1.6), [SUNNY(look=(-.5, 0), nerv=.5, mood="smile" if 0 else "neutral")], [FXmotes], "night", .8)
 shot(a_("6.7"), BUS, zf(FACE, 2.0), [SUNNY(items=[("look_at", a_("6.7"), None, {"x": -1})], look=(-.8, 0), nerv=.9, mood="fear")], [FXmotes], "night", .78)
 shot(a_("6.8"), BUS, zf((.5, .3), 1.8), [BARKAT(items=[("freeze", w_("6.8", "jab"), None)], look=(.2, 0), nerv=.6, mood="fear")], [FXmotes], "night", .78)
-TR += [(w_("6.9", "bujhi", 0, -.2), "lights_out", (W * .5, H * .1))]
+TR += [(w_("6.9", "bujhi", 0, -.2), "lights_out", (W * .5, 6))]
 shot(a_("6.9"), BUS, push(1.0, 1.06), [ZOYA(look=(.2, -.2), nerv=.8, mood="fear")], [FXmotes], "night", lambda t: .8 if t < w_("6.9", "bujhi") else .3)
 shot(w_("6.9", "ab"), "sc_ungli_saron", push(1.05, 1.15, (.4, .45)), [], [FXmotes], "night", tube(5, .6))
-again(w_("6.9", "aur"), zf((.5, .4), 1.8))
+shot(w_("6.9", "aur"), BUS, zf(FACE, 2.0), [ZOYA(items=[("tremble", w_("6.9", "aur"), None, {"amp": .5})], look=(.5, .1), nerv=1., mood="fear")], [FXmotes], "night", tube(5, .5))
+shot(w_("6.9", "ungli", 1), "sc_ungli_saron", zf((.62, .4), 1.9), [drops(900, 250, .7)], [FXmotes], "night", tube(5, .6))
 shot(a_("6.10"), "sc_ungli_saron", push(1.3, 1.5, (.6, .4)), [drops(700, 200, .8)], [FXmotes], "night", tube(5, .7))
+shot(w_("6.10", "geeli"), BUS, zf(FACE, 2.2), [ZOYA(items=[("freeze", w_("6.10", "geeli"), None)], look=(.6, 0), nerv=1., mood="fear")], [FXunder(688, 330, .6)], "night", .6)
 shot(w_("6.10", "aur"), "sc_ungli_saron", hh(pan(1.5, (.35, .45), (.75, .4)), .7), [drops(900, 250, .7)], [FXspeed(w_("6.10", "aage"))], "night", tube(6, .7))
 shot(a_("6.11"), BUS, push(1.0, 1.04), [ZOYA(items=[("tremble", a_("6.11"), None, {"amp": .5})], look=(.3, 0), nerv=1., mood="fear")], [FXmotes], "night", .8)
 TR += [(e_("6.11", .3), "ink")]
@@ -295,7 +299,7 @@ again(w_("8.2", "aur"), zf((.32, .35), 1.7))
 REGR = [(0, "Neelkund Picnic  -  1998", 380, 170), (0, "Gulnaz Bano      Jaana  /     Wapsi  /", 330, 300)]
 shot(a_("8.3"), "cu_register", push(1.05, 1.15, (.5, .45)), [reg(REGR, (w_("8.3", "wapsi"), 1090, 322, 110))], [], "night", .95)
 again(w_("8.3", "magar"), zf((.6, .42), 1.6))
-shot(a_("8.4"), "cu_register", push(1.3, 1.45, (.7, .7)), [reg(REGR, None, (0, "CR:  S. Akhtar", 820, 560))], [], "night", .95)
+shot(a_("8.4"), "cu_register", push(1.3, 1.45, (.7, .7)), [reg(REGR, None, (0, "CR:  S. Akhtar", 760, 505))], [FXpool(880, 530, 300, .5)], "night", 1.05)
 shot(w_("8.4", "magar"), "cu_dabba", zf((.6, .52), 1.8), [drops(860, 520, .9)], [], "night", .85)
 shot(a_("8.5"), BUS, push(1.5, 1.56, (.5, .5)), [ZOYA(x=560, items=[("reach", a_("8.5"), e_("8.5"), {"side": "r", "amt": .5})], look=(.7, .1), nerv=.7, mood="fear"), K_("barkat_peeth", 1190, 1320, 1180)], [FXmotes], "night", .8)
 shot(a_("8.6"), BUS, zf(FACE, 2.0), [ZOYA(items=[("freeze", w_("8.6", "zoya"), None)], look=(.6, 0), nerv=1., mood="fear")], [FXbreath(800, 300), FXmotes], "night", .75)
@@ -311,7 +315,7 @@ TR += [(e_("8.9", .2), "ink")]
 shot(a_("9.1"), "cu_radio", push(1.05, 1.2, (.5, .5)), [lambda f, M, t: BG.glow(f, *C.to_screen(M, 900, 380), 110, (60, 160, 255), .25 + .2 * LT.tube_flicker(t, 9, .6))], [FXmotes], "night", .85)
 again(w_("9.1", "phir", 1), zf((.6, .5), 1.7))
 shot(a_("9.2"), "cu_radio", zf((.6, .5), 2.1), [lambda f, M, t: BG.glow(f, *C.to_screen(M, 900, 380), 130, (60, 160, 255), .5 * LT.tube_flicker(t, 11, .9))], [], "night", .8)
-TR += [(w_("9.3", "bujh", 0, -.3), "lights_out", (W * .5, H * .1))]
+TR += [(w_("9.3", "bujh", 0, -.3), "lights_out", (W * .5, 6))]
 shot(a_("9.3"), BUS, push(1.0, 1.05), [ZOYA(look=(0, -.2), nerv=.8, mood="fear")], [FXmotes], "night", lambda t: .75 if t < w_("9.3", "bujh") else .3)
 shot(w_("9.3", "andhere"), "sc_ungli_saron", hh(pan(1.45, (.3, .45), (.7, .42)), .6), [drops(900, 250, .8)], [FXmotes], "night", .38)
 again(w_("9.3", "phir"), push(1.25, 1.35, (.62, .45)))
@@ -323,10 +327,10 @@ shot(w_("9.6", "jism"), BUS, push(1.0, 1.06), [K_("gulnaz_badtar", lambda t: 640
 again(w_("9.6", "jism", 0, 3.5), push(1.3, 1.4, (.48, .3)))
 again(w_("9.6", "jism", 0, 7), zf((.5, .25), 1.9))
 # KHOONI (Sunny): saya pehle, phir 1.5s
-shot(a_("9.7"), "bg_bus_andhera", push(1.0, 1.08), [K_("gulnaz_sil", 600, 700, 560, alpha=.8, shadow=0, tint=(.05, .05, .05)), K_("sunny_s_6", 860, 720, 470, alpha=.5, shadow=0, tint=(.2, .2, .25))], [], "night", .45)
-again(w_("9.7", "aur"), push(1.1, 1.2, (.55, .5)))
+shot(a_("9.7"), BUS, hh(zf(FACE, 1.9), .7), [SUNNY(items=[("tremble", a_("9.7"), None, {"amp": .7})], look=(.5, -.1), nerv=1., mood="fear"), drops(820, 380, .5, 2)], [FXunder(688, 330, .8)], "night", tube(9, .8, .5))
+shot(w_("9.7", "aur"), "bg_bus_andhera", push(1.0, 1.08), [K_("gulnaz_sil", 600, 700, 560, alpha=.9, shadow=0, tint=(.05, .05, .05)), K_("sunny_s_6", 860, 720, 470, alpha=.85, shadow=0, tint=(.45, .45, .55))], [], "night", tube(9, .9, .55))
 shot(w_("9.7", "katne"), "kh_sunny", shk(push(1.05, 1.15, (.45, .4)), [CUE["s7"]], .8), [], [FXblood(w_("9.7", "katne"), 650, 300, 4)], "blood", .85)
-shot(w_("9.7", "katne", 0, 2.2), BUS, push(1.0, 1.04), [K_("gulnaz_sil", 600, 700, 560, alpha=.6, shadow=0, tint=(.05, .05, .05))], [FXmotes], "night", .4)
+again(w_("9.7", "katne", 0, 2.2), zf((.6, .35), 1.6))
 shot(a_("9.8"), "sc_sunny_mara", push(1.05, 1.15, (.6, .45)), [drops(1000, 520, 1.1)], [], "night", .8)
 again(w_("9.8", "geela"), zf((.68, .32), 1.8))
 shot(w_("9.8", "aur"), "sc_ginti", push(1.3, 1.45, (.5, .4)), [], [], "night", .45)
@@ -352,7 +356,7 @@ shot(a_("11.3"), "sc_driver", push(1.2, 1.3, (.62, .4)), [rise("gulnaz_ch_3", a_
 shot(w_("11.3", "aur"), "sc_kaan", push(1.05, 1.15, (.5, .4)), [], [], "night", .8)
 shot(a_("11.4"), "sc_kaan", zf((.42, .4), 2.0), [drops(560, 380, .7)], [], "night", .75)
 shot(a_("11.5"), "sc_kaan", zf((.6, .38), 2.2), [], [], "night", .75)
-shot(a_("11.6"), "cu_steering", hh(push(1.05, 1.15), .8), [lambda f, M, t: (lambda R: cv2.warpAffine(f, R, (W, H), borderMode=cv2.BORDER_REFLECT))(cv2.getRotationMatrix2D(C.to_screen(M, 688, 470), -25 * np.sin(t * 1.7), 1.))], [], "night", .8)
+shot(a_("11.6"), "cu_steering", hh(push(1.05, 1.15), .8), [lambda f, M, t: (lambda R: cv2.warpAffine(f, R, (W, H), borderMode=cv2.BORDER_REFLECT))(cv2.getRotationMatrix2D(C.to_screen(M, 688, 470), -9 * np.sin(t * 1.7), 1.1))], [], "night", .8)
 shot(w_("11.6", "bus"), "bg_ghat_raat", hh(pull(1.3, 1.1, (.5, .5)), 1.4), [], [FXfog], "night", .8)
 shot(w_("11.6", "jhatke") - .4, BUS, shk(push(1.05, 1.1), [CUE["s8"]], 1.8), [drops(600, 300, .5, 3)], [FXspeed(CUE["s8"])], "night", tube(8, .9, .4))
 shot(a_("11.7"), "bg_jheel_raat", push(1.0, 1.08, (.5, .55)), [K_("zoya_peeth", 1180, 1300, 1000), ripple(900, 560, 150)], [FXfog], "night", .9)
@@ -370,8 +374,8 @@ BLK += [(e_("11.12", .1), e_("11.12", .5))]
 REGS = REGR + [(0, "Wapsi:  haazir", 330, 400)]
 shot(a_("12.1"), "cu_register", push(1.0, 1.1, (.5, .5)), [reg(REGS)], [FXpool(900, 520, 320)], "night", .9)
 again(w_("12.1", "torch"), push(1.25, 1.35, (.65, .65)))
-shot(a_("12.2"), "cu_register", zf((.72, .76), 1.6), [reg(REGS, (w_("12.2", "shabnam"), 1000, 580, 220), (0, "CR:  Shabnam Akhtar", 820, 560))], [FXpool(1000, 580, 300)], "night", .85)
-again(w_("12.2", "zoya"), zf((.72, .76), 2.2))
+shot(a_("12.2"), "cu_register", zf((.62, .68), 1.6), [reg(REGS, (w_("12.2", "shabnam"), 975, 528, 250), (0, "CR:  Shabnam Akhtar", 700, 505))], [FXpool(900, 530, 330)], "night", 1.0)
+again(w_("12.2", "zoya"), zf((.64, .68), 2.1))
 # teen saboot flash (sepia)
 shot(a_("12.3"), "sc_phone", push(1.15, 1.25, (.38, .45)), [], [], "sepia", .9)
 shot(w_("12.3", "gulnaz"), "sc_aks", zf((.54, .38), 1.8), [], [], "sepia", .9)
@@ -397,16 +401,19 @@ shot(a_("13.6"), "sc_barkat_paani", zf((.68, .35), 1.7), [ripple(700, 700, 180, 
 shot(a_("13.7"), "bg_jheel_gehrai", push(1.1, 1.2, (.5, .55)), [K_("gulnaz_sil", 760, 620, 520, alpha=.75, shadow=0, tint=(.05, .05, .05)), K_("barkat_s_6", 600, 640, 260, shadow=0, tint=(.4, .4, .5))], [FXfog], "night", .6)
 shot(w_("13.7", "utar") - .2, "kh_barkat", shk(push(1.05, 1.15, (.5, .45)), [CUE["s11"]], .9), [], [FXblood(w_("13.7", "utar"), 700, 300, 4)], "blood", .85)
 shot(w_("13.7", "paani"), "kh_haath", push(1.05, 1.2, (.5, .45)), [ripple(688, 560, 200, 1.6)], [], "blood", .85)
-again(w_("13.7", "barkat", 1), zf((.5, .4), 1.6))
+shot(w_("13.7", "barkat", 1), "bg_jheel_raat", push(1.1, 1.2, (.62, .62)), [K_("zoya_s_7", 860, 760, 300), ripple(500, 640, 200, 2.2)], [FXfog], "night", .8)
+shot(w_("13.7", "bas"), "kh_haath", zf((.5, .4), 1.6), [ripple(688, 560, 200, 1.6)], [], "blood", .85)
 shot(a_("13.8"), "sc_wapsi", push(1.0, 1.1, (.4, .5)), [ripple(1000, 640, 160)], [FXfog], "night", .85)
 again(w_("13.8", "aur"), zf((.3, .45), 1.6))
 shot(a_("13.9"), "sc_wapsi", push(1.2, 1.3, (.35, .5)), [ripple(1000, 640, 160)], [FXfog], "night", .85)
 shot(a_("13.10"), "gulnaz_bg_dummy" if 0 else "bg_jheel_gehrai", zf((.5, .5), 1.8), [K_("gulnaz_ch_8", 688, 720, 520, shadow=0, alpha=.95), ripple(688, 720, 260, 2.4)], [FXfog], "night", .75)
 shot(a_("13.11"), "bg_jheel_gehrai", push(1.3, 1.4, (.5, .55)), [K_("gulnaz_ch_8", 688, 720, 520, shadow=0, alpha=.95),
      lambda f, M, t: BG.glow(f, *C.to_screen(M, 688, 560), 260, (120, 220, 255), .45 * ss(w_("13.11", "nishan"), w_("13.11", "nishan", 0, 2), t))], [FXfog], "night", .75)
-again(w_("13.11", "aakhri"), zf((.5, .55), 2.1))
+shot(w_("13.11", "aakhri"), "sc_wapsi", zf((.3, .42), 1.7), [ripple(1000, 640, 160)], [FXfog], "night", .85)
+shot(w_("13.11", "ginti"), "bg_jheel_gehrai", zf((.5, .55), 2.0), [K_("gulnaz_ch_8", 688, 720, 520, shadow=0, alpha=.95), lambda f, M, t: BG.glow(f, *C.to_screen(M, 688, 560), 260, (120, 220, 255), .45)], [FXfog], "night", .75)
 shot(a_("13.12"), "sc_khatma", push(1.05, 1.15, (.5, .45)), [ripple(688, 700, 260, 2.0)], [FXfog], "night", .85)
-again(w_("13.12", "phir"), pull(1.2, 1.0, (.5, .5)))
+shot(w_("13.12", "phir", 1), "sc_khatma", pull(1.15, 1.0, (.5, .5)), [ripple(688, 700, 300, 1.6), ripple(560, 720, 200, 1.9)], [FXfog], "night", .85,
+     pre=lambda b, t: b * (1 - ss(w_("13.12", "phir", 1), w_("13.12", "phir", 1, 3.5), t)) + bgimg("bg_jheel_raat") * ss(w_("13.12", "phir", 1), w_("13.12", "phir", 1, 3.5), t))      # paani ban kar bikharna
 TR += [(e_("13.12", .2), "ink")]
 
 # ====== 14. Subah, ghar, agle saal
@@ -419,5 +426,5 @@ again(w_("14.3", "ammi", 1), zf((.42, .35), 1.7))
 shot(a_("14.4"), "sc_agle_saal", push(1.05, 1.15, (.4, .5)), [], [FXmotes], None, .95)
 again(w_("14.4", "magar"), zf((.35, .38), 1.8))
 shot(a_("14.5"), "sc_agle_saal", push(1.4, 1.55, (.7, .45)), [], [FXmotes], None, .9)
-again(w_("14.5", "aur"), push(1.0, 1.08, (.5, .5)), {**SH[-1], "bg": "thumb_end"} if 0 else None)
+shot(w_("14.5", "aur"), "bg_jheel_din", push(1.0, 1.12, (.5, .55)), [ripple(700, 560, 140, 2.4), K_("gulnaz_sil", 720, 560, 190, alpha=lambda t: .35 * ss(w_("14.5", "aur", 0, 2), w_("14.5", "aur", 0, 5), t), shadow=0, tint=(.05, .05, .05))], [water_shimmer(.5)], "cold", .9, sway=JS)      # aakhri: jheel par door ek saya
 BLK += [(e_("14.5", .6), D["dur"])]

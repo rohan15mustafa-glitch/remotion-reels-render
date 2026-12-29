@@ -178,7 +178,7 @@ for j, s in enumerate(SH): s["end"] = SH[j + 1]["t"] if j + 1 < len(SH) else D["
 def _alt(cam, k):
     """lamba shot todne ke liye doosra zaviya: wahi markaz, zoom thora tang ya khula (had 1.0 - 2.8)"""
     def c(t, p):
-        q = cam(t, p) if callable(cam) else cam; z = q[0]
+        q = cam(t, .75 + .25 * p) if callable(cam) else cam; z = q[0]          # aakhri framing ke qareeb (zoom dobara shuru se nahi: pump MANA)
         z2 = z * (1.22, 1.12, 1.32)[k % 3] if z < 2.2 else max(1.0, z * (.78, .86, .72)[k % 3])
         return (min(2.8, z2), q[1], q[2], q[3])
     return c
