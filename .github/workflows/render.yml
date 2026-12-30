@@ -16,7 +16,7 @@ env:
   GH_TOKEN: ${{ github.token }}
 jobs:
   render:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: true
       matrix:
@@ -48,7 +48,7 @@ jobs:
         with: { name: "part-${{ matrix.idx }}", path: parts/, retention-days: 1 }
   join:
     needs: render
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: .github }
