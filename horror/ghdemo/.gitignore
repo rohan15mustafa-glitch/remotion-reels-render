@@ -1,4 +1,0 @@
-*.npy
-seg*.mp4
-parts/
-__pycache__/

@@ -1,5 +1,0 @@
-*.npy
-m_*.json
-seg*.mp4
-parts/
-__pycache__/

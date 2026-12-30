@@ -1,7 +1,0 @@
-*.npy
-seg*.mp4
-parts/
-vo/
-*.log
-list.txt
-err.txt
