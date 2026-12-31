@@ -1,6 +1,6 @@
 {
- "dur": 302.667,
- "endAt": 302.667,
+ "dur": 302.542,
+ "endAt": 302.542,
  "chapters": [
   {
    "at": 0.0,
@@ -1718,7 +1718,7 @@
   },
   {
    "at": 262.342,
-   "dur": 40.325,
+   "dur": 40.2,
    "file": "documentary-discover.mp3",
    "vol": 0.08
   }

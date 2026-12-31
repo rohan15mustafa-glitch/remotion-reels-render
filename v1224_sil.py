@@ -37,6 +37,6 @@ def keeps(sp):
         else: m.append([s, t])
     return [(round(max(0, s - B), 3), round(min(dur, t + A), 3)) for s, t in m]
 if __name__ == "__main__":
-    sp, info = speech(env(load())); k = keeps(sp)
+    sp, info = speech(env(load())); k = [[a, min(b, 349.98)] for a, b in keeps(sp) if a < 349.9]  # clip 44 ki video 6.0s
     Path("analysis/v1224.silkeep.json").write_text(json.dumps(k))
     print(info); print(len(k), "tukde", round(sum(b - a for a, b in k), 1), "of", len(sp) / 100)
