@@ -1,0 +1,1841 @@
+{
+ "dur": 302.667,
+ "endAt": 302.667,
+ "chapters": [
+  {
+   "at": 0.0,
+   "name": "00 · NEEND KA JHATKA"
+  },
+  {
+   "at": 57.657,
+   "name": "01 · 1890 SE SHURU"
+  },
+  {
+   "at": 110.467,
+   "name": "02 · DIMAGH KI RASSA KASHI"
+  },
+  {
+   "at": 158.127,
+   "name": "03 · GIRNE KA ALARM"
+  },
+  {
+   "at": 208.407,
+   "name": "04 · JHATKE KE SAATH"
+  },
+  {
+   "at": 262.342,
+   "name": "05 · ASAL JAWAB"
+  }
+ ],
+ "keys": [
+  {
+   "at": 0,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 0.065,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 0.315,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 3.003,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 9.45,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 9.7,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 12.75,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 20.26,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 23.068,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 33.655,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 39.542,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 39.61,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 41.292,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 48.633,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 48.883,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 51.373000000000005,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 53.328,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 57.612,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 57.657,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 58.806999999999995,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 66.835,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 70.725,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 72.723,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 72.973,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 75.898,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 75.958,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 78.142,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 78.563,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 83.975,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 89.088,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 96.66699999999999,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 96.713,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 101.208,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 103.397,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 103.647,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 106.697,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 107.322,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 109.672,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 110.467,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 111.617,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 114.402,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 121.767,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 122.202,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 129.933,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 130.333,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 144.073,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 151.385,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 151.635,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 154.005,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 158.127,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 159.27700000000002,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 160.833,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 169.393,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 169.875,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 170.125,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 173.175,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 176.95,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 178.75,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 183.027,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 183.277,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 186.16699999999997,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 186.917,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 187.167,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 190.163,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 190.352,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 190.602,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 191.782,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 192.305,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 201.747,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 202.047,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 207.975,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 208.407,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 209.55700000000002,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 220.125,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 229.135,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 229.385,
+   "box": "BUBBLE_L",
+   "morph": 0
+  },
+  {
+   "at": 232.0,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 239.497,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 248.812,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 249.188,
+   "box": "LEFT",
+   "morph": 0.45
+  },
+  {
+   "at": 257.392,
+   "box": "FULL",
+   "morph": 0.4
+  },
+  {
+   "at": 262.342,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 263.49199999999996,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 275.415,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 278.5,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 287.353,
+   "box": "HIDE",
+   "morph": 0
+  },
+  {
+   "at": 287.603,
+   "box": "BUBBLE",
+   "morph": 0
+  },
+  {
+   "at": 290.187,
+   "box": "FULL",
+   "morph": 0
+  },
+  {
+   "at": 292.168,
+   "box": "RIGHT",
+   "morph": 0.45
+  },
+  {
+   "at": 295.79200000000003,
+   "box": "FULL",
+   "morph": 0.4
+  }
+ ],
+ "events": [
+  {
+   "at": 0.065,
+   "dur": 2.938,
+   "kind": "full",
+   "img": "bed",
+   "title": "Raat ka waqt",
+   "sub": "Neend aane wali hai",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 8.27,
+   "dur": 0.5,
+   "kind": "jolt"
+  },
+  {
+   "at": 9.45,
+   "dur": 3.3,
+   "kind": "full",
+   "img": "stairs",
+   "title": "Seedhi se phisle?",
+   "sub": "Ya zameen gayab?",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 13.952,
+   "dur": 0.5,
+   "kind": "jolt"
+  },
+  {
+   "at": 17.99,
+   "dur": 2.245,
+   "kind": "fact",
+   "label": "ASAL",
+   "text": "Aap to bistar par hi ho,",
+   "hi": "KAHIN NAHI GIRE"
+  },
+  {
+   "at": 20.26,
+   "dur": 2.808,
+   "kind": "cnslam",
+   "lines": [
+    "BIMARI?",
+    "YA DIMAGH KI CHAAL?"
+   ],
+   "hi": "dimagh",
+   "sub": "SAWAL",
+   "label": "NEEND"
+  },
+  {
+   "at": 25.417,
+   "dur": 2.583,
+   "kind": "quote",
+   "by": "OPEN LOOP"
+  },
+  {
+   "at": 28.032,
+   "dur": 2.833,
+   "kind": "glossary",
+   "img": "brain",
+   "title": "Hypnic Jerk",
+   "sub": "Neend ka jhatka",
+   "side": "R"
+  },
+  {
+   "at": 33.655,
+   "dur": 5.887,
+   "kind": "pct",
+   "title": "KITNE LOGON KO?",
+   "vals": [
+    "70"
+   ],
+   "lines": [
+    "SLEEP DOCTORS (AASM)"
+   ],
+   "tags": [
+    "%"
+   ],
+   "value": 100,
+   "sub": "American Academy of Sleep Medicine",
+   "tone": "amber",
+   "cellsAt": [
+    37.195
+   ]
+  },
+  {
+   "at": 39.61,
+   "dur": 1.682,
+   "kind": "dots",
+   "title": "HAR 10 MEIN SE",
+   "value": 10,
+   "n1": 7,
+   "sub": "AASM",
+   "cellsAt": [
+    40.9
+   ]
+  },
+  {
+   "at": 41.338,
+   "dur": 3.45,
+   "kind": "counter",
+   "value": 80,
+   "label": "FEESAD TAK",
+   "sub": "NHS Scotland",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 44.792,
+   "dur": 3.791,
+   "kind": "fact",
+   "label": "HAR RAAT",
+   "text": "Har 10 mein se",
+   "hi": "1 AADMI"
+  },
+  {
+   "at": 48.633,
+   "dur": 2.74,
+   "kind": "full",
+   "img": "brain",
+   "title": "Pakka jawab?",
+   "sub": "Aaj tak kisi ke paas nahi",
+   "tone": "red",
+   "side": "R"
+  },
+  {
+   "at": 53.328,
+   "dur": 4.284,
+   "kind": "stageC",
+   "img": "eeg",
+   "title": "Us ek second mein",
+   "sub": "Andar kya hota hai?",
+   "side": "L"
+  },
+  {
+   "at": 57.657,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "01",
+   "title": "1890 se shuru"
+  },
+  {
+   "at": 60.435,
+   "dur": 1.51,
+   "kind": "date",
+   "text": "1890 · AMERICA"
+  },
+  {
+   "at": 61.945,
+   "dur": 3.323,
+   "kind": "face",
+   "img": "mitchell",
+   "title": "S. Weir Mitchell",
+   "sub": "Doctor · America · 1890",
+   "side": "R"
+  },
+  {
+   "at": 66.835,
+   "dur": 4.29,
+   "kind": "side",
+   "side": "R",
+   "title": "Neend hi ud gayi",
+   "sub": "MITCHELL NE LIKHA",
+   "lines": [
+    "Itne zyada jhatke",
+    "Ke neend hi na aaye"
+   ],
+   "tone": "amber",
+   "icon": "eye"
+  },
+  {
+   "at": 71.142,
+   "dur": 1.581,
+   "kind": "date",
+   "text": "1959 · ENGLAND"
+  },
+  {
+   "at": 72.723,
+   "dur": 3.175,
+   "kind": "full",
+   "img": "oxford",
+   "title": "Oxford University",
+   "sub": "England · 1959",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 75.958,
+   "dur": 2.584,
+   "kind": "side",
+   "side": "R",
+   "title": "Ian Oswald",
+   "sub": "NEEND KE RESEARCHER · 1959",
+   "lines": [
+    "Dimagh ke researcher",
+    "Logon ko lab mein sulaate"
+   ],
+   "tone": "amber",
+   "icon": "brain"
+  },
+  {
+   "at": 78.563,
+   "dur": 5.812,
+   "kind": "side",
+   "img": "psg",
+   "side": "L",
+   "title": "Neend ki lab",
+   "sub": "SIR · SEENA · JISM",
+   "lines": [
+    "Dimagh",
+    "Dil",
+    "Saans"
+   ],
+   "tone": "teal",
+   "icon": "brain"
+  },
+  {
+   "at": 84.42,
+   "dur": 4.622,
+   "kind": "fact",
+   "label": "22 SAAL",
+   "text": "Takreeban har raat",
+   "hi": "JHATKE"
+  },
+  {
+   "at": 89.088,
+   "dur": 7.579,
+   "kind": "trace",
+   "title": "OSWALD KI LAB · 1959",
+   "sub": "LIVE",
+   "hi": "JHATKA!",
+   "lines": [
+    "DIMAGH",
+    "DIL",
+    "SAANS"
+   ],
+   "cellsAt": [
+    93.518
+   ]
+  },
+  {
+   "at": 96.713,
+   "dur": 4.495,
+   "kind": "dots",
+   "title": "SIRF 7 KO KABHI NAHI HUA",
+   "value": 50,
+   "n1": 43,
+   "sub": "Oswald · 1959",
+   "cellsAt": [
+    99.19
+   ]
+  },
+  {
+   "at": 101.928,
+   "dur": 0.5,
+   "kind": "jolt"
+  },
+  {
+   "at": 103.397,
+   "dur": 3.3,
+   "kind": "full",
+   "img": "brick",
+   "title": "Aadhi eent moonh par!",
+   "sub": "Oswald ka apna jhatka",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 107.322,
+   "dur": 2.35,
+   "kind": "cnslam",
+   "lines": [
+    "SAWAL WAHIN",
+    "DIMAGH KYUN?"
+   ],
+   "hi": "kyun",
+   "sub": "1959 KE BAAD",
+   "label": "SAWAL"
+  },
+  {
+   "at": 110.467,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "02",
+   "title": "Dimagh ki rassa kashi"
+  },
+  {
+   "at": 114.402,
+   "dur": 7.765,
+   "kind": "side",
+   "img": "ras",
+   "side": "R",
+   "title": "Jagaane wali team",
+   "sub": "RETICULAR ACTIVATING SYSTEM",
+   "lines": [
+    "Aap ko jagaa kar rakhti",
+    "Chust, hoshiyaar"
+   ],
+   "tone": "amber",
+   "icon": "eye"
+  },
+  {
+   "at": 122.202,
+   "dur": 8.131,
+   "kind": "side",
+   "img": "hypothal",
+   "side": "L",
+   "title": "Sulaane wali team",
+   "sub": "DIMAGH KA CHHOTA HISSA",
+   "lines": [
+    "Aap ko sulaati",
+    "Jagaane wali ko chup"
+   ],
+   "tone": "teal",
+   "icon": "brain"
+  },
+  {
+   "at": 130.333,
+   "dur": 13.74,
+   "kind": "tug",
+   "title": "RASSA KASHI",
+   "sub": "HAR RAAT",
+   "vals": [
+    "0",
+    "0.65",
+    "0.5",
+    "-0.3"
+   ],
+   "lines": [
+    "JAAG TEAM",
+    "NEEND TEAM"
+   ],
+   "cellsAt": [
+    130.333,
+    134.115,
+    139.322,
+    146.49
+   ]
+  },
+  {
+   "at": 150.083,
+   "dur": 0.5,
+   "kind": "jolt"
+  },
+  {
+   "at": 151.385,
+   "dur": 2.62,
+   "kind": "full",
+   "img": "candle",
+   "title": "Bujhne se pehle diya",
+   "sub": "Ek dafa tez jalta hai",
+   "tone": "amber",
+   "side": "L"
+  },
+  {
+   "at": 154.903,
+   "dur": 3.177,
+   "kind": "fact",
+   "label": "LEKIN",
+   "text": "Girne ka ehsaas",
+   "hi": "KAHAN SE?"
+  },
+  {
+   "at": 158.127,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "03",
+   "title": "Girne ka alarm"
+  },
+  {
+   "at": 160.833,
+   "dur": 8.96,
+   "kind": "side",
+   "img": "muscle",
+   "side": "R",
+   "title": "Muscles dheele",
+   "sub": "SAHARA GAYAB",
+   "lines": [
+    "Muscles achanak dheele",
+    "Dimagh ko ajeeb signal"
+   ],
+   "tone": "teal",
+   "icon": "brain"
+  },
+  {
+   "at": 169.875,
+   "dur": 3.3,
+   "kind": "full",
+   "img": "falling",
+   "title": "Hum gir rahe hain!",
+   "sub": "Dimagh ki ghalat fehmi",
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 176.368,
+   "dur": 0.5,
+   "kind": "jolt"
+  },
+  {
+   "at": 176.95,
+   "dur": 1.8,
+   "kind": "cnslam",
+   "lines": [
+    "SAMBHLO!",
+    "PAKDO!"
+   ],
+   "hi": "pakdo",
+   "sub": "YAHI HAI JHATKA",
+   "label": "ALARM"
+  },
+  {
+   "at": 178.875,
+   "dur": 4.112,
+   "kind": "fact",
+   "label": "SAWAL",
+   "text": "Girne ka itna darr",
+   "hi": "KYUN?"
+  },
+  {
+   "at": 183.027,
+   "dur": 3.14,
+   "kind": "full",
+   "img": "colorado",
+   "title": "Frederick Coolidge",
+   "sub": "Psychologist · Colorado",
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 186.917,
+   "dur": 3.246,
+   "kind": "full",
+   "img": "orangutan",
+   "title": "Darakhton par neend",
+   "sub": "Purane purkhe",
+   "tone": "amber",
+   "side": "R"
+  },
+  {
+   "at": 190.352,
+   "dur": 1.43,
+   "kind": "full",
+   "img": "leopard",
+   "title": "Neeche khatra",
+   "sub": null,
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 192.305,
+   "dur": 9.442,
+   "kind": "stageC",
+   "img": "chimp",
+   "title": "Jo jaaga, bacha",
+   "sub": "Jo nahi jaaga, gira",
+   "side": "R"
+  },
+  {
+   "at": 202.047,
+   "dur": 6.328,
+   "kind": "side",
+   "img": "tree",
+   "side": "L",
+   "title": "Purana alarm",
+   "sub": "LAAKHON SAAL",
+   "lines": [
+    "Hum darakht chhod aaye",
+    "Alarm abhi tak saath"
+   ],
+   "tone": "amber",
+   "icon": "warn"
+  },
+  {
+   "at": 208.407,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "04",
+   "title": "Jhatke ke saath"
+  },
+  {
+   "at": 211.167,
+   "dur": 1.933,
+   "kind": "date",
+   "text": "2016 · NAYI STUDY"
+  },
+  {
+   "at": 220.125,
+   "dur": 9.0,
+   "kind": "pct",
+   "title": "JHATKE KE SAATH",
+   "vals": [
+    "66",
+    "45",
+    "48"
+   ],
+   "lines": [
+    "GIRNA",
+    "CURRENT",
+    "ROSHNI"
+   ],
+   "tags": [
+    "%"
+   ],
+   "value": 100,
+   "sub": "Study · 2016",
+   "tone": "amber",
+   "cellsAt": [
+    220.613,
+    222.623,
+    226.242
+   ]
+  },
+  {
+   "at": 229.135,
+   "dur": 2.865,
+   "kind": "full",
+   "img": "lightning",
+   "title": "Andar dhamaka",
+   "sub": null,
+   "tone": "red",
+   "side": "L"
+  },
+  {
+   "at": 232.03,
+   "dur": 4.96,
+   "kind": "fact",
+   "label": "3/4",
+   "text": "Saath mein sapna,",
+   "hi": "AKSAR GIRNE KA"
+  },
+  {
+   "at": 239.497,
+   "dur": 9.315,
+   "kind": "route",
+   "title": "JAAG TEAM",
+   "sub": "KAB ZYADA HOTA HAI?",
+   "lines": [
+    "Chai, coffee",
+    "Cigarette",
+    "Stress",
+    "Kam neend",
+    "Raat ki exercise"
+   ],
+   "imgs": [
+    "coffee",
+    "cigarette",
+    "stress",
+    "eyes",
+    "exercise"
+   ],
+   "cellsAt": [
+    239.737,
+    241.542,
+    242.637,
+    243.555,
+    245.74
+   ]
+  },
+  {
+   "at": 249.188,
+   "dur": 8.604,
+   "kind": "side",
+   "img": "doctor",
+   "side": "R",
+   "title": "Khatarnak?",
+   "sub": "ZYADA TAR: BILKUL NAHI",
+   "lines": [
+    "Din mein bhi jhatke",
+    "Neend hi na aaye: doctor"
+   ],
+   "tone": "red",
+   "icon": "warn"
+  },
+  {
+   "at": 257.792,
+   "dur": 4.5,
+   "kind": "glossary",
+   "img": "eeg",
+   "title": "Intensified Hypnic Jerks",
+   "sub": "1988 · alag naam",
+   "side": "R"
+  },
+  {
+   "at": 262.342,
+   "dur": 1.15,
+   "kind": "chapter",
+   "num": "05",
+   "title": "Asal jawab"
+  },
+  {
+   "at": 266.593,
+   "dur": 4.157,
+   "kind": "quote",
+   "by": "JAWAB"
+  },
+  {
+   "at": 275.415,
+   "dur": 3.085,
+   "kind": "cnslam",
+   "lines": [
+    "3 SOCH",
+    "0 PAKKA SABOOT"
+   ],
+   "hi": "0",
+   "sub": "ASAL TWIST",
+   "label": "SACH"
+  },
+  {
+   "at": 280.115,
+   "dur": 6.498,
+   "kind": "fact",
+   "label": "1890 SE AAJ",
+   "text": "Itni science ke baad bhi,",
+   "hi": "PAKKA JAWAB NAHI"
+  },
+  {
+   "at": 287.353,
+   "dur": 2.834,
+   "kind": "full",
+   "img": "sleep",
+   "title": "Darna mat",
+   "sub": null,
+   "tone": "teal",
+   "side": "R"
+  },
+  {
+   "at": 292.168,
+   "dur": 4.024,
+   "kind": "side",
+   "img": "moon",
+   "side": "L",
+   "title": "Purana chowkidar",
+   "sub": "LAAKHON SAAL SE",
+   "lines": [
+    "Dushman nahi",
+    "Apni duty nahi bhoola"
+   ],
+   "tone": "amber",
+   "icon": "shield"
+  },
+  {
+   "at": 296.772,
+   "dur": 2.87,
+   "kind": "fact",
+   "label": "COMMENT",
+   "text": "Aap ko bhi lagta hai?",
+   "hi": "BATAO"
+  },
+  {
+   "at": 299.742,
+   "dur": 2.69,
+   "kind": "sub"
+  }
+ ],
+ "punch": [
+  4.703,
+  13.952,
+  19.505,
+  25.417,
+  30.515,
+  44.792,
+  52.003,
+  60.435,
+  65.327,
+  86.368,
+  112.592,
+  145.243,
+  150.083,
+  154.903,
+  181.067,
+  211.167,
+  218.408,
+  234.667,
+  260.562,
+  266.593,
+  272.272,
+  280.115,
+  291.055,
+  296.772
+ ],
+ "leaks": [
+  0.065,
+  9.45,
+  48.633,
+  57.612,
+  72.723,
+  103.397,
+  151.385,
+  169.875,
+  183.027,
+  186.917,
+  190.352,
+  201.747,
+  229.135,
+  287.353
+ ],
+ "flashes": [],
+ "dips": [],
+ "sfx": [
+  [
+   -0.185,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   8.27,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   9.2,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   13.952,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   17.99,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   18.069999999999997,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   19.505,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   20.16,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   20.41,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   25.417,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   28.132,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   33.655,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   37.195,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   39.61,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   40.9,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   41.438,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   44.792,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   44.792,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   44.872,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   48.383,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   53.128,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   57.657,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   60.555,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   62.045,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   65.327,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   66.835,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   67.43499999999999,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   71.262,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   72.473,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   76.55799999999999,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   78.563,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   79.163,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   84.42,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   84.5,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   88.988,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   96.713,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   99.19,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   101.928,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   103.147,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   107.22200000000001,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   107.47200000000001,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   110.467,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   115.002,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   122.202,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   122.80199999999999,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   130.233,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   145.243,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   150.083,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   151.135,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   154.903,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   154.983,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   158.127,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   161.433,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   169.625,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   176.368,
+   "impact/short-bass-hit.mp3",
+   0.45
+  ],
+  [
+   176.85,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   177.1,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   178.875,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   178.955,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   181.067,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   182.777,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   186.667,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   190.102,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   192.10500000000002,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   202.047,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   202.647,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   208.407,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   211.287,
+   "typing/soft-digital-typing.mp3",
+   0.22
+  ],
+  [
+   220.125,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   220.613,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   222.623,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   226.242,
+   "click/interface-device-click.mp3",
+   0.3
+  ],
+  [
+   228.885,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   232.03,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   232.11,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   234.667,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   239.39700000000002,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   249.78799999999998,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   257.892,
+   "pop/dry-pop-up.mp3",
+   0.25
+  ],
+  [
+   262.342,
+   "impact/whoosh-deep-impact.mp3",
+   0.32
+  ],
+  [
+   266.593,
+   "impact/whoosh-deep-impact.mp3",
+   0.28
+  ],
+  [
+   272.272,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   275.315,
+   "whoosh/fast-small-sweep.mp3",
+   0.28
+  ],
+  [
+   275.565,
+   "impact/whoosh-deep-impact.mp3",
+   0.26
+  ],
+  [
+   280.115,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   280.195,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   287.103,
+   "whoosh/air-woosh.mp3",
+   0.3
+  ],
+  [
+   292.168,
+   "slide/tech-transition-slide.mp3",
+   0.15
+  ],
+  [
+   292.76800000000003,
+   "pop/dry-pop-up.mp3",
+   0.22
+  ],
+  [
+   296.772,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
+   296.772,
+   "whoosh/fast-small-sweep.mp3",
+   0.3
+  ],
+  [
+   296.852,
+   "click/select-click.mp3",
+   0.4
+  ],
+  [
+   300.29200000000003,
+   "click/classic-click.mp3",
+   0.4
+  ]
+ ],
+ "amber": [
+  "1890",
+  "1959",
+  "1988",
+  "2016",
+  "22",
+  "50",
+  "7",
+  "60",
+  "70",
+  "80",
+  "66",
+  "45",
+  "48",
+  "10",
+  "mitchell",
+  "oswald",
+  "coolidge",
+  "oxford",
+  "colorado",
+  "scotland",
+  "hypnic",
+  "jerk",
+  "reticular",
+  "system",
+  "chowkidar",
+  "alarm"
+ ],
+ "red": [
+  "gir",
+  "girne",
+  "khatarnak",
+  "darr",
+  "bimari",
+  "dhamaka",
+  "gayab",
+  "jhatka"
+ ],
+ "music": [
+  {
+   "at": 0.0,
+   "dur": 57.657,
+   "file": "mystery-echoes.mp3",
+   "vol": 0.08
+  },
+  {
+   "at": 57.657,
+   "dur": 52.81,
+   "file": "documentary-discover.mp3",
+   "vol": 0.075
+  },
+  {
+   "at": 110.467,
+   "dur": 47.66,
+   "file": "curiosity-staring-at-night-sky.mp3",
+   "vol": 0.07
+  },
+  {
+   "at": 158.127,
+   "dur": 50.28,
+   "file": "dreamy-feedback-dreams.mp3",
+   "vol": 0.07
+  },
+  {
+   "at": 208.407,
+   "dur": 53.935,
+   "file": "mystery-fragments-of-bangkok.mp3",
+   "vol": 0.07
+  },
+  {
+   "at": 262.342,
+   "dur": 40.325,
+   "file": "documentary-discover.mp3",
+   "vol": 0.08
+  }
+ ],
+ "silenceHits": [],
+ "joins": [
+  [
+   7.333,
+   "dream"
+  ],
+  [
+   13.792,
+   "spin"
+  ],
+  [
+   26.542,
+   "sweep"
+  ],
+  [
+   54.75,
+   "leak"
+  ],
+  [
+   61.875,
+   "dream"
+  ],
+  [
+   68.542,
+   "push"
+  ],
+  [
+   83.042,
+   "sweep"
+  ],
+  [
+   90.167,
+   "zoom"
+  ],
+  [
+   108.917,
+   "defocus"
+  ],
+  [
+   115.042,
+   "zoom"
+  ],
+  [
+   128.792,
+   "iris"
+  ],
+  [
+   135.708,
+   "blink"
+  ],
+  [
+   143.083,
+   "whip"
+  ],
+  [
+   150.083,
+   "blink"
+  ],
+  [
+   157.25,
+   "leak"
+  ],
+  [
+   164.25,
+   "zoom"
+  ],
+  [
+   171.375,
+   "whip"
+  ],
+  [
+   192.833,
+   "zoom"
+  ],
+  [
+   199.417,
+   "sweep"
+  ],
+  [
+   206.917,
+   "push"
+  ],
+  [
+   213.417,
+   "spin"
+  ],
+  [
+   227.792,
+   "blink"
+  ],
+  [
+   234.667,
+   "iris"
+  ],
+  [
+   241.542,
+   "sweep"
+  ],
+  [
+   255.417,
+   "blink"
+  ],
+  [
+   268.833,
+   "defocus"
+  ],
+  [
+   281.875,
+   "dream"
+  ],
+  [
+   289.333,
+   "zoom"
+  ]
+ ]
+}
