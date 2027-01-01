@@ -2194,7 +2194,7 @@ const CycleWave: React.FC<{ ev: Ev }> = ({ ev }) => {
   const split = (ev.value ?? 0) === 1;
   const hits = ev.cellsAt ?? [];
   const out = interpolate(f, [0, 9, durationInFrames - 8, durationInFrames], [0, 1, 1, 0], clamp);
-  const X0 = 130, X1 = 1170, YT = 210, YB = 560;
+  const X0 = 130, X1 = 1170, YT = 175, YB = 465;
   const depth = (u: number) => {
     // u: 0..1 raat. 0 = jaag (upar), 1 = gehri (neeche)
     if (split) {

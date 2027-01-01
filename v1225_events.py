@@ -139,7 +139,7 @@ slam("Kyun ke andhere", "pahaad lagti hai", ["NA DOST", "NA HAL"], "pahaad", "AN
 card("Doctor kehte hain", "doctor se milo", "Doctor se kab milo?", "3 · 3 · 3 RULE", "Hafte mein 3 raatein", "3 mahine tak", s="L", tone="teal", icon="shield")
 # ---------- 05 ----------
 ch("Yaad hai shuru", "05", "Asal jawab")
-cyc("Woh aap ki neend", "sab theek hai", "JAWAB 1", "CYCLE KA KINARA", ["kinara"])
+cyc("Woh aap ki neend", "sab theek hai", "JAWAB", "CYCLE KA KINARA", ["kinara"])
 fact("Asal masla jaagna", "ghadi dekhna", "ASAL MASLA", "Jaag kar ghabrana,", "GHADI DEKHNA")
 paper("2007 ki ek research", "door chali jati hai", "Clock monitoring and insomnia", "Behaviour Research and Therapy · 2007", "Tang, Schmidt, Harvey", "2007", "Ghadi dekhne se pareshani badhti hai", "pareshani")
 slam("To agli dafa", "Ghadi mat dekhna", ["PHONE MAT", "GHADI MAT"], "mat", "AGLI DAFA", "RAAT")
