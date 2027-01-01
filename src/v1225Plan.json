@@ -134,7 +134,7 @@
    "morph": 0
   },
   {
-   "at": 61.315000000000005,
+   "at": 68.417,
    "box": "FULL",
    "morph": 0
   },
@@ -349,21 +349,6 @@
    "morph": 0
   },
   {
-   "at": 185.125,
-   "box": "FULL",
-   "morph": 0
-  },
-  {
-   "at": 185.148,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 185.398,
-   "box": "BUBBLE",
-   "morph": 0
-  },
-  {
    "at": 187.448,
    "box": "FULL",
    "morph": 0
@@ -539,22 +524,7 @@
    "morph": 0
   },
   {
-   "at": 269.705,
-   "box": "FULL",
-   "morph": 0
-  },
-  {
-   "at": 269.798,
-   "box": "HIDE",
-   "morph": 0
-  },
-  {
-   "at": 270.048,
-   "box": "BUBBLE_L",
-   "morph": 0
-  },
-  {
-   "at": 273.098,
+   "at": 274.94800000000004,
    "box": "FULL",
    "morph": 0
   },
@@ -766,7 +736,7 @@
   },
   {
    "at": 57.212,
-   "dur": 4.103,
+   "dur": 11.205,
    "kind": "cycle",
    "title": "SLEEP CYCLE",
    "sub": "DEDH GHANTA",
@@ -774,15 +744,6 @@
    "cellsAt": [
     61.315
    ]
-  },
-  {
-   "at": 61.315,
-   "dur": 2.268,
-   "kind": "glossary",
-   "img": "hypno",
-   "title": "Sleep Cycle",
-   "sub": "~90 minute ka ek chakkar",
-   "side": "R"
   },
   {
    "at": 68.468,
@@ -1099,7 +1060,7 @@
   },
   {
    "at": 183.035,
-   "dur": 2.09,
+   "dur": 4.413,
    "kind": "paper",
    "title": "Chronotype variation drives night-time sentinel-like behaviour in hunter-gatherers",
    "sub": "Proc. Royal Society B · 2017",
@@ -1112,16 +1073,6 @@
    "cellsAt": [
     184.405
    ]
-  },
-  {
-   "at": 185.148,
-   "dur": 2.3,
-   "kind": "full",
-   "img": "hadza2",
-   "title": "Pehredaar aap mein bhi",
-   "sub": null,
-   "tone": "teal",
-   "side": "R"
   },
   {
    "at": 187.468,
@@ -1332,7 +1283,7 @@
   },
   {
    "at": 267.175,
-   "dur": 2.53,
+   "dur": 7.773,
    "kind": "cycle",
    "title": "JAWAB 1",
    "sub": "CYCLE KA KINARA",
@@ -1340,16 +1291,6 @@
    "cellsAt": [
     269.055
    ]
-  },
-  {
-   "at": 269.798,
-   "dur": 3.3,
-   "kind": "full",
-   "img": "fire",
-   "title": "Hazaron saal purana pehredaar",
-   "sub": "Sab theek hai?",
-   "tone": "amber",
-   "side": "L"
   },
   {
    "at": 275.125,
@@ -1426,7 +1367,6 @@
   28.028,
   44.172,
   51.142,
-  63.6,
   80.73,
   97.613,
   102.598,
@@ -1441,7 +1381,7 @@
   223.438,
   261.35,
   266.257,
-  275.125,
+  276.528,
   301.785
  ],
  "leaks": [
@@ -1454,12 +1394,10 @@
   148.935,
   160.587,
   171.537,
-  185.148,
   187.468,
   198.488,
   227.04,
   248.51,
-  269.798,
   291.312
  ],
  "flashes": [],
@@ -1601,11 +1539,6 @@
    0.28
   ],
   [
-   61.415,
-   "pop/dry-pop-up.mp3",
-   0.25
-  ],
-  [
    68.36800000000001,
    "whoosh/fast-small-sweep.mp3",
    0.28
@@ -1621,11 +1554,6 @@
    0.22
   ],
   [
-   80.73,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    82.14,
    "pop/dry-pop-up.mp3",
    0.22
@@ -1639,6 +1567,11 @@
    92.98,
    "whoosh/air-woosh.mp3",
    0.3
+  ],
+  [
+   97.613,
+   "impact/quick-zoom-impact.mp3",
+   0.16
   ],
   [
    97.613,
@@ -1686,11 +1619,6 @@
    0.28
   ],
   [
-   126.25,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    126.35,
    "pop/dry-pop-up.mp3",
    0.25
@@ -1721,6 +1649,11 @@
    0.26
   ],
   [
+   138.238,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    139.375,
    "whoosh/air-woosh.mp3",
    0.3
@@ -1736,11 +1669,6 @@
    0.4
   ],
   [
-   147.917,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    148.685,
    "whoosh/air-woosh.mp3",
    0.3
@@ -1754,6 +1682,11 @@
    151.703,
    "click/select-click.mp3",
    0.4
+  ],
+  [
+   153.968,
+   "impact/quick-zoom-impact.mp3",
+   0.16
   ],
   [
    153.968,
@@ -1806,11 +1739,6 @@
    0.22
   ],
   [
-   177.017,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    180.025,
    "pop/dry-pop-up.mp3",
    0.25
@@ -1824,11 +1752,6 @@
    184.405,
    "slide/tech-transition-slide.mp3",
    0.22
-  ],
-  [
-   184.898,
-   "whoosh/air-woosh.mp3",
-   0.3
   ],
   [
    187.218,
@@ -1854,6 +1777,11 @@
    208.373,
    "impact/whoosh-deep-impact.mp3",
    0.28
+  ],
+  [
+   210.837,
+   "impact/quick-zoom-impact.mp3",
+   0.16
   ],
   [
    213.207,
@@ -1921,24 +1849,19 @@
    0.22
   ],
   [
-   261.35,
-   "impact/quick-zoom-impact.mp3",
-   0.16
-  ],
-  [
    263.468,
    "impact/whoosh-deep-impact.mp3",
    0.32
   ],
   [
+   266.257,
+   "impact/quick-zoom-impact.mp3",
+   0.16
+  ],
+  [
    267.075,
    "whoosh/fast-small-sweep.mp3",
    0.28
-  ],
-  [
-   269.548,
-   "whoosh/air-woosh.mp3",
-   0.3
   ],
   [
    275.125,
@@ -1989,11 +1912,6 @@
    300.445,
    "click/classic-click.mp3",
    0.4
-  ],
-  [
-   301.785,
-   "impact/quick-zoom-impact.mp3",
-   0.16
   ]
  ],
  "amber": [
@@ -2186,20 +2104,16 @@
    "fade"
   ],
   [
-   275.125,
+   282.667,
    "blink"
   ],
   [
-   282.667,
-   "zoom"
-  ],
-  [
    289.25,
-   "push"
+   "zoom"
   ],
   [
    296.625,
-   "zoom"
+   "push"
   ]
  ]
 }
