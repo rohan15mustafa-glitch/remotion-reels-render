@@ -1,0 +1,244 @@
+{
+ "openai": {
+  "file": "1515_Third_Street.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Coolcaesar"
+ },
+ "anthropic": {
+  "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "HaeB"
+ },
+ "gemini": {
+  "file": "Google_Gemini_Screenshot_(2026).png",
+  "license": "Public domain",
+  "artist": "Google"
+ },
+ "narayanan": {
+  "file": "Stanford's_privacy_guy_-_Arvind_Narayana.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Robert Scoble"
+ },
+ "princeton": {
+  "file": "Princeton_seal.svg",
+  "license": "Public domain",
+  "artist": "Original author unknown. The shield was described "
+ },
+ "philly": {
+  "file": "Patch_of_the_Philadelphia_Police_Department.png",
+  "license": "Public domain",
+  "artist": "City of Philadelphia."
+ },
+ "phillycity": {
+  "file": "Philadelphia_city_hall.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Toniklemm"
+ },
+ "datacenter": {
+  "file": "Utah_Data_Center_Panorama_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Swilsonmc"
+ },
+ "rack": {
+  "file": "Liveaudioequip.jpg",
+  "license": "Public domain",
+  "artist": "PeterPan23 at English Wikipedia"
+ },
+ "password": {
+  "file": "Mediawiki_1.25_sign_in_form.png",
+  "license": "Public domain",
+  "artist": "The Mediawiki developers"
+ },
+ "chip": {
+  "file": "EPROM_Microchip_SuperMacro.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Zephyris"
+ },
+ "gpu": {
+  "file": "Generic_block_diagram_of_a_GPU.svg",
+  "license": "CC0",
+  "artist": "ScotXW"
+ },
+ "sandbox": {
+  "file": "Shade_sandbox_screenshot.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "Coddie"
+ },
+ "internet": {
+  "file": "Internet_map_1024_-_transparent,_inverted.png",
+  "license": "CC BY 2.5",
+  "artist": "The Opte Project"
+ },
+ "robot": {
+  "file": "HONDA_ASIMO.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Gnsin"
+ },
+ "nyc": {
+  "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dllu"
+ },
+ "ussr": {
+  "file": "NATO_vs._Warsaw_Pact_(1949-1990).svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Discombobulates"
+ },
+ "china": {
+  "file": "Huangpu_Park_20124-Shanghai_(32208802494).jpg",
+  "license": "CC BY 2.0",
+  "artist": "xiquinhosilva"
+ },
+ "usa": {
+  "file": "12-07-13-washington-by-RalfR-08.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ralf Roletschek (talk) - Infos über Fahrräder auf "
+ },
+ "wedding": {
+  "file": "Hindu_wedding_rituals_b_(cropped).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Will"
+ },
+ "sutskever": {
+  "file": "Ilya_Sutskever_and_Sam_Altman_in_TAU_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Eladkarmel"
+ },
+ "altman": {
+  "file": "Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg",
+  "license": "CC BY 4.0",
+  "artist": "首相官邸ホームページ / Office of the Prime Minister of Japan"
+ },
+ "amodei": {
+  "file": "Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "artist": "TechCrunch"
+ },
+ "chatgpt": {
+  "file": "OpenAI_logo_2025_(symbol).svg",
+  "license": "Public domain",
+  "artist": "OpenAI"
+ },
+ "network": {
+  "file": "Internet_map_1024.jpg",
+  "license": "CC BY 2.5",
+  "artist": "The Opte Project"
+ },
+ "office": {
+  "file": "West_side_of_Manhattan_from_Hudson_Commons_(95103p).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Rhododendrites"
+ },
+ "vote": {
+  "file": "Papeletareferendum2006.jpg",
+  "license": "Public domain",
+  "artist": "Electoral Tribunal, Panama"
+ },
+ "committee": {
+  "file": "C19_interior_053.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Linda Spashett Storye_book"
+ },
+ "earth": {
+  "file": "Meteosat-12-fci-march-equinox-2025-noon.jpg",
+  "license": "Attribution",
+  "artist": "EUMETSAT"
+ },
+ "handshake": {
+  "file": "Hermandad_-_friendship.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Rufino"
+ },
+ "courtroom": {
+  "file": "European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG",
+  "license": "CC BY-SA 3.0 pl",
+  "artist": "Adrian Grycuk"
+ },
+ "phone911": {
+  "file": "FEMA_-_7976_-_Photograph_by_Mark_Wolfe_taken_on_05-14-2003_in_Tennessee.jpg",
+  "license": "Public domain",
+  "artist": "Mark Wolfe"
+ },
+ "hostel": {
+  "file": "Sharp_Hall_Dorm_Room.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "User Raul654 on en.wikipedia"
+ },
+ "whatsapp": {
+  "file": "WhatsApp_Logo_green.svg",
+  "license": "Public domain",
+  "artist": "WhatsApp"
+ },
+ "neural": {
+  "file": "Colored_neural_network.svg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Glosser.ca"
+ },
+ "lab": {
+  "file": "At_Manchester_2023_2023_006.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net)."
+ },
+ "sf": {
+  "file": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Frank Schulenburg"
+ },
+ "ladder": {
+  "file": "Ladder.webp",
+  "license": "CC0",
+  "artist": "Wikideas1"
+ },
+ "lock": {
+  "file": "Padlock_klódka_ubt.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki"
+ },
+ "cctv": {
+  "file": "Three_Surveillance_cameras.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Hustvedt"
+ },
+ "hf": {
+  "file": "Octopus' Hugging Face",
+  "license": "by 2.0",
+  "artist": "jurvetson",
+  "src": "https://www.flickr.com/photos/44124348109@N01/52543964660"
+ },
+ "poetry": {
+  "file": "winter",
+  "license": "by-sa 2.0",
+  "artist": "Ben Chun",
+  "src": "https://www.flickr.com/photos/40494725@N00/2064209394"
+ },
+ "code": {
+  "file": "Cool Reflecting Source Code Screen at GGJ Berlin 2015",
+  "license": "by 2.0",
+  "artist": "qubodup",
+  "src": "https://www.flickr.com/photos/21051491@N02/15787237274"
+ },
+ "terminal": {
+  "file": "Zenith Z-19 Terminal",
+  "license": "by 2.0",
+  "artist": "ajmexico",
+  "src": "https://www.flickr.com/photos/15587432@N02/3281139507"
+ },
+ "servers": {
+  "file": "17° Server Room @ Work",
+  "license": "by-sa 2.0",
+  "artist": "Leonardo Rizzi",
+  "src": "https://www.flickr.com/photos/29479498@N05/2759159448"
+ },
+ "robot2": {
+  "file": "High-five with a Humanoid Robot",
+  "license": "by 2.0",
+  "artist": "jurvetson",
+  "src": "https://www.flickr.com/photos/44124348109@N01/13023077404"
+ },
+ "warden": {
+  "file": "Sleeping Guard",
+  "license": "by 2.0",
+  "artist": "Matt Ming",
+  "src": "https://www.flickr.com/photos/112494386@N08/11684895656"
+ }
+}
