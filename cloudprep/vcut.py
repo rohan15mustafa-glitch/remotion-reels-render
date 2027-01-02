@@ -5,9 +5,7 @@ from pathlib import Path
 raw, keepf, insf, vodir, outp = sys.argv[1:6]
 k = json.loads(Path(keepf).read_text())
 ins = sorted(json.loads(Path(insf).read_text()), key=lambda i: i["pn"])
-inputs = ["-i", raw]
-for i in ins:
-    inputs += ["-i", str(Path(vodir) / Path(i["wav"]).name)]
+inputs = []
 H = 0.5 / 24  # aadha frame: trim hamesha sahi frame uthaye
 segs, placed = [], set()
 for a, b in k:
@@ -24,13 +22,20 @@ for j in range(len(ins)):
     if j not in placed:
         segs.append(("ins", j))
 parts, labels = [], ""
+def add(*x):
+    inputs.extend(x); return inputs.count("-i") - 1
 for n, s in enumerate(segs):
     if s[0] == "raw":
         _, a, b = s
-        parts.append(f"[0:v]trim=start={max(0, a - H):.6f}:end={b - H:.6f},setpts=PTS-STARTPTS,scale=1280:720:flags=lanczos,setsar=1[v{n}];[0:a]atrim=start={a:.6f}:end={b:.6f},asetpts=PTS-STARTPTS[a{n}]")
+        st = max(0, a - H); off = a - st
+        k_ = add("-ss", f"{st:.6f}", "-t", f"{b - st + 0.2:.6f}", "-i", raw)
+        parts.append(f"[{k_}:v]trim=start=0:end={b - a:.6f},setpts=PTS-STARTPTS,scale=1280:720:flags=lanczos,setsar=1[v{n}];[{k_}:a]atrim=start={off:.6f}:end={off + b - a:.6f},asetpts=PTS-STARTPTS[a{n}]")
     else:
         i = ins[s[1]]; vs, D = i.get("vs", i["pn"]), i["D"]
-        parts.append(f"[0:v]trim=start={max(0, vs - H):.6f}:end={vs + D - H:.6f},setpts=PTS-STARTPTS,scale=1280:720:flags=lanczos,setsar=1[v{n}];[{s[1] + 1}:a]loudnorm=I={i.get('lufs', -18.3)}:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay={round(i.get('pad', 0.2) * 1000)}|{round(i.get('pad', 0.2) * 1000)},apad,atrim=0:{D:.6f},asetpts=PTS-STARTPTS[a{n}]")
+        st = max(0, vs - H)
+        kv = add("-ss", f"{st:.6f}", "-t", f"{D + 0.2:.6f}", "-i", raw)
+        ka = add("-i", str(Path(vodir) / Path(i["wav"]).name))
+        parts.append(f"[{kv}:v]trim=start=0:end={D:.6f},setpts=PTS-STARTPTS,scale=1280:720:flags=lanczos,setsar=1[v{n}];[{ka}:a]loudnorm=I={i.get('lufs', -18.9)}:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,adelay={round(i.get('pad', 0.2) * 1000)}|{round(i.get('pad', 0.2) * 1000)},apad,atrim=0:{D:.6f},asetpts=PTS-STARTPTS[a{n}]")
     labels += f"[v{n}][a{n}]"
 fc = ";".join(parts) + f";{labels}concat=n={len(segs)}:v=1:a=1[v][a];[v]fps=30,scale=1920:1080:flags=lanczos,unsharp=5:5:0.45:3:3:0[vo]"
 Path("vcut_fc.txt").write_text(fc)
